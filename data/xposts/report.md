@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-29 12:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-29 13:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-251 post(s), 133 matching launch(es).
+252 post(s), 133 matching launch(es).
 
 ## Ticker mentions
 
@@ -49,14 +49,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 4 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 24 | 17 | 17 other | 1992: 1992 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3868: 3868 per-account limit |
-| @justinsuntron | 44 | 9 | 9 other | 2128: 2128 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3898: 3898 per-account limit |
+| @justinsuntron | 45 | 9 | 9 other | 2128: 2128 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 37 | 0 | – | 34: 33 per-account limit, 1 X error or pause |
 | @pumpfun | 14 | 3 | 3 other | 130: 129 per-account limit, 1 X error or pause |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 20 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 5006: 5006 per-account limit |
+| @toly | 49 | 40 | 40 other | 5036: 5036 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1710,6 +1710,11 @@ post_match flags (DexScreener, recording only):
 
 ## @MustStopMurad 2026-11-29 11:46:15 UTC (post 2127006219453735144)
 > It is very easy to identify future Crypto winners when it feels like everyone is gone. Pay attention to Communities that are still here and 
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-11-29 12:47:35 UTC (post 2127021655314870521)
+> 还在路上 https://t.co/4ptR16zX4f
 
 No matching launch in the next 10 minutes.
 
