@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-29 18:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-29 19:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-255 post(s), 133 matching launch(es).
+260 post(s), 140 matching launch(es).
 
 ## Ticker mentions
 
@@ -49,14 +49,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 4 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 24 | 17 | 17 other | 1992: 1992 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 4048: 4048 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 4078: 4078 per-account limit |
 | @justinsuntron | 46 | 9 | 9 other | 2128: 2128 per-account limit |
-| @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 38 | 0 | – | 34: 33 per-account limit, 1 X error or pause |
-| @pumpfun | 14 | 3 | 3 other | 130: 129 per-account limit, 1 X error or pause |
+| @mrbeast | 6 | 0 | – | – |
+| @muststopmurad | 39 | 0 | – | 34: 33 per-account limit, 1 X error or pause |
+| @pumpfun | 17 | 3 | 3 other | 130: 129 per-account limit, 1 X error or pause |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 21 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 5186: 5186 per-account limit |
+| @toly | 49 | 40 | 40 other | 5216: 5216 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1730,6 +1730,51 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-11-29 15:11:14 UTC (post 2127057805039296936)
 > look into SPX6900 Existing human-crafted tech protocols will soon not be able to compete against AI when it comes to building maximally "eff
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-11-29 18:45:14 UTC (post 2127111660414656557)
+> GET IN HERE IM GIVING AWAY 100 CARS FOR FREE! https://t.co/3jdKFMTacn
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-11-29 19:02:00 UTC (post 2127115882606252232)
+> https://t.co/rHv9rOcuoD
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-11-29 19:05:21 UTC (post 2127116724034257103)
+> Orderbooks are live on Pumpfun perps! - Mark, mid and spread at a glance - Group levels by price step - Up to 20 levels a side - Tap any pri
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PUMPPERPS | perps | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.5m | – | – | no |
+| long | long | +0%, no liq @1.1m | -0%, no liq @5.5m | -0%, no liq @15.4m | – | – | no |
+| long | long | +0%, no liq @1.1m | -2%, no liq @5.5m | -2%, no liq @15.4m | – | – | no |
+| long | long | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.3m | – | – | no |
+| long | long | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| tail | long | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 43 s | PUMPPERPS | PERPS | perps | price not recorded |  |  |  |  |
+| 44 s | long | long boi | long | price not recorded |  |  |  |  |
+| 49 s | long | long boi | long | price not recorded |  |  |  |  |
+| 53 s | long | long boi | long | price not recorded |  |  |  |  |
+| 63 s | long | long boi | long | price not recorded |  |  |  |  |
+| 64 s | tail | long tail | long | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-11-29 19:05:23 UTC (post 2127116730325729694)
+> Join the $1M Perps Open before it ends on December 4, 16:00 UTC to be in with a chance of winning: 🥇 $500,000 🥈 $225,000 🥉 $75,000 🏅 $50,000
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 41 s | PUMPPERPS | PERPS | perps | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-11-29 19:05:26 UTC (post 2127116743013507283)
+> https://t.co/Z8iLO6A2Vc
 
 No matching launch in the next 10 minutes.
 
