@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-29 02:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-29 03:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-245 post(s), 132 matching launch(es).
+246 post(s), 132 matching launch(es).
 
 ## Ticker mentions
 
@@ -50,13 +50,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 24 | 17 | 17 other | 1992: 1992 per-account limit |
 | @cz_binance | 17 | 0 | – | 80: 80 per-account limit |
 | @elonmusk | 47 | 31 | 31 other | 3627: 3627 per-account limit |
-| @justinsuntron | 42 | 9 | 9 other | 2128: 2128 per-account limit |
+| @justinsuntron | 43 | 9 | 9 other | 2128: 2128 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 34: 33 per-account limit, 1 X error or pause |
 | @pumpfun | 14 | 3 | 3 other | 130: 129 per-account limit, 1 X error or pause |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 20 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 4706: 4706 per-account limit |
+| @toly | 49 | 40 | 40 other | 4736: 4736 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1672,6 +1672,11 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-11-29 01:58:49 UTC (post 2126858387673759928)
 > Good reading spots in Bangkok. 📕 https://t.co/qkYWaZ7eX7
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-11-29 02:30:01 UTC (post 2126866238387155292)
+> Good Day 1 in Bangkok. See you on the Main Stage today. 🇹🇭 https://t.co/nqmfNu9Oy7
 
 No matching launch in the next 10 minutes.
 
