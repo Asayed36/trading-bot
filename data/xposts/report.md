@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-29 19:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-29 20:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-260 post(s), 140 matching launch(es).
+261 post(s), 140 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,17 +46,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 4 | 0 | – | 1: 1 X error or pause |
+| @a1lon9 | 5 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 24 | 17 | 17 other | 1992: 1992 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 4078: 4078 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 4108: 4108 per-account limit |
 | @justinsuntron | 46 | 9 | 9 other | 2128: 2128 per-account limit |
 | @mrbeast | 6 | 0 | – | – |
 | @muststopmurad | 39 | 0 | – | 34: 33 per-account limit, 1 X error or pause |
 | @pumpfun | 17 | 3 | 3 other | 130: 129 per-account limit, 1 X error or pause |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 21 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 5216: 5216 per-account limit |
+| @toly | 49 | 40 | 40 other | 5246: 5246 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1750,20 +1750,20 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PUMPPERPS | perps | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.5m | – | – | no |
-| long | long | +0%, no liq @1.1m | -0%, no liq @5.5m | -0%, no liq @15.4m | – | – | no |
-| long | long | +0%, no liq @1.1m | -2%, no liq @5.5m | -2%, no liq @15.4m | – | – | no |
-| long | long | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.3m | – | – | no |
-| long | long | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
-| tail | long | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| PUMPPERPS | perps | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.5m | +0%, no liq @60.9m | – | no |
+| long | long | +0%, no liq @1.1m | -0%, no liq @5.5m | -0%, no liq @15.4m | -0%, no liq @60.9m | – | no |
+| long | long | +0%, no liq @1.1m | -2%, no liq @5.5m | -2%, no liq @15.4m | -2%, no liq @60.8m | – | no |
+| long | long | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.3m | -1%, no liq @60.7m | – | no |
+| long | long | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | +0%, no liq @60.5m | – | no |
+| tail | long | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | +0%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 43 s | PUMPPERPS | PERPS | perps | price not recorded |  |  |  |  |
-| 44 s | long | long boi | long | price not recorded |  |  |  |  |
-| 49 s | long | long boi | long | price not recorded |  |  |  |  |
-| 53 s | long | long boi | long | price not recorded |  |  |  |  |
-| 63 s | long | long boi | long | price not recorded |  |  |  |  |
+| 44 s | long | long boi | long | +4% | +4% | +4% | +4% | +4% (6 s) |
+| 49 s | long | long boi | long | +0% | +0% | +0% | +0% | +125% (3 s) |
+| 53 s | long | long boi | long | +0% | +0% | +0% | +0% | +0% (1 s) |
+| 63 s | long | long boi | long | +0% | +0% | +0% | +0% | +107% (1 s) |
 | 64 s | tail | long tail | long | price not recorded |  |  |  |  |
 
 ## @Pumpfun 2026-11-29 19:05:23 UTC (post 2127116730325729694)
@@ -1775,6 +1775,11 @@ post_match flags (DexScreener, recording only):
 
 ## @Pumpfun 2026-11-29 19:05:26 UTC (post 2127116743013507283)
 > https://t.co/Z8iLO6A2Vc
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-11-29 19:34:19 UTC (post 2127124014606741653)
+> nice PNLs for the Top 10 in the $1,000,000 Perps Open! https://t.co/PnGnhHtpLW https://t.co/spPLv54eHK
 
 No matching launch in the next 10 minutes.
 
