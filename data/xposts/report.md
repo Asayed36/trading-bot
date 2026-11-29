@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-29 00:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-29 01:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-243 post(s), 132 matching launch(es).
+244 post(s), 132 matching launch(es).
 
 ## Ticker mentions
 
@@ -56,7 +56,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 14 | 3 | 3 other | 130: 129 per-account limit, 1 X error or pause |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 20 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 48 | 40 | 40 other | 4656: 4656 per-account limit |
+| @toly | 49 | 40 | 40 other | 4676: 4676 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1662,6 +1662,11 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-11-28 23:43:49 UTC (post 2126824413571985785)
 > The Most Unique Financial Movement Join our Spaces Tomorrow Sunday (Nov 29) 2pm EST / 7pm UTC Set your reminder below👇 https://t.co/rHv9rOcu
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-11-29 00:40:47 UTC (post 2126838750500335916)
+> Literally cannot be hacked. $420.69 on the line https://t.co/CWwDGmbBIy https://t.co/86AfY270N6
 
 No matching launch in the next 10 minutes.
 
