@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-30 13:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-30 14:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-244 post(s), 149 matching launch(es).
+244 post(s), 151 matching launch(es).
 
 ## Ticker mentions
 
@@ -15,16 +15,16 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 | @blknoiz06 | small | 1 | –, 1 missed | – | –, 1 missed | – | –, 1 missed | – |
 | @cz_binance | small | 1 | +0.00% / +0.00% (1) | +0.07% / +0.07% | +0.00% / +0.00% (1) | +0.13% / +0.13% | +0.00% / +0.00% (1) | +0.81% / +0.81% |
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.08% / -0.08% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.12% / +0.12% |
-| @saylor | large | 3 | +0.00% / +0.00% (3) | +0.09% / +0.09% | +0.00% / +0.00% (3) | +0.29% / +0.02% | +0.00% / +0.00% (2) | +1.51% / +1.51% |
-| @saylor | small | 12 | +0.00% / +0.00% (12) | -0.02% / -0.03% | -0.01% / +0.00% (12) | -0.06% / -0.02% | +0.28% / +0.00% (10) | +0.59% / +0.02% |
+| @saylor | large | 3 | +0.00% / +0.00% (3) | +0.09% / +0.09% | +0.00% / +0.00% (3) | +0.29% / +0.02% | +0.00% / +0.00% (3) | +0.71% / -0.36% |
+| @saylor | small | 12 | +0.00% / +0.00% (12) | -0.02% / -0.03% | -0.01% / +0.00% (12) | -0.06% / -0.02% | +0.13% / +0.00% (12) | +0.34% / -0.00% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | – | – |
-| 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | – | – |
-| 2026-11-30 13:03 | @saylor | $BTC | BTC (solana) | 29 | yes | 0.8 min | – | +0.0% | +0.0% | – | – |
+| 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | – |
+| 2026-11-30 13:03 | @saylor | $BTC | BTC (solana) | 29 | yes | 0.8 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-11-28 15:36 | @justinsuntron | 0x4f8e5de400de | USDD (ethereum) | 1 | no | 1.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-11-27 14:43 | @saylor | $STRC | STRC (base) | 4 | no | 0.6 min | – | +0.0% | +0.0% | +0.0% | -4.4% |
 | 2026-11-27 02:32 | @justinsuntron | $USDD | USDD (solana) | 10 | no | 1.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
@@ -51,14 +51,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 5 | 0 | – | – |
 | @blknoiz06 | 18 | 12 | 12 other | 1377: 1377 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3755: 3755 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3785: 3785 per-account limit |
 | @justinsuntron | 42 | 7 | 7 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 11 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 20 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 5021: 5021 per-account limit |
+| @toly | 49 | 40 | 40 other | 5051: 5051 per-account limit |
 | @vitalikbuterin | 9 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1694,25 +1694,37 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BTC | btc | +0%, no liq @1.6m | -4%, no liq @6.0m | – | – | – | no |
+| BTC | btc | +0%, no liq @1.6m | -4%, no liq @6.0m | -4%, no liq @15.7m | -4%, no liq @60.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 427 s | BTC | Buy The Cat | btc | price not recorded |  |  |  |  |
+| 427 s | BTC | Buy The Cat | btc | -30% | -85% | -85% | -85% | +152% (0 s) |
 
 ## @saylor 2026-11-30 13:03:20 UTC (post 2127388008240533827)
 > Our trades increased Net Reserve by $27M and Net BPS by 23 sats/share before preferred dividends, measured at our average BTC purchase price
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 427 s | BTC | Buy The Cat | btc | price not recorded |  |  |  |  |
+| 427 s | BTC | Buy The Cat | btc | -30% | -85% | -85% | -85% | +152% (0 s) |
 
 ## @MustStopMurad 2026-11-30 13:21:10 UTC (post 2127392495890043084)
 > The Crypto market rewards patience more than anything else.
 
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| patience | patience | +0%, no liq @1.3m | -1%, no liq @5.6m | -1%, no liq @15.3m | – | – | no |
+| patience | patience | +0%, no liq @1.2m | +1%, no liq @5.6m | -2%, no liq @15.3m | – | – | no |
+| PATIENCE | patience | +0%, no liq @1.2m | -4%, no liq @5.6m | -4%, no liq @15.2m | – | – | no |
+| PATIENCE | patience | missed | missed | missed | – | – | no |
+| patience | patience | missed | missed | missed | – | – | no |
+
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 27 s | patience | patience | patience | price not recorded |  |  |  |  |
-| 30 s | patience | patience | patience | price not recorded |  |  |  |  |
+| 30 s | patience | patience | patience | -17% | -16% | -16% | -19% | +33% (0 s) |
 | 31 s | PATIENCE | Patience | patience | price not recorded |  |  |  |  |
+| 53 s | PATIENCE | Patience | patience | price not recorded |  |  |  |  |
+| 117 s | patience | patience | patience | price not recorded |  |  |  |  |
 
