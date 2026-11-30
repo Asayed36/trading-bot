@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-30 15:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-30 16:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-244 post(s), 151 matching launch(es).
+245 post(s), 151 matching launch(es).
 
 ## Ticker mentions
 
@@ -51,14 +51,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 5 | 0 | – | – |
 | @blknoiz06 | 18 | 12 | 12 other | 1377: 1377 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3815: 3815 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3845: 3845 per-account limit |
 | @justinsuntron | 42 | 7 | 7 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 11 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 20 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 5081: 5081 per-account limit |
+| @toly | 49 | 40 | 40 other | 5111: 5111 per-account limit |
 | @vitalikbuterin | 9 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1727,4 +1727,9 @@ post_match flags (DexScreener, recording only):
 | 31 s | PATIENCE | Patience | patience | price not recorded |  |  |  |  |
 | 53 s | PATIENCE | Patience | patience | price not recorded |  |  |  |  |
 | 117 s | patience | patience | patience | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-11-30 15:46:50 UTC (post 2127429152923853011)
+> Some of my very best crypto entries and DCAs happened in late 2018 and late 2022 (you can scroll back to my tweets) Think hard about this. T
+
+No matching launch in the next 10 minutes.
 
