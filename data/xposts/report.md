@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-30 18:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-30 19:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-245 post(s), 151 matching launch(es).
+248 post(s), 160 matching launch(es).
 
 ## Ticker mentions
 
@@ -51,14 +51,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 5 | 0 | – | – |
 | @blknoiz06 | 18 | 12 | 12 other | 1377: 1377 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3905: 3905 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3935: 3935 per-account limit |
 | @justinsuntron | 42 | 7 | 7 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 11 | 0 | – | – |
+| @pumpfun | 14 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 20 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 5171: 5171 per-account limit |
+| @toly | 49 | 40 | 40 other | 5201: 5201 per-account limit |
 | @vitalikbuterin | 9 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1730,6 +1730,44 @@ post_match flags (DexScreener, recording only):
 
 ## @MustStopMurad 2026-11-30 15:46:50 UTC (post 2127429152923853011)
 > Some of my very best crypto entries and DCAs happened in late 2018 and late 2022 (you can scroll back to my tweets) Think hard about this. T
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-11-30 18:27:16 UTC (post 2127469527906849187)
+> Perps trading via the Pumpfun app has crossed $2,000,000,000 in volume! Compete in the $1M Perps Open trading competition before it ends on 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PERPS | perps | +0%, no liq @2.1m | -10%, no liq @5.5m | -10%, no liq @16.0m | – | – | no |
+| PUMPFUN | pumpfun | +0%, no liq @2.1m | +0%, no liq @5.5m | +0%, no liq @16.0m | – | – | no |
+| MOGDOG | pumpfun | missed | missed | missed | – | – | no |
+| PERPS | open, perps | +0%, no liq @2.0m | +0%, no liq @6.8m | +0%, no liq @16.1m | – | – | no |
+| PUMPDOG | pumpfun | +0%, no liq @1.5m | +0%, no liq @6.3m | +0%, no liq @15.5m | – | – | no |
+| BC | before | +0%, no liq @1.2m | +58%, liq $5,396 @6.0m | -37%, liq $3,049 @15.3m | – | $5,396 | no |
+| Alon | pumpfun | +0%, no liq @2.1m | +0%, no liq @5.8m | +0%, no liq @15.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 44 s | PERPS | Perps | perps | price not recorded |  |  |  |  |
+| 47 s | PUMPFUN | Pump.fun | pumpfun | price not recorded |  |  |  |  |
+| 457 s | MOGDOG | Pumpfun MOGDOG | pumpfun | price not recorded |  |  |  |  |
+| 458 s | PERPS | The Perps Are Open | open, perps | price not recorded |  |  |  |  |
+| 490 s | PUMPDOG | Pumpfun Dog Mascot | pumpfun | price not recorded |  |  |  |  |
+| 504 s | BC | Before Chatgpt | before | price not recorded |  |  |  |  |
+| 520 s | Alon | Pumpfun Dog Mascot | pumpfun | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-11-30 18:27:28 UTC (post 2127469576657232365)
+> Learn more about the $1M Perps Open: https://t.co/qs3moPTEEJ
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 32 s | PERPS | Perps | perps | price not recorded |  |  |  |  |
+| 446 s | PERPS | The Perps Are Open | open, perps | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-11-30 18:28:41 UTC (post 2127469884766654678)
+> https://t.co/8FQEDOVs5Z
 
 No matching launch in the next 10 minutes.
 
