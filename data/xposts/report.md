@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-30 19:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-30 20:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-248 post(s), 160 matching launch(es).
+249 post(s), 160 matching launch(es).
 
 ## Ticker mentions
 
@@ -51,14 +51,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 5 | 0 | – | – |
 | @blknoiz06 | 18 | 12 | 12 other | 1377: 1377 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3935: 3935 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3965: 3965 per-account limit |
 | @justinsuntron | 42 | 7 | 7 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 14 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 20 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 5201: 5201 per-account limit |
+| @toly | 49 | 40 | 40 other | 5231: 5231 per-account limit |
 | @vitalikbuterin | 9 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1740,23 +1740,23 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PERPS | perps | +0%, no liq @2.1m | -10%, no liq @5.5m | -10%, no liq @16.0m | – | – | no |
-| PUMPFUN | pumpfun | +0%, no liq @2.1m | +0%, no liq @5.5m | +0%, no liq @16.0m | – | – | no |
-| MOGDOG | pumpfun | missed | missed | missed | – | – | no |
-| PERPS | open, perps | +0%, no liq @2.0m | +0%, no liq @6.8m | +0%, no liq @16.1m | – | – | no |
-| PUMPDOG | pumpfun | +0%, no liq @1.5m | +0%, no liq @6.3m | +0%, no liq @15.5m | – | – | no |
-| BC | before | +0%, no liq @1.2m | +58%, liq $5,396 @6.0m | -37%, liq $3,049 @15.3m | – | $5,396 | no |
-| Alon | pumpfun | +0%, no liq @2.1m | +0%, no liq @5.8m | +0%, no liq @15.0m | – | – | no |
+| PERPS | perps | +0%, no liq @2.1m | -10%, no liq @5.5m | -10%, no liq @16.0m | -10%, no liq @60.4m | – | no |
+| PUMPFUN | pumpfun | +0%, no liq @2.1m | +0%, no liq @5.5m | +0%, no liq @16.0m | +0%, no liq @60.3m | – | no |
+| MOGDOG | pumpfun | missed | missed | missed | missed | – | no |
+| PERPS | open, perps | +0%, no liq @2.0m | +0%, no liq @6.8m | +0%, no liq @16.1m | +0%, no liq @60.2m | – | no |
+| PUMPDOG | pumpfun | +0%, no liq @1.5m | +0%, no liq @6.3m | +0%, no liq @15.5m | +0%, no liq @60.8m | – | no |
+| BC | before | +0%, no liq @1.2m | +58%, liq $5,396 @6.0m | -37%, liq $3,049 @15.3m | -48%, liq $2,473 @60.6m | $5,396 | no |
+| Alon | pumpfun | +0%, no liq @2.1m | +0%, no liq @5.8m | +0%, no liq @15.0m | +0%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 44 s | PERPS | Perps | perps | price not recorded |  |  |  |  |
 | 47 s | PUMPFUN | Pump.fun | pumpfun | price not recorded |  |  |  |  |
 | 457 s | MOGDOG | Pumpfun MOGDOG | pumpfun | price not recorded |  |  |  |  |
-| 458 s | PERPS | The Perps Are Open | open, perps | price not recorded |  |  |  |  |
-| 490 s | PUMPDOG | Pumpfun Dog Mascot | pumpfun | price not recorded |  |  |  |  |
-| 504 s | BC | Before Chatgpt | before | price not recorded |  |  |  |  |
-| 520 s | Alon | Pumpfun Dog Mascot | pumpfun | price not recorded |  |  |  |  |
+| 458 s | PERPS | The Perps Are Open | open, perps | -82% | -82% | -82% | -82% | +0% (3 s) |
+| 490 s | PUMPDOG | Pumpfun Dog Mascot | pumpfun | -68% | -68% | -68% | -68% | +145% (2 s) |
+| 504 s | BC | Before Chatgpt | before | +28% | +490% | +490% | +490% | +529% (236 s) |
+| 520 s | Alon | Pumpfun Dog Mascot | pumpfun | +0% | +0% | +0% | +0% | +63% (0 s) |
 
 ## @Pumpfun 2026-11-30 18:27:28 UTC (post 2127469576657232365)
 > Learn more about the $1M Perps Open: https://t.co/qs3moPTEEJ
@@ -1764,10 +1764,15 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 32 s | PERPS | Perps | perps | price not recorded |  |  |  |  |
-| 446 s | PERPS | The Perps Are Open | open, perps | price not recorded |  |  |  |  |
+| 446 s | PERPS | The Perps Are Open | open, perps | -82% | -82% | -82% | -82% | +0% (3 s) |
 
 ## @Pumpfun 2026-11-30 18:28:41 UTC (post 2127469884766654678)
 > https://t.co/8FQEDOVs5Z
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-11-30 19:46:33 UTC (post 2127489480630096320)
+> Crazy that spx6900 has a 262,357x to go from here. There is no other asset you can say this about with a straight face.
 
 No matching launch in the next 10 minutes.
 
