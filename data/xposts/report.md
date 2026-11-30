@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-30 09:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-30 10:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-239 post(s), 143 matching launch(es).
+240 post(s), 143 matching launch(es).
 
 ## Ticker mentions
 
@@ -48,14 +48,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 5 | 0 | – | – |
 | @blknoiz06 | 18 | 12 | 12 other | 1377: 1377 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3635: 3635 per-account limit |
-| @justinsuntron | 41 | 7 | 7 other | 1590: 1590 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3665: 3665 per-account limit |
+| @justinsuntron | 42 | 7 | 7 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 11 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 18 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 4901: 4901 per-account limit |
+| @toly | 49 | 40 | 40 other | 4931: 4931 per-account limit |
 | @vitalikbuterin | 9 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1669,6 +1669,11 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-11-30 08:37:45 UTC (post 2127321169439428942)
 > If you don’t think that another cryptoasset will inevitably have Bitcoin scale success You are in for a big surprise.
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-11-30 09:47:09 UTC (post 2127338634923970696)
+> What a week in Bangkok. Thank you to everyone who made it happen. 🇹🇭 https://t.co/E8vZq2W1DV
 
 No matching launch in the next 10 minutes.
 
