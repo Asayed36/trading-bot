@@ -184,10 +184,11 @@
   "sources": {
     "geckoterminal": {
       "calls": 2,
-      "errors": 0,
-      "rate_limited": 0,
-      "ok": true,
-      "at": "2026-11-30T22:51:18.355567+00:00",
+      "errors": 2,
+      "rate_limited": 2,
+      "error": "api.geckoterminal.com said 'too many requests' (HTTP 429)",
+      "ok": false,
+      "at": "2026-11-30T23:01:37.356141+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -211,7 +212,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T22:51:18.355567+00:00",
+      "at": "2026-11-30T23:01:37.356141+00:00",
       "used_this_run": true
     }
   },
@@ -224,16 +225,6 @@
     "0xc1b1e57f3c0be8f3b303a142dd838ff92cfcca02977f63f22ba4a82cacc567db": "FAIL|Top 10 holders: 31.9% (need under 30%; pools, launchpad and burn addresses left out)"
   },
   "launchpad_tokens": {
-    "0x1e786d31934fc64f450ee47e3f61b41516312f4e": {
-      "dex": "pons-v2-dex",
-      "graduated": "2026-11-23T16:52:09Z",
-      "symbol": "SIGIL",
-      "title": "Sigil",
-      "seen": "2026-11-23T17:01:50.068027+00:00",
-      "source": "geckoterminal",
-      "liquidity_usd": 15449.4636,
-      "market_cap_usd": 41639.98709
-    },
     "0xb15cd4c4e42cdb25fc939815711ea7875f4aa844": {
       "dex": "pons-v2-dex",
       "graduated": "2026-11-24T03:12:08Z",
@@ -761,7 +752,7 @@
     }
   },
   "graduations": {
-    "at": "2026-11-30T22:51:18.355567+00:00",
+    "at": "2026-11-30T23:01:37.356141+00:00",
     "hours": 24,
     "seen": {
       "0x42a5de866eea44fc007044b5f17f098487f423db": "2026-11-30T06:02:02.283400+00:00",
@@ -781,7 +772,7 @@
       "0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e",
       "0xd4876ea0c228359fdc73ae06a9c6dd22b8147e9f"
     ],
-    "scanned_to": 126879354,
+    "scanned_to": 126885180,
     "complete": true
   },
   "issues_to_close": [],
@@ -791,11 +782,6 @@
     "0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e": "2026-11-30T16:51:27.301639+00:00"
   },
   "gecko_hours": {
-    "2026-11-29 23:00": [
-      6,
-      0,
-      0
-    ],
     "2026-11-30 00:00": [
       6,
       0,
@@ -910,6 +896,11 @@
       6,
       0,
       0
+    ],
+    "2026-11-30 23:00": [
+      1,
+      1,
+      1
     ]
   }
 }
