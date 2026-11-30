@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-30 14:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-30 15:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 244 post(s), 151 matching launch(es).
 
@@ -51,14 +51,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 5 | 0 | – | – |
 | @blknoiz06 | 18 | 12 | 12 other | 1377: 1377 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3785: 3785 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3815: 3815 per-account limit |
 | @justinsuntron | 42 | 7 | 7 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 11 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 20 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 5051: 5051 per-account limit |
+| @toly | 49 | 40 | 40 other | 5081: 5081 per-account limit |
 | @vitalikbuterin | 9 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1714,11 +1714,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| patience | patience | +0%, no liq @1.3m | -1%, no liq @5.6m | -1%, no liq @15.3m | – | – | no |
-| patience | patience | +0%, no liq @1.2m | +1%, no liq @5.6m | -2%, no liq @15.3m | – | – | no |
-| PATIENCE | patience | +0%, no liq @1.2m | -4%, no liq @5.6m | -4%, no liq @15.2m | – | – | no |
-| PATIENCE | patience | missed | missed | missed | – | – | no |
-| patience | patience | missed | missed | missed | – | – | no |
+| patience | patience | +0%, no liq @1.3m | -1%, no liq @5.6m | -1%, no liq @15.3m | -1%, no liq @60.9m | – | no |
+| patience | patience | +0%, no liq @1.2m | +1%, no liq @5.6m | -2%, no liq @15.3m | -3%, no liq @60.8m | – | no |
+| PATIENCE | patience | +0%, no liq @1.2m | -4%, no liq @5.6m | -4%, no liq @15.2m | -5%, no liq @60.8m | – | no |
+| PATIENCE | patience | missed | missed | missed | missed | – | no |
+| patience | patience | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
