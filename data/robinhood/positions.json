@@ -152,6 +152,13 @@
       "failed": [
         "Liquidity"
       ]
+    },
+    "0x2b011a88f11fa6a356dbb8317bb03b030bec5f1c76fb8794d07c317d90bb0147": {
+      "at": "2026-11-30T18:11:21.501864+00:00",
+      "passed": false,
+      "failed": [
+        "Holders"
+      ]
     }
   },
   "sources": {
@@ -160,7 +167,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T18:01:21.659648+00:00",
+      "at": "2026-11-30T18:11:21.501864+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -168,29 +175,30 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T17:21:53.699879+00:00",
-      "used_this_run": false
+      "at": "2026-11-30T18:11:21.501864+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T12:01:53.937646+00:00",
-      "used_this_run": false
+      "at": "2026-11-30T18:11:21.501864+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
+      "calls": 18,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T18:01:21.659648+00:00",
+      "at": "2026-11-30T18:11:21.501864+00:00",
       "used_this_run": true
     }
   },
   "logged": {
     "onchain:0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e": "FAIL|Liquidity: $5,707 (need $10,000+ on Pons)",
-    "onchain:0xd4876ea0c228359fdc73ae06a9c6dd22b8147e9f": "FAIL|Liquidity: $7,070 (need $10,000+ on Pons)"
+    "onchain:0xd4876ea0c228359fdc73ae06a9c6dd22b8147e9f": "FAIL|Liquidity: $7,070 (need $10,000+ on Pons)",
+    "0x2b011a88f11fa6a356dbb8317bb03b030bec5f1c76fb8794d07c317d90bb0147": "FAIL|Holders: unknown: couldn't read the token's whole history within 40 RPC calls"
   },
   "launchpad_tokens": {
     "0xf4516d3719e61c41ccb16ca79044d02b727bce84": {
@@ -506,7 +514,7 @@
       "graduated": "2026-11-26T18:59:24Z",
       "symbol": "ZLVOX",
       "title": "Zlvox AI",
-      "seen": "2026-11-30T18:01:21.659648+00:00",
+      "seen": "2026-11-30T18:11:21.501864+00:00",
       "source": "geckoterminal",
       "liquidity_usd": 4288.5286,
       "market_cap_usd": 4247.541217
@@ -731,7 +739,7 @@
     }
   },
   "graduations": {
-    "at": "2026-11-30T18:01:21.659648+00:00",
+    "at": "2026-11-30T18:11:21.501864+00:00",
     "hours": 24,
     "seen": {
       "0x8e22ca225210cd3356d38d14a0fa8f8bb896a505": "2026-11-29T20:03:00.711600+00:00",
@@ -749,7 +757,7 @@
       "0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e",
       "0xd4876ea0c228359fdc73ae06a9c6dd22b8147e9f"
     ],
-    "scanned_to": 126713263,
+    "scanned_to": 126719197,
     "complete": true
   },
   "issues_to_close": [],
@@ -875,7 +883,7 @@
       0
     ],
     "2026-11-30 18:00": [
-      1,
+      2,
       0,
       0
     ]
