@@ -179,6 +179,11 @@
       "failed": [
         "Holders"
       ]
+    },
+    "0xe6ef44862164fd82bab77bca5877c59c25fced6831aa61087de4d24b72b442c7": {
+      "at": "2026-11-30T18:51:17.284355+00:00",
+      "passed": true,
+      "failed": []
     }
   },
   "sources": {
@@ -187,7 +192,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T18:41:40.109461+00:00",
+      "at": "2026-11-30T18:51:17.284355+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -195,30 +200,32 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T18:21:59.107553+00:00",
-      "used_this_run": false
+      "at": "2026-11-30T18:51:17.284355+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T18:11:21.501864+00:00",
-      "used_this_run": false
+      "at": "2026-11-30T18:51:17.284355+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
-      "errors": 0,
-      "rate_limited": 0,
+      "calls": 14,
+      "errors": 5,
+      "rate_limited": 1,
+      "error": "Robinhood Chain RPC said 'too many requests' (HTTP 429)",
       "ok": true,
-      "at": "2026-11-30T18:41:40.109461+00:00",
+      "at": "2026-11-30T18:51:17.284355+00:00",
       "used_this_run": true
     }
   },
   "logged": {
     "onchain:0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e": "FAIL|Liquidity: $5,579 (need $10,000+ on Pons)",
     "onchain:0xd4876ea0c228359fdc73ae06a9c6dd22b8147e9f": "FAIL|Liquidity: $7,599 (need $10,000+ on Pons)",
-    "0x2b011a88f11fa6a356dbb8317bb03b030bec5f1c76fb8794d07c317d90bb0147": "FAIL|Holders: unknown: couldn't read the token's whole history within 40 RPC calls"
+    "0x2b011a88f11fa6a356dbb8317bb03b030bec5f1c76fb8794d07c317d90bb0147": "FAIL|Holders: unknown: couldn't read the token's whole history within 40 RPC calls",
+    "0xe6ef44862164fd82bab77bca5877c59c25fced6831aa61087de4d24b72b442c7": "PASS|"
   },
   "launchpad_tokens": {
     "0x1a9ca5a347c4aeab4870668e76506e45c23d6281": {
@@ -524,7 +531,7 @@
       "graduated": "2026-11-26T18:59:24Z",
       "symbol": "ZLVOX",
       "title": "Zlvox AI",
-      "seen": "2026-11-30T18:41:40.109461+00:00",
+      "seen": "2026-11-30T18:51:17.284355+00:00",
       "source": "geckoterminal",
       "liquidity_usd": 4283.1677,
       "market_cap_usd": 4247.541217
@@ -769,7 +776,7 @@
     }
   },
   "graduations": {
-    "at": "2026-11-30T18:41:40.109461+00:00",
+    "at": "2026-11-30T18:51:17.284355+00:00",
     "hours": 24,
     "seen": {
       "0x8e22ca225210cd3356d38d14a0fa8f8bb896a505": "2026-11-29T20:03:00.711600+00:00",
@@ -791,7 +798,7 @@
       "0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e",
       "0xd4876ea0c228359fdc73ae06a9c6dd22b8147e9f"
     ],
-    "scanned_to": 126737023,
+    "scanned_to": 126742671,
     "complete": true
   },
   "issues_to_close": [],
@@ -917,7 +924,7 @@
       0
     ],
     "2026-11-30 18:00": [
-      5,
+      6,
       0,
       0
     ]
