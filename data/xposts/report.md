@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-30 00:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-30 01:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-235 post(s), 142 matching launch(es).
+236 post(s), 143 matching launch(es).
 
 ## Ticker mentions
 
@@ -55,7 +55,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 11 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 18 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 48 | 40 | 40 other | 4658: 4658 per-account limit |
+| @toly | 49 | 40 | 40 other | 4661: 4661 per-account limit |
 | @vitalikbuterin | 9 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1615,11 +1615,11 @@ No matching launch in the next 10 minutes.
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 12 s | LEANSVM | lean-svm | lean | price not recorded |  |  |  |  |
+| 12 s | LEANSVM | lean-svm | lean | +0% | +0% | +0% | +0% | +26% (0 s) |
 | 19 s | JEOVER | It's Jeover | jeover | price not recorded |  |  |  |  |
-| 19 s | JEOVER | It's Jeover | jeover | price not recorded |  |  |  |  |
-| 106 s | LEAN-SVM | lean-svm | lean | price not recorded |  |  |  |  |
-| 134 s | Run | Bull Run | run | price not recorded |  |  |  |  |
+| 19 s | JEOVER | It's Jeover | jeover | +0% | +0% | +0% | +0% | +34% (1 s) |
+| 106 s | LEAN-SVM | lean-svm | lean | +0% | +0% | +0% | +0% | +0% (0 s) |
+| 134 s | Run | Bull Run | run | -6% | -6% | -6% | -6% | +59% (9 s) |
 
 ## @VitalikButerin 2026-11-29 23:44:03 UTC (post 2127186860334358687)
 > Scott's reply to me https://t.co/OR7EbGWYUi
@@ -1633,7 +1633,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| USAID | usaid | +0%, no liq @2.6m | +171%, liq $12,248 @5.8m | +293%, liq $15,194 @15.3m | – | $15,807 | no |
+| USAID | usaid | +0%, no liq @2.6m | +171%, liq $12,248 @5.8m | +293%, liq $15,194 @15.3m | -89%, liq $1,427 @60.7m | $15,807 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -1643,4 +1643,17 @@ post_match flags (DexScreener, recording only):
 > True https://t.co/KVZiDZwURW
 
 No matching launch in the next 10 minutes.
+
+## @toly 2026-11-30 01:15:39 UTC (post 2127209914183610643)
+> You are worse at steering ai then ai itself. It best to talk to it as if you are a child.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CI | child | +0%, no liq @1.8m | +14%, no liq @6.0m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 8 s | CI | Child Inu | child | price not recorded |  |  |  |  |
 
