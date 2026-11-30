@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-11-30 01:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-11-30 02:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 236 post(s), 143 matching launch(es).
 
@@ -55,7 +55,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 11 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 18 | 1 | 1 other | 207: 207 per-account limit |
-| @toly | 49 | 40 | 40 other | 4661: 4661 per-account limit |
+| @toly | 49 | 40 | 40 other | 4691: 4691 per-account limit |
 | @vitalikbuterin | 9 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1651,9 +1651,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CI | child | +0%, no liq @1.8m | +14%, no liq @6.0m | – | – | – | no |
+| CI | child | +0%, no liq @1.8m | +14%, no liq @6.0m | -2%, no liq @15.6m | -2%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 8 s | CI | Child Inu | child | price not recorded |  |  |  |  |
+| 8 s | CI | Child Inu | child | -7% | -7% | -9% | -9% | +35% (0 s) |
 
