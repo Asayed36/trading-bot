@@ -122,14 +122,22 @@
       "market_cap_usd": 31719.43227
     }
   },
-  "checked": {},
+  "checked": {
+    "0xf36d5d7523c198775cf34e08ba854d3e742eed2de9924369ce3c4683e8b03ad2": {
+      "at": "2026-11-30T06:41:21.385819+00:00",
+      "passed": false,
+      "failed": [
+        "Top 10 holders"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T06:31:02.460529+00:00",
+      "at": "2026-11-30T06:41:21.385819+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -137,29 +145,28 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T01:01:44.910119+00:00",
-      "used_this_run": false
+      "at": "2026-11-30T06:41:21.385819+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-29T21:51:19.714842+00:00",
-      "used_this_run": false
+      "at": "2026-11-30T06:41:21.385819+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
+      "calls": 16,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T06:31:02.460529+00:00",
+      "at": "2026-11-30T06:41:21.385819+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x0e927a0360d644372665e20520dd48e6d185971f1d2ac694030ec2569be4c3ad": "FAIL|More buys than sells (1h): 3 buys vs 5 sells",
-    "0x28d43dc02193ee20fdc805b2349057881b54ea11c34df6eafb26402ee4d0077c": "PASS|"
+    "0xf36d5d7523c198775cf34e08ba854d3e742eed2de9924369ce3c4683e8b03ad2": "FAIL|Top 10 holders: 30.2% (need under 30%; pools, launchpad and burn addresses left out)"
   },
   "launchpad_tokens": {
     "0xda4a075417d613ec018c8959fea6ab5ac5d5b78c": {
@@ -415,7 +422,7 @@
       "graduated": "2026-11-26T18:23:22Z",
       "symbol": "ASCODE",
       "title": "Assasin Code",
-      "seen": "2026-11-30T06:31:02.460529+00:00",
+      "seen": "2026-11-30T06:41:21.385819+00:00",
       "source": "geckoterminal",
       "liquidity_usd": 4282.7823,
       "market_cap_usd": 4253.461984
@@ -673,14 +680,14 @@
       "graduated": "2026-11-30T06:02:17Z",
       "symbol": "ZKEDGE",
       "title": "ZKEDGE",
-      "seen": "2026-11-30T06:31:02.460529+00:00",
+      "seen": "2026-11-30T06:41:21.385819+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 12459.4848,
-      "market_cap_usd": 27128.25105
+      "liquidity_usd": 13552.5565,
+      "market_cap_usd": 31797.23951
     }
   },
   "graduations": {
-    "at": "2026-11-30T06:31:02.460529+00:00",
+    "at": "2026-11-30T06:41:21.385819+00:00",
     "hours": 24,
     "seen": {
       "0xd4510d57a0d5dc155bf32541c6db12889d7dad8d": "2026-11-29T16:43:00.544000+00:00",
@@ -696,7 +703,7 @@
       "0x944df824e87964fb3e46e245c626147d15404ac7",
       "0xd4510d57a0d5dc155bf32541c6db12889d7dad8d"
     ],
-    "scanned_to": 126323445,
+    "scanned_to": 126328823,
     "complete": true
   },
   "issues_to_close": [],
@@ -820,7 +827,7 @@
       0
     ],
     "2026-11-30 06:00": [
-      4,
+      5,
       0,
       0
     ]
