@@ -124,21 +124,20 @@
   },
   "checked": {
     "0xf36d5d7523c198775cf34e08ba854d3e742eed2de9924369ce3c4683e8b03ad2": {
-      "at": "2026-11-30T10:51:34.593701+00:00",
+      "at": "2026-11-30T12:01:53.937646+00:00",
       "passed": false,
       "failed": [
-        "More buys than sells (1h)"
+        "Top 10 holders"
       ]
     }
   },
   "sources": {
     "geckoterminal": {
       "calls": 2,
-      "errors": 2,
-      "rate_limited": 2,
-      "error": "api.geckoterminal.com said 'too many requests' (HTTP 429)",
-      "ok": false,
-      "at": "2026-11-30T11:51:18.852810+00:00",
+      "errors": 0,
+      "rate_limited": 0,
+      "ok": true,
+      "at": "2026-11-30T12:01:53.937646+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -146,28 +145,28 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T10:51:34.593701+00:00",
-      "used_this_run": false
+      "at": "2026-11-30T12:01:53.937646+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T09:51:15.958311+00:00",
-      "used_this_run": false
+      "at": "2026-11-30T12:01:53.937646+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
+      "calls": 17,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-11-30T11:51:18.852810+00:00",
+      "at": "2026-11-30T12:01:53.937646+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0xf36d5d7523c198775cf34e08ba854d3e742eed2de9924369ce3c4683e8b03ad2": "FAIL|More buys than sells (1h): 3 buys vs 15 sells"
+    "0xf36d5d7523c198775cf34e08ba854d3e742eed2de9924369ce3c4683e8b03ad2": "FAIL|Top 10 holders: 31.4% (need under 30%; pools, launchpad and burn addresses left out)"
   },
   "launchpad_tokens": {
     "0xf4516d3719e61c41ccb16ca79044d02b727bce84": {
@@ -678,7 +677,7 @@
     }
   },
   "graduations": {
-    "at": "2026-11-30T11:51:18.852810+00:00",
+    "at": "2026-11-30T12:01:53.937646+00:00",
     "hours": 24,
     "seen": {
       "0xd4510d57a0d5dc155bf32541c6db12889d7dad8d": "2026-11-29T16:43:00.544000+00:00",
@@ -694,7 +693,7 @@
       "0x944df824e87964fb3e46e245c626147d15404ac7",
       "0xd4510d57a0d5dc155bf32541c6db12889d7dad8d"
     ],
-    "scanned_to": 126496734,
+    "scanned_to": 126502715,
     "complete": true
   },
   "issues_to_close": [],
@@ -702,11 +701,6 @@
     "0x944df824e87964fb3e46e245c626147d15404ac7": "2026-11-29T21:11:39.276239+00:00"
   },
   "gecko_hours": {
-    "2026-11-29 12:00": [
-      6,
-      0,
-      0
-    ],
     "2026-11-29 13:00": [
       6,
       0,
@@ -821,6 +815,11 @@
       6,
       1,
       1
+    ],
+    "2026-11-30 12:00": [
+      1,
+      0,
+      0
     ]
   }
 }
