@@ -122,14 +122,22 @@
       "market_cap_usd": 33875.15022
     }
   },
-  "checked": {},
+  "checked": {
+    "0xbabf62b214f3702be0b9da756b79fdcd15f9307accb0c0d53d31edc8bc1682d9": {
+      "at": "2026-12-01T16:21:31.611296+00:00",
+      "passed": false,
+      "failed": [
+        "Top 10 holders"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-01T16:11:20.761056+00:00",
+      "at": "2026-12-01T16:21:31.611296+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -137,42 +145,30 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-01T15:51:19.647188+00:00",
-      "used_this_run": false
+      "at": "2026-12-01T16:21:31.611296+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-01T10:31:28.541066+00:00",
-      "used_this_run": false
+      "at": "2026-12-01T16:21:31.611296+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
+      "calls": 8,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-01T16:11:20.761056+00:00",
+      "at": "2026-12-01T16:21:31.611296+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x41ac17240af21b10bf6ea0ab096c54fa13625dd4c91cd69aa8ec3bb7f3ae687b": "FAIL|Liquidity: $4,354 (need $5,000+ on Pools.trade)",
-    "0x38b13a0ea1f92607865a6e29c2f37e63dd0ee0220ad5e1c1005a25185d51b999": "FAIL|Liquidity: $4,276 (need $5,000+ on Pools.trade)",
-    "0x0a26c7365cd60cf3f2317d39c27229f72edf41d5e5eefb8f5ad3265857bbf68a": "PASS|"
+    "0xbabf62b214f3702be0b9da756b79fdcd15f9307accb0c0d53d31edc8bc1682d9": "FAIL|Top 10 holders: 31.1% (need under 30%; pools, launchpad and burn addresses left out)"
   },
   "launchpad_tokens": {
-    "0xc84b411cae3b86eec20e9699256be7c43b17bd35": {
-      "dex": "pons-v2-dex",
-      "graduated": "2026-11-24T10:21:22Z",
-      "symbol": "MEMORIA",
-      "title": "Memoria",
-      "seen": "2026-11-24T10:31:41.119028+00:00",
-      "source": "geckoterminal",
-      "liquidity_usd": 13741.5322,
-      "market_cap_usd": 32692.85247
-    },
     "0x8aeddd3e18c1adb72ec17b76617d2982c563e2d6": {
       "dex": "pons-v2-dex",
       "graduated": "2026-11-24T20:10:21Z",
@@ -426,7 +422,7 @@
       "graduated": "2026-11-26T18:59:24Z",
       "symbol": "ZLVOX",
       "title": "Zlvox AI",
-      "seen": "2026-12-01T16:11:20.761056+00:00",
+      "seen": "2026-12-01T16:21:31.611296+00:00",
       "source": "geckoterminal",
       "liquidity_usd": 4452.5775,
       "market_cap_usd": 4481.270259
@@ -683,7 +679,7 @@
       "graduated": "2026-12-01T06:54:36Z",
       "symbol": "iwcwstest",
       "title": "iwcwstest",
-      "seen": "2026-12-01T16:11:20.761056+00:00",
+      "seen": "2026-12-01T16:21:31.611296+00:00",
       "source": "geckoterminal",
       "liquidity_usd": 4257.8385,
       "market_cap_usd": 4288.165661
@@ -693,7 +689,7 @@
       "graduated": "2026-12-01T07:12:23Z",
       "symbol": "iwwstest",
       "title": "iwcwtest",
-      "seen": "2026-12-01T16:11:20.761056+00:00",
+      "seen": "2026-12-01T16:21:31.611296+00:00",
       "source": "geckoterminal",
       "market_cap_usd": 4265.23148,
       "liquidity_usd": 4263.4365
@@ -720,7 +716,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-01T16:11:20.761056+00:00",
+    "at": "2026-12-01T16:21:31.611296+00:00",
     "hours": 24,
     "seen": {
       "0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e": "2026-11-30T16:42:30.084000+00:00",
@@ -742,7 +738,7 @@
       "0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e",
       "0xd4876ea0c228359fdc73ae06a9c6dd22b8147e9f"
     ],
-    "scanned_to": 127468667,
+    "scanned_to": 127474697,
     "complete": true
   },
   "issues_to_close": [],
@@ -868,7 +864,7 @@
       0
     ],
     "2026-12-01 16:00": [
-      2,
+      3,
       0,
       0
     ]
