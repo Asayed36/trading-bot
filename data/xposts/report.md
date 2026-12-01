@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 18:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 19:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-244 post(s), 168 matching launch(es).
+245 post(s), 173 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,14 +44,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3762: 3762 per-account limit |
-| @justinsuntron | 43 | 5 | 5 other | 1803: 1803 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3792: 3792 per-account limit |
+| @justinsuntron | 43 | 5 | 5 other | 1833: 1833 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 15 | 0 | – | – |
+| @pumpfun | 16 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 15 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 5235: 5235 per-account limit |
+| @toly | 48 | 40 | 40 other | 5265: 5265 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1759,4 +1759,25 @@ No matching launch in the next 10 minutes.
 > Through November 2026, Strategy added 180,000 BTC while miners produced about 150,000. Only about 880,000 BTC remain to be mined through 214
 
 No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-01 19:15:25 UTC (post 2127844032445640761)
+> markets are down but at least we can talk to claudia and go shopping for lucia haha am I right guys https://t.co/jUP48x6jys
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| lucia | lucia | +0%, no liq @1.4m | +0%, no liq @5.0m | – | – | – | no |
+| lucia | lucia | missed | missed | – | – | – | no |
+| lucia | lucia | missed | – | – | – | – | no |
+| lucia | lucia | +0%, no liq @1.1m | +77%, liq $11,475 @6.0m | – | – | $12,129 | no |
+| GETPAID | guys | – | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 25 s | lucia | lucia | lucia | price not recorded |  |  |  |  |
+| 31 s | lucia | lucia | lucia | price not recorded |  |  |  |  |
+| 62 s | lucia | lucia | lucia | price not recorded |  |  |  |  |
+| 123 s | lucia | lucia | lucia | price not recorded |  |  |  |  |
+| 428 s | GETPAID | You guys are getting paid? | guys | price not recorded |  |  |  |  |
 
