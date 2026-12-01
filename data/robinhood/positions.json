@@ -132,14 +132,22 @@
       "market_cap_usd": 4290.935898
     }
   },
-  "checked": {},
+  "checked": {
+    "0x41ac17240af21b10bf6ea0ab096c54fa13625dd4c91cd69aa8ec3bb7f3ae687b": {
+      "at": "2026-12-01T07:31:24.851203+00:00",
+      "passed": false,
+      "failed": [
+        "Liquidity"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-01T07:21:15.641254+00:00",
+      "at": "2026-12-01T07:31:24.851203+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -147,8 +155,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-01T01:31:24.109114+00:00",
-      "used_this_run": false
+      "at": "2026-12-01T07:31:24.851203+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
@@ -163,12 +171,12 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-01T07:21:15.641254+00:00",
+      "at": "2026-12-01T07:31:24.851203+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0xc1b1e57f3c0be8f3b303a142dd838ff92cfcca02977f63f22ba4a82cacc567db": "FAIL|Top 10 holders: 31.7% (need under 30%; pools, launchpad and burn addresses left out)"
+    "0x41ac17240af21b10bf6ea0ab096c54fa13625dd4c91cd69aa8ec3bb7f3ae687b": "FAIL|Liquidity: $4,323 (need $5,000+ on Pools.trade)"
   },
   "launchpad_tokens": {
     "0xb15cd4c4e42cdb25fc939815711ea7875f4aa844": {
@@ -701,9 +709,9 @@
       "graduated": "2026-12-01T06:54:36Z",
       "symbol": "iwcwstest",
       "title": "iwcwstest",
-      "seen": "2026-12-01T07:21:15.641254+00:00",
+      "seen": "2026-12-01T07:31:24.851203+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 4323.7342,
+      "liquidity_usd": 4321.2148,
       "market_cap_usd": 4310.983574
     },
     "0x7ada4a1faaafe5bb5a8edd13403e78151df4315d": {
@@ -711,13 +719,14 @@
       "graduated": "2026-12-01T07:12:23Z",
       "symbol": "iwwstest",
       "title": "iwcwtest",
-      "seen": "2026-12-01T07:21:15.641254+00:00",
+      "seen": "2026-12-01T07:31:24.851203+00:00",
       "source": "geckoterminal",
-      "market_cap_usd": 4290.935898
+      "market_cap_usd": 4265.23148,
+      "liquidity_usd": 4267.5583
     }
   },
   "graduations": {
-    "at": "2026-12-01T07:21:15.641254+00:00",
+    "at": "2026-12-01T07:31:24.851203+00:00",
     "hours": 24,
     "seen": {
       "0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e": "2026-11-30T16:42:30.084000+00:00",
@@ -735,7 +744,7 @@
       "0xb9a468ddff929f38566e29f1f8a4ebac54f37b5e",
       "0xd4876ea0c228359fdc73ae06a9c6dd22b8147e9f"
     ],
-    "scanned_to": 127166007,
+    "scanned_to": 127171580,
     "complete": true
   },
   "issues_to_close": [],
@@ -861,7 +870,7 @@
       0
     ],
     "2026-12-01 07:00": [
-      3,
+      4,
       0,
       0
     ]
