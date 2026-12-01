@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 20:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 21:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-245 post(s), 173 matching launch(es).
+246 post(s), 175 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,14 +44,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3822: 3822 per-account limit |
-| @justinsuntron | 43 | 5 | 5 other | 1863: 1863 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3852: 3852 per-account limit |
+| @justinsuntron | 43 | 5 | 5 other | 1893: 1893 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 39 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 16 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 15 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 5295: 5295 per-account limit |
+| @toly | 48 | 40 | 40 other | 5325: 5325 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1768,8 +1768,8 @@ post_match flags (DexScreener, recording only):
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
 | lucia | lucia | +0%, no liq @1.4m | +0%, no liq @5.0m | +0%, no liq @15.7m | +0%, no liq @61.0m | – | no |
-| lucia | lucia | missed | missed | missed | – | – | no |
-| lucia | lucia | missed | missed | missed | – | – | no |
+| lucia | lucia | missed | missed | missed | missed | – | no |
+| lucia | lucia | missed | missed | missed | missed | – | no |
 | lucia | lucia | +0%, no liq @1.1m | +77%, liq $11,475 @6.0m | +170%, liq $14,738 @15.2m | -91%, liq $1,631 @60.5m | $30,007 | no |
 | GETPAID | guys | +0%, no liq @2.0m | -58%, no liq @5.4m | -58%, no liq @15.1m | -58%, no liq @61.1m | – | no |
 
@@ -1780,4 +1780,12 @@ post_match flags (DexScreener, recording only):
 | 62 s | lucia | lucia | lucia | price not recorded |  |  |  |  |
 | 123 s | lucia | lucia | lucia | +0% | +355% | +355% | +355% | +355% (132 s) |
 | 428 s | GETPAID | You guys are getting paid? | guys | -75% | -97% | -97% | -97% | +16% (2 s) |
+
+## @MustStopMurad 2026-12-01 20:40:44 UTC (post 2127865504752947377)
+> Understanding SPX6900 in 2026 is like understanding Bitcoin in 2011. Not everyone is capable of it. But those who are, will end up making li
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 206 s | trench | trench life | life | price not recorded |  |  |  |  |
+| 432 s | trench | trench life | life | price not recorded |  |  |  |  |
 
