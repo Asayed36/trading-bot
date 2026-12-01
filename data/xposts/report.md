@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 05:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 06:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-228 post(s), 150 matching launch(es).
+230 post(s), 154 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,13 +44,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 5 | 0 | – | – |
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
 | @cz_binance | 16 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 47 | 31 | 31 other | 3395: 3395 per-account limit |
-| @justinsuntron | 39 | 5 | 5 other | 1590: 1590 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3402: 3402 per-account limit |
+| @justinsuntron | 40 | 5 | 5 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @saylor | 14 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 4843: 4843 per-account limit |
+| @toly | 48 | 40 | 40 other | 4875: 4875 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1607,4 +1607,28 @@ No matching launch in the next 10 minutes.
 > 致那些以为我减肥是为了变好看的人：这世上你真正想让她觉得好看的那个人，不会等你瘦下来，才觉得你好看。
 
 No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-01 05:31:20 UTC (post 2127636643683480058)
+> Big congrats on just:native ATH! https://t.co/aDBC7Zp4IL
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-01 06:11:28 UTC (post 2127646745031053696)
+> Nicholas Kristof is indeed a propagandist clown. By his own math, he murders hundreds of children per day by not sending his daily income to
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CLOWN | clown | +0%, no liq @1.6m | -15%, no liq @6.0m | – | – | – | no |
+| DDD | daily | +0%, no liq @1.4m | +87%, no liq @5.8m | – | – | – | no |
+| DDD | daily | +0%, no liq @1.7m | -11%, no liq @5.2m | – | – | – | no |
+| CLOWN | clown, propagandist | +0%, no liq @1.5m | -1%, no liq @6.0m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 170 s | CLOWN | Propaganda Clown | clown | price not recorded |  |  |  |  |
+| 248 s | DDD | Daily Drіnking Decеmber | daily | price not recorded |  |  |  |  |
+| 362 s | DDD | Daily Drіnking Decеmber | daily | price not recorded |  |  |  |  |
+| 445 s | CLOWN | propagandist clown | clown, propagandist | price not recorded |  |  |  |  |
 
