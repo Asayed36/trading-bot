@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 09:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 10:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-232 post(s), 155 matching launch(es).
+233 post(s), 156 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,14 +44,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 5 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
 | @cz_binance | 16 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3492: 3492 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3522: 3522 per-account limit |
 | @justinsuntron | 42 | 5 | 5 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 35 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 14 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 4965: 4965 per-account limit |
+| @toly | 48 | 40 | 40 other | 4995: 4995 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1650,4 +1650,17 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 298 s | 1 | Binance GOAT | binance | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-01 09:26:45 UTC (post 2127695888491626909)
+> Capital owners aside… 120-160 IQ Nerds have the most to LOSE due to AGI. Hot People and Hippies have the most to WIN due to AGI.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| WIN | win | +0%, no liq @1.0m | -99%, no liq @5.4m | -99%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 364 s | WIN | MAKE MAYHEM GREAT AGAIN | win | price not recorded |  |  |  |  |
 
