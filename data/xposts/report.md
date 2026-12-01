@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 13:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 14:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-237 post(s), 165 matching launch(es).
+239 post(s), 165 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,15 +43,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 6 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
-| @cz_binance | 17 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3612: 3612 per-account limit |
-| @justinsuntron | 43 | 5 | 5 other | 1653: 1653 per-account limit |
+| @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3642: 3642 per-account limit |
+| @justinsuntron | 43 | 5 | 5 other | 1683: 1683 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 14 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 5085: 5085 per-account limit |
+| @toly | 48 | 40 | 40 other | 5115: 5115 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1681,15 +1681,15 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| trading | social, trading | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @16.0m | – | – | no |
-| SI | social | +0%, no liq @1.5m | +0%, no liq @5.9m | -0%, no liq @16.0m | – | – | no |
-| SOCIAL | social, trading | +0%, no liq @1.4m | -0%, no liq @5.9m | -0%, no liq @16.0m | – | – | no |
-| SCAT | social | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @16.1m | – | – | no |
-| SCM | social | +0%, no liq @1.4m | -59%, no liq @5.8m | -59%, no liq @15.8m | – | – | no |
-| SCM | social | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.5m | – | – | no |
-| SI | social | missed | missed | missed | – | – | no |
-| SI | social | missed | missed | missed | – | – | no |
-| SCM | social | +0%, no liq @2.0m | -2%, no liq @5.4m | -4%, no liq @15.5m | – | – | no |
+| trading | social, trading | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @16.0m | +0%, no liq @60.9m | – | no |
+| SI | social | +0%, no liq @1.5m | +0%, no liq @5.9m | -0%, no liq @16.0m | -0%, no liq @60.9m | – | no |
+| SOCIAL | social, trading | +0%, no liq @1.4m | -0%, no liq @5.9m | -0%, no liq @16.0m | -0%, no liq @60.9m | – | no |
+| SCAT | social | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @16.1m | +0%, no liq @61.0m | – | no |
+| SCM | social | +0%, no liq @1.4m | -59%, no liq @5.8m | -59%, no liq @15.8m | -59%, no liq @60.7m | – | no |
+| SCM | social | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.5m | +0%, no liq @60.3m | – | no |
+| SI | social | missed | missed | missed | missed | – | no |
+| SI | social | missed | missed | missed | missed | – | no |
+| SCM | social | +0%, no liq @2.0m | -2%, no liq @5.4m | -4%, no liq @15.5m | -5%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -1705,6 +1705,16 @@ post_match flags (DexScreener, recording only):
 
 ## @cz_binance 2026-12-01 13:19:28 UTC (post 2127754453306757608)
 > "Narrative-stitching" eventually becomes "smear campaign with no evidence, or worse, false information."
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-01 14:12:52 UTC (post 2127767893966221777)
+> Nina was a force for BNB Chain in the past year. We don't just wish her luck, YZiLabs look forward to invest in her future startup, should s
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-01 14:16:58 UTC (post 2127768923571446070)
+> As AI makes technology, software and content abundant, value will flow to things that are truly scarce. One of the most scarce things will b
 
 No matching launch in the next 10 minutes.
 
