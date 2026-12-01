@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 07:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 08:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-231 post(s), 154 matching launch(es).
+232 post(s), 155 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,16 +41,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 5 | 0 | – | 2: 2 X error or pause |
+| @a1lon9 | 5 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
 | @cz_binance | 16 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3432: 3432 per-account limit |
-| @justinsuntron | 41 | 5 | 5 other | 1590: 1590 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3462: 3462 per-account limit |
+| @justinsuntron | 42 | 5 | 5 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
+| @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 14 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 4905: 4905 per-account limit |
+| @toly | 48 | 40 | 40 other | 4935: 4935 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1636,4 +1637,17 @@ post_match flags (DexScreener, recording only):
 > Perelman’s proof, now in Lean. #JustinSunPrize https://t.co/x7ju3JFJnW
 
 No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-01 08:00:02 UTC (post 2127674065351803356)
+> Good conversation with @felix_fan and @aarontarnold. Thank you @binance. https://t.co/rrRThQJ6gg
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| 1 | binance | +0%, no liq @1.5m | -0%, no liq @6.0m | -1%, no liq @16.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 298 s | 1 | Binance GOAT | binance | price not recorded |  |  |  |  |
 
