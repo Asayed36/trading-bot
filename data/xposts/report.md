@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 12:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 13:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-235 post(s), 156 matching launch(es).
+237 post(s), 165 matching launch(es).
 
 ## Ticker mentions
 
@@ -21,9 +21,9 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | – |
-| 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | – |
-| 2026-11-30 13:03 | @saylor | $BTC | BTC (solana) | 29 | yes | 0.8 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -59.8% |
+| 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | +8.6% |
+| 2026-11-30 13:03 | @saylor | $BTC | BTC (solana) | 29 | yes | 0.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-11-28 15:36 | @justinsuntron | 0x4f8e5de400de | USDD (ethereum) | 1 | no | 1.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-11-27 14:43 | @saylor | $STRC | STRC (base) | 4 | no | 0.6 min | – | +0.0% | +0.0% | +0.0% | -4.4% |
 | 2026-11-27 02:32 | @justinsuntron | $USDD | USDD (solana) | 10 | no | 1.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
@@ -41,17 +41,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 5 | 0 | – | 3: 3 X error or pause |
+| @a1lon9 | 6 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
-| @cz_binance | 16 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3582: 3582 per-account limit |
-| @justinsuntron | 43 | 5 | 5 other | 1623: 1623 per-account limit |
+| @cz_binance | 17 | 0 | – | 80: 80 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3612: 3612 per-account limit |
+| @justinsuntron | 43 | 5 | 5 other | 1653: 1653 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 14 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 5055: 5055 per-account limit |
+| @toly | 48 | 40 | 40 other | 5085: 5085 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1671,6 +1671,40 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-01 11:55:13 UTC (post 2127733250907099479)
 > If your community had fun during the bear market. You will be having A LOT of fun during the Bull Market.
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-01 12:36:16 UTC (post 2127743583176249650)
+> Social trading could become crypto’s most effective anti-bundling tool. Every few months, a new tool comes out to detect bundles. And every 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| trading | social, trading | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @16.0m | – | – | no |
+| SI | social | +0%, no liq @1.5m | +0%, no liq @5.9m | -0%, no liq @16.0m | – | – | no |
+| SOCIAL | social, trading | +0%, no liq @1.4m | -0%, no liq @5.9m | -0%, no liq @16.0m | – | – | no |
+| SCAT | social | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @16.1m | – | – | no |
+| SCM | social | +0%, no liq @1.4m | -59%, no liq @5.8m | -59%, no liq @15.8m | – | – | no |
+| SCM | social | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.5m | – | – | no |
+| SI | social | missed | missed | missed | – | – | no |
+| SI | social | missed | missed | missed | – | – | no |
+| SCM | social | +0%, no liq @2.0m | -2%, no liq @5.4m | -4%, no liq @15.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 61 s | trading | Social trading | social, trading | price not recorded |  |  |  |  |
+| 62 s | SI | Social Inu | social | price not recorded |  |  |  |  |
+| 63 s | SOCIAL | Social Trading | social, trading | price not recorded |  |  |  |  |
+| 122 s | SCAT | Social Cat | social | price not recorded |  |  |  |  |
+| 472 s | SCM | Social Capital Markets | social | price not recorded |  |  |  |  |
+| 492 s | SCM | Social Capital Markets | social | price not recorded |  |  |  |  |
+| 543 s | SI | Social Inu OG 20 hours ago | social | price not recorded |  |  |  |  |
+| 562 s | SI | Social Inu OG 20 hours ago | social | price not recorded |  |  |  |  |
+| 562 s | SCM | Social Capytal Markets | social | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-01 13:19:28 UTC (post 2127754453306757608)
+> "Narrative-stitching" eventually becomes "smear campaign with no evidence, or worse, false information."
 
 No matching launch in the next 10 minutes.
 
