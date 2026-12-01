@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 04:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 05:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-226 post(s), 150 matching launch(es).
+228 post(s), 150 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,12 +45,12 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
 | @cz_binance | 16 | 0 | – | 80: 80 per-account limit |
 | @elonmusk | 47 | 31 | 31 other | 3395: 3395 per-account limit |
-| @justinsuntron | 37 | 5 | 5 other | 1590: 1590 per-account limit |
+| @justinsuntron | 39 | 5 | 5 other | 1590: 1590 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @saylor | 14 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 4813: 4813 per-account limit |
+| @toly | 48 | 40 | 40 other | 4843: 4843 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1595,6 +1595,16 @@ post_match flags (DexScreener, recording only):
 
 ## @VitalikButerin 2026-12-01 02:12:01 UTC (post 2127586485075665160)
 > Some non-consensus optimistic predictions / prescriptions on the future of FHE (and obfuscation) given recent lattice news https://t.co/VtwN
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-01 04:57:48 UTC (post 2127628204819308904)
+> Lower fees. Keep going.🔻 https://t.co/6bPdBiJV5A
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-01 05:01:07 UTC (post 2127629039137685568)
+> 致那些以为我减肥是为了变好看的人：这世上你真正想让她觉得好看的那个人，不会等你瘦下来，才觉得你好看。
 
 No matching launch in the next 10 minutes.
 
