@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 15:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 16:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-239 post(s), 165 matching launch(es).
+242 post(s), 168 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,17 +41,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 6 | 0 | – | 3: 3 X error or pause |
+| @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3672: 3672 per-account limit |
-| @justinsuntron | 43 | 5 | 5 other | 1713: 1713 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3702: 3702 per-account limit |
+| @justinsuntron | 43 | 5 | 5 other | 1743: 1743 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 13 | 0 | – | – |
+| @pumpfun | 15 | 0 | – | – |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 14 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 5145: 5145 per-account limit |
+| @toly | 48 | 40 | 40 other | 5175: 5175 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1717,4 +1717,36 @@ No matching launch in the next 10 minutes.
 > As AI makes technology, software and content abundant, value will flow to things that are truly scarce. One of the most scarce things will b
 
 No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-01 15:53:11 UTC (post 2127793137364213863)
+> Callout Rewards are BOOSTED on tokens on Elysium! We’re adding $100,000 daily in boosted Callout Rewards for a LIMITED TIME! Callout a token
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| calldog | callout | +0%, no liq @1.9m | +0%, no liq @5.7m | +0%, no liq @16.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 267 s | calldog | callout instead of getting a job | callout | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-01 15:53:12 UTC (post 2127793143269790174)
+> Start calling now: https://t.co/ytC6jxf3TJ
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-01 15:54:54 UTC (post 2127793570220331159)
+> For context, we currently give out ~$400k-$450k in Callout Rewards daily, so adding this boost means tokens on Elysium will receive roughly 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PumpfunMirumi | pumpfun | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 164 s | calldog | callout instead of getting a job | callout | price not recorded |  |  |  |  |
+| 168 s | PumpfunMirumi | Pumpfun Mirumi | pumpfun | price not recorded |  |  |  |  |
 
