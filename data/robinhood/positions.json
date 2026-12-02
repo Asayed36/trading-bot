@@ -111,16 +111,6 @@
   ],
   "running_total_pnl_usd": -341.19861901705434,
   "watch": {
-    "0x3e2657dcb45b19e7e4368a9e5d26021af812ac42ca420999f990a6cdc7aed921": {
-      "pool": "0x3e2657dcb45b19e7e4368a9e5d26021af812ac42ca420999f990a6cdc7aed921",
-      "dex": "pons-v2-dex",
-      "token": "0x23a3141de742a54a397a0cac3083bd2c8f437735",
-      "name": "ENCLAUS",
-      "title": "Enclaus Private",
-      "created": "2026-12-02T15:58:04Z",
-      "liquidity_usd": 12880.4282,
-      "market_cap_usd": 29043.24007
-    },
     "0x6033443e9150bf48634d6bc82d8735b2ceb1cdf526879a1dd001028f82a54806": {
       "pool": "0x6033443e9150bf48634d6bc82d8735b2ceb1cdf526879a1dd001028f82a54806",
       "dex": "pons-v2-dex",
@@ -133,16 +123,11 @@
     }
   },
   "checked": {
-    "0x3e2657dcb45b19e7e4368a9e5d26021af812ac42ca420999f990a6cdc7aed921": {
-      "at": "2026-12-02T16:31:16.164015+00:00",
-      "passed": true,
-      "failed": []
-    },
     "0x6033443e9150bf48634d6bc82d8735b2ceb1cdf526879a1dd001028f82a54806": {
-      "at": "2026-12-02T20:51:33.402063+00:00",
+      "at": "2026-12-02T22:01:56.428869+00:00",
       "passed": false,
       "failed": [
-        "More buys than sells (1h)"
+        "Top 10 holders"
       ]
     }
   },
@@ -152,7 +137,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-02T21:51:17.192170+00:00",
+      "at": "2026-12-02T22:01:56.428869+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -160,29 +145,29 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-02T20:51:33.402063+00:00",
-      "used_this_run": false
+      "at": "2026-12-02T22:01:56.428869+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-02T19:41:56.437783+00:00",
-      "used_this_run": false
+      "at": "2026-12-02T22:01:56.428869+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
-      "errors": 0,
-      "rate_limited": 0,
+      "calls": 9,
+      "errors": 1,
+      "rate_limited": 1,
+      "error": "Robinhood Chain RPC said 'too many requests' (HTTP 429)",
       "ok": true,
-      "at": "2026-12-02T21:51:17.192170+00:00",
+      "at": "2026-12-02T22:01:56.428869+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x3e2657dcb45b19e7e4368a9e5d26021af812ac42ca420999f990a6cdc7aed921": "PASS|",
-    "0x6033443e9150bf48634d6bc82d8735b2ceb1cdf526879a1dd001028f82a54806": "FAIL|More buys than sells (1h): 63 buys vs 71 sells"
+    "0x6033443e9150bf48634d6bc82d8735b2ceb1cdf526879a1dd001028f82a54806": "FAIL|Top 10 holders: 32.4% (need under 30%; pools, launchpad and burn addresses left out)"
   },
   "launchpad_tokens": {
     "0x9f564bbcc8ffac3781dfa0025759e54bd5991698": {
@@ -390,9 +375,9 @@
       "graduated": "2026-11-26T18:59:24Z",
       "symbol": "ZLVOX",
       "title": "Zlvox AI",
-      "seen": "2026-12-02T21:51:17.192170+00:00",
+      "seen": "2026-12-02T22:01:56.428869+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 4414.3282,
+      "liquidity_usd": 4401.345,
       "market_cap_usd": 4443.573629
     },
     "0x1f3bf7324a1dd58640ebbb50001af8ebf048767e": {
@@ -647,9 +632,9 @@
       "graduated": "2026-12-01T06:54:36Z",
       "symbol": "iwcwstest",
       "title": "iwcwstest",
-      "seen": "2026-12-02T21:51:17.192170+00:00",
+      "seen": "2026-12-02T22:01:56.428869+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 4165.608,
+      "liquidity_usd": 4136.6522,
       "market_cap_usd": 4199.013084
     },
     "0x7ada4a1faaafe5bb5a8edd13403e78151df4315d": {
@@ -697,9 +682,9 @@
       "graduated": "2026-12-02T04:18:52Z",
       "symbol": "asscoin",
       "title": "asscoin",
-      "seen": "2026-12-02T21:51:17.192170+00:00",
+      "seen": "2026-12-02T22:01:56.428869+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 4191.263,
+      "liquidity_usd": 4162.1288,
       "market_cap_usd": 4203.588069
     },
     "0x55c3c07a5ae88f7e54df1249c35f95ea82e8f50f": {
@@ -734,10 +719,9 @@
     }
   },
   "graduations": {
-    "at": "2026-12-02T21:51:17.192170+00:00",
+    "at": "2026-12-02T22:01:56.428869+00:00",
     "hours": 24,
     "seen": {
-      "0x86810c4e2dabc24a45fb0c41402f14330c029f1c": "2026-12-01T21:58:10.565400+00:00",
       "0x55c3c07a5ae88f7e54df1249c35f95ea82e8f50f": "2026-12-02T12:51:55.214000+00:00",
       "0x23a3141de742a54a397a0cac3083bd2c8f437735": "2026-12-02T15:58:03.810500+00:00",
       "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789": "2026-12-02T17:00:03.557600+00:00"
@@ -745,10 +729,9 @@
     "tokens": [
       "0x23a3141de742a54a397a0cac3083bd2c8f437735",
       "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789",
-      "0x55c3c07a5ae88f7e54df1249c35f95ea82e8f50f",
-      "0x86810c4e2dabc24a45fb0c41402f14330c029f1c"
+      "0x55c3c07a5ae88f7e54df1249c35f95ea82e8f50f"
     ],
-    "scanned_to": 128482494,
+    "scanned_to": 128488270,
     "complete": true
   },
   "issues_to_close": [],
@@ -758,11 +741,6 @@
     "0x9aa68a205954083361669187e79809b459658c14": "2026-12-01T15:51:19.647188+00:00"
   },
   "gecko_hours": {
-    "2026-12-01 22:00": [
-      6,
-      0,
-      0
-    ],
     "2026-12-01 23:00": [
       6,
       0,
@@ -875,6 +853,11 @@
     ],
     "2026-12-02 21:00": [
       6,
+      0,
+      0
+    ],
+    "2026-12-02 22:00": [
+      1,
       0,
       0
     ]
