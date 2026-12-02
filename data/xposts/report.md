@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-01 22:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-01 23:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-246 post(s), 175 matching launch(es).
+249 post(s), 176 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,14 +44,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 12 | 7 | 7 other | 662: 662 per-account limit |
 | @cz_binance | 18 | 0 | – | 80: 80 per-account limit |
-| @elonmusk | 48 | 31 | 31 other | 3882: 3882 per-account limit |
-| @justinsuntron | 43 | 5 | 5 other | 1923: 1923 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3912: 3912 per-account limit |
+| @justinsuntron | 43 | 5 | 5 other | 1953: 1953 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 39 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 16 | 0 | – | – |
+| @pumpfun | 19 | 0 | – | 15: 15 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 15 | 1 | 1 other | – |
-| @toly | 48 | 40 | 40 other | 5355: 5355 per-account limit |
+| @toly | 48 | 40 | 40 other | 5385: 5385 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1788,4 +1788,27 @@ post_match flags (DexScreener, recording only):
 |---|---|---|---|---|---|---|---|---|
 | 206 s | trench | trench life | life | price not recorded |  |  |  |  |
 | 432 s | trench | trench life | life | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-01 22:53:42 UTC (post 2127898964351652071)
+> 3 days left in the $1M Perps Open 🏆 $1,000,000 goes to the top 10 eligible traders by PnL when it ends on December 4, 16:00 UTC. Sign up in 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Cup | pumpfun | missed | +0%, no liq @5.2m | -5%, no liq @15.8m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 378 s | Cup | Pumpfun cup | pumpfun | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-01 22:53:43 UTC (post 2127898970831929473)
+> 3 days remain. https://t.co/ytC6jxf3TJ
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-01 22:53:47 UTC (post 2127898984832545037)
+> https://t.co/f3d9c6mkcf
+
+No matching launch in the next 10 minutes.
 
