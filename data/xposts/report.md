@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-02 01:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-02 02:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-228 post(s), 192 matching launch(es).
+229 post(s), 193 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,14 +41,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 5 | 2 | 2 other | – |
 | @cz_binance | 12 | 0 | – | – |
-| @elonmusk | 46 | 30 | 30 other | 3901: 3901 per-account limit |
+| @elonmusk | 47 | 30 | 30 other | 3901: 3901 per-account limit |
 | @justinsuntron | 40 | 6 | 6 other | 1611: 1611 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 34 | 0 | – | 7: 7 per-account limit |
+| @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 13 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 4708: 4708 per-account limit |
+| @toly | 48 | 40 | 40 other | 4738: 4738 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1701,14 +1701,14 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| WBUFF | warren | +0%, no liq @2.6m | -9%, no liq @6.0m | -9%, no liq @15.7m | – | – | no |
-| KINDFETT | warren | +0%, no liq @1.7m | +0%, no liq @5.2m | +0%, no liq @15.9m | – | – | no |
-| buffout | warren | +0%, no liq @1.5m | +0%, no liq @6.1m | +0%, no liq @15.7m | – | – | no |
-| Warren | warren | +0%, no liq @1.4m | +0%, no liq @6.0m | +0%, no liq @15.6m | – | – | no |
-| coinbase | warren | +0%, no liq @1.7m | +1%, no liq @5.1m | -1%, no liq @16.1m | – | – | no |
-| WARREN | buffett, warren | +0%, no liq @2.0m | +0%, no liq @5.4m | +0%, no liq @15.6m | – | – | no |
-| BUFFETT | buffett | +0%, no liq @1.1m | +0%, no liq @6.2m | +0%, no liq @15.9m | – | – | no |
-| W | buffett, warren | +0%, no liq @2.1m | +0%, no liq @6.0m | +0%, no liq @15.7m | – | – | no |
+| WBUFF | warren | +0%, no liq @2.6m | -9%, no liq @6.0m | -9%, no liq @15.7m | -9%, no liq @60.2m | – | no |
+| KINDFETT | warren | +0%, no liq @1.7m | +0%, no liq @5.2m | +0%, no liq @15.9m | +0%, no liq @60.5m | – | no |
+| buffout | warren | +0%, no liq @1.5m | +0%, no liq @6.1m | +0%, no liq @15.7m | +0%, no liq @60.3m | – | no |
+| Warren | warren | +0%, no liq @1.4m | +0%, no liq @6.0m | +0%, no liq @15.6m | +0%, no liq @60.2m | – | no |
+| coinbase | warren | +0%, no liq @1.7m | +1%, no liq @5.1m | -1%, no liq @16.1m | -2%, no liq @60.5m | – | no |
+| WARREN | buffett, warren | +0%, no liq @2.0m | +0%, no liq @5.4m | +0%, no liq @15.6m | +0%, no liq @60.8m | – | no |
+| BUFFETT | buffett | +0%, no liq @1.1m | +0%, no liq @6.2m | +0%, no liq @15.9m | +0%, no liq @61.1m | – | no |
+| W | buffett, warren | +0%, no liq @2.1m | +0%, no liq @6.0m | +0%, no liq @15.7m | +0%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -1728,6 +1728,19 @@ No matching launch in the next 10 minutes.
 
 ## @elonmusk 2026-12-02 01:16:46 UTC (post 2127934970455117895)
 > Congrats Tesla Fremont team! https://t.co/MEYhQIhGT0
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Tesla Factory | tesla | +0%, no liq @1.6m | -1%, no liq @5.1m | -1%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 574 s | Tesla Factory | Tesla | tesla | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-02 02:21:34 UTC (post 2127951277493760460)
+> https://t.co/cROhzDmvPU
 
 No matching launch in the next 10 minutes.
 
