@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-02 02:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-02 03:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 229 post(s), 193 matching launch(es).
 
@@ -48,7 +48,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 13 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 4738: 4738 per-account limit |
+| @toly | 48 | 40 | 40 other | 4768: 4768 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1733,7 +1733,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Tesla Factory | tesla | +0%, no liq @1.6m | -1%, no liq @5.1m | -1%, no liq @15.4m | – | – | no |
+| Tesla Factory | tesla | +0%, no liq @1.6m | -1%, no liq @5.1m | -1%, no liq @15.4m | -1%, no liq @60.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
