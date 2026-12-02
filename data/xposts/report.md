@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-02 00:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-02 01:24 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-224 post(s), 184 matching launch(es).
+228 post(s), 192 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,14 +41,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 5 | 2 | 2 other | – |
 | @cz_binance | 12 | 0 | – | – |
-| @elonmusk | 45 | 30 | 30 other | 3901: 3901 per-account limit |
-| @justinsuntron | 38 | 6 | 6 other | 1611: 1611 per-account limit |
+| @elonmusk | 46 | 30 | 30 other | 3901: 3901 per-account limit |
+| @justinsuntron | 40 | 6 | 6 other | 1611: 1611 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 7: 7 per-account limit |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 13 | 0 | – | – |
-| @toly | 47 | 40 | 40 other | 4687: 4687 per-account limit |
+| @toly | 48 | 40 | 40 other | 4708: 4708 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1667,25 +1667,67 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Warren | warren | +0%, no liq @2.2m | +0%, no liq @5.8m | +0%, no liq @15.2m | – | – | no |
-| BUFFETT | buffett, warren | +0%, no liq @1.6m | +0%, no liq @5.2m | +0%, no liq @15.7m | – | – | no |
-| PATIENCE | patience | +0%, no liq @1.4m | -15%, no liq @6.1m | -14%, no liq @15.5m | – | – | no |
-| Walt | buffett | +0%, no liq @2.0m | -56%, no liq @5.6m | -67%, no liq @15.0m | – | – | no |
-| BUFFETT | buffett | +0%, no liq @1.1m | +0%, no liq @5.9m | +0%, no liq @15.1m | – | – | no |
-| Buffett | buffett, warren | +0%, no liq @1.9m | -40%, no liq @5.5m | -40%, no liq @15.9m | – | – | no |
-| WMAYHEM | warren | +0%, no liq @1.1m | +0%, no liq @5.8m | +0%, no liq @15.1m | – | – | no |
-| RIP | buffett, warren | +0%, no liq @1.8m | +0%, no liq @5.3m | -7%, no liq @15.8m | – | – | no |
-| Warren | warren | +0%, no liq @1.5m | -0%, no liq @5.0m | -0%, no liq @15.5m | – | – | no |
+| Warren | warren | +0%, no liq @2.2m | +0%, no liq @5.8m | +0%, no liq @15.2m | +0%, no liq @60.9m | – | no |
+| BUFFETT | buffett, warren | +0%, no liq @1.6m | +0%, no liq @5.2m | +0%, no liq @15.7m | +0%, no liq @60.2m | – | no |
+| PATIENCE | patience | +0%, no liq @1.4m | -15%, no liq @6.1m | -14%, no liq @15.5m | -15%, no liq @60.0m | – | no |
+| Walt | buffett | +0%, no liq @2.0m | -56%, no liq @5.6m | -67%, no liq @15.0m | -61%, no liq @60.7m | – | no |
+| BUFFETT | buffett | +0%, no liq @1.1m | +0%, no liq @5.9m | +0%, no liq @15.1m | +0%, no liq @61.3m | – | no |
+| Buffett | buffett, warren | +0%, no liq @1.9m | -40%, no liq @5.5m | -40%, no liq @15.9m | -40%, no liq @60.9m | – | no |
+| WMAYHEM | warren | +0%, no liq @1.1m | +0%, no liq @5.8m | +0%, no liq @15.1m | -7%, no liq @61.1m | – | no |
+| RIP | buffett, warren | +0%, no liq @1.8m | +0%, no liq @5.3m | -7%, no liq @15.8m | -7%, no liq @60.6m | – | no |
+| Warren | warren | +0%, no liq @1.5m | -0%, no liq @5.0m | -0%, no liq @15.5m | -0%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 8 s | Warren | Warren Currency | warren | price not recorded |  |  |  |  |
 | 46 s | BUFFETT | RIP Warren Buffett | buffett, warren | price not recorded |  |  |  |  |
-| 57 s | PATIENCE | Patience | patience | price not recorded |  |  |  |  |
-| 88 s | Walt | Walt Buffett | buffett | price not recorded |  |  |  |  |
+| 57 s | PATIENCE | Patience | patience | -12% | -12% | -12% | -12% | +46% (0 s) |
+| 88 s | Walt | Walt Buffett | buffett | +0% | +56% | -16% | -1% | +176% (2038 s) |
 | 287 s | BUFFETT | Young Buffett | buffett | price not recorded |  |  |  |  |
-| 310 s | Buffett | Warren Buffet | buffett, warren | price not recorded |  |  |  |  |
+| 310 s | Buffett | Warren Buffet | buffett, warren | +0% | +0% | +0% | +0% | +27% (1 s) |
 | 434 s | WMAYHEM | Warren Mayhem | warren | price not recorded |  |  |  |  |
 | 465 s | RIP | Warren Buffett | buffett, warren | price not recorded |  |  |  |  |
-| 552 s | Warren | Warren Mayhem | warren | price not recorded |  |  |  |  |
+| 552 s | Warren | Warren Mayhem | warren | +0% | +0% | +0% | +0% | +74% (2 s) |
+
+## @toly 2026-12-02 00:40:18 UTC (post 2127925790423781582)
+> Obligatory https://t.co/w1Uba2RuaQ https://t.co/jITXXiAiBd
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-02 00:46:01 UTC (post 2127927232727552082)
+> I was deeply saddened to learn of the passing of Warren Buffett. My heartfelt condolences go to his family, and to the many people around th
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| WBUFF | warren | +0%, no liq @2.6m | -9%, no liq @6.0m | -9%, no liq @15.7m | – | – | no |
+| KINDFETT | warren | +0%, no liq @1.7m | +0%, no liq @5.2m | +0%, no liq @15.9m | – | – | no |
+| buffout | warren | +0%, no liq @1.5m | +0%, no liq @6.1m | +0%, no liq @15.7m | – | – | no |
+| Warren | warren | +0%, no liq @1.4m | +0%, no liq @6.0m | +0%, no liq @15.6m | – | – | no |
+| coinbase | warren | +0%, no liq @1.7m | +1%, no liq @5.1m | -1%, no liq @16.1m | – | – | no |
+| WARREN | buffett, warren | +0%, no liq @2.0m | +0%, no liq @5.4m | +0%, no liq @15.6m | – | – | no |
+| BUFFETT | buffett | +0%, no liq @1.1m | +0%, no liq @6.2m | +0%, no liq @15.9m | – | – | no |
+| W | buffett, warren | +0%, no liq @2.1m | +0%, no liq @6.0m | +0%, no liq @15.7m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 11 s | WBUFF | Warren Buff | warren | price not recorded |  |  |  |  |
+| 132 s | KINDFETT | KIND WARREN BUFFET | warren | price not recorded |  |  |  |  |
+| 143 s | buffout | warren buffout | warren | price not recorded |  |  |  |  |
+| 149 s | Warren | Warren Currency | warren | price not recorded |  |  |  |  |
+| 200 s | coinbase | FAT WARREN BUFFET | warren | price not recorded |  |  |  |  |
+| 387 s | WARREN | RIP Warren Buffett | buffett, warren | price not recorded |  |  |  |  |
+| 508 s | BUFFETT | BuffettCoin | buffett | price not recorded |  |  |  |  |
+| 519 s | W | Warren Buffett Coin | buffett, warren | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-02 00:46:54 UTC (post 2127927451519180838)
+> 惊悉沃伦·巴菲特先生逝世，深感悲痛。谨向他的家人，以及全世界曾受他教诲与榜样激励的人们，致以最深切的哀思。
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-02 01:16:46 UTC (post 2127934970455117895)
+> Congrats Tesla Fremont team! https://t.co/MEYhQIhGT0
+
+No matching launch in the next 10 minutes.
 
