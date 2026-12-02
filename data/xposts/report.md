@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-02 10:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-02 11:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-232 post(s), 193 matching launch(es).
+233 post(s), 194 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,14 +41,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 5 | 2 | 2 other | – |
 | @cz_binance | 13 | 0 | – | – |
-| @elonmusk | 48 | 30 | 30 other | 4110: 4110 per-account limit |
+| @elonmusk | 48 | 30 | 30 other | 4140: 4140 per-account limit |
 | @justinsuntron | 40 | 6 | 6 other | 1611: 1611 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 35 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 13 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 4993: 4993 per-account limit |
+| @toly | 48 | 40 | 40 other | 5023: 5023 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1758,4 +1758,17 @@ No matching launch in the next 10 minutes.
 > People making less than $200k per year are gradually being “pushed out” of Large Cities and major Metropolitan areas. It's like the "Attack 
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-02 11:32:03 UTC (post 2128089811248644514)
+> When I stopped trading entirely and started HOLDING exclusively… Not only did I avoid a ton of losses, stress, sleepless nights and cortisol
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| HOLDING | holding | +0%, no liq @1.9m | -1%, no liq @5.2m | -1%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 137 s | HOLDING | HOLDING | holding | price not recorded |  |  |  |  |
 
