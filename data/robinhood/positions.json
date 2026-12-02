@@ -149,10 +149,11 @@
   "sources": {
     "geckoterminal": {
       "calls": 2,
-      "errors": 0,
+      "errors": 1,
       "rate_limited": 0,
+      "error": "could not reach api.geckoterminal.com: HTTPSConnectionPool(host='api.geckoterminal.com', port=443): Read timed out. (read timeout=20)",
       "ok": true,
-      "at": "2026-12-02T20:51:33.402063+00:00",
+      "at": "2026-12-02T21:01:15.324902+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -161,7 +162,7 @@
       "rate_limited": 0,
       "ok": true,
       "at": "2026-12-02T20:51:33.402063+00:00",
-      "used_this_run": true
+      "used_this_run": false
     },
     "goplus": {
       "calls": 1,
@@ -176,7 +177,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-02T20:51:33.402063+00:00",
+      "at": "2026-12-02T21:01:15.324902+00:00",
       "used_this_run": true
     }
   },
@@ -390,9 +391,9 @@
       "graduated": "2026-11-26T18:59:24Z",
       "symbol": "ZLVOX",
       "title": "Zlvox AI",
-      "seen": "2026-12-02T20:51:33.402063+00:00",
+      "seen": "2026-12-02T21:01:15.324902+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 4455.6724,
+      "liquidity_usd": 4453.3045,
       "market_cap_usd": 4443.573629
     },
     "0x1f3bf7324a1dd58640ebbb50001af8ebf048767e": {
@@ -647,9 +648,9 @@
       "graduated": "2026-12-01T06:54:36Z",
       "symbol": "iwcwstest",
       "title": "iwcwstest",
-      "seen": "2026-12-02T20:51:33.402063+00:00",
+      "seen": "2026-12-02T21:01:15.324902+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 4190.2629,
+      "liquidity_usd": 4187.7374,
       "market_cap_usd": 4199.013084
     },
     "0x7ada4a1faaafe5bb5a8edd13403e78151df4315d": {
@@ -697,9 +698,9 @@
       "graduated": "2026-12-02T04:18:52Z",
       "symbol": "asscoin",
       "title": "asscoin",
-      "seen": "2026-12-02T20:51:33.402063+00:00",
+      "seen": "2026-12-02T21:01:15.324902+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 4216.0697,
+      "liquidity_usd": 4213.4532,
       "market_cap_usd": 4203.588069
     },
     "0x55c3c07a5ae88f7e54df1249c35f95ea82e8f50f": {
@@ -734,7 +735,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-02T20:51:33.402063+00:00",
+    "at": "2026-12-02T21:01:15.324902+00:00",
     "hours": 24,
     "seen": {
       "0x86810c4e2dabc24a45fb0c41402f14330c029f1c": "2026-12-01T21:58:10.565400+00:00",
@@ -748,7 +749,7 @@
       "0x55c3c07a5ae88f7e54df1249c35f95ea82e8f50f",
       "0x86810c4e2dabc24a45fb0c41402f14330c029f1c"
     ],
-    "scanned_to": 128448075,
+    "scanned_to": 128453934,
     "complete": true
   },
   "issues_to_close": [],
@@ -758,11 +759,6 @@
     "0x9aa68a205954083361669187e79809b459658c14": "2026-12-01T15:51:19.647188+00:00"
   },
   "gecko_hours": {
-    "2026-12-01 21:00": [
-      6,
-      0,
-      0
-    ],
     "2026-12-01 22:00": [
       6,
       0,
@@ -875,6 +871,11 @@
     ],
     "2026-12-02 20:00": [
       6,
+      0,
+      0
+    ],
+    "2026-12-02 21:00": [
+      1,
       0,
       0
     ]
