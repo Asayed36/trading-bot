@@ -1,25 +1,26 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-02 14:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-02 15:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-238 post(s), 198 matching launch(es).
+239 post(s), 198 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-12 mention(s) in 9 post(s): 12 identified.
+13 mention(s) in 10 post(s): 13 identified.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.08% / -0.08% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.12% / +0.12% |
 | @saylor | large | 1 | +0.00% / +0.00% (1) | -0.02% / -0.02% | +0.00% / +0.00% (1) | +0.02% / +0.02% | +0.00% / +0.00% (1) | -0.90% / -0.90% |
-| @saylor | small | 9 | -0.02% / +0.00% (9) | -0.02% / -0.03% | -0.03% / +0.00% (9) | -0.05% / -0.01% | -0.17% / +0.00% (9) | -0.30% / -0.49% |
+| @saylor | small | 10 | -0.02% / +0.00% (10) | -0.00% / -0.03% | -0.03% / +0.00% (9) | -0.05% / -0.01% | -0.17% / +0.00% (9) | -0.30% / -0.49% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 15:42 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | – | – | – |
 | 2026-12-02 13:38 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -59.8% |
 | 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | +8.6% |
@@ -42,14 +43,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 5 | 2 | 2 other | – |
 | @cz_binance | 13 | 0 | – | – |
-| @elonmusk | 48 | 30 | 30 other | 4230: 4230 per-account limit |
-| @justinsuntron | 43 | 6 | 6 other | 1615: 1615 per-account limit |
+| @elonmusk | 48 | 30 | 30 other | 4260: 4260 per-account limit |
+| @justinsuntron | 43 | 6 | 6 other | 1645: 1645 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 14 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5113: 5113 per-account limit |
+| @saylor | 15 | 0 | – | – |
+| @toly | 48 | 40 | 40 other | 5143: 5143 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1801,12 +1802,17 @@ post_match flags (DexScreener, recording only):
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 514 s | Tom | The man from the future | future | price not recorded |  |  |  |  |
-| 562 s | FUTURE | Future of Memes | future | price not recorded |  |  |  |  |
-| 593 s | FUTURE | Future of Memes | future | price not recorded |  |  |  |  |
+| 514 s | Tom | The man from the future | future | -29% | -29% | -29% | -29% | +8% (1 s) |
+| 562 s | FUTURE | Future of Memes | future | -13% | -15% | -16% | -16% | +19% (6 s) |
+| 593 s | FUTURE | Future of Memes | future | +81% | -31% | -31% | -31% | +110% (79 s) |
 
 ## @justinsuntron 2026-12-02 14:43:18 UTC (post 2128137938450206850)
 > 火币 HTX 重新出发！炒美股来火币！ https://t.co/eJcEmA74pM
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-02 15:42:42 UTC (post 2128152886727397534)
+> Apple beat Stretch. The rest of the Magnificent Seven didn’t. Our Digital Credit, $STRC, returned 14.4% over the past year. https://t.co/6q3
 
 No matching launch in the next 10 minutes.
 
