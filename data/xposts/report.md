@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-02 16:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-02 17:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-239 post(s), 198 matching launch(es).
+240 post(s), 198 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,14 +43,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 5 | 2 | 2 other | – |
 | @cz_binance | 13 | 0 | – | – |
-| @elonmusk | 48 | 30 | 30 other | 4290: 4290 per-account limit |
-| @justinsuntron | 43 | 6 | 6 other | 1675: 1675 per-account limit |
+| @elonmusk | 48 | 30 | 30 other | 4320: 4320 per-account limit |
+| @justinsuntron | 43 | 6 | 6 other | 1705: 1705 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 15 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5173: 5173 per-account limit |
+| @toly | 48 | 40 | 40 other | 5203: 5203 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1813,6 +1813,11 @@ No matching launch in the next 10 minutes.
 
 ## @saylor 2026-12-02 15:42:42 UTC (post 2128152886727397534)
 > Apple beat Stretch. The rest of the Magnificent Seven didn’t. Our Digital Credit, $STRC, returned 14.4% over the past year. https://t.co/6q3
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-02 17:43:40 UTC (post 2128183330965426278)
+> Our goal is to build a Movement coin which is worth holding for &gt;10 years The coin that is doing this will be worth Trillions.
 
 No matching launch in the next 10 minutes.
 
