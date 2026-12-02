@@ -1,25 +1,26 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-02 12:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-02 13:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-235 post(s), 194 matching launch(es).
+236 post(s), 195 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-11 mention(s) in 8 post(s): 11 identified.
+12 mention(s) in 9 post(s): 12 identified.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.08% / -0.08% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.12% / +0.12% |
 | @saylor | large | 1 | +0.00% / +0.00% (1) | -0.02% / -0.02% | +0.00% / +0.00% (1) | +0.02% / +0.02% | +0.00% / +0.00% (1) | -0.90% / -0.90% |
-| @saylor | small | 8 | -0.03% / +0.00% (8) | -0.01% / -0.05% | -0.04% / +0.00% (8) | -0.06% / +0.00% | -0.19% / +0.00% (8) | -0.27% / -0.25% |
+| @saylor | small | 9 | -0.02% / +0.00% (9) | -0.02% / -0.03% | -0.04% / +0.00% (8) | -0.06% / +0.00% | -0.19% / +0.00% (8) | -0.27% / -0.25% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 13:38 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | – | – | – |
 | 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -59.8% |
 | 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | +8.6% |
 | 2026-11-30 13:03 | @saylor | $BTC | BTC (solana) | 29 | yes | 0.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
@@ -41,14 +42,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 7 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 5 | 2 | 2 other | – |
 | @cz_binance | 13 | 0 | – | – |
-| @elonmusk | 48 | 30 | 30 other | 4170: 4170 per-account limit |
+| @elonmusk | 48 | 30 | 30 other | 4200: 4200 per-account limit |
 | @justinsuntron | 42 | 6 | 6 other | 1611: 1611 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 13 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5053: 5053 per-account limit |
+| @saylor | 14 | 0 | – | – |
+| @toly | 48 | 40 | 40 other | 5083: 5083 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1781,4 +1782,17 @@ No matching launch in the next 10 minutes.
 > 这六年来，这笔捐赠对我们来说，不亚于一场如履薄冰、战战兢兢的考试。其实每一天都是一场考试，也是对我们的监督。因为我们知道，这份价值的波动，标志着公众对我们行业的认可程度。 https://t.co/hfNwMjs5ip
 
 No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-02 13:38:51 UTC (post 2128121720297107513)
+> In a year when Bitcoin fell 30.6%, Stretch ($STRC) returned 14.4% including dividends. That put our Digital Credit 45 percentage points ahea
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| STRC | strc, stretch | +0%, no liq @1.1m | -2%, no liq @5.4m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 18 s | STRC | STRETCH | strc, stretch | price not recorded |  |  |  |  |
 
