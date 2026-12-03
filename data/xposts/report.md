@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-03 13:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 14:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-238 post(s), 198 matching launch(es).
+241 post(s), 198 matching launch(es).
 
 ## Ticker mentions
 
@@ -23,7 +23,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | 2026-12-02 18:23 | @saylor | $STRC | STRC (base) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-02 18:23 | @saylor | $SGOV | SGOV (robinhood) | 2 | no | 0.8 min | +0.1% | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-02 15:42 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | – |
-| 2026-12-02 13:38 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-12-02 13:38 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | -1.0% |
 | 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -59.8% |
 | 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | +8.6% |
 | 2026-11-30 13:03 | @saylor | $BTC | BTC (solana) | 29 | yes | 0.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
@@ -42,14 +42,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 1 | 0 | – | – |
 | @cz_binance | 18 | 0 | – | – |
-| @elonmusk | 48 | 32 | 32 other | 4181: 4181 per-account limit |
-| @justinsuntron | 41 | 3 | 3 other | 1545: 1545 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4211: 4211 per-account limit |
+| @justinsuntron | 43 | 3 | 3 other | 1562: 1562 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 16 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 14 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5112: 5112 per-account limit |
+| @toly | 48 | 40 | 40 other | 5142: 5142 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1807,6 +1807,21 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-03 12:00:36 UTC (post 2128459385043382338)
 > Crypto is a marathon, not a sprint. And only Holders come to the finish line.
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-03 13:44:14 UTC (post 2128485465502498887)
+> The market has overreacted to recent AI advances in cryptography. AI is an excellent research tool, but it is not magic that can turn water 
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-03 13:54:34 UTC (post 2128488062288343446)
+> 市场对 AI 在密码学领域的最新进展反应过度了。 AI 是一款出色的研究工具，但它并非让水变油的魔法。 现有密码学工具箱足以确保未来三年内加密基础设施的安全。三年之后，加密行业也将负责任地应对：它将成为最快采用新密码学、完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-03 14:15:37 UTC (post 2128493362969719163)
+> A small handful of crypto communities have proven that they will be persisting for many years to come. Simply holding crypto assets with thi
 
 No matching launch in the next 10 minutes.
 
