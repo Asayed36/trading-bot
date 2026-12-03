@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-03 14:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 15:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-241 post(s), 198 matching launch(es).
+245 post(s), 228 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 1 | 0 | – | – |
-| @cz_binance | 18 | 0 | – | – |
-| @elonmusk | 48 | 32 | 32 other | 4211: 4211 per-account limit |
-| @justinsuntron | 43 | 3 | 3 other | 1562: 1562 per-account limit |
+| @cz_binance | 20 | 0 | – | 20: 20 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4241: 4241 per-account limit |
+| @justinsuntron | 43 | 3 | 3 other | 1592: 1592 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 16 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 14 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5142: 5142 per-account limit |
+| @saylor | 16 | 0 | – | – |
+| @toly | 48 | 40 | 40 other | 5172: 5172 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1822,6 +1822,78 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-03 14:15:37 UTC (post 2128493362969719163)
 > A small handful of crypto communities have proven that they will be persisting for many years to come. Simply holding crypto assets with thi
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-03 14:30:00 UTC (post 2128496979781058717)
+> Bitcoin can upgrade its cryptography, and developers are already preparing for the post-quantum era. No practical AI or quantum attack on Bi
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PQC | post, quantum | +0%, no liq @1.5m | +1%, no liq @5.9m | +1%, no liq @15.8m | – | – | no |
+| QUANTANG | quantum | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.6m | – | – | no |
+| PqSC | post, quantum | +0%, no liq @2.0m | -10%, no liq @5.3m | -10%, no liq @15.2m | – | – | no |
+| QP | quantum | +0%, no liq @1.4m | +3%, no liq @5.8m | -64%, no liq @15.8m | – | – | no |
+| PqSC | post, quantum | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.6m | – | – | no |
+| PQR | post, quantum | missed | missed | missed | – | – | no |
+| PQSD | post, quantum | +0%, no liq @1.6m | -6%, no liq @6.0m | +132%, no liq @15.9m | – | – | no |
+| SQUIRRELS | quantum | +0%, no liq @1.5m | -61%, no liq @5.8m | -61%, no liq @15.8m | – | – | no |
+| PQE | post, quantum | missed | missed | +0%, no liq @16.1m | – | – | no |
+| QM | quantum | +0%, no liq @1.6m | -4%, no liq @6.0m | -24%, no liq @15.9m | – | – | no |
+| PQE | post, quantum | +0%, no liq @1.6m | +0%, no liq @6.0m | -1%, no liq @15.9m | – | – | no |
+| qBTC | bitcoin, quantum | +0%, no liq @1.4m | +5%, no liq @5.8m | -11%, no liq @15.8m | – | – | no |
+| PQC | post, quantum | +0%, liq $32,485 @1.3m | -31%, liq $26,956 @5.7m | -12%, liq $30,605 @15.6m | – | $33,469 | no |
+| qBTC | bitcoin, quantum | +0%, no liq @1.3m | +7%, no liq @5.7m | -2%, no liq @15.6m | – | – | no |
+| QMEOW | quantum | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 35 s | PQC | Post Quantum Callout | post, quantum | price not recorded |  |  |  |  |
+| 52 s | QUANTANG | Quantum Huang | quantum | price not recorded |  |  |  |  |
+| 70 s | PqSC | Post Quantum Shitcoin | post, quantum | price not recorded |  |  |  |  |
+| 171 s | QP | Quantum Protection | quantum | price not recorded |  |  |  |  |
+| 183 s | PqSC | Post Quantum Shitcoin | post, quantum | price not recorded |  |  |  |  |
+| 255 s | PQR | Post Quantum Rewards | post, quantum | price not recorded |  |  |  |  |
+| 295 s | PQSD | Post Quantum Stress Disorder | post, quantum | price not recorded |  |  |  |  |
+| 368 s | SQUIRRELS | Quantum Squirrels | quantum | price not recorded |  |  |  |  |
+| 412 s | PQE | Post Quantum Era | post, quantum | price not recorded |  |  |  |  |
+| 426 s | QM | quantum money | quantum | price not recorded |  |  |  |  |
+| 558 s | PQE | Post Quantum Era | post, quantum | price not recorded |  |  |  |  |
+| 567 s | qBTC | Quantum Bitcoin | bitcoin, quantum | price not recorded |  |  |  |  |
+| 576 s | qBTC | Quantum Bitcoin | bitcoin, quantum | price not recorded |  |  |  |  |
+| 576 s | PQC | Post-Quantum Chan | post, quantum | price not recorded |  |  |  |  |
+| 593 s | QMEOW | ITS ABOUT QUANTUM FUD | quantum | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-03 14:30:00 UTC (post 2128496982260105719)
+> Strategy helped found the Bitcoin Security Consortium to support the independent developers and researchers preparing Bitcoin for the post-q
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 35 s | PQC | Post Quantum Callout | post, quantum | price not recorded |  |  |  |  |
+| 52 s | QUANTANG | Quantum Huang | quantum | price not recorded |  |  |  |  |
+| 70 s | PqSC | Post Quantum Shitcoin | post, quantum | price not recorded |  |  |  |  |
+| 171 s | QP | Quantum Protection | quantum | price not recorded |  |  |  |  |
+| 183 s | PqSC | Post Quantum Shitcoin | post, quantum | price not recorded |  |  |  |  |
+| 255 s | PQR | Post Quantum Rewards | post, quantum | price not recorded |  |  |  |  |
+| 295 s | PQSD | Post Quantum Stress Disorder | post, quantum | price not recorded |  |  |  |  |
+| 368 s | SQUIRRELS | Quantum Squirrels | quantum | price not recorded |  |  |  |  |
+| 412 s | PQE | Post Quantum Era | post, quantum | price not recorded |  |  |  |  |
+| 426 s | QM | quantum money | quantum | price not recorded |  |  |  |  |
+| 558 s | PQE | Post Quantum Era | post, quantum | price not recorded |  |  |  |  |
+| 567 s | qBTC | Quantum Bitcoin | bitcoin, quantum | price not recorded |  |  |  |  |
+| 576 s | qBTC | Quantum Bitcoin | bitcoin, quantum | price not recorded |  |  |  |  |
+| 576 s | PQC | Post-Quantum Chan | post, quantum | price not recorded |  |  |  |  |
+| 593 s | QMEOW | ITS ABOUT QUANTUM FUD | quantum | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-03 14:40:29 UTC (post 2128499619986657387)
+> There is no need to panic - there is a need for action, massive amounts of it. Time to calm the FUD down! AI will solve math problems expone
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-03 14:48:27 UTC (post 2128501623978885555)
+> Keep building! https://t.co/EDE4okkR5P
 
 No matching launch in the next 10 minutes.
 
