@@ -1,20 +1,20 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-02 23:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 00:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-249 post(s), 198 matching launch(es).
+223 post(s), 197 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-15 mention(s) in 11 post(s): 15 identified.
+12 mention(s) in 8 post(s): 12 identified.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.08% / -0.08% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.12% / +0.12% |
 | @saylor | large | 1 | +0.00% / +0.00% (1) | -0.02% / -0.02% | +0.00% / +0.00% (1) | +0.02% / +0.02% | +0.00% / +0.00% (1) | -0.90% / -0.90% |
-| @saylor | small | 12 | -0.02% / +0.00% (12) | -0.01% / -0.05% | -0.03% / +0.00% (12) | -0.06% / -0.01% | -0.13% / +0.00% (12) | -0.14% / -0.00% |
+| @saylor | small | 9 | -0.02% / +0.00% (9) | -0.10% / -0.06% | -0.03% / +0.00% (9) | -0.16% / -0.01% | -0.17% / +0.00% (9) | -0.13% / -0.00% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
@@ -32,9 +32,6 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | 2026-11-27 02:32 | @justinsuntron | $USDD | USDD (solana) | 10 | no | 1.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-11-26 13:15 | @saylor | $TSLA | TSLA (solana) | 5 | no | 1.2 min | +0.1% | +0.0% | +0.0% | -0.3% | +1.8% |
 | 2026-11-26 13:15 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 1.2 min | +0.1% | -0.2% | -0.2% | -0.0% | +2.3% |
-| 2026-11-25 14:53 | @saylor | $STRC | STRC (base) | 3 | no | 1.1 min | – | +0.0% | +0.0% | +0.0% | +1.4% |
-| 2026-11-25 12:57 | @saylor | $STRC | STRC (base) | 3 | no | 1.0 min | – | +0.0% | +0.0% | +0.0% | +1.4% |
-| 2026-11-25 00:46 | @saylor | $STRC | STRC (base) | 3 | no | 1.8 min | – | +0.0% | +0.0% | +0.0% | +1.4% |
 
 ## Posts seen late
 
@@ -42,203 +39,20 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 5 | 2 | 2 other | – |
+| @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 1 | 0 | – | – |
 | @cz_binance | 14 | 0 | – | – |
-| @elonmusk | 48 | 30 | 30 other | 4500: 4500 per-account limit |
-| @justinsuntron | 43 | 6 | 6 other | 1885: 1885 per-account limit |
-| @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 39 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 21 | 0 | – | 32: 32 per-account limit |
+| @elonmusk | 44 | 32 | 32 other | 3953: 3953 per-account limit |
+| @justinsuntron | 37 | 3 | 3 other | 1545: 1545 per-account limit |
+| @mrbeast | 3 | 0 | – | – |
+| @muststopmurad | 35 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @pumpfun | 16 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 17 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5383: 5383 per-account limit |
-| @vitalikbuterin | 10 | 0 | – | – |
+| @saylor | 14 | 0 | – | – |
+| @toly | 47 | 40 | 40 other | 4772: 4772 per-account limit |
+| @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
-
-## @elonmusk 2026-11-25 00:11:58 UTC (post 2125381945672761599)
-> The news is accurate https://t.co/FLI7HDhXCf
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-25 00:18:35 UTC (post 2125383610266157090)
-> Don’t mess with 𝕏 https://t.co/FNYSyWB7iv
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-25 00:19:34 UTC (post 2125383859592479201)
-> Starlink is now approved in 30 of 54 countries in Africa! https://t.co/nTJTFLUD53
-
-No matching launch in the next 10 minutes.
-
-## @saylor 2026-11-25 00:46:16 UTC (post 2125390580305846369)
-> Stretch ($STRC) led the asset benchmarks shown on risk-adjusted returns over the past year. Its Sharpe ratio was +0.57, ahead of the S&amp;P
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-25 02:08:07 UTC (post 2125411174993010839)
-> Interesting https://t.co/XRd4shsO4N
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-25 03:28:05 UTC (post 2125431300303818849)
-> 👑👑👑 https://t.co/MmHyE7QDyB
-
-No matching launch in the next 10 minutes.
-
-## @blknoiz06 2026-11-25 03:53:01 UTC (post 2125437574965539054)
-> been on the phone w/ legal, devs &amp; coordinating with law enforcement all day attempted to get funds frozen while still in usdc but neede
-
-No matching launch in the next 10 minutes.
-
-## @blknoiz06 2026-11-25 04:17:50 UTC (post 2125443821437882440)
-> next year is gonna be weird man https://t.co/czphv4WrQq
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-25 05:31:21 UTC (post 2125462322483503370)
-> True https://t.co/yXQvmVvHhe
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-25 05:37:26 UTC (post 2125463852146114994)
-> Impressive work by Google https://t.co/lMbNUq9Zd4
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-25 08:41:34 UTC (post 2125510194071543872)
-> 📢 MiniMax H3 Image Series is Now Live on https://t.co/Id9VsXTy4C Chat https://t.co/aEzMirdsAh
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-25 10:36:23 UTC (post 2125539088250163564)
-> 火币HTX美股版图版图越来越完整了！ https://t.co/Jfvx7H5p7f
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-25 11:31:49 UTC (post 2125553038639108228)
-> Crypto massively rewards only 1 type of person. (a) An Extremely Patient Holder (b) with the Right Asset Selection You goal is to accomplish
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-25 12:31:02 UTC (post 2125567940821156177)
-> 挺写实的 https://t.co/SV4fSjK9yP
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-25 12:33:02 UTC (post 2125568442250203359)
-> 我的豆包已经快一年没有打开了
-
-No matching launch in the next 10 minutes.
-
-## @saylor 2026-11-25 12:57:21 UTC (post 2125574561735520444)
-> Stretch ($STRC) returned 13% over the past year, leading all six benchmarks shown. The S&amp;P 500 ETF gained 9%, while Bitcoin fell 32%. ht
-
-No matching launch in the next 10 minutes.
-
-## @saylor 2026-11-25 14:53:08 UTC (post 2125603699204497670)
-> Stretch ($STRC) returned 13.24% over the past year, beating all seven fixed-income ETFs in this comparison. The closest was Treasury bills a
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-25 15:59:20 UTC (post 2125620359101591990)
-> Which human is 135 IQ and which human is 115 IQ will not matter soon when all AI agents are 200+ IQ. Which ironically means that the “High I
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-25 18:26:14 UTC (post 2125657329597301130)
-> Every Finance, DeFi, CeFi, CeDeFi, CEX, DEX, Wallet and Social app is converging to the same exact design: "A Social Trading Platform with P
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| SI | social, trading | +0%, no liq @1.2m | +0%, no liq @5.3m | +0%, no liq @15.5m | +0%, no liq @60.5m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 308 s | SI | Social Trading | social, trading | price not recorded |  |  |  |  |
-
-## @elonmusk 2026-11-25 19:07:42 UTC (post 2125667762324541673)
-> SpaceX Colossus 3 will greatly benefit the Arizona community https://t.co/l6KW6RkleF
-
-No matching launch in the next 10 minutes.
-
-## @MrBeast 2026-11-25 19:10:55 UTC (post 2125668575075811551)
-> If you want a look behind the curtain on how a MrBeast video is made, watch this https://t.co/CYcaRUPasX
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-25 19:12:53 UTC (post 2125669066388209784)
-> Interesting https://t.co/vywPrUlXEc
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-25 19:17:24 UTC (post 2125670205456257409)
-> Thanks Ron ❤️ My greatest privilege is being able to work with the incredibly talented people of SpaceX, Tesla, Neuralink and Boring Company
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-25 21:12:04 UTC (post 2125699060392919192)
-> One day you will wake up and see SPX6900 all over the news, valued at several hundred billion dollars You will think that you are “late” Onl
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-25 22:19:35 UTC (post 2125716053582078123)
-> Rust walked so lean could run
-
-No matching launch in the next 10 minutes.
-
-## @a1lon9 2026-11-25 22:30:46 UTC (post 2125718869058650591)
-> https://t.co/oAQHWDkJWU
-
-No matching launch in the next 10 minutes.
-
-## @Pumpfun 2026-11-25 22:32:38 UTC (post 2125719336228937841)
-> On December 4th, we’re rolling out a block0 fee on all Pumpfun launches. The first seconds after a coin launches decide whether it gets a fa
-
-No matching launch in the next 10 minutes.
-
-## @Pumpfun 2026-11-25 22:32:39 UTC (post 2125719341643776031)
-> How the block0 fee works: - Any buys or sells that occur in the same block as the coin creation transaction pays a flat % fee - Creators who
-
-No matching launch in the next 10 minutes.
-
-## @Pumpfun 2026-11-25 22:32:40 UTC (post 2125719345636733423)
-> Learn more: https://t.co/X4QZ2e5Lmz
-
-No matching launch in the next 10 minutes.
-
-## @Pumpfun 2026-11-25 22:32:41 UTC (post 2125719350179225821)
-> Follow our developer updates: https://t.co/gj6tl7uqbU
-
-No matching launch in the next 10 minutes.
-
-## @Pumpfun 2026-11-25 22:32:45 UTC (post 2125719366297854231)
-> https://t.co/sR4r3cVbgy
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-25 22:55:12 UTC (post 2125725015098437732)
-> 👑👑👑 https://t.co/vKNCS4Nxwz
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-25 23:25:08 UTC (post 2125732548814987476)
-> 👑👑👑 https://t.co/PvfaaxcRfO
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-25 23:44:15 UTC (post 2125737358578618812)
-> 👑👑👑 https://t.co/qJWPGgOvyb
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-25 23:56:27 UTC (post 2125740430545617199)
-> BREAKING: BUG BOUNTY 69 rapidly strengthening pre singularity dollars are up for grabs to anyone that can exploit all the bugs lean-svm has 
-
-No matching launch in the next 10 minutes.
 
 ## @toly 2026-11-26 00:47:06 UTC (post 2125753178054598974)
 > svm-lean reduced the percolator ix CUs by 10x compared to the vibe coded rust version 🤯🤯🤯
@@ -1813,8 +1627,18 @@ post_match flags (DexScreener, recording only):
 
 No matching launch in the next 10 minutes.
 
+## @elonmusk 2026-12-02 15:28:10 UTC (post 2128149229751448024)
+> Yeah https://t.co/EYL4Am3fiN
+
+No matching launch in the next 10 minutes.
+
 ## @saylor 2026-12-02 15:42:42 UTC (post 2128152886727397534)
 > Apple beat Stretch. The rest of the Magnificent Seven didn’t. Our Digital Credit, $STRC, returned 14.4% over the past year. https://t.co/6q3
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-02 17:03:40 UTC (post 2128173265210483114)
+> Maximize the light cone of consciousness https://t.co/SNVqKogLsS
 
 No matching launch in the next 10 minutes.
 
@@ -1843,6 +1667,16 @@ No matching launch in the next 10 minutes.
 
 No matching launch in the next 10 minutes.
 
+## @toly 2026-12-02 20:36:57 UTC (post 2128226939609739669)
+> It shouldn’t matter who builds a provable client. You should be able to verify the proofs yourself.
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-02 20:41:19 UTC (post 2128228039935017172)
+> Eat it yud death cultists https://t.co/Ygs3vpe0Pl https://t.co/eBeUNmAEuj
+
+No matching launch in the next 10 minutes.
+
 ## @Pumpfun 2026-12-02 21:20:18 UTC (post 2128237848507871626)
 > Pump Wrapped 2026 is LIVE! Share your best moments... and your worst. See who you traded with and so much more! Available to ANY trader from
 
@@ -1863,8 +1697,33 @@ No matching launch in the next 10 minutes.
 
 No matching launch in the next 10 minutes.
 
+## @toly 2026-12-02 22:32:06 UTC (post 2128255918794219714)
+> Lean and neon have gaslighted me to up the bounty to $6942.0 https://t.co/Jz3w0pukQf https://t.co/86AfY270N6
+
+No matching launch in the next 10 minutes.
+
 ## @saylor 2026-12-02 22:55:15 UTC (post 2128261744024060334)
 > ₿ears can't drive. https://t.co/eQumoRfmcN
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-02 23:16:54 UTC (post 2128267193423183980)
+> 🐐🐐 https://t.co/WIoZdIln9U
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-02 23:51:03 UTC (post 2128275787761828054)
+> Try to claim the percolator bounty, why not? https://t.co/8B0F3aBSQm
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-03 00:23:52 UTC (post 2128284044098220408)
+> I really think the last week of cryptography announcements would have gone much better if instead of the vagueposting we just got the result
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-03 00:23:53 UTC (post 2128284046774120870)
+> We've all gone too far in letting scifi normalize stuff like "if aliens came of course the government should hide it, otherwise there would 
 
 No matching launch in the next 10 minutes.
 
