@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-03 18:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 19:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-248 post(s), 242 matching launch(es).
+250 post(s), 244 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 1 | 0 | – | – |
-| @cz_binance | 20 | 0 | – | 110: 110 per-account limit |
-| @elonmusk | 48 | 32 | 32 other | 4331: 4331 per-account limit |
-| @justinsuntron | 43 | 3 | 3 other | 1682: 1682 per-account limit |
-| @mrbeast | 4 | 0 | – | – |
+| @cz_binance | 20 | 0 | – | 140: 140 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4361: 4361 per-account limit |
+| @justinsuntron | 43 | 3 | 3 other | 1712: 1712 per-account limit |
+| @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 18 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 16 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5262: 5262 per-account limit |
+| @saylor | 17 | 0 | – | – |
+| @toly | 48 | 40 | 40 other | 5292: 5292 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1919,16 +1919,16 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| SWOLF | starknet | missed | missed | missed | – | – | no |
-| SWOLF | starknet | missed | missed | missed | – | – | no |
-| Starknet | starknet | +0%, no liq @2.9m | +0%, no liq @5.3m | +0%, no liq @15.7m | – | – | no |
-| Starknet | starknet | +0%, no liq @1.1m | -53%, no liq @5.9m | -53%, no liq @15.2m | – | – | no |
-| STRK | starknet | missed | missed | missed | – | – | no |
-| SWOLF | starknet | missed | missed | missed | – | – | no |
-| SWOLF | starknet | missed | missed | missed | – | – | no |
-| SWOLF | starknet | +0%, no liq @1.6m | -4%, no liq @5.0m | -4%, no liq @15.5m | – | – | no |
-| SWOLF | starknet | +0%, no liq @1.4m | +0%, no liq @6.0m | +0%, no liq @15.2m | – | – | no |
-| Starknet | starknet | +0%, no liq @1.0m | +0%, no liq @5.6m | +0%, no liq @16.1m | – | – | no |
+| SWOLF | starknet | missed | missed | missed | missed | – | no |
+| SWOLF | starknet | missed | missed | missed | missed | – | no |
+| Starknet | starknet | +0%, no liq @2.9m | +0%, no liq @5.3m | +0%, no liq @15.7m | -1%, no liq @60.9m | – | no |
+| Starknet | starknet | +0%, no liq @1.1m | -53%, no liq @5.9m | -53%, no liq @15.2m | -53%, no liq @60.3m | – | no |
+| STRK | starknet | missed | missed | missed | missed | – | no |
+| SWOLF | starknet | missed | missed | missed | missed | – | no |
+| SWOLF | starknet | missed | missed | missed | missed | – | no |
+| SWOLF | starknet | +0%, no liq @1.6m | -4%, no liq @5.0m | -4%, no liq @15.5m | -4%, no liq @60.6m | – | no |
+| SWOLF | starknet | +0%, no liq @1.4m | +0%, no liq @6.0m | +0%, no liq @15.2m | +0%, no liq @60.4m | – | no |
+| Starknet | starknet | +0%, no liq @1.0m | +0%, no liq @5.6m | +0%, no liq @16.1m | +0%, no liq @60.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -1940,8 +1940,8 @@ post_match flags (DexScreener, recording only):
 | 240 s | SWOLF | Starknet Wolf | starknet | price not recorded |  |  |  |  |
 | 261 s | SWOLF | Starknet Wolf | starknet | price not recorded |  |  |  |  |
 | 308 s | SWOLF | Starknet Wolf | starknet | price not recorded |  |  |  |  |
-| 323 s | SWOLF | Starknet Wolf | starknet | price not recorded |  |  |  |  |
-| 412 s | Starknet | Starknet | starknet | price not recorded |  |  |  |  |
+| 323 s | SWOLF | Starknet Wolf | starknet | +46% | +46% | +46% | +46% | +139% (13 s) |
+| 412 s | Starknet | Starknet | starknet | +0% | +0% | +0% | +0% | +0% (0 s) |
 
 ## @MrBeast 2026-12-03 18:01:02 UTC (post 2128550090742616391)
 > We got one person from each of 196 nations to compete for $5 million. Beast Games World Champions drops December 19th on Prime video and it’
@@ -1950,11 +1950,31 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| DecemBER | december | +0%, no liq @1.2m | -47%, no liq @5.9m | -47%, no liq @15.3m | – | – | no |
-| DecemBER | december | +0%, no liq @1.1m | -29%, no liq @5.8m | -34%, no liq @15.1m | – | – | no |
+| DecemBER | december | +0%, no liq @1.2m | -47%, no liq @5.9m | -47%, no liq @15.3m | -48%, no liq @60.5m | – | no |
+| DecemBER | december | +0%, no liq @1.1m | -29%, no liq @5.8m | -34%, no liq @15.1m | -34%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 214 s | DecemBER | DecemBER | december | price not recorded |  |  |  |  |
-| 223 s | DecemBER | DecemBER | december | price not recorded |  |  |  |  |
+| 214 s | DecemBER | DecemBER | december | -10% | -54% | -54% | -54% | +17% (15 s) |
+| 223 s | DecemBER | DecemBER | december | -31% | -29% | -33% | -33% | +14% (0 s) |
+
+## @MrBeast 2026-12-03 18:38:41 UTC (post 2128559565835010149)
+> We got one person from each of 196 nations to compete for $5 million. Beast Games World Champions drops December 16th on Prime video and it’
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| 42M | million | +0%, no liq @1.7m | +0%, no liq @5.1m | +0%, no liq @15.5m | – | – | no |
+| BGWC | beast, games | +0%, no liq @2.1m | +0%, no liq @5.6m | +0%, no liq @16.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 366 s | 42M | Forty Two Million | million | price not recorded |  |  |  |  |
+| 475 s | BGWC | Beast Games WC | beast, games | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-03 19:08:17 UTC (post 2128567013689938353)
+> Prepared, not panicked. https://t.co/vfMbq6V0uh
+
+No matching launch in the next 10 minutes.
 
