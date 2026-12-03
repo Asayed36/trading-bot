@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-03 16:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 17:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-245 post(s), 228 matching launch(es).
+246 post(s), 230 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 1 | 0 | – | – |
-| @cz_binance | 20 | 0 | – | 50: 50 per-account limit |
-| @elonmusk | 48 | 32 | 32 other | 4271: 4271 per-account limit |
-| @justinsuntron | 43 | 3 | 3 other | 1622: 1622 per-account limit |
+| @cz_binance | 20 | 0 | – | 80: 80 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4301: 4301 per-account limit |
+| @justinsuntron | 43 | 3 | 3 other | 1652: 1652 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 16 | 0 | – | 32: 32 per-account limit |
+| @pumpfun | 17 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5202: 5202 per-account limit |
+| @toly | 48 | 40 | 40 other | 5232: 5232 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1896,4 +1896,19 @@ No matching launch in the next 10 minutes.
 > Keep building! https://t.co/EDE4okkR5P
 
 No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-03 17:00:12 UTC (post 2128534781331956184)
+> fahhh https://t.co/tHvYwsa5Q8
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| FAHHH | fahhh | +0%, no liq @2.4m | -9%, no liq @6.1m | -9%, no liq @15.3m | – | – | no |
+| FAHHH | fahhh | +0%, no liq @2.4m | +0%, no liq @6.0m | +0%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | FAHHH | Fahhh | fahhh | price not recorded |  |  |  |  |
+| 4 s | FAHHH | Fahhh | fahhh | price not recorded |  |  |  |  |
 
