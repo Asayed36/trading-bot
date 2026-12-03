@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-03 15:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 16:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 245 post(s), 228 matching launch(es).
 
@@ -22,7 +22,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-02 18:23 | @saylor | $STRC | STRC (base) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-02 18:23 | @saylor | $SGOV | SGOV (robinhood) | 2 | no | 0.8 min | +0.1% | +0.0% | +0.0% | +0.0% | – |
-| 2026-12-02 15:42 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-12-02 15:42 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | -1.0% |
 | 2026-12-02 13:38 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | -1.0% |
 | 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -59.8% |
 | 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | +8.6% |
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 1 | 0 | – | – |
-| @cz_binance | 20 | 0 | – | 20: 20 per-account limit |
-| @elonmusk | 48 | 32 | 32 other | 4241: 4241 per-account limit |
-| @justinsuntron | 43 | 3 | 3 other | 1592: 1592 per-account limit |
+| @cz_binance | 20 | 0 | – | 50: 50 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4271: 4271 per-account limit |
+| @justinsuntron | 43 | 3 | 3 other | 1622: 1622 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 16 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5172: 5172 per-account limit |
+| @toly | 48 | 40 | 40 other | 5202: 5202 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1832,21 +1832,21 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PQC | post, quantum | +0%, no liq @1.5m | +1%, no liq @5.9m | +1%, no liq @15.8m | – | – | no |
-| QUANTANG | quantum | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.6m | – | – | no |
-| PqSC | post, quantum | +0%, no liq @2.0m | -10%, no liq @5.3m | -10%, no liq @15.2m | – | – | no |
-| QP | quantum | +0%, no liq @1.4m | +3%, no liq @5.8m | -64%, no liq @15.8m | – | – | no |
-| PqSC | post, quantum | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.6m | – | – | no |
-| PQR | post, quantum | missed | missed | missed | – | – | no |
-| PQSD | post, quantum | +0%, no liq @1.6m | -6%, no liq @6.0m | +132%, no liq @15.9m | – | – | no |
-| SQUIRRELS | quantum | +0%, no liq @1.5m | -61%, no liq @5.8m | -61%, no liq @15.8m | – | – | no |
-| PQE | post, quantum | missed | missed | +0%, no liq @16.1m | – | – | no |
-| QM | quantum | +0%, no liq @1.6m | -4%, no liq @6.0m | -24%, no liq @15.9m | – | – | no |
-| PQE | post, quantum | +0%, no liq @1.6m | +0%, no liq @6.0m | -1%, no liq @15.9m | – | – | no |
-| qBTC | bitcoin, quantum | +0%, no liq @1.4m | +5%, no liq @5.8m | -11%, no liq @15.8m | – | – | no |
-| PQC | post, quantum | +0%, liq $32,485 @1.3m | -31%, liq $26,956 @5.7m | -12%, liq $30,605 @15.6m | – | $33,469 | no |
-| qBTC | bitcoin, quantum | +0%, no liq @1.3m | +7%, no liq @5.7m | -2%, no liq @15.6m | – | – | no |
-| QMEOW | quantum | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.3m | – | – | no |
+| PQC | post, quantum | +0%, no liq @1.5m | +1%, no liq @5.9m | +1%, no liq @15.8m | +1%, no liq @60.0m | – | no |
+| QUANTANG | quantum | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.6m | +0%, no liq @60.8m | – | no |
+| PqSC | post, quantum | +0%, no liq @2.0m | -10%, no liq @5.3m | -10%, no liq @15.2m | -10%, no liq @60.5m | – | no |
+| QP | quantum | +0%, no liq @1.4m | +3%, no liq @5.8m | -64%, no liq @15.8m | -64%, no liq @61.0m | – | no |
+| PqSC | post, quantum | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.6m | +0%, no liq @60.8m | – | no |
+| PQR | post, quantum | missed | missed | missed | missed | – | no |
+| PQSD | post, quantum | +0%, no liq @1.6m | -6%, no liq @6.0m | +132%, no liq @15.9m | +197%, no liq @60.0m | – | no |
+| SQUIRRELS | quantum | +0%, no liq @1.5m | -61%, no liq @5.8m | -61%, no liq @15.8m | -61%, no liq @61.1m | – | no |
+| PQE | post, quantum | missed | missed | +0%, no liq @16.1m | +0%, no liq @60.4m | – | no |
+| QM | quantum | +0%, no liq @1.6m | -4%, no liq @6.0m | -24%, no liq @15.9m | -31%, no liq @60.1m | – | no |
+| PQE | post, quantum | +0%, no liq @1.6m | +0%, no liq @6.0m | -1%, no liq @15.9m | -1%, no liq @60.2m | – | no |
+| qBTC | bitcoin, quantum | +0%, no liq @1.4m | +5%, no liq @5.8m | -11%, no liq @15.8m | -11%, no liq @60.0m | – | no |
+| PQC | post, quantum | +0%, liq $32,485 @1.3m | -31%, liq $26,956 @5.7m | -12%, liq $30,605 @15.6m | -99%, liq $1,276 @61.0m | $33,469 | no |
+| qBTC | bitcoin, quantum | +0%, no liq @1.3m | +7%, no liq @5.7m | -2%, no liq @15.6m | -2%, no liq @61.0m | – | no |
+| QMEOW | quantum | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.3m | +0%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
