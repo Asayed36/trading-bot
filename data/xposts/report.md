@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-03 05:52 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 06:29 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-227 post(s), 198 matching launch(es).
+228 post(s), 198 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,14 +42,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 1 | 0 | – | – |
 | @cz_binance | 14 | 0 | – | – |
-| @elonmusk | 47 | 32 | 32 other | 3953: 3953 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 3971: 3971 per-account limit |
 | @justinsuntron | 37 | 3 | 3 other | 1545: 1545 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 16 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 14 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 4883: 4883 per-account limit |
+| @toly | 48 | 40 | 40 other | 4902: 4902 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1739,7 +1739,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| OLDER | important, older, upgrade | +0%, no liq @2.2m | +0%, no liq @5.4m | +0%, no liq @15.9m | – | – | no |
+| OLDER | important, older, upgrade | +0%, no liq @2.2m | +0%, no liq @5.4m | +0%, no liq @15.9m | +0%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -1752,6 +1752,11 @@ No matching launch in the next 10 minutes.
 
 ## @elonmusk 2026-12-03 05:21:23 UTC (post 2128358917470318873)
 > Highway operations coming soon https://t.co/5di6W0fF7C
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-03 05:52:58 UTC (post 2128366864401326190)
+> Made with Grok Imagine https://t.co/POzhAUaRfZ
 
 No matching launch in the next 10 minutes.
 
