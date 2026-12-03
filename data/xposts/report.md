@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-03 19:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 20:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-250 post(s), 244 matching launch(es).
+252 post(s), 247 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,16 +40,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 1 | 0 | – | – |
-| @cz_binance | 20 | 0 | – | 140: 140 per-account limit |
-| @elonmusk | 48 | 32 | 32 other | 4361: 4361 per-account limit |
-| @justinsuntron | 43 | 3 | 3 other | 1712: 1712 per-account limit |
+| @blknoiz06 | 3 | 0 | – | – |
+| @cz_binance | 20 | 0 | – | 170: 170 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4391: 4391 per-account limit |
+| @justinsuntron | 43 | 3 | 3 other | 1742: 1742 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 18 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 17 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5292: 5292 per-account limit |
+| @toly | 48 | 40 | 40 other | 5322: 5322 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1965,16 +1965,38 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| 42M | million | +0%, no liq @1.7m | +0%, no liq @5.1m | +0%, no liq @15.5m | – | – | no |
-| BGWC | beast, games | +0%, no liq @2.1m | +0%, no liq @5.6m | +0%, no liq @16.0m | – | – | no |
+| 42M | million | +0%, no liq @1.7m | +0%, no liq @5.1m | +0%, no liq @15.5m | +0%, no liq @60.9m | – | no |
+| BGWC | beast, games | +0%, no liq @2.1m | +0%, no liq @5.6m | +0%, no liq @16.0m | +0%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 366 s | 42M | Forty Two Million | million | price not recorded |  |  |  |  |
-| 475 s | BGWC | Beast Games WC | beast, games | price not recorded |  |  |  |  |
+| 475 s | BGWC | Beast Games WC | beast, games | -4% | -7% | -7% | -7% | +11% (2 s) |
 
 ## @saylor 2026-12-03 19:08:17 UTC (post 2128567013689938353)
 > Prepared, not panicked. https://t.co/vfMbq6V0uh
 
 No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-03 20:11:34 UTC (post 2128582937620906355)
+> https://t.co/QR9G1PbiEm
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-03 20:14:20 UTC (post 2128583633594102023)
+> art basel is like the super bowl for the unemployed
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| blowwww | super | +0%, no liq @1.6m | +25%, no liq @6.0m | – | – | – | no |
+| ducky | super | +0%, no liq @1.8m | +0%, no liq @5.0m | – | – | – | no |
+| SQI | super | +0%, no liq @1.8m | -6%, no liq @5.0m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 339 s | blowwww | super tornado | super | price not recorded |  |  |  |  |
+| 595 s | SQI | SUPER QUANTUM INU | super | price not recorded |  |  |  |  |
+| 595 s | ducky | super fortune duck | super | price not recorded |  |  |  |  |
 
