@@ -122,14 +122,23 @@
       "market_cap_usd": 34825.2822
     }
   },
-  "checked": {},
+  "checked": {
+    "0x2c12afdcb9ced288885d6ca3af84c5f928d9cbc19e164e198b575ee2c05cbe11": {
+      "at": "2026-12-03T01:21:41.676134+00:00",
+      "passed": false,
+      "failed": [
+        "Market cap"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
-      "errors": 0,
+      "errors": 2,
       "rate_limited": 0,
-      "ok": true,
-      "at": "2026-12-03T01:08:44.111409+00:00",
+      "error": "could not reach api.geckoterminal.com: HTTPSConnectionPool(host='api.geckoterminal.com', port=443): Read timed out. (read timeout=20)",
+      "ok": false,
+      "at": "2026-12-03T01:21:41.676134+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -137,8 +146,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-02T22:01:56.428869+00:00",
-      "used_this_run": false
+      "at": "2026-12-03T01:21:41.676134+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
@@ -153,12 +162,12 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-03T01:08:44.111409+00:00",
+      "at": "2026-12-03T01:21:41.676134+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x6033443e9150bf48634d6bc82d8735b2ceb1cdf526879a1dd001028f82a54806": "FAIL|Top 10 holders: 32.4% (need under 30%; pools, launchpad and burn addresses left out)"
+    "0x2c12afdcb9ced288885d6ca3af84c5f928d9cbc19e164e198b575ee2c05cbe11": "FAIL|Market cap: $24,077 (need $25,000+)"
   },
   "launchpad_tokens": {
     "0x12a3f1a05d827007f17a43a250cce44868c4a263": {
@@ -700,7 +709,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-03T01:08:44.111409+00:00",
+    "at": "2026-12-03T01:21:41.676134+00:00",
     "hours": 24,
     "seen": {
       "0x55c3c07a5ae88f7e54df1249c35f95ea82e8f50f": "2026-12-02T12:51:55.214000+00:00",
@@ -714,7 +723,7 @@
       "0x55c3c07a5ae88f7e54df1249c35f95ea82e8f50f",
       "0xbffd399c3b2a575b3dbbb89b4f77c257bd5254cc"
     ],
-    "scanned_to": 128591870,
+    "scanned_to": 128599254,
     "complete": true
   },
   "issues_to_close": [],
@@ -840,7 +849,7 @@
       0
     ],
     "2026-12-03 01:00": [
-      2,
+      3,
       0,
       0
     ]
