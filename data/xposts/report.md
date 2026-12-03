@@ -1,17 +1,19 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-03 20:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 21:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-252 post(s), 247 matching launch(es).
+258 post(s), 265 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-12 mention(s) in 8 post(s): 12 identified.
+15 mention(s) in 10 post(s): 15 identified.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
+| @blknoiz06 | large | 1 | +0.00% / +0.00% (1) | -0.22% / -0.22% | +0.00% / +0.00% (1) | +0.90% / +0.90% | – | – |
+| @blknoiz06 | small | 2 | +0.00% / +0.00% (2) | +0.64% / +0.64% | +0.00% / +0.00% (1) | +0.90% / +0.90% | – | – |
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.08% / -0.08% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.12% / +0.12% |
 | @saylor | large | 1 | +0.00% / +0.00% (1) | -0.02% / -0.02% | +0.00% / +0.00% (1) | +0.02% / +0.02% | +0.00% / +0.00% (1) | -0.90% / -0.90% |
 | @saylor | small | 9 | -0.02% / +0.00% (9) | -0.10% / -0.06% | -0.03% / +0.00% (9) | -0.16% / -0.01% | -0.17% / +0.00% (9) | -0.13% / -0.00% |
@@ -20,6 +22,9 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 21:18 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 2.0 min | – | +0.0% | – | – | – |
+| 2026-12-03 21:04 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.3 min | – | +0.0% | +0.0% | – | – |
+| 2026-12-03 21:04 | @blknoiz06 | $BTC | BTC (solana) | 28 | yes | 1.3 min | – | +0.0% | +0.0% | – | – |
 | 2026-12-02 18:23 | @saylor | $STRC | STRC (base) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -4.1% |
 | 2026-12-02 18:23 | @saylor | $SGOV | SGOV (robinhood) | 2 | no | 0.8 min | +0.1% | +0.0% | +0.0% | +0.0% | +0.1% |
 | 2026-12-02 15:42 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | -1.0% |
@@ -40,16 +45,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 3 | 0 | – | – |
-| @cz_binance | 20 | 0 | – | 170: 170 per-account limit |
-| @elonmusk | 48 | 32 | 32 other | 4391: 4391 per-account limit |
-| @justinsuntron | 43 | 3 | 3 other | 1742: 1742 per-account limit |
+| @blknoiz06 | 7 | 0 | – | 5: 5 per-account limit |
+| @cz_binance | 20 | 0 | – | 200: 200 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4421: 4421 per-account limit |
+| @justinsuntron | 43 | 3 | 3 other | 1772: 1772 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 39 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 18 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 17 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5322: 5322 per-account limit |
+| @saylor | 18 | 0 | – | – |
+| @toly | 48 | 40 | 40 other | 5352: 5352 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -1990,13 +1995,93 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| blowwww | super | +0%, no liq @1.6m | +25%, no liq @6.0m | – | – | – | no |
-| ducky | super | +0%, no liq @1.8m | +0%, no liq @5.0m | – | – | – | no |
-| SQI | super | +0%, no liq @1.8m | -6%, no liq @5.0m | – | – | – | no |
+| blowwww | super | +0%, no liq @1.6m | +25%, no liq @6.0m | +25%, no liq @15.9m | +25%, no liq @61.0m | – | no |
+| ducky | super | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @16.0m | +0%, no liq @61.1m | – | no |
+| SQI | super | +0%, no liq @1.8m | -6%, no liq @5.0m | -6%, no liq @16.0m | -6%, no liq @61.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 339 s | blowwww | super tornado | super | price not recorded |  |  |  |  |
 | 595 s | SQI | SUPER QUANTUM INU | super | price not recorded |  |  |  |  |
 | 595 s | ducky | super fortune duck | super | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-03 20:30:03 UTC (post 2128587591200977220)
+> I think there is a high chance spx6900 will become the biggest crypto asset
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-03 20:42:21 UTC (post 2128590685020606589)
+> about what happened to my Solana wallet last week https://t.co/3jlmD0jdAB
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-03 21:04:49 UTC (post 2128596341496647741)
+> believe nsa + the ginyu force of cryptography experts' quantum warnings accelerated the downside here likely low-mid 40ks for bottom if we c
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| QTREE | quantum | +0%, no liq @1.8m | +1%, no liq @5.1m | +1%, no liq @15.0m | – | – | no |
+| QPASS | quantum | +0%, no liq @1.5m | -0%, no liq @5.9m | -0%, no liq @15.8m | – | – | no |
+| Sentinel | quantum | +0%, no liq @1.9m | +19%, no liq @5.2m | -50%, no liq @15.1m | – | – | no |
+| NSA | nsa | +0%, no liq @1.2m | +0%, no liq @5.7m | +0%, no liq @15.5m | – | – | no |
+| BTC | btc | +0%, no liq @1.4m | -2%, no liq @5.9m | -2%, no liq @15.8m | – | – | no |
+| QSEN | quantum | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| BTC | btc | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| QI | quantum | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
+| $BQL | quantum | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @16.0m | – | – | no |
+| Sentinel | quantum | +0%, no liq @1.2m | -0%, no liq @5.6m | -0%, no liq @15.5m | – | – | no |
+| QBTC | quantum | +0%, no liq @1.0m | +0%, no liq @5.4m | +3%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 0 s | QTREE | QUANTUM TREE | quantum | price not recorded |  |  |  |  |
+| 21 s | QPASS | Quantum Passport | quantum | price not recorded |  |  |  |  |
+| 60 s | Sentinel | Quantum Sentinel | quantum | price not recorded |  |  |  |  |
+| 169 s | NSA | NSA | nsa | price not recorded |  |  |  |  |
+| 220 s | BTC | Bitcoin | btc | price not recorded |  |  |  |  |
+| 254 s | QSEN | Quantum Sentinel | quantum | price not recorded |  |  |  |  |
+| 390 s | BTC | BitCat | btc | price not recorded |  |  |  |  |
+| 414 s | QI | Quantum Inu | quantum | price not recorded |  |  |  |  |
+| 469 s | $BQL | Quantum Bitcoin | quantum | price not recorded |  |  |  |  |
+| 565 s | Sentinel | Quantum Sentinel | quantum | price not recorded |  |  |  |  |
+| 579 s | QBTC | Quantum Bitcoin | quantum | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-03 21:07:26 UTC (post 2128597000304144707)
+> Read the NSA's actual words, not the headlines. Bill Miller IV defended Bitcoin security on Power Lunch this afternoon. https://t.co/abwBjoE
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BITCOIN | bitcoin | +0%, no liq @1.2m | +0%, no liq @5.7m | -2%, no liq @15.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 12 s | NSA | NSA | nsa | price not recorded |  |  |  |  |
+| 63 s | BTC | Bitcoin | bitcoin | price not recorded |  |  |  |  |
+| 78 s | BITCOIN | HarryPotterObamaSonic10Inu | bitcoin | price not recorded |  |  |  |  |
+| 312 s | $BQL | Quantum Bitcoin | bitcoin | price not recorded |  |  |  |  |
+| 422 s | QBTC | Quantum Bitcoin | bitcoin | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-03 21:18:09 UTC (post 2128599694087733251)
+> i think trading education is still one of the most underexplored areas in crypto i'm building an app where traders can share ideas, learn fr
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| XMASBULL | ansem | +0%, no liq @1.6m | +0%, no liq @6.0m | – | – | – | no |
+| XMASBULL | ansem | +0%, no liq @1.6m | -1%, no liq @6.0m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 140 s | XMASBULL | WRAPPED ANSEM XMASBULL | ansem | price not recorded |  |  |  |  |
+| 267 s | XMASBULL | WRAPPED ANSEM XMASBULL | ansem | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-03 21:18:18 UTC (post 2128599732549308780)
+> 2026 https://t.co/29P4MBCf8S
+
+No matching launch in the next 10 minutes.
 
