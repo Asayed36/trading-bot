@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 17:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 18:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-261 post(s), 319 matching launch(es).
+265 post(s), 436 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,17 +42,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 598: 598 per-account limit |
+| @a1lon9 | 12 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 13 | 5 | 5 other | 628: 628 per-account limit |
 | @cz_binance | 20 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4415: 4415 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4445: 4445 per-account limit |
 | @justinsuntron | 42 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 20 | 0 | – | 32: 32 per-account limit |
+| @pumpfun | 21 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 16 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5183: 5183 per-account limit |
+| @saylor | 17 | 0 | – | – |
+| @toly | 48 | 40 | 40 other | 5213: 5213 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2201,4 +2201,223 @@ post_match flags (DexScreener, recording only):
 > I’ve never felt more comfortable in crypto than I am now, knowing what I hold and who I hold it with
 
 No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-04 18:01:43 UTC (post 2128912647076856158)
+> We're DOUBLING Callout Rewards for the next 8 days. $1,000,000 per day goes to callers on Pumpfun. Place a trade, post a callout &amp; get r
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| jewdog | hanukkah | missed | missed | missed | – | – | no |
+| jewdog | hanukkah | missed | missed | missed | – | – | no |
+| jewdog | hanukkah | missed | missed | missed | – | – | no |
+| CALLOUT | callout | +0%, no liq @1.0m | +87%, no liq @5.5m | -3%, no liq @15.5m | – | – | no |
+| CALLOUT | callout, rewards | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.5m | – | – | no |
+| CAT | callout | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.5m | – | – | no |
+| jewdog | hanukkah | missed | missed | missed | – | – | no |
+| jewdog | hanukkah | missed | missed | missed | – | – | no |
+| jewdog | hanukkah | missed | missed | missed | – | – | no |
+| HANUKKAH | hanukkah | +0%, no liq @2.0m | -12%, no liq @5.3m | -12%, no liq @15.4m | – | – | no |
+| Hanukkah | hanukkah | +0%, no liq @2.0m | -10%, no liq @5.3m | -10%, no liq @15.4m | – | – | no |
+| Hanukkah | hanukkah | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.4m | – | – | no |
+| HI | hanukkah | +0%, no liq @2.0m | -28%, no liq @5.3m | -39%, no liq @15.4m | – | – | no |
+| HANUKKAH | hanukkah | +0%, no liq @2.0m | -9%, no liq @5.3m | -18%, no liq @15.3m | – | – | no |
+| HANUKKAH | hanukkah | missed | missed | missed | – | – | no |
+| HI | hanukkah | missed | missed | missed | – | – | no |
+| CAT | callout | +0%, no liq @1.9m | +0%, no liq @5.2m | -0%, no liq @15.3m | – | – | no |
+| jewdog | hanukkah | missed | missed | missed | – | – | no |
+| jewdog | hanukkah | missed | missed | missed | – | – | no |
+| jewdog | hanukkah | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 12 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 12 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 12 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 15 s | CALLOUT | Callout | callout | price not recorded |  |  |  |  |
+| 16 s | CALLOUT | Callout Rewards | callout, rewards | price not recorded |  |  |  |  |
+| 17 s | CAT | Callout and Tail | callout | price not recorded |  |  |  |  |
+| 21 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 21 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 21 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 24 s | HANUKKAH | Hanukkah | hanukkah | price not recorded |  |  |  |  |
+| 24 s | Hanukkah | Jewish Christmas | hanukkah | price not recorded |  |  |  |  |
+| 24 s | Hanukkah | Hanukkah | hanukkah | price not recorded |  |  |  |  |
+| 24 s | HI | Hanukkah Inu | hanukkah | price not recorded |  |  |  |  |
+| 25 s | HANUKKAH | Happy Hanukkah | hanukkah, happy | price not recorded |  |  |  |  |
+| 28 s | HI | Hanukkah Inu | hanukkah | price not recorded |  |  |  |  |
+| 28 s | HANUKKAH | Happy Hanukkah | hanukkah, happy | price not recorded |  |  |  |  |
+| 30 s | CAT | Callout and Tail | callout | price not recorded |  |  |  |  |
+| 34 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 34 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 34 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 40 s | HI | Hanukkah Inu | hanukkah | price not recorded |  |  |  |  |
+| 65 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 65 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 65 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 90 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 90 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 90 s | jewdog | BANGER OG JEW MEME FOR HANUKKAH | hanukkah | price not recorded |  |  |  |  |
+| 90 s | CALLOUT | CALLOUT | callout | price not recorded |  |  |  |  |
+| 92 s | HANUKKAH | Hanukkah | hanukkah | price not recorded |  |  |  |  |
+| 92 s | CALLOUT | CALLOUT REWARDS | callout, rewards | price not recorded |  |  |  |  |
+| 179 s | HI | Hanukkah Inu | hanukkah | price not recorded |  |  |  |  |
+| 197 s | HI | Hanukkah Inu | hanukkah | price not recorded |  |  |  |  |
+| 250 s | HANUKKAH | HAPPY HANUKKAH! | hanukkah, happy | price not recorded |  |  |  |  |
+| 256 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 257 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 257 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 259 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 259 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 259 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 259 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 259 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 259 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 260 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 286 s | Pois | PUMPFUN HARD SHILL POIS | pumpfun | price not recorded |  |  |  |  |
+| 286 s | Pois | PUMPFUN HARD SHILL POIS | pumpfun | price not recorded |  |  |  |  |
+| 316 s | Pois | PUMPFUN HARD SHILL POIS CHECK | pumpfun | price not recorded |  |  |  |  |
+| 316 s | Pois | PUMPFUN HARD SHILL POIS CHECK | pumpfun | price not recorded |  |  |  |  |
+| 316 s | Pois | PUMPFUN HARD SHILL POIS CHECK | pumpfun | price not recorded |  |  |  |  |
+| 317 s | Pois | PUMPFUN HARD SHILL POIS CHECK | pumpfun | price not recorded |  |  |  |  |
+| 317 s | Pois | PUMPFUN HARD SHILL POIS CHECK | pumpfun | price not recorded |  |  |  |  |
+| 363 s | BAC | Buy And Callout | callout | price not recorded |  |  |  |  |
+| 381 s | GELT | Hanukkah Gelt | hanukkah | price not recorded |  |  |  |  |
+| 462 s | CALLOUT | Callout Coin | callout | price not recorded |  |  |  |  |
+| 491 s | GELT | Hanukkah Coin | hanukkah | price not recorded |  |  |  |  |
+| 501 s | GELT | Hanukkah Coin | hanukkah | price not recorded |  |  |  |  |
+| 517 s | CALLOUT | World record most callouts | callout | price not recorded |  |  |  |  |
+| 536 s | ICG | Infinite Callout Glitch | callout | price not recorded |  |  |  |  |
+| 537 s | CAT | Callout and Tail | callout | price not recorded |  |  |  |  |
+| 582 s | ICG | Infinite Callout Glitch | callout | price not recorded |  |  |  |  |
+| 594 s | HOC | Hanukkah coin | hanukkah | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-04 18:02:38 UTC (post 2128912881492058591)
+> You don't have to kiss the wall! Callout Rewards are available to EVERYONE, not just Pumpfun partners. And no, partners don’t get a secret “
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| KISS | kiss, wall | +0%, no liq @2.5m | -21%, no liq @5.8m | -26%, no liq @15.9m | – | – | no |
+| KISS | kiss, wall | +0%, no liq @2.5m | +0%, no liq @5.8m | +0%, no liq @15.8m | – | – | no |
+| WALL | kiss, wall | +0%, no liq @2.4m | -4%, no liq @5.7m | -4%, no liq @15.7m | – | – | no |
+| KISS | kiss, wall | +0%, no liq @2.3m | -12%, no liq @5.6m | -12%, no liq @15.7m | – | – | no |
+| WALL | kiss, wall | +0%, no liq @2.3m | +0%, no liq @5.6m | +0%, no liq @15.7m | – | – | no |
+| Pill | kiss | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.6m | – | – | no |
+| KISS | kiss, wall | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.6m | – | – | no |
+| Wall | kiss, wall | +0%, no liq @2.1m | -14%, no liq @5.4m | -14%, no liq @15.5m | – | – | no |
+| KISS | kiss, wall | +0%, no liq @2.0m | -8%, no liq @5.3m | -8%, no liq @15.4m | – | – | no |
+| CALLOUT | callout | +0%, no liq @2.0m | -11%, no liq @5.3m | -11%, no liq @15.4m | – | – | no |
+| CALLOUT | callout, rewards | +0%, no liq @2.0m | -10%, no liq @5.3m | -10%, no liq @15.3m | – | – | no |
+| Wall | kiss, wall | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.2m | – | – | no |
+| Wall | kiss, wall | +0%, no liq @1.5m | -54%, no liq @5.9m | -67%, no liq @16.0m | – | – | no |
+| Pois | pumpfun | +0%, no liq @1.4m | +0%, no liq @5.9m | +0%, no liq @15.9m | – | – | no |
+| Pois | pumpfun | +0%, no liq @1.4m | +0%, no liq @5.9m | +0%, no liq @15.9m | – | – | no |
+| Pois | pumpfun | +0%, no liq @1.4m | +0%, no liq @5.9m | +0%, no liq @15.9m | – | – | no |
+| Pois | pumpfun | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.9m | – | – | no |
+| Pois | pumpfun | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.9m | – | – | no |
+| Pois | pumpfun | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.9m | – | – | no |
+| Pois | pumpfun | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.9m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | KISS | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 8 s | KISS | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 14 s | WALL | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 16 s | KISS | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 17 s | WALL | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 23 s | KISS | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 23 s | Pill | Kiss The Pill | kiss | price not recorded |  |  |  |  |
+| 28 s | Wall | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 32 s | KISS | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 35 s | CALLOUT | CALLOUT | callout | price not recorded |  |  |  |  |
+| 37 s | CALLOUT | CALLOUT REWARDS | callout, rewards | price not recorded |  |  |  |  |
+| 47 s | Wall | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 131 s | Wall | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 201 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 202 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 202 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 204 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 204 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 204 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 204 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 204 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 204 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 205 s | Pois | PUMPFUN HARD SHILL POIS HELLO?? | pumpfun | price not recorded |  |  |  |  |
+| 212 s | Pill | Kiss The Pill | kiss | price not recorded |  |  |  |  |
+| 231 s | Pois | PUMPFUN HARD SHILL POIS | pumpfun | price not recorded |  |  |  |  |
+| 231 s | Pois | PUMPFUN HARD SHILL POIS | pumpfun | price not recorded |  |  |  |  |
+| 261 s | Pois | PUMPFUN HARD SHILL POIS CHECK | check, pumpfun | price not recorded |  |  |  |  |
+| 261 s | Pois | PUMPFUN HARD SHILL POIS CHECK | check, pumpfun | price not recorded |  |  |  |  |
+| 261 s | Pois | PUMPFUN HARD SHILL POIS CHECK | check, pumpfun | price not recorded |  |  |  |  |
+| 262 s | Pois | PUMPFUN HARD SHILL POIS CHECK | check, pumpfun | price not recorded |  |  |  |  |
+| 262 s | Pois | PUMPFUN HARD SHILL POIS CHECK | check, pumpfun | price not recorded |  |  |  |  |
+| 308 s | BAC | Buy And Callout | callout | price not recorded |  |  |  |  |
+| 330 s | Wall | Kiss The Wall | kiss, wall | price not recorded |  |  |  |  |
+| 407 s | CALLOUT | Callout Coin | callout | price not recorded |  |  |  |  |
+| 462 s | CALLOUT | World record most callouts | callout | price not recorded |  |  |  |  |
+| 481 s | ICG | Infinite Callout Glitch | callout | price not recorded |  |  |  |  |
+| 482 s | CAT | Callout and Tail | callout | price not recorded |  |  |  |  |
+| 527 s | ICG | Infinite Callout Glitch | callout | price not recorded |  |  |  |  |
+| 551 s | ICG | Infinite Callout Glitch | callout | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-04 18:04:35 UTC (post 2128913368618570128)
+> *Hanukkah 😭
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| HI | hanukkah | +0%, no liq @1.6m | -8%, no liq @6.0m | -8%, no liq @16.1m | – | – | no |
+| HI | hanukkah | +0%, no liq @1.3m | +0%, no liq @5.7m | +1%, no liq @15.8m | – | – | no |
+| HANUKKAH | hanukkah | +0%, no liq @1.5m | +10%, no liq @6.0m | -4%, no liq @16.0m | – | – | no |
+| GELT | hanukkah | +0%, no liq @1.6m | -3%, no liq @6.0m | -3%, no liq @16.1m | – | – | no |
+| GELT | hanukkah | +0%, no liq @2.0m | +63%, no liq @5.3m | -50%, no liq @15.4m | – | – | no |
+| GELT | hanukkah | +0%, no liq @1.8m | -9%, no liq @5.2m | -12%, no liq @15.2m | – | – | no |
+| HOC | hanukkah | +0%, no liq @1.4m | -1%, no liq @5.9m | -1%, no liq @15.8m | – | – | no |
+| Hanukkah | hanukkah | +0%, no liq @1.2m | -0%, no liq @5.7m | -4%, no liq @15.7m | – | – | no |
+| HANUKKAH | hanukkah | +0%, no liq @1.8m | +0%, no liq @5.1m | -0%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 7 s | HI | Hanukkah Inu | hanukkah | price not recorded |  |  |  |  |
+| 25 s | HI | Hanukkah Inu | hanukkah | price not recorded |  |  |  |  |
+| 78 s | HANUKKAH | HAPPY HANUKKAH! | hanukkah | price not recorded |  |  |  |  |
+| 209 s | GELT | Hanukkah Gelt | hanukkah | price not recorded |  |  |  |  |
+| 319 s | GELT | Hanukkah Coin | hanukkah | price not recorded |  |  |  |  |
+| 329 s | GELT | Hanukkah Coin | hanukkah | price not recorded |  |  |  |  |
+| 422 s | HOC | Hanukkah coin | hanukkah | price not recorded |  |  |  |  |
+| 430 s | Hanukkah | Hanukkah Sandler | hanukkah | price not recorded |  |  |  |  |
+| 534 s | HANUKKAH | HanuCallout | hanukkah | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-04 18:04:40 UTC (post 2128913392484393348)
+> Not your keys, not your coins. Dormancy is not proof of loss. On Bitcoin, keys let you exercise your property rights. A post-quantum upgrade
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| WGBC | bitcoin | +0%, no liq @1.2m | +0%, no liq @5.7m | -3%, no liq @15.7m | – | – | no |
+| DBTC | bitcoin | +0%, no liq @1.3m | -85%, no liq @5.7m | -98%, no liq @15.8m | – | – | no |
+| QC | quantum | missed | missed | missed | – | – | no |
+| HPD | quantum | missed | missed | missed | – | – | no |
+| QPEPE | quantum | missed | missed | missed | – | – | no |
+| bBTC | bitcoin | +0%, no liq @2.0m | -0%, no liq @5.5m | -0%, no liq @15.4m | – | – | no |
+| 49K | bitcoin | missed | missed | missed | – | – | no |
+| QECKO | quantum | +0%, no liq @1.4m | +0%, no liq @5.9m | -0%, no liq @15.9m | – | – | no |
+| WGBC | bitcoin | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 91 s | WGBC | WRAPPED GREEN BITCOIN | bitcoin | price not recorded |  |  |  |  |
+| 154 s | DBTC | Dead Bitcoin | bitcoin | price not recorded |  |  |  |  |
+| 171 s | QC | Quantum Cupsey | quantum | price not recorded |  |  |  |  |
+| 198 s | HPD | QUANTUM HPD | quantum | price not recorded |  |  |  |  |
+| 323 s | QPEPE | Quantum Pepe | quantum | price not recorded |  |  |  |  |
+| 375 s | bBTC | Blue Bitcoin | bitcoin | price not recorded |  |  |  |  |
+| 414 s | 49K | 49K Bitcoin | bitcoin | price not recorded |  |  |  |  |
+| 414 s | QECKO | Quantum Gecko | quantum | price not recorded |  |  |  |  |
+| 510 s | WGBC | WRAPPED GREEN BITCOIN | bitcoin | price not recorded |  |  |  |  |
 
