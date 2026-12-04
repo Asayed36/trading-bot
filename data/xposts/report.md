@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 07:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 08:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-251 post(s), 307 matching launch(es).
+253 post(s), 309 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,17 +43,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 298: 298 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 328: 328 per-account limit |
 | @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4115: 4115 per-account limit |
-| @justinsuntron | 39 | 3 | 3 other | 1482: 1482 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4145: 4145 per-account limit |
+| @justinsuntron | 40 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 15 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 4883: 4883 per-account limit |
-| @vitalikbuterin | 10 | 0 | – | – |
+| @toly | 48 | 40 | 40 other | 4913: 4913 per-account limit |
+| @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
 
@@ -2103,4 +2103,24 @@ No matching launch in the next 10 minutes.
 > 418 million accounts. 🔻 https://t.co/eUGyKZi4Nt
 
 No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-04 08:15:00 UTC (post 2128764996171501886)
+> A paper is not a Lean check. #JustinSunPrize https://t.co/EDrUEsQepO
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-04 08:22:47 UTC (post 2128766956413259954)
+> Privacy is one thing that will take longer to make quantum-safe. The issue is efficiency: * ECDSA sig: 4160 gas (post Glam calldata rules) *
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| MQC | quantum | +0%, no liq @1.5m | – | – | – | – | no |
+| SQINU | quantum | – | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 179 s | MQC | Montra Quantum Coin | quantum | price not recorded |  |  |  |  |
+| 361 s | SQINU | SUPER QUANTUM INU | quantum | price not recorded |  |  |  |  |
 
