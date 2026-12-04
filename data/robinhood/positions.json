@@ -122,14 +122,22 @@
       "market_cap_usd": 33473.25164
     }
   },
-  "checked": {},
+  "checked": {
+    "0x8e0f68a3b5adc9afe4b3ed4b8997cc1c9e21c74a2afd57deab9b4dcb8381ebbd": {
+      "at": "2026-12-04T01:11:34.799363+00:00",
+      "passed": false,
+      "failed": [
+        "Liquidity"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-04T01:02:18.626187+00:00",
+      "at": "2026-12-04T01:11:34.799363+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -137,8 +145,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-03T07:01:58.794818+00:00",
-      "used_this_run": false
+      "at": "2026-12-04T01:11:34.799363+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
@@ -153,12 +161,12 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-04T01:02:18.626187+00:00",
+      "at": "2026-12-04T01:11:34.799363+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0xf967a79f47a9a82d31f137d201319e997e8237ac39539d977b1657e8c1ce7b7c": "PASS|"
+    "0x8e0f68a3b5adc9afe4b3ed4b8997cc1c9e21c74a2afd57deab9b4dcb8381ebbd": "FAIL|Liquidity: $4,349 (need $10,000+ on Pons)"
   },
   "launchpad_tokens": {
     "0xc4b58f6ba53926ee7bf3c10dd4c6bd73a6e593f5": {
@@ -519,7 +527,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-04T01:02:18.626187+00:00",
+    "at": "2026-12-04T01:11:34.799363+00:00",
     "hours": 24,
     "seen": {
       "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880": "2026-12-03T06:27:05.743200+00:00",
@@ -529,7 +537,7 @@
       "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
       "0xd10381434bfbb75f2ccae32a58487e9019b12398"
     ],
-    "scanned_to": 129425903,
+    "scanned_to": 129431318,
     "complete": true
   },
   "issues_to_close": [],
@@ -653,7 +661,7 @@
       0
     ],
     "2026-12-04 01:00": [
-      1,
+      2,
       0,
       0
     ]
