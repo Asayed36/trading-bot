@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 13:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 14:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-256 post(s), 313 matching launch(es).
+257 post(s), 315 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,16 +43,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 478: 478 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 508: 508 per-account limit |
 | @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4295: 4295 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4325: 4325 per-account limit |
 | @justinsuntron | 41 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 15 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5063: 5063 per-account limit |
+| @saylor | 16 | 0 | – | – |
+| @toly | 48 | 40 | 40 other | 5093: 5093 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2145,11 +2145,26 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GREEDY | greedy | +0%, no liq @2.4m | +0%, no liq @6.0m | – | – | – | no |
-| Warren | warren | +0%, no liq @1.1m | – | – | – | – | no |
+| GREEDY | greedy | +0%, no liq @2.4m | +0%, no liq @6.0m | +0%, no liq @15.3m | +0%, no liq @60.6m | – | no |
+| Warren | warren | +0%, no liq @1.1m | +478%, liq $10,898 @5.8m | -76%, liq $1,278 @15.5m | -77%, liq $1,250 @60.7m | $11,194 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 1 s | GREEDY | Be Greedy | greedy | price not recorded |  |  |  |  |
 | 499 s | Warren | Warren Currency | warren | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-04 13:38:39 UTC (post 2128846447642812588)
+> Bitcoin’s quantum leap will harden the network and reinforce its scarcity. I expect Bitcoin to phase out vulnerable signatures, protect legi
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| QSHI | quantum | +0%, no liq @2.6m | -5%, no liq @5.2m | missed | – | – | no |
+| PQMAXX | quantum | +0%, no liq @1.8m | -2%, no liq @5.5m | +132%, no liq @17.8m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 430 s | QSHI | Quantum Bitoshi | quantum | price not recorded |  |  |  |  |
+| 478 s | PQMAXX | Post-Quantum Maxxing | quantum | price not recorded |  |  |  |  |
 
