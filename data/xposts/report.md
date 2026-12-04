@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 03:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 04:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-249 post(s), 296 matching launch(es).
+250 post(s), 307 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,16 +43,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 178: 178 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 208: 208 per-account limit |
 | @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 47 | 33 | 33 other | 4009: 4009 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4025: 4025 per-account limit |
 | @justinsuntron | 38 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 15 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 4763: 4763 per-account limit |
+| @toly | 48 | 40 | 40 other | 4793: 4793 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2062,13 +2062,40 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| FSD | fsd | +0%, no liq @1.4m | – | – | – | – | no |
-| FSD | fsd | +0%, no liq @1.1m | – | – | – | – | no |
-| FSD | fsd | +0%, no liq @1.9m | – | – | – | – | no |
+| FSD | fsd | +0%, no liq @1.4m | -1%, no liq @5.8m | -1%, no liq @15.6m | -1%, no liq @60.4m | – | no |
+| FSD | fsd | +0%, no liq @1.1m | +83%, no liq @5.5m | +3%, no liq @15.3m | -0%, no liq @60.1m | – | no |
+| FSD | fsd | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | +0%, no liq @60.9m | – | no |
+| FSD | fsd | +0%, no liq @1.6m | -0%, no liq @6.0m | -0%, no liq @15.8m | – | – | no |
+| FSD | fsd | +0%, no liq @1.4m | -44%, no liq @5.8m | -59%, no liq @15.6m | – | – | no |
+| FSD | fsd | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+| FSD | fsd | +0%, no liq @1.4m | +0%, no liq @5.7m | +0%, no liq @15.6m | – | – | no |
+| FSD | fsd | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
+| FSD | fsd | +0%, no liq @1.8m | -13%, no liq @5.0m | -13%, no liq @15.9m | – | – | no |
+| FSD | fsd | missed | missed | missed | – | – | no |
+| FSD | fsd | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
+| FSD | fsd | +0%, no liq @1.8m | +0%, no liq @5.0m | +126%, no liq @16.0m | – | – | no |
+| FSD | fsd | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
+| FSD | fsd | +0%, no liq @1.6m | -1%, no liq @6.0m | -1%, no liq @15.8m | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 7 s | FSD | flying space datacenter\ | fsd | price not recorded |  |  |  |  |
 | 24 s | FSD | Magic Internet Cat | fsd | price not recorded |  |  |  |  |
 | 42 s | FSD | Furry Super Duper | fsd | price not recorded |  |  |  |  |
+| 256 s | FSD | Full Self-Driving | fsd | price not recorded |  |  |  |  |
+| 270 s | FSD | Feline Sorcery Deity | fsd | price not recorded |  |  |  |  |
+| 363 s | FSD | flying space doge | fsd | price not recorded |  |  |  |  |
+| 402 s | FSD | Feline Summoning Division | fsd | price not recorded |  |  |  |  |
+| 414 s | FSD | FLYING SPACE DWELF | fsd | price not recorded |  |  |  |  |
+| 445 s | FSD | Feline Sorcery Dividends | fsd | price not recorded |  |  |  |  |
+| 448 s | FSD | Feline Sorcery Dividends | fsd | price not recorded |  |  |  |  |
+| 474 s | FSD | Flying Space Donskoy | fsd | price not recorded |  |  |  |  |
+| 507 s | FSD | Magic Tesla Cat | fsd | price not recorded |  |  |  |  |
+| 575 s | FSD | Feline Schroe Dinger | fsd | price not recorded |  |  |  |  |
+| 584 s | FSD | Feline Schrö Dinger | fsd | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-04 03:57:08 UTC (post 2128700101208293507)
+> Starlink helps schools https://t.co/3zJ5hnBKnE
+
+No matching launch in the next 10 minutes.
 
