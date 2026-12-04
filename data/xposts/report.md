@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-03 22:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-03 23:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-258 post(s), 265 matching launch(es).
+263 post(s), 271 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,17 +44,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 9 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 7 | 0 | – | 35: 35 per-account limit |
-| @cz_binance | 20 | 0 | – | 230: 230 per-account limit |
-| @elonmusk | 48 | 32 | 32 other | 4451: 4451 per-account limit |
-| @justinsuntron | 43 | 3 | 3 other | 1802: 1802 per-account limit |
+| @a1lon9 | 12 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 7 | 0 | – | 65: 65 per-account limit |
+| @cz_binance | 20 | 0 | – | 260: 260 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4481: 4481 per-account limit |
+| @justinsuntron | 43 | 3 | 3 other | 1832: 1832 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 39 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 18 | 0 | – | 32: 32 per-account limit |
+| @pumpfun | 20 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5382: 5382 per-account limit |
+| @toly | 48 | 40 | 40 other | 5412: 5412 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2084,4 +2084,52 @@ post_match flags (DexScreener, recording only):
 > 2026 https://t.co/29P4MBCf8S
 
 No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-03 22:36:24 UTC (post 2128619389708882151)
+> Perps liquidation levels are live on the Pumpfun app &amp; web See liquidation levels on perps charts &amp; tap liquidation bars to set up l
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| LEVELS | levels, liquidation | +0%, no liq @2.5m | -10%, no liq @5.8m | -10%, no liq @15.6m | – | – | no |
+| LL | levels, liquidation | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | LEVELS | Liquidation Levels | levels, liquidation | price not recorded |  |  |  |  |
+| 42 s | LL | Liquidation Levels | levels, liquidation | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-03 22:36:27 UTC (post 2128619401687789721)
+> https://t.co/CiFl1T9YTy
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-03 22:40:00 UTC (post 2128620293908295932)
+> We’re rolling out the block0 fee tomorrow. The goal is to curb bundling behavior and improve transparency, all in the interest of a healthie
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BLOCK0FEE | block0 | +0%, no liq @2.2m | +0%, no liq @5.5m | -3%, no liq @15.3m | – | – | no |
+| BLOCK0 | block0 | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | BLOCK0FEE | Block0 Fee | block0 | price not recorded |  |  |  |  |
+| 7 s | BLOCK0 | block0 | block0 | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-03 22:40:01 UTC (post 2128620295875674309)
+> Every couple of days after the initial rollout, the fee will incrementally ramp up until an impact on bundling behavior can be observed. I s
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-03 22:40:01 UTC (post 2128620298358685758)
+> The goal is to significantly reduce block0 sniping and bundling while minimizing any potential negative impact on people launching and tradi
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | BLOCK0FEE | Block0 Fee | block0 | price not recorded |  |  |  |  |
+| 6 s | BLOCK0 | block0 | block0 | price not recorded |  |  |  |  |
 
