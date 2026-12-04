@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 19:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 20:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-266 post(s), 441 matching launch(es).
+267 post(s), 449 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,16 +43,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 658: 658 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 688: 688 per-account limit |
 | @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4475: 4475 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4505: 4505 per-account limit |
 | @justinsuntron | 42 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 21 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 17 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5243: 5243 per-account limit |
+| @toly | 48 | 40 | 40 other | 5273: 5273 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2428,11 +2428,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CRISIS | crisis | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | – | – | no |
-| opportunity | opportunity | +0%, no liq @1.5m | +0%, no liq @6.0m | -1%, no liq @15.9m | – | – | no |
-| Opportunity | crisis, opportunity | +0%, no liq @1.3m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| opportunity | crisis, opportunity | +0%, no liq @1.9m | +0%, no liq @5.2m | -1%, no liq @15.2m | – | – | no |
-| 危机就 | crisis, opportunity | +0%, no liq @1.1m | -69%, no liq @5.6m | – | – | – | no |
+| CRISIS | crisis | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | +0%, no liq @61.0m | – | no |
+| opportunity | opportunity | +0%, no liq @1.5m | +0%, no liq @6.0m | -1%, no liq @15.9m | -1%, no liq @60.6m | – | no |
+| Opportunity | crisis, opportunity | +0%, no liq @1.3m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.5m | – | no |
+| opportunity | crisis, opportunity | +0%, no liq @1.9m | +0%, no liq @5.2m | -1%, no liq @15.2m | -1%, no liq @61.0m | – | no |
+| 危机就 | crisis, opportunity | +0%, no liq @1.1m | -69%, no liq @5.6m | -69%, no liq @15.6m | -69%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2441,4 +2441,31 @@ post_match flags (DexScreener, recording only):
 | 313 s | Opportunity | Crisis is opportunity | crisis, opportunity | price not recorded |  |  |  |  |
 | 479 s | opportunity | A crisis is an opportuni | crisis, opportunity | price not recorded |  |  |  |  |
 | 523 s | 危机就 | A crisis is an opportunity | crisis, opportunity | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-04 19:34:16 UTC (post 2128935939485339947)
+> Crypto assets with 0 tech, 0 utility, 0 software will survive, thrive and *outperform* the rest through the AGI transition. Why? Because if 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| YO | tech | missed | missed | missed | – | – | no |
+| YO | tech | missed | missed | missed | – | – | no |
+| YO | tech | missed | missed | missed | – | – | no |
+| YO | tech | missed | missed | missed | – | – | no |
+| YO | tech | missed | missed | missed | – | – | no |
+| YO | tech | +0%, no liq @2.1m | +0%, no liq @5.4m | -1%, no liq @15.5m | – | – | no |
+| YO | tech | missed | missed | missed | – | – | no |
+| YO | tech | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 251 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
+| 256 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
+| 258 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
+| 262 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
+| 266 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
+| 269 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
+| 273 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
+| 278 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
 
