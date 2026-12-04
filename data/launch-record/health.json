@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-04T07:00:59Z",
+ "updated": "2026-12-04T08:03:09Z",
  "feed_up": true,
  "endpoint": "api.mainnet-beta.solana.com",
- "last_message": "2026-12-04T07:00:59Z",
+ "last_message": "2026-12-04T08:03:09Z",
  "feed_silent_seconds": 0,
- "last_row": "2026-12-04T07:00:59Z",
- "last_row_ts": 1796367659.9363868,
+ "last_row": "2026-12-04T08:03:09Z",
+ "last_row_ts": 1796371389.9005675,
  "since_last_row_seconds": 0,
- "launches_seen_last_hour": 1141,
- "in_flight": 1141,
- "rows_written_today": 1227,
- "rows_skipped_by_cap_today": 4483,
+ "launches_seen_last_hour": 1361,
+ "in_flight": 1361,
+ "rows_written_today": 1452,
+ "rows_skipped_by_cap_today": 4968,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 245,
- "gap_seconds_today": 286,
+ "feed_disconnects_today": 261,
+ "gap_seconds_today": 302,
  "started": "2026-12-03T06:30:44Z",
  "dropped_at_last_restart": 968,
  "days": {
@@ -191,37 +191,31 @@
    "dropped_at_restart": 968
   },
   "2026-12-04": {
-   "launches_seen": 11080,
-   "feed_disconnects": 245,
-   "gap_seconds": 286,
-   "finished": 9939,
-   "watched_60": 9939,
-   "watched_60_ge_1": 7833,
-   "watched_60_ge_2": 6499,
-   "buyers_qualified": 5570,
-   "watched_60_ge_3": 5570,
-   "watched_60_ge_4": 4535,
-   "watched_60_ge_5": 3815,
-   "watched_60_ge_8": 2646,
-   "watched_60_ge_10": 2195,
-   "qualified": 5614,
-   "nonsample_rows": 1017,
-   "watched_60_ge_15": 1449,
-   "watched_60_ge_20": 1032,
-   "watched_60_ge_30": 593,
-   "watched_60_ge_50": 349,
-   "rows_written": 1227,
-   "sample": 210,
-   "skipped_by_cap": 4483
+   "launches_seen": 12499,
+   "feed_disconnects": 261,
+   "gap_seconds": 302,
+   "finished": 11138,
+   "watched_60": 11138,
+   "watched_60_ge_1": 8851,
+   "watched_60_ge_2": 7343,
+   "buyers_qualified": 6264,
+   "watched_60_ge_3": 6264,
+   "watched_60_ge_4": 5115,
+   "watched_60_ge_5": 4323,
+   "watched_60_ge_8": 3012,
+   "watched_60_ge_10": 2504,
+   "qualified": 6313,
+   "nonsample_rows": 1220,
+   "watched_60_ge_15": 1671,
+   "watched_60_ge_20": 1201,
+   "watched_60_ge_30": 693,
+   "watched_60_ge_50": 403,
+   "rows_written": 1452,
+   "sample": 232,
+   "skipped_by_cap": 4968
   }
  },
  "feed_counts": {
-  "2026-12-03T07": {
-   "messages": 844856,
-   "undecoded": 13971,
-   "trades": 98577,
-   "creations": 1006
-  },
   "2026-12-03T08": {
    "messages": 507598,
    "trades": 122533,
@@ -361,35 +355,30 @@
    "undecoded": 38147
   },
   "2026-12-04T07": {
-   "messages": 12140,
-   "trades": 1678,
-   "undecoded": 44,
-   "creations": 17
+   "messages": 857975,
+   "trades": 121910,
+   "undecoded": 62697,
+   "creations": 1376
+  },
+  "2026-12-04T08": {
+   "messages": 32806,
+   "trades": 5744,
+   "undecoded": 337,
+   "creations": 60
   }
  },
  "endpoints": {
   "api.mainnet-beta.solana.com": {
-   "attempts": 1716,
-   "successes": 1716,
-   "failures": 1716,
+   "attempts": 1665,
+   "successes": 1665,
+   "failures": 1665,
    "top_failure": "closed without a close frame (code 1006); we sent code 1002 (invalid status code)",
-   "top_failure_count": 1715,
-   "avg_connected_seconds": 48.8,
-   "ended_connections": 1716
+   "top_failure_count": 1663,
+   "avg_connected_seconds": 50.6,
+   "ended_connections": 1665
   }
  },
  "endpoint_hours": {
-  "2026-12-03T05": {
-   "api.mainnet-beta.solana.com": {
-    "attempts": 103,
-    "successes": 103,
-    "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 103
-    },
-    "ended": 103,
-    "connected_seconds": 3440.2142210006714
-   }
-  },
   "2026-12-03T06": {
    "api.mainnet-beta.solana.com": {
     "attempts": 155,
@@ -665,6 +654,18 @@
     },
     "ended": 14,
     "connected_seconds": 3550.1386394500732
+   }
+  },
+  "2026-12-04T07": {
+   "api.mainnet-beta.solana.com": {
+    "attempts": 16,
+    "successes": 16,
+    "failures": {
+     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 15,
+     "closed without a close frame (code 1006); we sent code 1011 (keepalive ping timeout)": 1
+    },
+    "ended": 16,
+    "connected_seconds": 3644.1695461273193
    }
   }
  }
