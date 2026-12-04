@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 00:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 01:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 246 post(s), 284 matching launch(es).
 
@@ -43,7 +43,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 88: 88 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 118: 118 per-account limit |
 | @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
 | @elonmusk | 46 | 33 | 33 other | 4009: 4009 per-account limit |
 | @justinsuntron | 38 | 3 | 3 other | 1482: 1482 per-account limit |
@@ -1979,15 +1979,15 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PQC | pqc | missed | missed | missed | – | – | no |
-| PQC | pqc | missed | missed | missed | – | – | no |
-| PQC | pqc | missed | missed | missed | – | – | no |
-| PQC | pqc | missed | missed | missed | – | – | no |
-| PQC | pqc | missed | missed | missed | – | – | no |
-| PQC | pqc | missed | missed | missed | – | – | no |
-| PQC | pqc | missed | missed | missed | – | – | no |
-| PQC | pqc | missed | missed | missed | – | – | no |
-| PQC | pqc | missed | missed | missed | – | – | no |
+| PQC | pqc | missed | missed | missed | +0%, no liq @60.9m | – | no |
+| PQC | pqc | missed | missed | missed | +0%, no liq @60.6m | – | no |
+| PQC | pqc | missed | missed | missed | +0%, no liq @60.3m | – | no |
+| PQC | pqc | missed | missed | missed | +0%, no liq @60.1m | – | no |
+| PQC | pqc | missed | missed | missed | +0%, no liq @60.9m | – | no |
+| PQC | pqc | missed | missed | missed | +0%, no liq @60.2m | – | no |
+| PQC | pqc | missed | missed | missed | +0%, no liq @60.5m | – | no |
+| PQC | pqc | missed | missed | missed | +0%, no liq @60.4m | – | no |
+| PQC | pqc | missed | missed | missed | +0%, no liq @60.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
