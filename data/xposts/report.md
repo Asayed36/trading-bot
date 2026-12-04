@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 05:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 06:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-250 post(s), 307 matching launch(es).
+251 post(s), 307 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,16 +43,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 238: 238 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 268: 268 per-account limit |
 | @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4055: 4055 per-account limit |
-| @justinsuntron | 38 | 3 | 3 other | 1482: 1482 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4085: 4085 per-account limit |
+| @justinsuntron | 39 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 15 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 4823: 4823 per-account limit |
+| @toly | 48 | 40 | 40 other | 4853: 4853 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2096,6 +2096,11 @@ post_match flags (DexScreener, recording only):
 
 ## @elonmusk 2026-12-04 03:57:08 UTC (post 2128700101208293507)
 > Starlink helps schools https://t.co/3zJ5hnBKnE
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-04 06:12:47 UTC (post 2128734239315423381)
+> 418 million accounts. 🔻 https://t.co/eUGyKZi4Nt
 
 No matching launch in the next 10 minutes.
 
