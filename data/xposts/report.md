@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 09:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 10:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-253 post(s), 311 matching launch(es).
+255 post(s), 311 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,16 +43,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 358: 358 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 388: 388 per-account limit |
 | @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4175: 4175 per-account limit |
-| @justinsuntron | 40 | 3 | 3 other | 1482: 1482 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4205: 4205 per-account limit |
+| @justinsuntron | 41 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 35 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 15 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 4943: 4943 per-account limit |
+| @toly | 48 | 40 | 40 other | 4973: 4973 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2118,8 +2118,8 @@ post_match flags (DexScreener, recording only):
 |---|---|---|---|---|---|---|---|
 | MQC | quantum | +0%, no liq @1.5m | -78%, no liq @5.8m | -78%, no liq @15.7m | -78%, no liq @60.5m | – | no |
 | SQINU | quantum | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.9m | +0%, no liq @60.7m | – | no |
-| QIB | quantum | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
-| QIB | quantum | +0%, no liq @1.7m | -1%, no liq @5.0m | -1%, no liq @16.0m | – | – | no |
+| QIB | quantum | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | +0%, no liq @60.1m | – | no |
+| QIB | quantum | +0%, no liq @1.7m | -1%, no liq @5.0m | -1%, no liq @16.0m | -1%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2127,4 +2127,14 @@ post_match flags (DexScreener, recording only):
 | 361 s | SQINU | SUPER QUANTUM INU | quantum | price not recorded |  |  |  |  |
 | 465 s | QIB | Quantum Inu Blokchain | quantum | price not recorded |  |  |  |  |
 | 491 s | QIB | Quantum Inu Blokchain | quantum | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-04 09:31:19 UTC (post 2128784202443206846)
+> This is my 4th cycle. Big flushes like this usually mean that we are close to the bottom.
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-04 10:00:03 UTC (post 2128791435227070499)
+> GPT 6.2 on @BAI_AGI https://t.co/Tn9xe7kpnQ
+
+No matching launch in the next 10 minutes.
 
