@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 01:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 02:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-246 post(s), 284 matching launch(es).
+248 post(s), 293 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,7 +43,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 118: 118 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 148: 148 per-account limit |
 | @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
 | @elonmusk | 46 | 33 | 33 other | 4009: 4009 per-account limit |
 | @justinsuntron | 38 | 3 | 3 other | 1482: 1482 per-account limit |
@@ -52,8 +52,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 15 | 0 | – | – |
-| @toly | 47 | 40 | 40 other | 4732: 4732 per-account limit |
-| @vitalikbuterin | 9 | 0 | – | – |
+| @toly | 48 | 40 | 40 other | 4733: 4733 per-account limit |
+| @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
 
@@ -2018,6 +2018,40 @@ No matching launch in the next 10 minutes.
 
 ## @blknoiz06 2026-12-04 00:10:00 UTC (post 2128642941618999784)
 > over the next six months, i want to focus more on trading education and consistent content helping people develop their own trading process 
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-04 02:02:23 UTC (post 2128671226604495203)
+> On the execution layer (what touches users directly), the transition to PQAI is fairly simple and now well-understood. In the protocol, all 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| yo | need | missed | missed | missed | – | – | no |
+| yo | need | missed | missed | missed | – | – | no |
+| yo | need | missed | missed | missed | – | – | no |
+| yo | need | missed | missed | missed | – | – | no |
+| yo | need | missed | missed | missed | – | – | no |
+| yo | need | missed | missed | missed | – | – | no |
+| yo | need | missed | missed | missed | – | – | no |
+| yo | need | missed | missed | missed | – | – | no |
+| yo | need | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 424 s | yo | THEY NEED HELP ASAP | need | price not recorded |  |  |  |  |
+| 428 s | yo | THEY NEED HELP ASAP | need | price not recorded |  |  |  |  |
+| 435 s | yo | THEY NEED HELP ASAP | need | price not recorded |  |  |  |  |
+| 438 s | yo | THEY NEED HELP ASAP | need | price not recorded |  |  |  |  |
+| 441 s | yo | THEY NEED HELP ASAP | need | price not recorded |  |  |  |  |
+| 444 s | yo | THEY NEED HELP ASAP | need | price not recorded |  |  |  |  |
+| 448 s | yo | THEY NEED HELP ASAP | need | price not recorded |  |  |  |  |
+| 453 s | yo | THEY NEED HELP ASAP | need | price not recorded |  |  |  |  |
+| 456 s | yo | THEY NEED HELP ASAP | need | price not recorded |  |  |  |  |
+
+## @toly 2026-12-04 02:27:23 UTC (post 2128677516969910619)
+> 🐐👑 https://t.co/QyvlXNV966
 
 No matching launch in the next 10 minutes.
 
