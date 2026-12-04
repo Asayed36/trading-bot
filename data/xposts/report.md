@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 14:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 15:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-257 post(s), 315 matching launch(es).
+259 post(s), 315 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,16 +43,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 508: 508 per-account limit |
-| @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4325: 4325 per-account limit |
-| @justinsuntron | 41 | 3 | 3 other | 1482: 1482 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 538: 538 per-account limit |
+| @cz_binance | 20 | 1 | 1 other | 274: 274 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4355: 4355 per-account limit |
+| @justinsuntron | 42 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5093: 5093 per-account limit |
+| @toly | 48 | 40 | 40 other | 5123: 5123 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2160,11 +2160,21 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| QSHI | quantum | +0%, no liq @2.6m | -5%, no liq @5.2m | missed | – | – | no |
-| PQMAXX | quantum | +0%, no liq @1.8m | -2%, no liq @5.5m | +132%, no liq @17.8m | – | – | no |
+| QSHI | quantum | +0%, no liq @2.6m | -5%, no liq @5.2m | missed | -7%, no liq @60.3m | – | no |
+| PQMAXX | quantum | +0%, no liq @1.8m | -2%, no liq @5.5m | +132%, no liq @17.8m | +456%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 430 s | QSHI | Quantum Bitoshi | quantum | price not recorded |  |  |  |  |
 | 478 s | PQMAXX | Post-Quantum Maxxing | quantum | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-04 14:41:57 UTC (post 2128862376795787587)
+> Notice the distinction between cryptography and cryptocurrency. 🙏 https://t.co/9xlUqLkbxq
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-04 14:57:42 UTC (post 2128866340719272279)
+> 这个世界上不存在牛逼但是坏的人。牛逼的人就是好人，菜逼就是坏逼。菜就是坏，菜才是坏。 以前我搞管理搞考核还要看动机，到底是故意搞坏的，还是本来就是菜？都 AI 时代了，菜本身就是坏，一棍子打死没有任何问题。没听说过卸载豆包还要给理由的。 看结果说话。 https://t.co/j
+
+No matching launch in the next 10 minutes.
 
