@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 15:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 16:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-259 post(s), 315 matching launch(es).
+261 post(s), 319 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,16 +43,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 538: 538 per-account limit |
+| @blknoiz06 | 13 | 5 | 5 other | 568: 568 per-account limit |
 | @cz_binance | 20 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4355: 4355 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4385: 4385 per-account limit |
 | @justinsuntron | 42 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 19 | 0 | – | 32: 32 per-account limit |
+| @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @pumpfun | 20 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5123: 5123 per-account limit |
+| @toly | 48 | 40 | 40 other | 5153: 5153 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2175,6 +2175,30 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-04 14:57:42 UTC (post 2128866340719272279)
 > 这个世界上不存在牛逼但是坏的人。牛逼的人就是好人，菜逼就是坏逼。菜就是坏，菜才是坏。 以前我搞管理搞考核还要看动机，到底是故意搞坏的，还是本来就是菜？都 AI 时代了，菜本身就是坏，一棍子打死没有任何问题。没听说过卸载豆包还要给理由的。 看结果说话。 https://t.co/j
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-04 15:36:35 UTC (post 2128876125996876040)
+> people don't even bullpost anymore they just look at you like this https://t.co/b5hcO9osfo
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BULLPOST | bullpost | +0%, no liq @2.0m | +9%, no liq @5.9m | -1%, no liq @16.9m | – | – | no |
+| BULLPOST | bullpost | +0%, no liq @2.0m | +0%, no liq @5.9m | +0%, no liq @16.9m | – | – | no |
+| BULLPOST | bullpost | missed | missed | missed | – | – | no |
+| BULLPOST | bullpost | +0%, no liq @1.7m | +0%, no liq @5.5m | -4%, no liq @16.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | BULLPOST | Bullpost | bullpost | price not recorded |  |  |  |  |
+| 3 s | BULLPOST | Bullpost | bullpost | price not recorded |  |  |  |  |
+| 19 s | BULLPOST | BULLPOST | bullpost | price not recorded |  |  |  |  |
+| 25 s | BULLPOST | bullpost | bullpost | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-04 16:22:04 UTC (post 2128887572088680501)
+> I’ve never felt more comfortable in crypto than I am now, knowing what I hold and who I hold it with
 
 No matching launch in the next 10 minutes.
 
