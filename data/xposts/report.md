@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-04 20:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-04 21:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-267 post(s), 449 matching launch(es).
+271 post(s), 456 matching launch(es).
 
 ## Ticker mentions
 
@@ -22,8 +22,8 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 21:18 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 2.0 min | – | +0.0% | +0.0% | +0.0% | – |
-| 2026-12-03 21:04 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.3 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-12-03 21:18 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 2.0 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
+| 2026-12-03 21:04 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.3 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-03 21:04 | @blknoiz06 | $BTC | BTC (solana) | 28 | yes | 1.3 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-02 18:23 | @saylor | $STRC | STRC (base) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -4.1% |
 | 2026-12-02 18:23 | @saylor | $SGOV | SGOV (robinhood) | 2 | no | 0.8 min | +0.1% | +0.0% | +0.0% | +0.0% | +0.1% |
@@ -42,17 +42,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 12 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 13 | 5 | 5 other | 688: 688 per-account limit |
+| @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 13 | 5 | 5 other | 718: 718 per-account limit |
 | @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4505: 4505 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4535: 4535 per-account limit |
 | @justinsuntron | 42 | 3 | 3 other | 1482: 1482 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 38 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
-| @pumpfun | 21 | 0 | – | 32: 32 per-account limit |
+| @pumpfun | 23 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 17 | 0 | – | – |
-| @toly | 48 | 40 | 40 other | 5273: 5273 per-account limit |
+| @toly | 48 | 40 | 40 other | 5303: 5303 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2449,14 +2449,14 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| YO | tech | missed | missed | missed | – | – | no |
-| YO | tech | missed | missed | missed | – | – | no |
-| YO | tech | missed | missed | missed | – | – | no |
-| YO | tech | missed | missed | missed | – | – | no |
-| YO | tech | missed | missed | missed | – | – | no |
-| YO | tech | +0%, no liq @2.1m | +0%, no liq @5.4m | -1%, no liq @15.5m | – | – | no |
-| YO | tech | missed | missed | missed | – | – | no |
-| YO | tech | missed | missed | missed | – | – | no |
+| YO | tech | missed | missed | missed | missed | – | no |
+| YO | tech | missed | missed | missed | missed | – | no |
+| YO | tech | missed | missed | missed | missed | – | no |
+| YO | tech | missed | missed | missed | missed | – | no |
+| YO | tech | missed | missed | missed | missed | – | no |
+| YO | tech | +0%, no liq @2.1m | +0%, no liq @5.4m | -1%, no liq @15.5m | -1%, no liq @60.3m | – | no |
+| YO | tech | missed | missed | missed | missed | – | no |
+| YO | tech | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2468,4 +2468,56 @@ post_match flags (DexScreener, recording only):
 | 269 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
 | 273 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
 | 278 s | YO | TECH IS WORKING!! XMAS CULT | tech | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-04 21:09:42 UTC (post 2128959956145860887)
+> The block0 fee is now live on all new Pumpfun coins and starts at 1%. We will almost certainly see no impact from this change until we begin
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| block0 | block0 | +0%, no liq @1.6m | -4%, no liq @6.0m | -4%, no liq @16.1m | – | – | no |
+| BLOCK0 | block0 | +0%, no liq @2.0m | +6%, no liq @5.4m | -3%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | block0 | block0 | block0 | price not recorded |  |  |  |  |
+| 179 s | BLOCK0 | block0 | block0 | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-04 21:13:29 UTC (post 2128960910001897791)
+> Learn more about how the block0 fee will increase over the coming days: https://t.co/Bkr2VZFwgc
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| LEARN | learn | +0%, no liq @1.0m | -0%, no liq @5.5m | -1%, no liq @15.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 12 s | LEARN | Learn more | learn | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-04 21:13:35 UTC (post 2128960934479622400)
+> The block0 fee is now live, starting at 1%. To repeat what I said yesterday: this is a data-first rollout. The first rate is set so low that
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Keep | fully | missed | missed | – | – | – | no |
+| Keep | fully | missed | missed | – | – | – | no |
+| Keep | fully | +0%, no liq @1.6m | +0%, no liq @6.1m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 438 s | Keep | FULLY IMMUTABLE TEK | fully | price not recorded |  |  |  |  |
+| 438 s | Keep | FULLY IMMUTABLE TEK | fully | price not recorded |  |  |  |  |
+| 438 s | Keep | FULLY IMMUTABLE TEK | fully | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-04 21:13:36 UTC (post 2128960936627089478)
+> Learn more: https://t.co/Qhur4yMVhf
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | LEARN | Learn more | learn | price not recorded |  |  |  |  |
 
