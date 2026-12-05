@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 02:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 03:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-251 post(s), 449 matching launch(es).
+253 post(s), 456 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,8 +44,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 17 | 10 | 10 other | 792: 792 per-account limit |
 | @cz_binance | 17 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 47 | 33 | 33 other | 4127: 4127 per-account limit |
-| @justinsuntron | 36 | 3 | 3 other | 1208: 1208 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4128: 4128 per-account limit |
+| @justinsuntron | 37 | 3 | 3 other | 1208: 1208 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 22 | 0 | – | 32: 32 per-account limit |
@@ -2331,13 +2331,13 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| peanuts | peanuts | +0%, no liq @2.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| PQG | grok | +0%, no liq @2.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| QROK | grok | +0%, no liq @2.4m | +0%, no liq @5.8m | -15%, no liq @15.7m | – | – | no |
-| QROK | grok | +0%, no liq @2.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | – | – | no |
-| GROKBUILD | build, grok | missed | missed | missed | – | – | no |
-| GROKBULD | grok | +0%, no liq @1.0m | -6%, no liq @5.4m | -6%, no liq @15.3m | – | – | no |
-| Grok set | grok | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.0m | – | – | no |
+| peanuts | peanuts | +0%, no liq @2.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.9m | – | no |
+| PQG | grok | +0%, no liq @2.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.8m | – | no |
+| QROK | grok | +0%, no liq @2.4m | +0%, no liq @5.8m | -15%, no liq @15.7m | -15%, no liq @60.8m | – | no |
+| QROK | grok | +0%, no liq @2.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | +0%, no liq @60.7m | – | no |
+| GROKBUILD | build, grok | missed | missed | missed | missed | – | no |
+| GROKBULD | grok | +0%, no liq @1.0m | -6%, no liq @5.4m | -6%, no liq @15.3m | -6%, no liq @60.5m | – | no |
+| Grok set | grok | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.0m | +0%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2348,4 +2348,31 @@ post_match flags (DexScreener, recording only):
 | 29 s | GROKBUILD | Grok Build | build, grok | price not recorded |  |  |  |  |
 | 229 s | GROKBULD | Grok Buld | grok | price not recorded |  |  |  |  |
 | 447 s | Grok set | Grok set | grok | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-05 03:26:55 UTC (post 2129054886444621999)
+> Testing Starship deorbit burn https://t.co/kKKfwhRXDs
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| STARSHIP | burn, deorbit, starship, testing | +0%, no liq @1.9m | – | – | – | – | no |
+| BURN | burn, deorbit, starship, testing | +0%, no liq @1.9m | – | – | – | – | no |
+| STARSHIP | starship | +0%, no liq @1.8m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | BURN | Testing Starship deorbit burn | burn, deorbit, starship, testing | price not recorded |  |  |  |  |
+| 4 s | STARSHIP | Testing Starship deorbit burn | burn, deorbit, starship, testing | price not recorded |  |  |  |  |
+| 6 s | STARSHIP | Starship | starship | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-05 03:28:03 UTC (post 2129055170843885774)
+> As the world's first cryptocurrency team to put quantum-resistant signatures on a testnet, TRON attaches great importance to the post-quantu
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 60 s | QQ | Quantum Quagmire | quantum | price not recorded |  |  |  |  |
+| 65 s | PQSB | Practical Quantum Safe Bitcoin | quantum | price not recorded |  |  |  |  |
+| 100 s | QR | QUANTUM RETARDED | quantum | price not recorded |  |  |  |  |
+| 112 s | LIFE | Life Before Quantum | quantum | price not recorded |  |  |  |  |
 
