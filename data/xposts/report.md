@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 03:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 04:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-253 post(s), 456 matching launch(es).
+254 post(s), 488 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,8 +43,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 17 | 10 | 10 other | 792: 792 per-account limit |
-| @cz_binance | 17 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4128: 4128 per-account limit |
+| @cz_binance | 18 | 1 | 1 other | 274: 274 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4158: 4158 per-account limit |
 | @justinsuntron | 37 | 3 | 3 other | 1208: 1208 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
@@ -2356,18 +2356,47 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| STARSHIP | burn, deorbit, starship, testing | +0%, no liq @1.9m | – | – | – | – | no |
-| BURN | burn, deorbit, starship, testing | +0%, no liq @1.9m | – | – | – | – | no |
-| STARSHIP | starship | +0%, no liq @1.8m | – | – | – | – | no |
+| STARSHIP | burn, deorbit, starship, testing | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | +0%, no liq @60.1m | – | no |
+| BURN | burn, deorbit, starship, testing | +0%, no liq @1.9m | +0%, no liq @5.2m | -10%, no liq @15.1m | -10%, no liq @60.1m | – | no |
+| STARSHIP | starship | +0%, no liq @1.8m | +0%, no liq @5.1m | -11%, no liq @15.0m | -11%, no liq @60.1m | – | no |
+| BURN | burn, deorbit | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.3m | – | – | no |
+| BURN | burn, deorbit | +0%, no liq @2.0m | -4%, no liq @5.3m | -4%, no liq @15.2m | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 4 s | BURN | Testing Starship deorbit burn | burn, deorbit, starship, testing | price not recorded |  |  |  |  |
 | 4 s | STARSHIP | Testing Starship deorbit burn | burn, deorbit, starship, testing | price not recorded |  |  |  |  |
 | 6 s | STARSHIP | Starship | starship | price not recorded |  |  |  |  |
+| 252 s | BURN | deorbit | burn, deorbit | price not recorded |  |  |  |  |
+| 261 s | BURN | Deorbit Burn | burn, deorbit | price not recorded |  |  |  |  |
 
 ## @justinsuntron 2026-12-05 03:28:03 UTC (post 2129055170843885774)
 > As the world's first cryptocurrency team to put quantum-resistant signatures on a testnet, TRON attaches great importance to the post-quantu
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| QQ | quantum | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.2m | – | no |
+| PQSB | quantum | +0%, liq $8,937 @1.9m | +6%, liq $9,217 @5.2m | +150%, liq $15,252 @15.1m | +163%, liq $15,699 @60.1m | $18,535 | no |
+| QR | quantum | +0%, no liq @1.4m | -27%, no liq @5.7m | -29%, no liq @15.7m | – | – | no |
+| LIFE | quantum | +0%, no liq @1.1m | -14%, no liq @5.5m | -14%, no liq @15.4m | – | – | no |
+| LIFE | quantum | +0%, no liq @1.1m | -18%, no liq @5.4m | -18%, no liq @15.4m | – | – | no |
+| QBTC | quantum, resistant | +0%, liq $30,813 @1.8m | -99%, liq $2,309 @5.0m | -99%, liq $1,429 @16.1m | – | $36,366 | no |
+| Carcal | quantum | +0%, no liq @1.2m | -55%, no liq @5.7m | -73%, no liq @15.6m | – | – | no |
+| Qarakal | quantum | +0%, no liq @2.0m | +173%, no liq @5.3m | -26%, no liq @15.2m | – | – | no |
+| PQC | post, quantum | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.0m | – | – | no |
+| Qarkal | quantum | +0%, no liq @1.8m | -56%, no liq @5.1m | -62%, no liq @16.1m | – | – | no |
+| Caracal | quantum | +0%, no liq @1.7m | -14%, no liq @6.1m | -31%, no liq @16.0m | – | – | no |
+| Carcal | quantum | +0%, no liq @1.4m | -18%, no liq @5.8m | -18%, no liq @15.8m | – | – | no |
+| Carcal | quantum | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| Qarakal | quantum | +0%, no liq @1.8m | -1%, no liq @5.1m | -13%, no liq @15.0m | – | – | no |
+| PQR | post, quantum | +0%, no liq @1.7m | -2%, no liq @5.0m | -5%, no liq @16.1m | – | – | no |
+| PQR | post, quantum | missed | missed | missed | – | – | no |
+| Caracal | quantum | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.7m | – | – | no |
+| Caracal | quantum | +0%, no liq @1.3m | +0%, no liq @5.7m | -1%, no liq @15.7m | – | – | no |
+| PQC | post, quantum | +0%, no liq @1.1m | -7%, no liq @5.5m | -7%, no liq @15.5m | – | – | no |
+| Caracal | quantum | +0%, no liq @1.8m | +0%, no liq @5.1m | -2%, no liq @15.0m | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2375,4 +2404,49 @@ post_match flags (DexScreener, recording only):
 | 65 s | PQSB | Practical Quantum Safe Bitcoin | quantum | price not recorded |  |  |  |  |
 | 100 s | QR | QUANTUM RETARDED | quantum | price not recorded |  |  |  |  |
 | 112 s | LIFE | Life Before Quantum | quantum | price not recorded |  |  |  |  |
+| 117 s | LIFE | Life Before Quantum | quantum | price not recorded |  |  |  |  |
+| 141 s | QBTC | Quantum Resistant Bitcoin | quantum, resistant | price not recorded |  |  |  |  |
+| 171 s | Carcal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 193 s | Qarakal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 205 s | PQC | Post Quantum Carcal | post, quantum | price not recorded |  |  |  |  |
+| 206 s | Qarkal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 211 s | Caracal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 226 s | Carcal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 266 s | Carcal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 270 s | Qarakal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 274 s | PQR | Post Quantum Rat | post, quantum | price not recorded |  |  |  |  |
+| 278 s | PQR | Post Quantum Rat | post, quantum | price not recorded |  |  |  |  |
+| 297 s | Caracal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 298 s | Caracal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 309 s | PQC | Post Quantum Caracal | post, quantum | price not recorded |  |  |  |  |
+| 336 s | Caracal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 347 s | Qaracal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 364 s | Caracal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 368 s | Qarakal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 397 s | UPGRADE | Upgrade Your Cryptography | cryptography, upgrade | price not recorded |  |  |  |  |
+| 426 s | Caracal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 465 s | QRA | Quantum Resistant Asset | quantum, resistant | price not recorded |  |  |  |  |
+| 474 s | QBTC | Quantum Resistant Bitcoin | quantum, resistant | price not recorded |  |  |  |  |
+| 484 s | Caracal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 535 s | Qarakal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+| 562 s | Caracal | The Quantum Cat | quantum | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-05 03:38:07 UTC (post 2129057705004531804)
+> 💯 bitcoin will stay. At the next ATH, people will say, oh that guy is so lucky to have gotten into crypto early. Well, it's not just that th
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Cz | bitcoin | +0%, no liq @1.5m | +0%, no liq @6.0m | +0%, no liq @15.9m | – | – | no |
+| PQSB | bitcoin | +0%, no liq @1.6m | -7%, no liq @6.0m | -7%, no liq @15.8m | – | – | no |
+| GREENBC | bitcoin | +0%, no liq @1.6m | -99%, no liq @6.0m | -99%, no liq @15.9m | – | – | no |
+| WGBC | bitcoin | +0%, no liq @1.4m | -81%, no liq @5.8m | -82%, no liq @15.7m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 77 s | Cz | Cz the bitcoin bull | bitcoin | price not recorded |  |  |  |  |
+| 143 s | PQSB | Practical Quantum Safe Bitcoin | bitcoin | price not recorded |  |  |  |  |
+| 468 s | GREENBC | GREEN BITCOIN | bitcoin | price not recorded |  |  |  |  |
+| 549 s | WGBC | WRAPPED GREEN BITCOIN | bitcoin | price not recorded |  |  |  |  |
 
