@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 14:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 15:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-259 post(s), 488 matching launch(es).
+264 post(s), 488 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,16 +44,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 18 | 10 | 10 other | 1072: 1072 per-account limit |
+| @blknoiz06 | 18 | 10 | 10 other | 1102: 1102 per-account limit |
 | @cz_binance | 18 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4458: 4458 per-account limit |
-| @justinsuntron | 40 | 3 | 3 other | 1208: 1208 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4488: 4488 per-account limit |
+| @justinsuntron | 41 | 3 | 3 other | 1208: 1208 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 34 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 35 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 22 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 16 | 0 | – | – |
-| @toly | 46 | 38 | 38 other | 4738: 4737 per-account limit, 1 X error or pause |
+| @saylor | 17 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4761: 4760 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2474,6 +2474,31 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-05 13:15:00 UTC (post 2129202881912094804)
 > Priority is separate. #JustinSunPrize https://t.co/dTZUj4MTET
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-05 14:42:47 UTC (post 2129224973059559489)
+> Latest qwen on the gpu is like $4 per proof, and these are the simplest proofs, and it can churn out like 11 in 24 hours on a gh200
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-05 14:43:14 UTC (post 2129225086213439610)
+> Lean proofs, is basically how I measure code out put now
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-05 15:00:01 UTC (post 2129229311383314704)
+> USDT on TRON, with @Aave and @StaniKulechov. 🔻 https://t.co/LfvDdFr9IA
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-05 15:16:08 UTC (post 2129233365278589371)
+> " a computer that doesn't exist yet will kill bitcoin" stupidest narrative of all time Buy
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-05 15:29:20 UTC (post 2129236686974718114)
+> "Déjà FUD" https://t.co/r35vAuA39P
 
 No matching launch in the next 10 minutes.
 
