@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 01:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 02:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-250 post(s), 442 matching launch(es).
+251 post(s), 449 matching launch(es).
 
 ## Ticker mentions
 
@@ -25,7 +25,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | 2026-12-04 19:53 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 249.0 min | – | missed | missed | missed | – |
 | 2026-12-03 21:18 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 2.0 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-03 21:04 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.3 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
-| 2026-12-03 21:04 | @blknoiz06 | $BTC | BTC (solana) | 28 | yes | 1.3 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-12-03 21:04 | @blknoiz06 | $BTC | BTC (solana) | 28 | yes | 1.3 min | – | +0.0% | +0.0% | +0.0% | missed |
 | 2026-12-02 18:23 | @saylor | $STRC | STRC (base) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -4.1% |
 | 2026-12-02 18:23 | @saylor | $SGOV | SGOV (robinhood) | 2 | no | 0.8 min | +0.1% | +0.0% | +0.0% | +0.0% | +0.1% |
 | 2026-12-02 15:42 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | -1.0% |
@@ -44,7 +44,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 17 | 10 | 10 other | 792: 792 per-account limit |
 | @cz_binance | 17 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 46 | 33 | 33 other | 4127: 4127 per-account limit |
+| @elonmusk | 47 | 33 | 33 other | 4127: 4127 per-account limit |
 | @justinsuntron | 36 | 3 | 3 other | 1208: 1208 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
@@ -2323,4 +2323,29 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 11 s | POKOS | Proof Of Knowledge Of Seed | seed | -33% | -34% | -34% | -34% | +41% (0 s) |
+
+## @elonmusk 2026-12-05 01:40:09 UTC (post 2129028018085810201)
+> Grok Build can help assess and improve your security and it costs peanuts https://t.co/Y7xyanGsC7
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| peanuts | peanuts | +0%, no liq @2.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
+| PQG | grok | +0%, no liq @2.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
+| QROK | grok | +0%, no liq @2.4m | +0%, no liq @5.8m | -15%, no liq @15.7m | – | – | no |
+| QROK | grok | +0%, no liq @2.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | – | – | no |
+| GROKBUILD | build, grok | missed | missed | missed | – | – | no |
+| GROKBULD | grok | +0%, no liq @1.0m | -6%, no liq @5.4m | -6%, no liq @15.3m | – | – | no |
+| Grok set | grok | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 7 s | peanuts | peanuts | peanuts | price not recorded |  |  |  |  |
+| 11 s | PQG | Post Quantum Grok | grok | price not recorded |  |  |  |  |
+| 12 s | QROK | Quantum Grok | grok | price not recorded |  |  |  |  |
+| 17 s | QROK | Quantum Grok | grok | price not recorded |  |  |  |  |
+| 29 s | GROKBUILD | Grok Build | build, grok | price not recorded |  |  |  |  |
+| 229 s | GROKBULD | Grok Buld | grok | price not recorded |  |  |  |  |
+| 447 s | Grok set | Grok set | grok | price not recorded |  |  |  |  |
 
