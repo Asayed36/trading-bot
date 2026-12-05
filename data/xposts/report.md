@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 00:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 01:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 250 post(s), 442 matching launch(es).
 
@@ -51,7 +51,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 22 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 16 | 0 | – | – |
-| @toly | 46 | 38 | 38 other | 4737: 4737 per-account limit |
+| @toly | 46 | 38 | 38 other | 4738: 4737 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2318,9 +2318,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| POKOS | seed | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| POKOS | seed | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 11 s | POKOS | Proof Of Knowledge Of Seed | seed | price not recorded |  |  |  |  |
+| 11 s | POKOS | Proof Of Knowledge Of Seed | seed | -33% | -34% | -34% | -34% | +41% (0 s) |
 
