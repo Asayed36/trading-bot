@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 19:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 20:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-268 post(s), 488 matching launch(es).
+269 post(s), 488 matching launch(es).
 
 ## Ticker mentions
 
@@ -24,7 +24,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-05 05:08 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-05 05:08 | @blknoiz06 | $HYPE | HYPE (solana) | 30 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | – |
-| 2026-12-04 19:53 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 249.0 min | – | missed | missed | missed | – |
+| 2026-12-04 19:53 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 249.0 min | – | missed | missed | missed | +0.0% |
 | 2026-12-03 21:18 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 2.0 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-03 21:04 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.3 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-03 21:04 | @blknoiz06 | $BTC | BTC (solana) | 28 | yes | 1.3 min | – | +0.0% | +0.0% | +0.0% | missed |
@@ -43,17 +43,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 18 | 10 | 10 other | 1222: 1222 per-account limit |
+| @a1lon9 | 15 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 18 | 10 | 10 other | 1252: 1252 per-account limit |
 | @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4608: 4608 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4638: 4638 per-account limit |
 | @justinsuntron | 41 | 3 | 3 other | 1208: 1208 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 24 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 17 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4881: 4880 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4911: 4910 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2519,6 +2519,11 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-05 18:24:34 UTC (post 2129280786562167142)
 > spx6900 is the single best investment you can make in all of Crypto right now. Mark my words, bookmark and revisit this tweet in 3 years.
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-05 20:20:42 UTC (post 2129310011897897200)
+> The $1,000,000 per day Callout Rewards pot has the most egalitarian distribution we’ve ever had, meaning smaller traders are going to eat mo
 
 No matching launch in the next 10 minutes.
 
