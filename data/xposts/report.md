@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 06:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 07:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 255 post(s), 488 matching launch(es).
 
@@ -44,9 +44,9 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 18 | 10 | 10 other | 832: 832 per-account limit |
+| @blknoiz06 | 18 | 10 | 10 other | 862: 862 per-account limit |
 | @cz_binance | 18 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4218: 4218 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4248: 4248 per-account limit |
 | @justinsuntron | 37 | 3 | 3 other | 1208: 1208 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
@@ -2380,7 +2380,7 @@ post_match flags (DexScreener, recording only):
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
 | QQ | quantum | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.2m | – | no |
-| PQSB | quantum | +0%, liq $8,937 @1.9m | +6%, liq $9,217 @5.2m | +150%, liq $15,252 @15.1m | +163%, liq $15,699 @60.1m | $27,943 | no |
+| PQSB | quantum | +0%, liq $8,937 @1.9m | +6%, liq $9,217 @5.2m | +150%, liq $15,252 @15.1m | +163%, liq $15,699 @60.1m | $28,774 | no |
 | QR | quantum | +0%, no liq @1.4m | -27%, no liq @5.7m | -29%, no liq @15.7m | -29%, no liq @60.7m | – | no |
 | LIFE | quantum | +0%, no liq @1.1m | -14%, no liq @5.5m | -14%, no liq @15.4m | -14%, no liq @60.5m | – | no |
 | LIFE | quantum | +0%, no liq @1.1m | -18%, no liq @5.4m | -18%, no liq @15.4m | -18%, no liq @60.4m | – | no |
