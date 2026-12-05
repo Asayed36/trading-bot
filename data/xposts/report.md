@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 05:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 06:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 255 post(s), 488 matching launch(es).
 
@@ -13,7 +13,7 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | +0.00% / +0.00% (1) | -0.22% / -0.22% | +0.00% / +0.00% (1) | +0.90% / +0.90% | +0.00% / +0.00% (1) | +3.17% / +3.17% |
-| @blknoiz06 | small | 5 | +0.00% / +0.00% (4), 1 missed | +0.15% / -0.28% | +0.00% / +0.00% (4), 1 missed | +0.59% / +0.56% | +0.00% / +0.00% (2), 1 missed | +2.22% / +2.22% |
+| @blknoiz06 | small | 5 | +0.00% / +0.00% (4), 1 missed | +0.15% / -0.28% | +0.00% / +0.00% (4), 1 missed | +0.59% / +0.56% | +0.00% / +0.00% (4), 1 missed | +0.78% / +0.30% |
 | @justinsuntron | small | 1 | +0.00% / +0.00% (1) | +0.04% / +0.04% | +0.00% / +0.00% (1) | +0.41% / +0.41% | +0.00% / +0.00% (1) | +0.32% / +0.32% |
 | @saylor | large | 1 | +0.00% / +0.00% (1) | -0.02% / -0.02% | +0.00% / +0.00% (1) | +0.02% / +0.02% | +0.00% / +0.00% (1) | -0.90% / -0.90% |
 | @saylor | small | 6 | +0.00% / +0.00% (6) | -0.01% / -0.03% | -0.01% / +0.00% (6) | -0.04% / +0.00% | -0.20% / +0.00% (6) | -0.22% / -0.12% |
@@ -22,8 +22,8 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 05:08 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.7 min | – | +0.0% | +0.0% | – | – |
-| 2026-12-05 05:08 | @blknoiz06 | $HYPE | HYPE (solana) | 30 | no | 1.7 min | – | +0.0% | +0.0% | – | – |
+| 2026-12-05 05:08 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-12-05 05:08 | @blknoiz06 | $HYPE | HYPE (solana) | 30 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-04 19:53 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 249.0 min | – | missed | missed | missed | – |
 | 2026-12-03 21:18 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 2.0 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-03 21:04 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.3 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
@@ -44,9 +44,9 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 18 | 10 | 10 other | 802: 802 per-account limit |
+| @blknoiz06 | 18 | 10 | 10 other | 832: 832 per-account limit |
 | @cz_binance | 18 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4188: 4188 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4218: 4218 per-account limit |
 | @justinsuntron | 37 | 3 | 3 other | 1208: 1208 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
