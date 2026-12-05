@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 09:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 10:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-255 post(s), 488 matching launch(es).
+256 post(s), 488 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,10 +44,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 18 | 10 | 10 other | 922: 922 per-account limit |
+| @blknoiz06 | 18 | 10 | 10 other | 952: 952 per-account limit |
 | @cz_binance | 18 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4308: 4308 per-account limit |
-| @justinsuntron | 37 | 3 | 3 other | 1208: 1208 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4338: 4338 per-account limit |
+| @justinsuntron | 38 | 3 | 3 other | 1208: 1208 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 22 | 0 | – | 32: 32 per-account limit |
@@ -2454,6 +2454,11 @@ post_match flags (DexScreener, recording only):
 
 ## @blknoiz06 2026-12-05 05:08:33 UTC (post 2129080464434753827)
 > $ZEC and $HYPE are two of the assets i'm most interested in heading into 2027 for $ZEC, the $650-$750 weekly support zone is key, and losing
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-05 10:08:05 UTC (post 2129155841433698608)
+> TRON is building a new world with small step! https://t.co/p9tPivI8fk
 
 No matching launch in the next 10 minutes.
 
