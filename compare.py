@@ -152,7 +152,7 @@ def main():
                     v.get("label") or f"main (1 min) liquid {v['name']}",
                     os.path.join(folder, v["folder"]), cfg["liquid"]["round_trip_cost_pct"]))
             # A version with an entry filter of its own (l5): what each condition skipped.
-            keys = ("min_pool_age_minutes", "max_price_change_5m_pct", "min_market_cap_usd")
+            from screener.liquid import ENTRY_KEYS as keys
             extra += liquid_filter_lines(
                 [(v.get("label") or f"main (1 min) liquid {v['name']}",
                   os.path.join(folder, v["folder"]), {k: v[k] for k in keys if k in v})

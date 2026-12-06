@@ -1,6 +1,9 @@
 """The market backdrop at the moment a token is first checked or bought, saved
-for later analysis (candidates.csv and entries.csv). RECORDING ONLY: nothing
-here is read by any buy, sell, filter or exit.
+for later analysis (candidates.csv and entries.csv). Recording only, with ONE
+exception since 2026-12-06: the paper version liquid l7 ("calm market",
+config.toml) reads btc_change_1h_pct at a token's first check and skips the buy
+when it is below 0 or missing. Nothing else reads these values for any buy,
+sell, filter or exit.
 
     btc_change_1h_pct   Bitcoin's price change over the last hour
     btc_change_24h_pct  Bitcoin's price change over the last 24 hours

@@ -264,6 +264,54 @@ track_start = true
 stop_loss_pct = 25
 max_hold_minutes = 60
 
+# ---- Added 2026-12-06: l7, l8 and l9, each an exact copy of l3 (the same trigger: first check
+# with liquidity >= min_liquidity_usd; $10, +1.5% buy slippage, 3% round trip; half at +50%,
+# trailing 15% after that sale, -25% stop loss, 30 minutes) with EXACTLY ONE change. Rules for
+# new ideas (CLAUDE.md, "Testing new strategy ideas"): each trades forward from its own start
+# (track_start) and is judged only on trades after it; its numbers are fixed here on its start
+# day and never re-tuned (a change later is a new version); l3 itself never changes. Each is
+# one idea in lab/results/history.csv.
+
+# L7 "calm market": l3, but it skips the buy when Bitcoin's change over the last hour
+# (btc_change_1h_pct, the market backdrop: screener/backdrop.py, Binance, cached up to 15
+# minutes) is below 0 at that check, and when that value is missing. The tokens it skipped, and
+# why, are counted in positions.json ("filter_skips") and shown in the daily comparison.
+[[liquid.versions]]
+name = "l7"
+label = "main (1 min) liquid l7"
+folder = "main-1min/liquid/l7"
+track_start = true
+min_btc_change_1h_pct = 0
+take_profit_pct = 50
+take_profit_sell_fraction = 0.5
+trailing_stop_pct = 15
+stop_loss_pct = 25
+max_hold_minutes = 30
+
+# L8 "tighter stop": l3 with the stop loss at -15% instead of -25%.
+[[liquid.versions]]
+name = "l8"
+label = "main (1 min) liquid l8"
+folder = "main-1min/liquid/l8"
+track_start = true
+take_profit_pct = 50
+take_profit_sell_fraction = 0.5
+trailing_stop_pct = 15
+stop_loss_pct = 15
+max_hold_minutes = 30
+
+# L9 "faster exit": l3 with the time exit at 15 minutes instead of 30.
+[[liquid.versions]]
+name = "l9"
+label = "main (1 min) liquid l9"
+folder = "main-1min/liquid/l9"
+track_start = true
+take_profit_pct = 50
+take_profit_sell_fraction = 0.5
+trailing_stop_pct = 15
+stop_loss_pct = 25
+max_hold_minutes = 15
+
 # ---------------------------------------------------------------------
 # EARLY STRATEGY: a second paper strategy that runs alongside the one above
 # (its own positions and journal in data/early/). It looks for tokens under

@@ -57,3 +57,22 @@ a "checking your browser" test in front of the page. When the analyzer stops wit
 Only the scripts and `video_analyzer/strategies/*.md` are committed. The repository is public:
 keep private information out of the notes. Save the note and report; commit, push or open a
 pull request only when the user asks.
+
+## Testing new strategy ideas
+
+l3 (`main (1 min) liquid l3`) is the only paper version that has passed the real-money
+checklist, so its result must stay clean. Every new strategy idea follows these four rules:
+
+1. A new idea runs as a **new paper version** that trades forward from the day it starts, and
+   is judged **only on days after that start** (`track_start = true`: its `started_utc` is kept
+   in its positions.json and the daily comparison counts only its trades from then on).
+2. Its settings may come from past data, but they are **fixed on its start day and never
+   re-tuned**. A change later is a new version, not an edit. **l3's own settings never change.**
+3. A lab check on past data (`lab/`) can **rule an idea out, but never proves one**: only
+   forward days count.
+4. Each idea counts toward the lab's idea counter (`lab/results/history.csv`), so the bar rises
+   with every new idea.
+
+Before building any new strategy idea, check the request against these rules and tell the user
+if it would break one (for example: tuning a running version, changing l3, judging a version on
+days before its start, or calling a past-data result proof).

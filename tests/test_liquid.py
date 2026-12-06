@@ -26,7 +26,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = running(load_config())
 NOW = datetime(2026, 10, 4, 12, 0, tzinfo=timezone.utc)
 VERSIONS = ("l1", "l2", "l3", "l4")
-NEW = ("l5", "l6")                    # added later; l1-l4 are unchanged by them
+NEW = ("l5", "l6", "l7", "l8", "l9")  # added later; l1-l4 are unchanged by them
 
 
 def rows(path):
@@ -612,7 +612,9 @@ class NewVersionBotTests(BotTests):
             self.assertEqual(results["old"][key], results["new"][key], key)
 
     def test_the_new_versions_have_their_own_files(self):
-        self.bot(api=FilteredApi()).run_once(NOW, lambda *a: None)
+        with unittest.mock.patch.object(m1.PaperTrader, "backdrop",       # a calm market for l7
+                                        lambda: {"btc_change_1h_pct": 0.5}):
+            self.bot(api=FilteredApi()).run_once(NOW, lambda *a: None)
         for n in NEW:
             for name in ("journal.csv", "entries.csv", "positions.json"):
                 self.assertTrue(os.path.exists(os.path.join(self.folder(n), name)), (n, name))
@@ -648,6 +650,7 @@ class NewVersionReportTests(unittest.TestCase):
         text = out.getvalue()
         header = next(x for x in text.splitlines() if x.startswith("| | main"))
         self.assertIn("main (1 min) liquid l4 | main (1 min) liquid l5 | main (1 min) liquid l6 "
+                      "| main (1 min) liquid l7 | main (1 min) liquid l8 | main (1 min) liquid l9 "
                       "| early", header)
         self.assertIn("| main (1 min) liquid l5: server |", text)
         self.assertIn("| main (1 min) liquid l6: server |", text)
