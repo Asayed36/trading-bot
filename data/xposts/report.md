@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-06 14:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-06 15:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-265 post(s), 471 matching launch(es).
+267 post(s), 471 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,17 +41,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 24 | 15 | 15 other | 1783: 1783 per-account limit |
+| @a1lon9 | 15 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 24 | 15 | 15 other | 1813: 1813 per-account limit |
 | @cz_binance | 22 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4279: 4279 per-account limit |
-| @justinsuntron | 35 | 2 | 2 other | 958: 958 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4309: 4309 per-account limit |
+| @justinsuntron | 36 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 25 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 17 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4700: 4699 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4730: 4729 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 6 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2481,6 +2481,16 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-06 14:07:22 UTC (post 2129578447844548983)
 > A guide on how to make money: Figure out which Memecoin you think is most likely to still be here, popular in 2033. Buy it, and just chill. 
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-06 14:44:56 UTC (post 2129587901906207178)
+> Many new perps traders are joining the Pumpfun app to take advantage of the Callout Rewards boost that runs for the next week. Competition f
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-06 15:11:55 UTC (post 2129594694841819165)
+> . @monero 0 fees on @Poloniex https://t.co/0pJZJrYCLm
 
 No matching launch in the next 10 minutes.
 
