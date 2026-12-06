@@ -1,39 +1,40 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-06 20:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-06 21:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 276 post(s), 475 matching launch(es).
 
 ## Ticker mentions
 
-Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
+Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-13 mention(s) in 8 post(s): 13 identified.
+13 mention(s) in 8 post(s): 5 identified, 8 no traded pair.
+
+Corrected here from the saved files (10 mention(s) recorded before the 2026-12-06 fix, when the most liquid pair was taken even if nobody traded it, so its price never moved and every change read 0.00%): 2 $BTC/$ETH/$SOL mention(s) recomputed from the Binance minute log at the same times; 8 on an untraded pool now counted as "no traded pair" (left out of the averages: the saved data cannot say what a traded pair did).
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
-| @blknoiz06 | large | 1 | +0.00% / +0.00% (1) | -0.22% / -0.22% | +0.00% / +0.00% (1) | +0.90% / +0.90% | +0.00% / +0.00% (1) | +3.17% / +3.17% |
-| @blknoiz06 | small | 5 | +0.00% / +0.00% (4), 1 missed | +0.15% / -0.28% | +0.00% / +0.00% (4), 1 missed | +0.59% / +0.56% | +0.00% / +0.00% (4), 1 missed | +0.78% / +0.30% |
-| @saylor | large | 1 | +0.00% / +0.00% (1) | -0.02% / -0.02% | +0.00% / +0.00% (1) | +0.02% / +0.02% | +0.00% / +0.00% (1) | -0.90% / -0.90% |
-| @saylor | small | 6 | +0.00% / +0.00% (6) | -0.01% / -0.03% | -0.01% / +0.00% (6) | -0.04% / +0.00% | -0.20% / +0.00% (6) | -0.22% / -0.12% |
+| @blknoiz06 | large | 1 | -0.22% / -0.22% (1) | -0.22% / -0.22% | +0.90% / +0.90% (1) | +0.90% / +0.90% | +3.17% / +3.17% (1) | +3.17% / +3.17% |
+| @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | +0.02% / +0.02% (1) | +0.02% / +0.02% | -0.90% / -0.90% (1) | -0.90% / -0.90% |
+| @saylor | small | 3 | +0.01% / +0.00% (3) | -0.04% / -0.02% | -0.02% / +0.00% (3) | -0.09% / +0.02% | -0.39% / +0.00% (3) | -0.49% / -0.90% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 05:08 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
-| 2026-12-05 05:08 | @blknoiz06 | $HYPE | HYPE (solana) | 30 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
-| 2026-12-04 19:53 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 249.0 min | – | missed | missed | missed | +0.0% |
-| 2026-12-03 21:18 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 2.0 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
-| 2026-12-03 21:04 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.3 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
-| 2026-12-03 21:04 | @blknoiz06 | $BTC | BTC (solana) | 28 | yes | 1.3 min | – | +0.0% | +0.0% | +0.0% | missed |
-| 2026-12-02 18:23 | @saylor | $STRC | STRC (base) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -4.1% |
+| 2026-12-05 05:08 | @blknoiz06 | $ZEC | no traded pair: ZEC (solana) | 21 | no | 1.7 min | – | – | – | – | – |
+| 2026-12-05 05:08 | @blknoiz06 | $HYPE | no traded pair: HYPE (solana) | 30 | no | 1.7 min | – | – | – | – | – |
+| 2026-12-04 19:53 | @blknoiz06 | $ANSEM | no traded pair: ANSEM (solana) | 20 | no | 249.0 min | – | – | – | – | – |
+| 2026-12-03 21:18 | @blknoiz06 | $ANSEM | no traded pair: ANSEM (solana) | 20 | no | 2.0 min | – | – | – | – | – |
+| 2026-12-03 21:04 | @blknoiz06 | $ZEC | no traded pair: ZEC (solana) | 21 | no | 1.3 min | – | – | – | – | – |
+| 2026-12-03 21:04 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 1.3 min | +1.9% | -0.2% | +0.9% | +3.2% | missed |
+| 2026-12-02 18:23 | @saylor | $STRC | no traded pair: STRC (base) | 6 | no | 0.8 min | – | – | – | – | – |
 | 2026-12-02 18:23 | @saylor | $SGOV | SGOV (robinhood) | 2 | no | 0.8 min | +0.1% | +0.0% | +0.0% | +0.0% | +0.1% |
-| 2026-12-02 15:42 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | -1.0% |
-| 2026-12-02 13:38 | @saylor | $STRC | STRC (base) | 6 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | -1.0% |
+| 2026-12-02 15:42 | @saylor | $STRC | no traded pair: STRC (base) | 6 | no | 1.4 min | – | – | – | – | – |
+| 2026-12-02 13:38 | @saylor | $STRC | no traded pair: STRC (base) | 6 | no | 1.4 min | – | – | – | – | – |
 | 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -59.8% |
 | 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | +8.6% |
-| 2026-11-30 13:03 | @saylor | $BTC | BTC (solana) | 29 | yes | 0.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
+| 2026-11-30 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 0.8 min | +0.5% | -0.0% | +0.0% | -0.9% | +2.6% |
 
 ## Posts seen late
 
@@ -42,16 +43,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 16 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 24 | 15 | 15 other | 1963: 1963 per-account limit |
+| @blknoiz06 | 24 | 15 | 15 other | 1983: 1983 per-account limit |
 | @cz_binance | 22 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4459: 4459 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4479: 4479 per-account limit |
 | @justinsuntron | 36 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 27 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4880: 4879 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4900: 4899 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 8 | 0 | – | – |
 
 ## Posts and the launches after them
