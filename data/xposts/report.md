@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-06 18:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-06 19:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-274 post(s), 475 matching launch(es).
+276 post(s), 475 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,16 +42,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 16 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 24 | 15 | 15 other | 1903: 1903 per-account limit |
+| @blknoiz06 | 24 | 15 | 15 other | 1933: 1933 per-account limit |
 | @cz_binance | 22 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4399: 4399 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4429: 4429 per-account limit |
 | @justinsuntron | 36 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 27 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 18 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4820: 4819 per-account limit, 1 X error or pause |
+| @saylor | 19 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4850: 4849 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 8 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2552,6 +2552,16 @@ No matching launch in the next 10 minutes.
 
 ## @a1lon9 2026-12-06 17:38:51 UTC (post 2129631672069128664)
 > It took just 9 days to go from $1B in volume to $2B Good milestones while we focus on building the best and most rewarding perps experience 
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-06 18:56:55 UTC (post 2129651315781316977)
+> https://t.co/zKcnU1w0sc
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-06 19:01:43 UTC (post 2129652522457637208)
+> https://t.co/e8KkHF0yrz
 
 No matching launch in the next 10 minutes.
 
