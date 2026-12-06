@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-06 04:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-06 05:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-257 post(s), 471 matching launch(es).
+259 post(s), 471 matching launch(es).
 
 ## Ticker mentions
 
@@ -21,8 +21,8 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 05:08 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | – |
-| 2026-12-05 05:08 | @blknoiz06 | $HYPE | HYPE (solana) | 30 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-12-05 05:08 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
+| 2026-12-05 05:08 | @blknoiz06 | $HYPE | HYPE (solana) | 30 | no | 1.7 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-04 19:53 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 249.0 min | – | missed | missed | missed | +0.0% |
 | 2026-12-03 21:18 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 2.0 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-03 21:04 | @blknoiz06 | $ZEC | ZEC (solana) | 21 | no | 1.3 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
@@ -42,8 +42,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 24 | 15 | 15 other | 1483: 1483 per-account limit |
-| @cz_binance | 18 | 1 | 1 other | 274: 274 per-account limit |
+| @blknoiz06 | 24 | 15 | 15 other | 1513: 1513 per-account limit |
+| @cz_binance | 20 | 1 | 1 other | 274: 274 per-account limit |
 | @elonmusk | 47 | 33 | 33 other | 4051: 4051 per-account limit |
 | @justinsuntron | 35 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
@@ -51,7 +51,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 25 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4400: 4399 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4430: 4429 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 6 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2441,6 +2441,16 @@ No matching launch in the next 10 minutes.
 
 ## @toly 2026-12-06 02:20:12 UTC (post 2129400486487089421)
 > 👑👑👑 https://t.co/kgUeC5j7V3
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-06 04:30:03 UTC (post 2129433162820506052)
+> When there is a problem, there is a solution. https://t.co/3Hq0AnNbXM
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-06 04:35:32 UTC (post 2129434542775975943)
+> When whale alerts go nuts... Just repost this👇 https://t.co/HamS5wLeEh
 
 No matching launch in the next 10 minutes.
 
