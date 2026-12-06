@@ -1,5 +1,6 @@
 """Checks for the liquid paper versions added on 2026-12-06 as new ideas (config.toml, CLAUDE.md
-"Testing new strategy ideas"): l7 "calm market", l8 "tighter stop", l9 "faster exit". Each is
+"Testing new strategy ideas"): l7 "calm market", l8 "tighter stop", l9 "faster exit", l10 "best
+setups" (1-hour volume at least $200,000, chosen on l3's past trades and fixed). Each is
 an exact copy of l3 with exactly one change, trades forward from its own start and is one idea in
 lab/results/history.csv. l3 itself never changes. Paper trading only.
 Run with:  python -m unittest -v
@@ -23,7 +24,7 @@ from tests.test_liquid import (CFG, HERE, NOW, FilteredApi, buy_at, result, rows
                                trader)
 
 IDEAS = {"l7": {"min_btc_change_1h_pct": 0}, "l8": {"stop_loss_pct": 15},
-         "l9": {"max_hold_minutes": 15}}
+         "l9": {"max_hold_minutes": 15}, "l10": {"min_volume_1h_usd": 200_000}}
 SAME = ("name", "label", "folder", "track_start")       # what may differ besides the one change
 
 
@@ -55,7 +56,8 @@ class ConfigTests(unittest.TestCase):
         with open(os.path.join(HERE, "lab", "results", "history.csv"), newline="") as fh:
             history = list(csv.DictReader(fh))
         mine = {r["rule"]: r for r in history if r["source"] == "paper version"}
-        for rule in ("liquid_l7_calm_market", "liquid_l8_tighter_stop", "liquid_l9_faster_exit"):
+        for rule in ("liquid_l7_calm_market", "liquid_l8_tighter_stop", "liquid_l9_faster_exit",
+                     "liquid_l10_best_setups"):
             self.assertEqual(mine[rule]["ideas_added"], "1", rule)
         numbers = [int(r["idea_number"]) for r in history]
         self.assertEqual(sorted(int(mine[r]["idea_number"]) for r in mine),
@@ -148,9 +150,62 @@ class CalmMarketTests(unittest.TestCase):
         self.assertIn("**main (1 min) liquid l7 entry filter** (started 2026-10-04 12:00 UTC", text)
         self.assertIn("Bitcoin's 1 h change below 0%:", text)
         self.assertNotIn("liquid l8 entry filter", text)
+        self.assertIn("**main (1 min) liquid l10 entry filter**", text)
+        self.assertIn("1-hour volume under $200,000:", text)
         self.assertIn("Bitcoin's 1 h change at least 0% (all needed, no missing value)", health)
-        for name in ("l7", "l8", "l9"):
+        self.assertIn("1-hour volume at least $200,000 (all needed, no missing value)", health)
+        for name in ("l7", "l8", "l9", "l10"):
             self.assertIn(f"| main (1 min) liquid {name}: server |", health)
+
+
+class BestSetupsTests(unittest.TestCase):
+    """l10: buys only when the token's 1-hour volume is at least $200,000 (fixed)."""
+
+    def entry(self):
+        return {"min_volume_1h_usd": 200_000.0}
+
+    def with_volume(self, h1):
+        r = result()
+        if h1 is not ...:
+            r.pair["volume"] = {"h1": h1}
+        return r
+
+    def test_the_condition(self):
+        self.assertEqual(entry_filter_problems(self.with_volume(200_000), NOW, self.entry()), [])
+        self.assertEqual(entry_filter_problems(self.with_volume("350000.5"), NOW, self.entry()), [])
+        self.assertEqual(entry_filter_problems(self.with_volume(199_999.99), NOW, self.entry()),
+                         [("volume_1h", "failed")])
+        for missing in (..., None, "x"):
+            self.assertEqual(entry_filter_problems(self.with_volume(missing), NOW, self.entry()),
+                             [("volume_1h", "missing")], missing)
+
+    def test_the_number_and_the_note_are_fixed_in_config(self):
+        self.assertEqual(versions()["l10"]["min_volume_1h_usd"], 200_000)
+        with open(os.path.join(HERE, "config.toml")) as fh:
+            text = fh.read()
+        note = text[text.index('# L10 "best setups"'):text.index('name = "l10"')]
+        for words in ("519 single conditions", "309 closed trades up to 2026-12-06",
+                      "rounded to\n# $200,000", "FIXED ON ITS START DAY", "never changes"):
+            self.assertIn(words, note)
+
+    def test_in_the_bot_only_l10_is_held_back_by_low_volume(self):
+        class LowVolume(FilteredApi):
+            def pairs_for_tokens(self, addresses):
+                pairs = super().pairs_for_tokens(addresses)
+                for i, p in enumerate(pairs):
+                    p.setdefault("volume", {})["h1"] = 250_000 if i % 2 else 150_000
+                return pairs
+        with tempfile.TemporaryDirectory() as d, \
+                unittest.mock.patch.object(m1.PaperTrader, "backdrop", lambda: {}):
+            m1.MainOneMinute(CFG, d, LowVolume()).run_once(NOW, lambda *a: None)
+            l3 = rows(os.path.join(d, "main-1min", "liquid", "l3", "entries.csv"))
+            l10 = rows(os.path.join(d, "main-1min", "liquid", "l10", "entries.csv"))
+            with open(os.path.join(d, "main-1min", "liquid", "l10", "positions.json")) as fh:
+                day = json.load(fh)["filter_skips"]["2026-10-04"]
+        self.assertTrue(l10 and len(l10) < len(l3))
+        self.assertTrue(all(float(r["volume_1h_usd"]) >= 200_000 for r in l10))
+        self.assertEqual(day["failed_volume_1h"], len(l3) - len(l10))
+        self.assertEqual(day["bought"], len(l10))
 
 
 class ExitTests(unittest.TestCase):

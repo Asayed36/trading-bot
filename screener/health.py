@@ -692,6 +692,8 @@ def add_liquid(add, folder, cfg, now):
             own.append(f"5-minute change at most {v['max_price_change_5m_pct']:g}%")
         if v.get("min_market_cap_usd") is not None:
             own.append(f"market cap at least ${v['min_market_cap_usd']:,.0f}")
+        if v.get("min_volume_1h_usd") is not None:
+            own.append(f"1-hour volume at least ${v['min_volume_1h_usd']:,.0f}")
         if v.get("min_btc_change_1h_pct") is not None:
             own.append(f"Bitcoin's 1 h change at least {v['min_btc_change_1h_pct']:g}%")
         rule = base_rule + (" and " + ", ".join(own) + " (all needed, no missing value)"

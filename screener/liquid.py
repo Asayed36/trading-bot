@@ -10,7 +10,8 @@ A version can add an entry filter of its own (l5: min_pool_age_minutes,
 max_price_change_5m_pct, min_market_cap_usd, read from the same DexScreener pair as the
 candidates.csv columns pool_age_minutes, price_change_5m_pct, market_cap_usd; l7:
 min_btc_change_1h_pct, Bitcoin's change over the last hour from the market backdrop, the
-candidates.csv column btc_change_1h_pct): it buys only when ALL of its conditions hold at that
+candidates.csv column btc_change_1h_pct; l10: min_volume_1h_usd, the token's trading volume over
+the last hour, the candidates.csv and entries.csv column volume_1h_usd): it buys only when ALL of its conditions hold at that
 moment, and not when a value is missing. How many
 tokens each condition skipped is kept in the version's positions.json ("filter_skips", per
 UTC day). A version with track_start = true keeps its start time ("started_utc") in
@@ -42,6 +43,7 @@ ENTRY = {
     "max_price_change_5m_pct": ("price_change_5m", "5-minute price change above {:g}%"),
     "min_market_cap_usd": ("market_cap", "market cap under ${:,.0f}"),
     "min_btc_change_1h_pct": ("btc_change_1h", "Bitcoin's 1 h change below {:g}%"),
+    "min_volume_1h_usd": ("volume_1h", "1-hour volume under ${:,.0f}"),
 }
 ENTRY_KEYS = tuple(ENTRY)
 
@@ -146,17 +148,19 @@ def entry_problem(result, now, min_liquidity_usd):
 
 def entry_filter_problems(result, now, entry, market=None):
     """What stops a version's own entry filter (ENTRY: [[liquid.versions]]
-    min_pool_age_minutes, max_price_change_5m_pct, min_market_cap_usd, min_btc_change_1h_pct)
+    min_pool_age_minutes, max_price_change_5m_pct, min_market_cap_usd, min_btc_change_1h_pct,
+    min_volume_1h_usd)
     from buying this token at its first check: a list of (condition, "failed" or "missing"),
     empty when every condition holds. A value that is missing is never bought. The values are
-    the candidates.csv columns pool_age_minutes, price_change_5m_pct and market_cap_usd (from
-    the token's DexScreener pair) and btc_change_1h_pct (`market`: the market backdrop's
+    the candidates.csv columns pool_age_minutes, price_change_5m_pct, market_cap_usd and
+    volume_1h_usd (from the token's DexScreener pair) and btc_change_1h_pct (`market`: the market backdrop's
     answer at this check, screener/backdrop.py)."""
     facts = pair_facts(result.pair, now)
     change = to_float(((result.pair or {}).get("priceChange") or {}).get("m5"))
     values = {"pool_age": facts["pool_age_minutes"], "price_change_5m": change,
               "market_cap": facts["market_cap_usd"],
-              "btc_change_1h": to_float((market or {}).get("btc_change_1h_pct"))}
+              "btc_change_1h": to_float((market or {}).get("btc_change_1h_pct")),
+              "volume_1h": to_float(((result.pair or {}).get("volume") or {}).get("h1"))}
     problems = []
     for key, (name, _) in ENTRY.items():
         if key not in entry:

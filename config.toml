@@ -264,7 +264,7 @@ track_start = true
 stop_loss_pct = 25
 max_hold_minutes = 60
 
-# ---- Added 2026-12-06: l7, l8 and l9, each an exact copy of l3 (the same trigger: first check
+# ---- Added 2026-12-06: l7, l8, l9 and l10, each an exact copy of l3 (the same trigger: first check
 # with liquidity >= min_liquidity_usd; $10, +1.5% buy slippage, 3% round trip; half at +50%,
 # trailing 15% after that sale, -25% stop loss, 30 minutes) with EXACTLY ONE change. Rules for
 # new ideas (CLAUDE.md, "Testing new strategy ideas"): each trades forward from its own start
@@ -311,6 +311,31 @@ take_profit_sell_fraction = 0.5
 trailing_stop_pct = 15
 stop_loss_pct = 25
 max_hold_minutes = 15
+
+# L10 "best setups": l3, but it buys only when the token's trading volume over the last hour
+# (DexScreener's volume.h1 at the first check: the candidates.csv / entries.csv column
+# volume_1h_usd) is at least $200,000; a missing value is not bought. HOW IT WAS CHOSEN
+# (2026-12-06): on l3's 309 closed trades up to 2026-12-06, 519 single conditions (every numeric
+# column saved with each entry, 19 cut points each, both directions) were tried to separate its
+# top 10% by profit (31 trades, each at least +$6.27) from the rest; the best was
+# volume_1h_usd >= $188,687.41 (28 of 31 top winners kept, 158 of 278 others). It was rounded to
+# $200,000 so the number is not fitted to that exact past cut-off; on the same past trades that
+# keeps 179 trades, 26 top winners, +$144.03 (l3: 309 trades, +$55.05). A second condition
+# (Bitcoin down at least 4.13% over 7 days) was dropped: it describes this period, not a
+# pattern. Past data is no proof (only forward days count), and the search makes the past
+# result look better than l10 will do. FIXED ON ITS START DAY: this number never changes; a
+# different one is a new version. One idea (no. 13) in lab/results/history.csv.
+[[liquid.versions]]
+name = "l10"
+label = "main (1 min) liquid l10"
+folder = "main-1min/liquid/l10"
+track_start = true
+min_volume_1h_usd = 200_000
+take_profit_pct = 50
+take_profit_sell_fraction = 0.5
+trailing_stop_pct = 15
+stop_loss_pct = 25
+max_hold_minutes = 30
 
 # ---------------------------------------------------------------------
 # EARLY STRATEGY: a second paper strategy that runs alongside the one above
