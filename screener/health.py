@@ -360,7 +360,9 @@ def add_viral(add, folder, cfg, now):
     if data.get("watched_now") and saved and (checked is None
                                               or saved - checked > timedelta(minutes=15)):
         problems.append("tokens are watched but no DexScreener check worked in the last 15 min")
-    opened = ", ".join(f"{v}: {s.get('open', 0)} open" for v, s in
+    stopped = {v["name"] for v in c.get("versions", []) if v.get("stopped")}
+    opened = ", ".join(f"{v}: {s.get('open', 0)} open"
+                       + (" (stopped: no new buys)" if v in stopped else "") for v, s in
                        sorted((data.get("versions") or {}).items()))
     detail = (f"last hour: {h.get('launches', 0)} launch(es) recorded, "
               f"{h.get('flags_name_burst', 0)} flagged by name_burst, "

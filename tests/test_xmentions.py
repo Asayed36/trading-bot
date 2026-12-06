@@ -38,11 +38,15 @@ def iso(t):
 
 
 def pair(chain, address, symbol, price, liquidity, cap=1e6, h1=2.5, pair_address=None,
-         name=None):
+         name=None, volume=50_000, traded=True):
+    """A DexScreener pair. traded=False: like the fake pools DexScreener's search is full of (no
+    24 h price change, a few dollars of volume, billions of "liquidity"), whose price never
+    moves."""
     return {"chainId": chain, "pairAddress": pair_address or f"P-{address[:6]}-{liquidity}",
             "baseToken": {"address": address, "symbol": symbol, "name": name or symbol},
-            "priceUsd": str(price), "liquidity": {"usd": liquidity}, "volume": {"h24": 5000},
-            "marketCap": cap, "priceChange": {"h1": h1}}
+            "priceUsd": str(price), "liquidity": {"usd": liquidity},
+            "volume": {"h24": volume if traded else 0.44}, "marketCap": cap,
+            "priceChange": {"h1": h1, "h24": 4.0} if traded else {}}
 
 
 class FakeDex:
@@ -74,7 +78,8 @@ class FakeDex:
         out = []
         for p in pairs:
             p = json.loads(json.dumps(p))
-            p["priceUsd"] = str(float(p["priceUsd"]) * self.factor)
+            if p.get("priceChange"):                  # an untraded pool's price never moves
+                p["priceUsd"] = str(float(p["priceUsd"]) * self.factor)
             out.append(p)
         return out
 
@@ -182,7 +187,7 @@ class MentionTests(unittest.TestCase):
         self.assertEqual(row["large"], "no")
         self.assertEqual((row["price_first_usd"], row["liquidity_first_usd"],
                           row["volume_24h_first_usd"], row["market_cap_first_usd"]),
-                         ("2", "900000", "5000", "2000000000"))
+                         ("2", "900000", "50000", "2000000000"))
         self.assertEqual(row["first_check_delay_seconds"], "100")
         self.assertEqual(row["change_1h_at_first_check_pct"], "2.5")
         # BTC +10 $ a minute: the hour before the post is 100,600 -> 101,200
@@ -327,6 +332,138 @@ class MentionTests(unittest.TestCase):
         self.assertEqual(len(ticks), 2)
 
 
+class UntradedPoolTests(MentionTests):
+    """The 2026-12-06 bug: every change read 0.00% because the most liquid pair was taken even
+    when nobody traded it (DexScreener's search is full of fake pools whose price never
+    moves)."""
+
+    def setUp(self):
+        super().setUp()
+        # like the real search answer for "ZEC": a fake pool with the most "liquidity", no 24 h
+        # change and almost no volume, and a traded pair with far less liquidity
+        self.dex.search["ZEC"] = [
+            pair("solana", "ZecFake1", "ZEC", 1650.65, 1_650_344_923, traded=False),
+            pair("solana", "ZecFake2", "ZEC", 658.57, 1_382_791_964, traded=False),
+            pair("ethereum", "0xzecreal", "ZEC", 520.0, 2_000_000, volume=900_000)]
+
+    def test_the_untraded_pool_is_not_taken_and_the_price_moves(self):
+        self.m.add_posts([post("$ZEC")])
+        self.at(seconds=100)
+        self.dex.factor = 1.05
+        self.at(minutes=5, seconds=20)
+        self.dex.factor = 0.90
+        self.at(minutes=15, seconds=20)
+        (row,) = self.rows()
+        self.assertEqual((row["token_address"], row["chain"], row["candidates"]),
+                         ("0xzecreal", "ethereum", "3"))
+        # (the old code took ZecFake1, whose price never moves: 0.000 at every checkpoint)
+        self.assertEqual((row["change_5m_pct"], row["change_15m_pct"]), ("5.000", "-10.000"))
+
+    def test_with_no_traded_pair_the_mention_says_so(self):
+        self.dex.search["ZEC"] = self.dex.search["ZEC"][:2]
+        self.m.add_posts([post("$ZEC")])
+        self.at(seconds=100)
+        (row,) = self.rows()
+        self.assertEqual((row["status"], row["candidates"], row["price_first_usd"]),
+                         ("no traded pair", "2", ""))
+        self.at(minutes=5, seconds=20)
+        self.assertEqual(len(self.dex.calls), 1)             # nothing followed
+        self.assertEqual(self.health()["days"]["2026-11-20"]["no_traded_pair"], 1)
+
+    def test_the_traded_rule(self):
+        self.assertTrue(xm.is_traded(pair("solana", "a", "A", 1, 2_000_000, volume=900_000)))
+        self.assertFalse(xm.is_traded(pair("solana", "a", "A", 1, 6e9, traded=False)))
+        no_change = pair("solana", "a", "A", 1, 100_000, volume=50_000)
+        no_change["priceChange"] = {"h1": 1}
+        self.assertFalse(xm.is_traded(no_change))           # no 24 h change: no trades
+        self.assertFalse(xm.is_traded(pair("solana", "a", "A", 1, 100_000, volume=999)))
+        self.assertFalse(xm.is_traded(pair("solana", "a", "A", 1, 1_650_344_923, volume=134_957)))
+
+    def test_btc_eth_and_sol_come_from_the_binance_minute_log(self):
+        self.m.add_posts([post("$BTC $ETH $SOL")])
+        self.at(seconds=100)
+        self.at(minutes=5, seconds=20)
+        self.at(minutes=60, seconds=20)
+        self.assertEqual(self.dex.calls, [])                  # no DexScreener request
+        by = {r["mention"]: r for r in self.rows()}
+        btc = by["$BTC"]
+        self.assertEqual((btc["status"], btc["chain"], btc["large"], btc["price_source"],
+                          btc["price_first_usd"]),
+                         ("identified", "binance", "yes", "Binance minute log", "101210"))
+        self.assertEqual(btc["change_5m_pct"], btc["btc_change_5m_pct"])
+        self.assertEqual(btc["change_60m_pct"], f"{(101800 / 101210 - 1) * 100:.3f}")
+        self.assertEqual(by["$ETH"]["change_60m_pct"], "0.000")   # flat in the fake log
+        self.assertEqual(by["$SOL"]["price_first_usd"], "140")
+
+
+class RecomputeTests(unittest.TestCase):
+    """The report corrects the rows saved before the fix from the saved files."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.folder = os.path.join(self.tmp.name, "xposts")
+        os.makedirs(self.folder)
+        write_btc(os.path.join(self.tmp.name, "market"), POSTED - timedelta(hours=2), 60 * 4)
+        old = {c: "" for c in xm.COLUMNS if c != "price_source"}       # the old file had none
+
+        def row(**kw):
+            return dict(old, post_id="1", account="blknoiz06", posted_utc=iso(POSTED),
+                        seen_utc=iso(SEEN), kind="cashtag", status="identified",
+                        first_check_utc="2026-11-20T12:02:00Z", **kw)
+        frozen = {f"{k}_{label}": v for label in ("5m", "15m", "60m", "24h")
+                  for k, v in (("price", "63662.24"), ("change", "0.000"))}
+        rows = [
+            # $BTC on a fake Solana pool: its price never moved
+            row(mention="$BTC", symbol="BTC", chain="solana", large="yes",
+                price_first_usd="63662.24", liquidity_first_usd="6360685841",
+                volume_24h_first_usd="0.66", at_5m_utc="2026-11-20T12:05:10Z",
+                at_15m_utc="missed", at_60m_utc="2026-11-20T13:00:20Z",
+                **{f"price_{label}_usd": "63662.24" for label in ("5m", "60m")},
+                **{f"change_{label}_pct": "0.000" for label in ("5m", "60m")}),
+            # $ZEC on a fake pool: excluded
+            row(mention="$ZEC", symbol="ZEC", chain="solana", large="no", candidates="21",
+                price_first_usd="1650.65", liquidity_first_usd="1650344918",
+                volume_24h_first_usd="158845.87", at_5m_utc="2026-11-20T12:05:10Z",
+                price_5m_usd="1650.65", change_5m_pct="0.000"),
+            # $MSTR on a traded pair: kept as saved
+            row(mention="$MSTR", symbol="MSTR", chain="robinhood", large="no", candidates="30",
+                price_first_usd="82.35", liquidity_first_usd="749833.75",
+                volume_24h_first_usd="199378.54", at_5m_utc="2026-11-20T12:05:10Z",
+                price_5m_usd="82.16", change_5m_pct="-0.231"),
+        ]
+        with open(os.path.join(self.folder, "mentions-2026-11-20.csv"), "w", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=[c for c in xm.COLUMNS if c != "price_source"])
+            w.writeheader()
+            w.writerows(rows)
+
+    def test_old_rows_are_corrected_where_the_data_allows(self):
+        rows = {r["mention"]: r for r in xm.review(xm.read_rows(self.folder),
+                                                   xm.MarketLog(os.path.join(self.tmp.name,
+                                                                             "market")))}
+        btc = rows["$BTC"]
+        self.assertEqual((btc["recomputed"], btc["price_source"], btc["price_first_usd"]),
+                         ("yes", "Binance minute log", "101220"))
+        self.assertEqual(btc["change_5m_pct"], f"{(101250 / 101220 - 1) * 100:.3f}")   # 12:05
+        self.assertEqual(btc["change_60m_pct"], f"{(101800 / 101220 - 1) * 100:.3f}")  # 13:00
+        self.assertEqual(btc["at_15m_utc"], "missed")
+        self.assertEqual((rows["$ZEC"]["status"], rows["$ZEC"]["recomputed"]),
+                         ("no traded pair", "yes"))
+        self.assertEqual((rows["$MSTR"]["status"], rows["$MSTR"]["change_5m_pct"]),
+                         ("identified", "-0.231"))
+        self.assertNotIn("recomputed", rows["$MSTR"])
+
+    def test_the_report_shows_the_corrected_values(self):
+        text = "\n".join(xm.report_lines(self.folder, POSTED + timedelta(hours=3)))
+        self.assertIn("2 identified, 1 no traded pair", text)
+        self.assertIn("Corrected here from the saved files (2 mention(s)", text)
+        self.assertIn("| @blknoiz06 | large | 1 | +0.03% / +0.03% (1) |", text)       # was 0.00%
+        self.assertIn("| $ZEC | no traded pair: ZEC (solana) | 21 | no |", text)
+        self.assertNotIn("0.00% / +0.00% (1) | +0.03%", text)
+        (line, _) = xm.comparison_line(self.folder, "2026-11-20")
+        self.assertIn("2 identified (1 large, 1 ambiguous ticker(s)), 1 with no traded pair", line)
+
+
 class LateTests(unittest.TestCase):
     """Why a post was seen more than 3 minutes late."""
 
@@ -441,7 +578,8 @@ class OutputTests(unittest.TestCase):
     def test_the_report_has_the_mentions_and_the_late_posts(self):
         text = "\n".join(build(self.data, CFG["xposts"], POSTED + timedelta(hours=2)))
         self.assertIn("## Ticker mentions", text)
-        self.assertIn("| @saylor | large | 1 | +4.00% / +4.00% (1)", text)      # BTC, large
+        # $BTC from the Binance minute log: it moves exactly like BTC (+$10 a minute here)
+        self.assertIn("| @saylor | large | 1 | +0.04% / +0.04% (1) | +0.04% / +0.04% |", text)
         self.assertIn("| @saylor | small | 2 | +4.00% / +4.00% (2)", text)      # WIF and MSTR
         self.assertIn("| @toly | small | 1 |", text)
         self.assertIn("| $STRC | not found |", text)
@@ -456,7 +594,7 @@ class OutputTests(unittest.TestCase):
         (line, _) = xm.comparison_line(self.folder, "2026-11-20")
         self.assertIn("**Ticker mentions**", line)
         self.assertIn("2026-11-20: 5 in 2 post(s), 4 identified (1 large, 2 ambiguous ticker(s)), "
-                      "1 not found", line)
+                      "0 with no traded pair, 1 not found", line)
         self.assertEqual(xm.comparison_line(os.path.join(self.data, "none"), "2026-11-20")[0],
                          "**Ticker mentions** (recording only): none recorded yet.")
 
@@ -466,8 +604,9 @@ class OutputTests(unittest.TestCase):
                        "accounts_watched": ["saylor"]}, fh)
         got = []
         health.add_xposts(lambda *a: got.append(a), self.data, CFG, SEEN + timedelta(hours=1))
-        self.assertIn("ticker mentions today: 5 in 2 post(s), 4 identified, 11 DexScreener "
-                      "request(s), 4 followed now", got[0][2])   # 5 lookups + 2 chains x 3 checks
+        self.assertIn("ticker mentions today: 5 in 2 post(s), 4 identified, 7 DexScreener "
+                      "request(s), 4 followed now", got[0][2])
+        # 4 lookups ($BTC comes from the Binance minute log) + 1 chain (solana) x 3 checks
 
     def test_files_are_pushed(self):
         for path in ("data/xposts/mentions-2027-01-15.csv", "data/xposts/mentions_health.json",

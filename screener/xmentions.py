@@ -8,11 +8,18 @@ only reads the posts the watcher already saved).
    characters, with at least one digit) and EVM addresses (0x + 40 hex characters). At most
    max_per_post (5) per post, the rest are counted as dropped.
 2. Identify, with ONE DexScreener lookup per mention (tried again only when it fails, for
-   lookup_retry_minutes): a cashtag is the pair with the highest liquidity whose base token
-   symbol is exactly the tag; "candidates" is how many different tokens had that symbol in
+   lookup_retry_minutes): a cashtag is the TRADED pair (is_traded: DexScreener gives a 24 h
+   price change, at least MIN_VOLUME_USD of 24 h volume and a liquidity at most
+   MAX_LIQUIDITY_TO_VOLUME times that volume) with the highest liquidity whose base token symbol
+   is exactly the tag; "candidates" is how many different tokens had that symbol in
    DexScreener's search answer (DexScreener answers at most 30 pairs, so it is "at least"); an
-   address is that token. "large": BTC, ETH, SOL, BNB, XRP, DOGE, or a market cap above $5
-   billion at the first check.
+   address is that token's traded pair. With no traded pair the mention is "no traded pair".
+   (Until 2026-12-06 the most liquid pair was taken even when nobody traded it: DexScreener's
+   search is full of fake pools, "BTC" on Solana with $6 billion of "liquidity" and $1 of
+   volume, whose price never moves, so every change was 0.00%.) $BTC, $ETH and $SOL come from
+   the once-a-minute Binance price log instead (data/market; DexScreener has no real pair with
+   those exact symbols): no DexScreener request, no liquidity or volume. "large": BTC, ETH,
+   SOL, BNB, XRP, DOGE, or a market cap above $5 billion at the first check.
 3. Follow: price, liquidity, 24 h volume and market cap at the first check (the lookup, with
    its delay from the post's own time) and about 5, 15 and 60 minutes and 24 hours after the
    post, each at the first check at or after that time if it comes within post_match's
@@ -46,6 +53,13 @@ SOLANA = re.compile(r"(?<![0-9A-Za-z])[1-9A-HJ-NP-Za-km-z]{32,44}(?![0-9A-Za-z])
 LINK = re.compile(r"https?://\S+")
 LARGE_SYMBOLS = ("BTC", "ETH", "SOL", "BNB", "XRP", "DOGE")
 LARGE_MARKET_CAP_USD = 5e9
+# A pair counts as traded (is_traded) with a 24 h price change from DexScreener, at least this
+# much 24 h volume, and a liquidity at most this many times that volume.
+MIN_VOLUME_USD = 1000
+MAX_LIQUIDITY_TO_VOLUME = 1000
+# Cashtags priced from the once-a-minute Binance log (data/market/prices-*.csv), by its column.
+MINUTE_LOG = {"$BTC": "btc_usd", "$ETH": "eth_usd", "$SOL": "sol_usd"}
+MINUTE_LOG_SOURCE = "Binance minute log"
 # (label, minutes after the post)
 CHECKPOINTS = (("5m", 5), ("15m", 15), ("60m", 60), ("24h", 1440))
 VALUES = ("price", "liquidity", "volume_24h", "market_cap")
@@ -58,10 +72,11 @@ COLUMNS = (["post_id", "account", "posted_utc", "seen_utc", "mention", "kind", "
            + [c for label, _ in CHECKPOINTS for c in
               (f"at_{label}_utc", f"price_{label}_usd", f"liquidity_{label}_usd",
                f"volume_24h_{label}_usd", f"market_cap_{label}_usd", f"change_{label}_pct",
-               f"btc_change_{label}_pct")])
-FINAL = ("not found", "lookup failed")
+               f"btc_change_{label}_pct")]
+           + ["price_source"])
+FINAL = ("not found", "lookup failed", "no traded pair")
 COUNTS = ("posts_with_mentions", "mentions", "dropped_by_cap", "identified", "not_found",
-          "lookup_failed", "requests", "errors")
+          "no_traded_pair", "lookup_failed", "requests", "errors")
 
 
 def _utc(text):
@@ -136,6 +151,23 @@ def _liquidity(pair):
     return facts(pair)["liquidity"] or 0
 
 
+def traded(liquidity, volume_24h):
+    """The volume part of is_traded, also usable on the values saved in the mentions files."""
+    if volume_24h is None or volume_24h < MIN_VOLUME_USD:
+        return False
+    return liquidity is None or liquidity <= MAX_LIQUIDITY_TO_VOLUME * volume_24h
+
+
+def is_traded(pair):
+    """A pair whose price can move: DexScreener gives its 24 h price change (it gives none for
+    a pool without trades) and its volume is real next to its liquidity."""
+    change = (pair or {}).get("priceChange") or {}
+    if _num(change.get("h24")) is None:
+        return False
+    f = facts(pair)
+    return traded(f["liquidity"], f["volume_24h"])
+
+
 def _base(pair):
     return (pair or {}).get("baseToken") or {}
 
@@ -146,10 +178,11 @@ def _same(a, b, kind):
 
 
 def choose(kind, mention, pairs):
-    """(pair, candidates) for one mention from DexScreener's pairs; (None, 0) when nothing
-    matches. A cashtag: the highest-liquidity pair whose base symbol is exactly the tag; the
-    candidates are the different tokens with that symbol. An address: that token's
-    highest-liquidity pair (its candidates: the chains it was found on)."""
+    """(pair, candidates) for one mention from DexScreener's pairs: (None, 0) when nothing
+    matches, (None, candidates) when something matches but no pair is traded. A cashtag: the
+    highest-liquidity traded pair whose base symbol is exactly the tag; the candidates are the
+    different tokens with that symbol (traded or not). An address: that token's
+    highest-liquidity traded pair (its candidates: the chains it was found on)."""
     pairs = [p for p in pairs or [] if isinstance(p, dict)]
     if kind == "cashtag":
         tag = mention[1:].upper()
@@ -159,7 +192,8 @@ def choose(kind, mention, pairs):
     if not hits:
         return None, 0
     tokens = {(p.get("chainId"), (_base(p).get("address") or "").lower()) for p in hits}
-    return max(hits, key=_liquidity), len(tokens)
+    live = [p for p in hits if is_traded(p)]
+    return (max(live, key=_liquidity) if live else None), len(tokens)
 
 
 def is_large(symbol, market_cap):
@@ -168,9 +202,10 @@ def is_large(symbol, market_cap):
 
 # ---- BTC from the once-a-minute price log ---------------------------------------
 
-class BtcLog:
-    """BTC's price at a minute from data/market/prices-YYYY-MM-DD.csv (the same minute or up to 2
-    minutes before it). A day is read again when its file changed."""
+class MarketLog:
+    """A price at a minute from data/market/prices-YYYY-MM-DD.csv (the same minute or up to 2
+    minutes before it), by column ("btc_usd", "eth_usd", "sol_usd"). A day is read again when
+    its file changed."""
 
     def __init__(self, folder):
         self.folder, self.days = folder, {}
@@ -188,9 +223,11 @@ class BtcLog:
         try:
             with open(path, newline="") as fh:
                 for row in csv.DictReader(fh):
-                    value = _num(row.get("btc_usd"))
-                    if value and value > 0:
-                        prices.setdefault((row.get("time_utc") or "")[:16], value)
+                    minute = (row.get("time_utc") or "")[:16]
+                    for column in ("btc_usd", "eth_usd", "sol_usd"):
+                        value = _num(row.get(column))
+                        if value and value > 0:
+                            prices.setdefault((minute, column), value)
         except OSError:
             return {}
         self.days[day] = (stamp, prices)
@@ -198,19 +235,22 @@ class BtcLog:
             del self.days[old]
         return prices
 
-    def price(self, when):
+    def price(self, when, column="btc_usd"):
         if when is None:
             return None
         for back in range(3):
             t = when - timedelta(minutes=back)
-            value = self._day(f"{t:%Y-%m-%d}").get(f"{t:%Y-%m-%d %H:%M}")
+            value = self._day(f"{t:%Y-%m-%d}").get((f"{t:%Y-%m-%d %H:%M}", column))
             if value:
                 return value
         return None
 
-    def change(self, start, end):
-        a, b = self.price(start), self.price(end)
+    def change(self, start, end, column="btc_usd"):
+        a, b = self.price(start, column), self.price(end, column)
         return None if not a or not b else (b / a - 1) * 100
+
+
+BtcLog = MarketLog
 
 
 # ---- the recorder -------------------------------------------------------------
@@ -225,7 +265,7 @@ class Mentions:
         os.makedirs(self.folder, exist_ok=True)
         self.api = api
         self.clock = clock or (lambda: datetime.now(timezone.utc))
-        self.btc = BtcLog(os.path.join(data_folder, "market"))
+        self.btc = MarketLog(os.path.join(data_folder, "market"))
         self.max_per_post = self.c.get("mentions_max_per_post", 5)
         self.retry = timedelta(minutes=self.c.get("mentions_lookup_retry_minutes", 10))
         self.lock = threading.Lock()
@@ -352,6 +392,10 @@ class Mentions:
         for row in self._rows():
             if row["status"] != "identified" or self._finished(row):
                 continue
+            if row["price_source"] == MINUTE_LOG_SOURCE:    # Binance log: no request
+                self._checkpoints(row, self._log_pair(row, now), now)
+                self._mark(row)
+                continue
             if self._checkpoints(row, None, now, mark_only=True):
                 due.setdefault(row["chain"], []).append(row)
         for chain, rows in due.items():
@@ -377,8 +421,42 @@ class Mentions:
         if day in self.days:
             self.dirty.add(day)
 
+    def _log_pair(self, row, now):
+        """A pair-like answer from the Binance minute log (price only), or None."""
+        price = self.btc.price(now, MINUTE_LOG[row["mention"]])
+        return {"priceUsd": price} if price else None
+
+    def _identify_from_log(self, row, now):
+        column = MINUTE_LOG[row["mention"]]
+        price = self.btc.price(now, column)
+        if not price:
+            seen = _utc(row["seen_utc"]) or now
+            if now - seen > self.retry:
+                row["status"] = "lookup failed"
+                self._count(now, "lookup_failed")
+                self._mark(row)
+            return
+        posted = _utc(row["posted_utc"]) or _utc(row["seen_utc"]) or now
+        row.update(status="identified", chain="binance", symbol=row["mention"][1:],
+                   name=row["mention"][1:] + "USDT", candidates="1", large="yes",
+                   price_source=MINUTE_LOG_SOURCE, first_check_utc=_iso(now),
+                   first_check_delay_seconds=f"{(now - posted).total_seconds():.0f}",
+                   price_first_usd=_cell(price),
+                   change_1h_at_first_check_pct=_cell(
+                       self.btc.change(now - timedelta(hours=1), now, column), "{:.3f}"),
+                   btc_change_1h_before_post_pct=_cell(
+                       self.btc.change(posted - timedelta(hours=1), posted), "{:.3f}"),
+                   btc_change_1h_before_first_check_pct=_cell(
+                       self.btc.change(now - timedelta(hours=1), now), "{:.3f}"))
+        self._count(now, "identified")
+        self._checkpoints(row, {"priceUsd": price}, now)
+        self._mark(row)
+
     def _identify(self, row, now):
         kind, mention = row["kind"], row["mention"]
+        if kind == "cashtag" and mention in MINUTE_LOG:
+            self._identify_from_log(row, now)
+            return
         try:
             if kind == "cashtag":
                 pairs = self.api.search_pairs(mention[1:])
@@ -400,14 +478,14 @@ class Mentions:
         pair, candidates = choose(kind, mention, pairs)
         row["candidates"] = str(candidates)
         if pair is None:
-            row["status"] = "not found"
-            self._count(now, "not_found")
+            row["status"] = "no traded pair" if candidates else "not found"
+            self._count(now, "no_traded_pair" if candidates else "not_found")
             self._mark(row)
             return
         base = _base(pair)
         f = facts(pair)
         posted = _utc(row["posted_utc"]) or _utc(row["seen_utc"]) or now
-        row.update(status="identified", chain=pair.get("chainId") or "",
+        row.update(status="identified", chain=pair.get("chainId") or "", price_source="DexScreener",
                    token_address=base.get("address") or "", pair_address=pair.get("pairAddress") or "",
                    symbol=(base.get("symbol") or "")[:40], name=(base.get("name") or "")[:80],
                    large="yes" if is_large(base.get("symbol"), f["market_cap"]) else "no",
@@ -495,6 +573,53 @@ def read_rows(folder, first_day=None):
     return out
 
 
+RECOMPUTED = "recomputed"
+
+
+def review(rows, market):
+    """Rows as the report counts them (copies). Rows saved before the 2026-12-06 fix (no
+    price_source) are corrected where the saved data allows: $BTC, $ETH and $SOL get their
+    prices again from the Binance minute log at the same real times (`market`: a MarketLog);
+    a row whose pair was not traded (its saved first-check volume and liquidity fail `traded`)
+    becomes "no traded pair": its price never moved, and the saved data cannot say what a
+    traded pair would have done. Each corrected row has recomputed = "yes"."""
+    out = []
+    for r in rows:
+        r = dict(r)
+        old = r.get("status") == "identified" and not r.get("price_source")
+        if old and r.get("kind") == "cashtag" and r.get("mention") in MINUTE_LOG:
+            column = MINUTE_LOG[r["mention"]]
+            first = _utc(r.get("first_check_utc"))
+            base = market.price(first, column)
+            r.update(chain="binance", symbol=r["mention"][1:], large="yes", candidates="1",
+                     price_source=MINUTE_LOG_SOURCE, recomputed="yes",
+                     price_first_usd=_cell(base),
+                     change_1h_at_first_check_pct=_cell(
+                         market.change(first - timedelta(hours=1), first, column)
+                         if first else None, "{:.3f}"))
+            for label, _ in CHECKPOINTS:
+                at = r.get(f"at_{label}_utc") or ""
+                for key in VALUES:
+                    r[f"{key}_{label}_usd"] = ""
+                r[f"change_{label}_pct"] = ""
+                when = _utc(at) if at and at != "missed" else None
+                price = market.price(when, column) if when else None
+                if price:
+                    r[f"price_{label}_usd"] = _cell(price)
+                    if base:
+                        r[f"change_{label}_pct"] = f"{(price / base - 1) * 100:.3f}"
+        elif old and not traded(_num(r.get("liquidity_first_usd")),
+                                _num(r.get("volume_24h_first_usd"))):
+            r.update(status="no traded pair", recomputed="yes")
+        out.append(r)
+    return out
+
+
+def _market_for(folder):
+    """The Binance minute log next to the xposts folder (data/market)."""
+    return MarketLog(os.path.join(os.path.dirname(os.path.abspath(folder)), "market"))
+
+
 def _stat(values):
     if not values:
         return None
@@ -505,11 +630,14 @@ def report_lines(folder, now, days=7):
     """The "Ticker mentions" section of data/xposts/report.md."""
     cutoff = f"{now - timedelta(days=days):%Y-%m-%d}"
     rows = [r for r in read_rows(folder, cutoff) if (r.get("posted_utc") or "")[:10] >= cutoff]
+    rows = review(rows, _market_for(folder))
     lines = ["## Ticker mentions", "",
              f"Recording only (screener/xmentions.py), the last {days} days. Cashtags, Solana "
              "and EVM addresses in the saved posts (at most 5 a post), each looked up once on "
-             "DexScreener. Changes are from the price at the first check (not the post's own "
-             "time); BTC is over the same real times, from the once-a-minute price log. "
+             "DexScreener (only a pair that is traded; \"no traded pair\" when none is), $BTC, "
+             "$ETH and $SOL from the Binance minute log. Changes are from the price at the first "
+             "check (not the post's own time); BTC is over the same real times, from the "
+             "once-a-minute price log. "
              "\"large\": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of "
              "mentions says nothing yet; a mention is not a cause.", ""]
     if not rows:
@@ -520,6 +648,16 @@ def report_lines(folder, now, days=7):
         status[r.get("status") or "?"] = status.get(r.get("status") or "?", 0) + 1
     lines += [f"{len(rows)} mention(s) in {len({r.get('post_id') for r in rows})} post(s): "
               + ", ".join(f"{n} {s}" for s, n in sorted(status.items())) + ".", ""]
+    fixed = [r for r in rows if r.get("recomputed") == "yes"]
+    if fixed:
+        logged = sum(1 for r in fixed if r.get("price_source") == MINUTE_LOG_SOURCE)
+        lines += [f"Corrected here from the saved files ({len(fixed)} mention(s) recorded before "
+                  "the 2026-12-06 fix, when the most liquid pair was taken even if nobody traded "
+                  f"it, so its price never moved and every change read 0.00%): {logged} $BTC/"
+                  "$ETH/$SOL mention(s) recomputed from the Binance minute log at the same "
+                  f"times; {len(fixed) - logged} on an untraded pool now counted as \"no traded "
+                  "pair\" (left out of the averages: the saved data cannot say what a traded "
+                  "pair did).", ""]
     head = "| Account | Coins | Mentions | " + " | ".join(
         f"{label} coin avg / median (n) | {label} BTC avg / median" for label in ("5m", "15m", "60m"))
     lines += [head + " |", "|---|---|---|" + "---|---|" * 3]
@@ -551,14 +689,17 @@ def report_lines(folder, now, days=7):
                     reverse=True)[:30]:
         delay = _num(r.get("first_check_delay_seconds"))
         cells = []
+        usable = r.get("status") == "identified"
         for label, _ in CHECKPOINTS:
             at, change = r.get(f"at_{label}_utc") or "", _num(r.get(f"change_{label}_pct"))
-            cells.append("missed" if at == "missed" else
+            cells.append("–" if not usable else "missed" if at == "missed" else
                          f"{change:+.1f}%" if change is not None else "–")
-        h1 = _num(r.get("change_1h_at_first_check_pct"))
+        h1 = _num(r.get("change_1h_at_first_check_pct")) if usable else None
         coin = (r.get("symbol") or r.get("status") or "").replace("|", "/")
         if r.get("chain"):
             coin += f" ({r['chain']})"
+        if not usable and r.get("status") not in ("not found", "pending"):
+            coin = f"{r.get('status')}: {coin}" if r.get("symbol") else r.get("status") or ""
         lines.append(f"| {(r.get('posted_utc') or '')[:16].replace('T', ' ')} | @{r.get('account')} "
                      f"| {(r.get('mention') or '')[:14]} | {coin[:40]} | {r.get('candidates') or '–'} "
                      f"| {r.get('large') or '–'} | "
@@ -569,7 +710,7 @@ def report_lines(folder, now, days=7):
 
 def comparison_line(folder, day):
     """The daily comparison's "Ticker mentions" line: the day and since the start."""
-    rows = read_rows(folder)
+    rows = review(read_rows(folder), _market_for(folder))
     if not rows:
         return ["**Ticker mentions** (recording only): none recorded yet.", ""]
 
@@ -578,9 +719,10 @@ def comparison_line(folder, day):
         large = sum(1 for r in found if r.get("large") == "yes")
         ambiguous = sum(1 for r in found if (_num(r.get("candidates")) or 0) > 1)
         not_found = sum(1 for r in subset if r.get("status") == "not found")
+        untraded = sum(1 for r in subset if r.get("status") == "no traded pair")
         return (f"{len(subset)} in {len({r.get('post_id') for r in subset})} post(s), "
                 f"{len(found)} identified ({large} large, {ambiguous} ambiguous ticker(s)), "
-                f"{not_found} not found")
+                f"{untraded} with no traded pair, {not_found} not found")
     today = [r for r in rows if (r.get("seen_utc") or "").startswith(day)]
     return [f"**Ticker mentions** (recording only; cashtags and token addresses in the X posts, "
             f"followed on DexScreener for 24 h): {day}: {part(today)} | since the start: "

@@ -1509,6 +1509,10 @@ label = "viral v1"
 folder = "viral/v1"
 stop_loss_pct = 25
 max_hold_minutes = 60
+# Stopped on 2026-12-06: 9 closed paper trades, all losses (-$50.11). stopped = true: no new
+# buys; its open positions (none at the time) finish under the exits. The flagging
+# (name_burst, watchlist_match, post_match) and every recording keep running.
+stopped = true
 
 # The watchlist: well-known people and brands that meme coins are named after. A token matches
 # when its normalized symbol equals a term ("TRUMP", "$trump"), or a term's words appear as
