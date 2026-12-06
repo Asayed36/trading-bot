@@ -1,20 +1,19 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 23:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-06 00:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-270 post(s), 488 matching launch(es).
+254 post(s), 471 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-14 mention(s) in 9 post(s): 14 identified.
+13 mention(s) in 8 post(s): 13 identified.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | +0.00% / +0.00% (1) | -0.22% / -0.22% | +0.00% / +0.00% (1) | +0.90% / +0.90% | +0.00% / +0.00% (1) | +3.17% / +3.17% |
 | @blknoiz06 | small | 5 | +0.00% / +0.00% (4), 1 missed | +0.15% / -0.28% | +0.00% / +0.00% (4), 1 missed | +0.59% / +0.56% | +0.00% / +0.00% (4), 1 missed | +0.78% / +0.30% |
-| @justinsuntron | small | 1 | +0.00% / +0.00% (1) | +0.04% / +0.04% | +0.00% / +0.00% (1) | +0.41% / +0.41% | +0.00% / +0.00% (1) | +0.32% / +0.32% |
 | @saylor | large | 1 | +0.00% / +0.00% (1) | -0.02% / -0.02% | +0.00% / +0.00% (1) | +0.02% / +0.02% | +0.00% / +0.00% (1) | -0.90% / -0.90% |
 | @saylor | small | 6 | +0.00% / +0.00% (6) | -0.01% / -0.03% | -0.01% / +0.00% (6) | -0.04% / +0.00% | -0.20% / +0.00% (6) | -0.22% / -0.12% |
 
@@ -35,7 +34,6 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -59.8% |
 | 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | +8.6% |
 | 2026-11-30 13:03 | @saylor | $BTC | BTC (solana) | 29 | yes | 0.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
-| 2026-11-28 15:36 | @justinsuntron | 0x4f8e5de400de | USDD (ethereum) | 1 | no | 1.8 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 
 ## Posts seen late
 
@@ -43,203 +41,20 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 15 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 18 | 10 | 10 other | 1342: 1342 per-account limit |
-| @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4728: 4728 per-account limit |
-| @justinsuntron | 41 | 3 | 3 other | 1208: 1208 per-account limit |
-| @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 24 | 15 | 15 other | 1363: 1363 per-account limit |
+| @cz_binance | 17 | 1 | 1 other | 274: 274 per-account limit |
+| @elonmusk | 47 | 33 | 33 other | 4051: 4051 per-account limit |
+| @justinsuntron | 35 | 2 | 2 other | 958: 958 per-account limit |
+| @mrbeast | 3 | 0 | – | – |
+| @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 24 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 17 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 5001: 5000 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 10 | 0 | – | – |
+| @saylor | 16 | 0 | – | – |
+| @toly | 47 | 38 | 38 other | 4336: 4335 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 6 | 0 | – | – |
 
 ## Posts and the launches after them
-
-## @elonmusk 2026-11-28 00:54:09 UTC (post 2126479727066272164)
-> Extremely troubling https://t.co/36CuHTvPxY
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-28 01:18:35 UTC (post 2126485875534225887)
-> 👑👑👑 https://t.co/9yBBEKIQVz
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-28 01:19:05 UTC (post 2126486002919494134)
-> Great to visit the @BitkubOfficial team in Bangkok. Thanks for the welcome. 🇹🇭 https://t.co/5N3DqhfVH1
-
-No matching launch in the next 10 minutes.
-
-## @cz_binance 2026-11-28 06:20:45 UTC (post 2126561915925414299)
-> Joining @ellazhang516 for a fireside chat at EASY Residency Season 5 Demo Day today, 2:45 PM Bangkok time. Watch live 👇 https://t.co/VOfe0xB
-
-No matching launch in the next 10 minutes.
-
-## @cz_binance 2026-11-28 06:43:47 UTC (post 2126567714625880064)
-> Users on affected iOS versions (18.4–18.7) will see this warning pop up across most of our ecosystem apps and websites where OS detection is
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-28 06:53:13 UTC (post 2126570086857388528)
-> 来试试 USDD 原生以太坊支持吧！ https://t.co/0WxdpHEoDM
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-28 07:23:00 UTC (post 2126577582841954410)
-> Today's WLFI episode is just another rerun of insider circular lending to cash out, unauthorized insider selling, the illegal freezing of in
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-28 07:23:59 UTC (post 2126577829307654434)
-> 今天这起 WLFI 事件，不过是内部循环借贷套现、内部人违规出售、违法冻结投资者资产以及投资者欺诈的又一次上演。我呼吁各大交易所、监管机构、司法机关和法院，尽快对 WLFI 和 USD1
-
-No matching launch in the next 10 minutes.
-
-## @VitalikButerin 2026-11-28 07:24:38 UTC (post 2126577995205017693)
-> I think the complaints of people who are unhappy about EIP-8037 breaking a few contracts are valid and very reasonable. We do NOT want an Et
-
-No matching launch in the next 10 minutes.
-
-## @VitalikButerin 2026-11-28 08:01:36 UTC (post 2126587296770388168)
-> we need to make our digital landscape more mountainous https://t.co/sOzO4QbUzI
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-28 08:18:57 UTC (post 2126591663044956221)
-> Your only competition in Crypto is your own impatience. Master that and you will win beyond your wildest dreams.
-
-No matching launch in the next 10 minutes.
-
-## @VitalikButerin 2026-11-28 08:53:16 UTC (post 2126600301142765627)
-> Contra @slatestarcodex on SURA https://t.co/3XP3NdqtQW I'm only medium-confident in all of this; I don't trust anyone who's confident about 
-
-No matching launch in the next 10 minutes.
-
-## @VitalikButerin 2026-11-28 08:57:48 UTC (post 2126601440793874456)
-> https://t.co/tUrzjU9Xbg
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-28 11:24:34 UTC (post 2126638374861541497)
-> As the gap in technical capability between Man and Machine widens, Man will have no choice but to merge with Machine, just to keep up.
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-28 13:31:15 UTC (post 2126670256575770990)
-> Don't let your nihilism, impatience and short-termism cause you to miss out on the most important financial phenomenon of this century. Buy 
-
-No matching launch in the next 10 minutes.
-
-## @a1lon9 2026-11-28 14:28:59 UTC (post 2126684787679096858)
-> In just over a month since launch, the Pumpfun app has become the fastest growing perps trading interface. https://t.co/1M24Y4xWrg
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-28 15:36:19 UTC (post 2126701732608790899)
-> ethereum:0x4f8e5de400de08b164e7421b3ee387f461becd1a with ETH/WSTETH/WBTC vault https://t.co/mj89RtnAdC
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-28 15:53:06 UTC (post 2126705954825646299)
-> Right now is the most exciting period in crypto. Right now is where the best entries, best DCAs are done. Right now is where the Strongest C
-
-No matching launch in the next 10 minutes.
-
-## @MrBeast 2026-11-28 17:07:47 UTC (post 2126724748398952507)
-> I gave a man and a woman this Lamborghini but to keep it they had to drive it around the entire world. Think they completed the journey? htt
-
-No matching launch in the next 10 minutes.
-
-## @saylor 2026-11-28 17:29:41 UTC (post 2126730262054883547)
-> ₿reak Free https://t.co/4PAjlJNwTH
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-28 18:37:42 UTC (post 2126747376102859008)
-> Bug Bounty, round 4! There is a ton more surface area to hack, even an always on amm to drain. You eat what you kill 🥩🥩🥩 https://t.co/dQa9Jb
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-28 18:59:18 UTC (post 2126752814621933698)
-> ⏰⏰⏰ https://t.co/Jleeqonv13
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-28 19:21:00 UTC (post 2126758272741028181)
-> Anthropic will invent a pill that makes you feel like you live in a California coastal home that’s fully paid off with property taxes priced
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 105 s | PAID | paid off | paid | price not recorded |  |  |  |  |
-| 112 s | ORANGE | The Orange Pill | pill | price not recorded |  |  |  |  |
-| 192 s | ORANGE | The Orange Pill | pill | -78% | -78% | -78% | -78% | +39% (10 s) |
-| 282 s | ORANGE | The Orange Pill | pill | +0% | +0% | +0% | +0% | +0% (1 s) |
-| 543 s | Anthropic | Anthropic official | anthropic | -0% | -1% | -23% | +81% | +81% (2512 s) |
-| 598 s | ORANGE | THE ORANGE PILL | pill | price not recorded |  |  |  |  |
-
-## @MustStopMurad 2026-11-28 19:45:49 UTC (post 2126764519024148662)
-> The next Trillion Dollar asset won't be a new Company. The next Trillion Dollar asset won't be a new Blockchain. The next Trillion Dollar As
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-28 21:03:31 UTC (post 2126784075163967704)
-> We should be in the golden age of defi. I can build the most complex defi products in lean and have it prove that my bug bounty is impossibl
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 150 s | GAOD | Golden Age of Defi | defi, golden | price not recorded |  |  |  |  |
-| 355 s | LI | Lean Inu | lean | -32% | -32% | -32% | -32% | +9% (2 s) |
-| 403 s | LI | Lean Inu | lean | price not recorded |  |  |  |  |
-
-## @elonmusk 2026-11-28 21:29:46 UTC (post 2126790680169112061)
-> Follow the money: USAID bought thousands of journalists with your taxpayer dollars! https://t.co/g7x9gq4WES
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 54 s | MONEY | Follow the money | follow, money | price not recorded |  |  |  |  |
-| 386 s | KarenBench | I Bought The Domain | bought | +0% | +0% | +0% | +0% | +21% (0 s) |
-| 399 s | KarenBench | I Bought The Domain | bought | price not recorded |  |  |  |  |
-| 399 s | KarenBench | I Bought The Domain | bought | price not recorded |  |  |  |  |
-
-## @toly 2026-11-28 21:46:04 UTC (post 2126794783339458773)
-> ❌nbbo ✅solana https://t.co/87ADBEynfk
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-28 22:20:35 UTC (post 2126803467662426393)
-> There is a purpose to hall monitors https://t.co/OM3VPj4d48
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 143 s | HMON | HALL MONITOR 2.0 | hall | +96% | +96% | +96% | +96% | +101% (25 s) |
-| 242 s | monitor | hall monitor | hall | +0% | +0% | +0% | +0% | +0% (0 s) |
-
-## @elonmusk 2026-11-28 22:46:17 UTC (post 2126809937158255086)
-> Exactly https://t.co/gya3qQ1nbj
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-28 23:00:19 UTC (post 2126813465587138885)
-> Working as intended Who’s intention? Never mind …
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 13 s | intended | Working as intended | intended, working | price not recorded |  |  |  |  |
-| 29 s | INTENTION | intention | intention | price not recorded |  |  |  |  |
-| 32 s | INTENTION | Intention coin | intention | price not recorded |  |  |  |  |
-
-## @elonmusk 2026-11-28 23:01:50 UTC (post 2126813848846123230)
-> Starlink helps connect schools https://t.co/fT380DEQcp
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-28 23:43:49 UTC (post 2126824413571985785)
-> The Most Unique Financial Movement Join our Spaces Tomorrow Sunday (Nov 29) 2pm EST / 7pm UTC Set your reminder below👇 https://t.co/rHv9rOcu
-
-No matching launch in the next 10 minutes.
 
 ## @toly 2026-11-29 00:40:47 UTC (post 2126838750500335916)
 > Literally cannot be hacked. $420.69 on the line https://t.co/CWwDGmbBIy https://t.co/86AfY270N6
@@ -2507,6 +2322,26 @@ No matching launch in the next 10 minutes.
 
 No matching launch in the next 10 minutes.
 
+## @elonmusk 2026-12-05 16:18:10 UTC (post 2129248977014988852)
+> Great interview https://t.co/r56Nun9uM5
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-05 17:32:32 UTC (post 2129267691852796382)
+> Counter point: gates seems like a huge pos as a person and despite this Windows was $200 while Unix was $2000, neither Sun or Apple or Netsc
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-05 17:41:44 UTC (post 2129270007456768012)
+> Clav accidentally publishing a 4d Poincaré conjecture proof was not in my bingo card.
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-05 17:51:53 UTC (post 2129272563310239873)
+> Next year will be even bigger https://t.co/LiEx4ndt4d
+
+No matching launch in the next 10 minutes.
+
 ## @Pumpfun 2026-12-05 17:53:30 UTC (post 2129272967414853664)
 > New chart tools for perps on Pumpfun - Hold the chart, drag to your price to set a scale in or trailing stop order - Turn on Popular levels 
 
@@ -2517,8 +2352,50 @@ No matching launch in the next 10 minutes.
 
 No matching launch in the next 10 minutes.
 
+## @toly 2026-12-05 18:12:43 UTC (post 2129277806643483127)
+> The end of ivory towers. Everyone is a cryptographer. We need open source models that are trained in the open, otherwise we replace one set 
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-05 18:23:07 UTC (post 2129280423226380508)
+> Did a walkthrough of SpaceX Colossus 1 &amp; 2 last night and then our Duke powerplant &amp; Colossus 2 again this morning. They look amazin
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 355 s | $MORNING | BTC Morning | morning | +1% | +1% | +1% | +1% | +14% (10 s) |
+
 ## @MustStopMurad 2026-12-05 18:24:34 UTC (post 2129280786562167142)
 > spx6900 is the single best investment you can make in all of Crypto right now. Mark my words, bookmark and revisit this tweet in 3 years.
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-05 18:32:58 UTC (post 2129282899773960357)
+> Try 𝕏 Money. It is secure and awesome. https://t.co/iLvQUhSOQU
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-05 19:01:49 UTC (post 2129290161989042477)
+> Super Heavy https://t.co/8USpt41pXU
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-05 19:06:10 UTC (post 2129291255980888123)
+> 🚀 https://t.co/ozXgnm2IU8
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-05 19:18:03 UTC (post 2129294247010693367)
+> AI is leveling the playing field for retail traders access to information is becoming less of an edge. the real differentiator will be how y
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-05 19:29:50 UTC (post 2129297211137892862)
+> we are living through accelerando and we get to trade it with 100x leverage
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-05 19:56:44 UTC (post 2129303983185645994)
+> true facts https://t.co/rquTnvvNAO
 
 No matching launch in the next 10 minutes.
 
@@ -2527,8 +2404,28 @@ No matching launch in the next 10 minutes.
 
 No matching launch in the next 10 minutes.
 
+## @blknoiz06 2026-12-05 21:28:00 UTC (post 2129326948631323051)
+> i don't think most people should trade full-time having a steady source of income is an underrated edge in trading, it gives you the flexibi
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-05 23:04:34 UTC (post 2129351253419549089)
+> Based https://t.co/Y1T02naNtU
+
+No matching launch in the next 10 minutes.
+
 ## @MustStopMurad 2026-12-05 23:08:30 UTC (post 2129352240603316638)
 > Best Crypto Assets in the Post-AI, Post-Quantum World Join our Spaces Tomorrow Sunday (Dec 6) 2pm EST / 7pm UTC Set your reminder below👇 htt
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-05 23:12:30 UTC (post 2129353247991517279)
+> 🚂🚂🚂 https://t.co/YPmM01FWXD
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-06 00:15:00 UTC (post 2129368975733625122)
+> understanding market psychology is a massive edge in trading euphoria near market tops typically signals that most buyers are already positi
 
 No matching launch in the next 10 minutes.
 
