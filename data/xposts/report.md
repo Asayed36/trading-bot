@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-06 01:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-06 02:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-256 post(s), 471 matching launch(es).
+257 post(s), 471 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,7 +42,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 24 | 15 | 15 other | 1393: 1393 per-account limit |
+| @blknoiz06 | 24 | 15 | 15 other | 1423: 1423 per-account limit |
 | @cz_binance | 18 | 1 | 1 other | 274: 274 per-account limit |
 | @elonmusk | 47 | 33 | 33 other | 4051: 4051 per-account limit |
 | @justinsuntron | 35 | 2 | 2 other | 958: 958 per-account limit |
@@ -51,7 +51,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 25 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 16 | 0 | – | – |
-| @toly | 47 | 38 | 38 other | 4336: 4335 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4340: 4339 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 6 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2436,6 +2436,11 @@ No matching launch in the next 10 minutes.
 
 ## @cz_binance 2026-12-06 01:27:35 UTC (post 2129387241827074356)
 > Good summary. I know I discussed option 2 on a podcast before, but I'm not married to it. For the record, All three options are fine with me
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-06 02:20:12 UTC (post 2129400486487089421)
+> 👑👑👑 https://t.co/kgUeC5j7V3
 
 No matching launch in the next 10 minutes.
 
