@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-05 22:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-05 23:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-269 post(s), 488 matching launch(es).
+270 post(s), 488 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,16 +44,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 18 | 10 | 10 other | 1312: 1312 per-account limit |
+| @blknoiz06 | 18 | 10 | 10 other | 1342: 1342 per-account limit |
 | @cz_binance | 19 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4698: 4698 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4728: 4728 per-account limit |
 | @justinsuntron | 41 | 3 | 3 other | 1208: 1208 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 36 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
+| @muststopmurad | 37 | 0 | – | 8: 7 per-account limit, 1 X error or pause |
 | @pumpfun | 24 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 17 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4971: 4970 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 5001: 5000 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2524,6 +2524,11 @@ No matching launch in the next 10 minutes.
 
 ## @a1lon9 2026-12-05 20:20:42 UTC (post 2129310011897897200)
 > The $1,000,000 per day Callout Rewards pot has the most egalitarian distribution we’ve ever had, meaning smaller traders are going to eat mo
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-05 23:08:30 UTC (post 2129352240603316638)
+> Best Crypto Assets in the Post-AI, Post-Quantum World Join our Spaces Tomorrow Sunday (Dec 6) 2pm EST / 7pm UTC Set your reminder below👇 htt
 
 No matching launch in the next 10 minutes.
 
