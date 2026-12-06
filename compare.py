@@ -203,7 +203,9 @@ def main():
             if v.get("enabled", True):
                 strategies.append((v.get("label") or f"viral {v['name']}",
                                    os.path.join(folder, v["folder"]), vc["round_trip_cost_pct"]))
-        extra += viral_lines(os.path.join(folder, vc.get("folder", "viral")), day)
+        extra += viral_lines(os.path.join(folder, vc.get("folder", "viral")), day,
+                             [v.get("label") or f"viral {v['name']}" for v in vc.get("versions", [])
+                              if v.get("enabled", True) and v.get("stopped")])
     if cfg.get("xposts", {}).get("enabled") and cfg["xposts"].get("mentions", True):
         # The X post watcher's ticker mentions (your server, pushed hourly; recording only).
         extra += mention_comparison(os.path.join(folder, cfg["xposts"].get("folder", "xposts")),

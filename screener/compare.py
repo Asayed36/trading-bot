@@ -288,10 +288,11 @@ def liquid_filter_lines(versions, day):
     return lines + [""] if lines else []
 
 
-def viral_lines(folder, day):
+def viral_lines(folder, day, stopped_versions=()):
     """Under the table, for the viral experiment: the tokens flagged by name_burst and by
     watchlist_match (a token can be both), how many of each reached the liquidity needed, and
-    how many were bought, on `day` and since the start (its flags-YYYY-MM-DD.csv files)."""
+    how many were bought, on `day` and since the start (its flags-YYYY-MM-DD.csv files). A
+    line says which paper versions are stopped (no new buys) while the flagging goes on."""
     rows = []
     try:
         names = sorted(n for n in os.listdir(folder)
@@ -300,8 +301,11 @@ def viral_lines(folder, day):
         names = []
     for name in names:
         rows += _csv_rows(os.path.join(folder, name))
+    note = ([f"**Viral paper buying stopped:** {', '.join(stopped_versions)} (no new buys; "
+             "the flagging and recording keep running, and a flagged token is recorded but not "
+             "bought).", ""] if stopped_versions else [])
     if not rows:
-        return ["**Viral flags:** none recorded yet.", ""]
+        return note + ["**Viral flags:** none recorded yet.", ""]
 
     def part(subset):
         out = []
@@ -336,7 +340,7 @@ def viral_lines(folder, day):
                         f"or symbol matched a word of an X post within 10 minutes of it): {day}: "
                         f"{matched(today, dropped.get(day, 0))} | since the start: "
                         f"{matched(rows, sum(dropped.values()))}"]
-    return lines
+    return note + lines
 
 
 def closed_trades(folder):

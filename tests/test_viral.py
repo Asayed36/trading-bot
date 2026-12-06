@@ -22,9 +22,13 @@ from screener import pumpfeed as pf  # noqa: E402
 from screener import viral as vr  # noqa: E402
 from screener.launch_record import LaunchRecorder  # noqa: E402
 from screener.settings import HERE, load_config  # noqa: E402
+from tests import running  # noqa: E402
 from tests.test_launch_record import create_line, key  # noqa: E402
 
-CFG = load_config()
+# v1 is stopped in config.toml (2026-12-06): the tests of its buying rules run it again; the
+# stopping itself is tested with the real config (StoppedTests).
+CFG = running(load_config())
+REAL = load_config()
 T0 = 1_800_000_000          # 2027-01-15 08:00:00 UTC
 DAY = 86400
 MIN = 60
@@ -350,6 +354,38 @@ class CheckTests(Base):
         self.assertEqual(again.memory.since, v.memory.since)
 
 
+class StoppedTests(CheckTests):
+    """config.toml as it is: v1 stopped on 2026-12-06 (9 closed trades, all losses). The
+    flagging, the checks and the recording go on; nothing is bought."""
+
+    def viral(self, cfg=None, history=True):
+        return super().viral(cfg or REAL, history)
+
+    def test_v1_is_stopped_in_the_real_config(self):
+        (v1,) = [v for v in REAL["viral"]["versions"] if v["name"] == "v1"]
+        self.assertIs(v1.get("stopped"), True)
+        self.assertNotIn("stopped", [v for v in CFG["viral"]["versions"] if v["name"] == "v1"][0])
+
+    def test_a_flagged_token_at_the_liquidity_is_recorded_but_not_bought(self):
+        v = self.flagged()
+        self.assertFalse(self.trader(v).buying)
+        self.assertEqual(v.to_check(T0 + 60), ["m1"])          # still checked
+        v.apply([pair("m1", liquidity=80_000, price="0.002")], T0 + 60)
+        v.save(T0 + 61)
+        self.assertEqual(self.trader(v).open_positions, [])
+        self.assertEqual(rows(self.folder("v1", "journal.csv")), [])
+        f = self.flags()["m1"]
+        self.assertEqual((f["by_watchlist"], f["reached_liquidity_utc"], f["max_liquidity_usd"],
+                          f["bought_utc"], f["bought_by"]),
+                         ("yes", "2027-01-15T08:01:00Z", "80000", "", ""))
+
+    # (CheckTests' buying tests are for a running v1; here they are replaced by the test above)
+    test_at_the_liquidity_v1_buys_ten_dollars_with_slippage_once = None
+    test_an_open_position_is_checked_with_the_flags = None
+    test_everything_sold_after_60_minutes_with_the_costs = None
+    test_stop_loss_at_minus_25 = None
+
+
 class RunnerTests(Base):
     def runner(self, api):
         cfg = copy.deepcopy(CFG)
@@ -462,7 +498,7 @@ class ReportTests(Base):
         from unittest import mock
         import compare
         self.make_results()
-        cfg = dict(CFG, files={"data_folder": self.d})
+        cfg = dict(REAL, files={"data_folder": self.d})     # the real config: v1 is stopped
         with mock.patch.object(compare, "load_config", lambda: cfg), \
                 mock.patch.dict(os.environ, {"GITHUB_TOKEN": "", "GITHUB_REPOSITORY": ""}), \
                 mock.patch("sys.argv", ["compare.py", "--date", "2027-01-15"]), \
@@ -470,10 +506,14 @@ class ReportTests(Base):
             self.assertEqual(compare.main(), 0)
         text = out.getvalue()
         header = next(x for x in text.splitlines() if x.startswith("| | main"))
-        self.assertTrue(header.rstrip().endswith("| viral v1 |"), header)
-        self.assertIn("| viral v1 | 0 |", text)                       # in the checklist
+        self.assertTrue(header.rstrip().endswith("| viral v1 (stopped) |"), header)
+        checklist = text.split("### Real-money checklist")[1].split("###")[0]
+        self.assertNotIn("viral v1", checklist)        # a stopped strategy leaves the checklist
+        self.assertIn("**Viral paper buying stopped:** viral v1 (no new buys; the flagging and "
+                      "recording keep running", text)
         self.assertIn("**Viral flags**", text)
-        self.assertIn("| viral: server |", text)
+        self.assertIn("| viral: server | ✅", text)
+        self.assertIn("(stopped: no new buys)", text)
 
     def test_the_health_row(self):
         from screener.health import INFO, OK, WARN, add_viral
