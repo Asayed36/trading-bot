@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-06 06:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-06 07:30 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-260 post(s), 471 matching launch(es).
+262 post(s), 471 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,16 +42,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 24 | 15 | 15 other | 1543: 1543 per-account limit |
-| @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 47 | 33 | 33 other | 4051: 4051 per-account limit |
+| @blknoiz06 | 24 | 15 | 15 other | 1573: 1573 per-account limit |
+| @cz_binance | 22 | 1 | 1 other | 274: 274 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4069: 4069 per-account limit |
 | @justinsuntron | 35 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 25 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4460: 4459 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4490: 4489 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 6 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2456,6 +2456,16 @@ No matching launch in the next 10 minutes.
 
 ## @cz_binance 2026-12-06 05:32:49 UTC (post 2129448956698698089)
 > 👇 https://t.co/6fshB8VHKf
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-06 06:53:46 UTC (post 2129469330492727695)
+> True https://t.co/bjRVhRqQbY
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-06 07:21:42 UTC (post 2129476360980898209)
+> Lets use AI to find better encryption algos. https://t.co/C6FsbzW1SO
 
 No matching launch in the next 10 minutes.
 
