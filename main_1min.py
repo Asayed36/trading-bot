@@ -449,6 +449,7 @@ class MainOneMinute:
         except Exception as exc:           # the candidate log can't be read: buy nothing
             log.info("liquid buys skipped this minute: %s", exc)
             return
+        market = None                      # the market backdrop, asked once this minute if needed
         for r in first:
             why = entry_problem(r, now, minimum)
             if why:
@@ -458,7 +459,9 @@ class MainOneMinute:
                 lt = ltraders[lv.name]
                 problems = []
                 if lv.entry and lt.can_buy(r.address):       # the version's own entry filter
-                    problems = entry_filter_problems(r, now, lv.entry)
+                    if market is None and lv.needs_market:
+                        market = self._market()
+                    problems = entry_filter_problems(r, now, lv.entry, market)
                     if problems:
                         count_entry(lt.state, now, problems, False)
                         counts[f"{lv.name} filtered"] = counts.get(f"{lv.name} filtered", 0) + 1
@@ -473,6 +476,16 @@ class MainOneMinute:
                                  f"${r.price:.10g}")
         for lv in self.liquid:
             ltraders[lv.name].save()
+
+    @staticmethod
+    def _market():
+        """The market backdrop's values now (screener/backdrop.py, cached 15 minutes), for a
+        liquid version's entry filter (l7). Empty when unknown: that version then buys nothing."""
+        source = PaperTrader.backdrop
+        try:
+            return dict(source() or {}) if source else {}
+        except Exception:
+            return {}
 
     def _record(self, main_results, decisions, now):
         """candidates.csv: a row for every token checked for the first time
