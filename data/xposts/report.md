@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 00:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 01:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-267 post(s), 542 matching launch(es).
+269 post(s), 544 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,14 +45,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 17 | 0 | – | 3: 3 X error or pause |
 | @blknoiz06 | 28 | 19 | 19 other | 2069: 2069 per-account limit |
 | @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 47 | 33 | 33 other | 3976: 3976 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 3999: 3999 per-account limit |
 | @justinsuntron | 31 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 47 | 38 | 38 other | 4288: 4287 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4309: 4308 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 7 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2536,15 +2536,15 @@ post_match flags (DexScreener, recording only):
 | METHOD | method | +0%, no liq @1.6m | +0%, no liq @6.1m | -7%, no liq @16.0m | -7%, no liq @60.6m | – | no |
 | MYFM | followers | +0%, no liq @1.4m | -0%, no liq @5.8m | -0%, no liq @15.7m | -8%, no liq @60.3m | – | no |
 | MYFM | followers | +0%, no liq @1.1m | -4%, no liq @5.5m | -4%, no liq @15.4m | -4%, no liq @60.0m | – | no |
-| MYFM | followers | +0%, no liq @1.2m | -5%, no liq @5.7m | -5%, no liq @15.7m | – | – | no |
-| Method | method | +0%, no liq @1.9m | +0%, no liq @5.2m | -11%, no liq @15.2m | – | – | no |
-| Method | method | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @16.0m | – | – | no |
-| followers | followers | +0%, no liq @1.5m | +0%, no liq @5.9m | -10%, no liq @15.9m | – | – | no |
-| followers | followers | missed | missed | missed | – | – | no |
-| MONEY | method | +0%, no liq @1.2m | -3%, no liq @5.6m | -3%, no liq @15.6m | – | – | no |
-| Method | followers, method | +0%, no liq @1.5m | -5%, no liq @5.9m | -5%, no liq @15.9m | – | – | no |
-| Method | followers, method | +0%, no liq @2.1m | +0%, no liq @5.5m | +0%, no liq @15.5m | – | – | no |
-| sol | method | +0%, no liq @1.0m | -44%, no liq @5.4m | -44%, no liq @15.5m | – | – | no |
+| MYFM | followers | +0%, no liq @1.2m | -5%, no liq @5.7m | -5%, no liq @15.7m | -5%, no liq @60.2m | – | no |
+| Method | method | +0%, no liq @1.9m | +0%, no liq @5.2m | -11%, no liq @15.2m | -11%, no liq @60.8m | – | no |
+| Method | method | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @16.0m | -6%, no liq @60.5m | – | no |
+| followers | followers | +0%, no liq @1.5m | +0%, no liq @5.9m | -10%, no liq @15.9m | -10%, no liq @60.5m | – | no |
+| followers | followers | missed | missed | missed | missed | – | no |
+| MONEY | method | +0%, no liq @1.2m | -3%, no liq @5.6m | -3%, no liq @15.6m | -3%, no liq @60.1m | – | no |
+| Method | followers, method | +0%, no liq @1.5m | -5%, no liq @5.9m | -5%, no liq @15.9m | -5%, no liq @60.4m | – | no |
+| Method | followers, method | +0%, no liq @2.1m | +0%, no liq @5.5m | +0%, no liq @15.5m | +0%, no liq @60.0m | – | no |
+| sol | method | +0%, no liq @1.0m | -44%, no liq @5.4m | -44%, no liq @15.5m | -44%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2561,7 +2561,7 @@ post_match flags (DexScreener, recording only):
 | 413 s | Method | The Callout Method | method | price not recorded |  |  |  |  |
 | 414 s | followers | Call this & feed your followers | followers | price not recorded |  |  |  |  |
 | 415 s | followers | Call this & feed your followers | followers | price not recorded |  |  |  |  |
-| 434 s | MONEY | The Method | method, money | price not recorded |  |  |  |  |
+| 434 s | MONEY | The Method | method, money | -34% | -34% | -34% | -34% | +0% (5 s) |
 | 483 s | Method | Make your followers money | followers, method, money | price not recorded |  |  |  |  |
 | 508 s | Method | Make your followers money | followers, method, money | price not recorded |  |  |  |  |
 | 510 s | sol | Method | method | price not recorded |  |  |  |  |
@@ -2578,11 +2578,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| DELULULEMO | delululemon | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.4m | – | – | no |
-| DELULULEMON | delululemon | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.4m | – | – | no |
-| Delululemon | delululemon | +0%, no liq @1.8m | -2%, no liq @5.2m | -2%, no liq @15.3m | – | – | no |
-| GETPAID | paid | +0%, no liq @1.8m | -11%, no liq @5.2m | -11%, no liq @15.2m | – | – | no |
-| GETPAID | paid | +0%, no liq @1.3m | -99%, liq $6 @5.8m | -99%, liq $4 @15.8m | – | $11 | no |
+| DELULULEMO | delululemon | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.4m | +0%, no liq @60.9m | – | no |
+| DELULULEMON | delululemon | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.4m | -0%, no liq @60.9m | – | no |
+| Delululemon | delululemon | +0%, no liq @1.8m | -2%, no liq @5.2m | -2%, no liq @15.3m | -4%, no liq @60.7m | – | no |
+| GETPAID | paid | +0%, no liq @1.8m | -11%, no liq @5.2m | -11%, no liq @15.2m | -11%, no liq @60.7m | – | no |
+| GETPAID | paid | +0%, no liq @1.3m | -99%, liq $6 @5.8m | -99%, liq $4 @15.8m | -99%, liq $4 @60.3m | $11 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2602,6 +2602,26 @@ post_match flags (DexScreener, recording only):
 
 ## @toly 2026-12-06 23:53:03 UTC (post 2129725841190109359)
 > 👑👑👑 https://t.co/WjV2kbpDer
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-07 00:20:17 UTC (post 2129732693239984165)
+> Gates talks nonsense https://t.co/CBEO2uyCng
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GATES | gates, nonsense, talks | +0%, no liq @2.7m | +0%, no liq @5.0m | +14%, no liq @15.1m | – | – | no |
+| GATES | gates, nonsense, talks | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 7 s | GATES | Gates talks nonsense | gates, nonsense, talks | price not recorded |  |  |  |  |
+| 320 s | GATES | Gates talks nonsense | gates, nonsense, talks | price not recorded |  |  |  |  |
+
+## @toly 2026-12-07 00:24:05 UTC (post 2129733649662943663)
+> Based https://t.co/UkUJwwENcL
 
 No matching launch in the next 10 minutes.
 
