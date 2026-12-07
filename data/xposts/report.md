@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 17:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 18:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-286 post(s), 569 matching launch(es).
+289 post(s), 572 matching launch(es).
 
 ## Ticker mentions
 
@@ -47,18 +47,18 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 17 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 30 | 19 | 19 other | 2423: 2423 per-account limit |
-| @cz_binance | 22 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4479: 4479 per-account limit |
+| @a1lon9 | 18 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 30 | 19 | 19 other | 2453: 2453 per-account limit |
+| @cz_binance | 24 | 1 | 1 other | 274: 274 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4509: 4509 per-account limit |
 | @justinsuntron | 34 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 21 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4789: 4788 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 13 | 0 | – | 357: 357 per-account limit |
+| @toly | 48 | 38 | 38 other | 4819: 4818 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 13 | 0 | – | 387: 387 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2788,6 +2788,33 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-07 16:12:08 UTC (post 2129972233745445201)
 > Crypto will bottom before Stocks. Memecoins will bottom before Crypto. Top-tier Memecoins will bottom before Memecoins.
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-07 17:27:31 UTC (post 2129991207699038610)
+> Accumulated (bought) more bitcoins over the last month or so. DCA'ed on a (near) daily basis (when my script/agent was running, when I wasn'
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-07 17:54:39 UTC (post 2129998034373140877)
+> Very impressed with the activity on Starknet over the past few days. Callers of Starknet tokens on the Pumpfun app earned over $80,000 in Ca
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| SCAT | starknet | missed | missed | – | – | – | no |
+| SCAT | starknet | missed | missed | – | – | – | no |
+| STARKFUN | starknet | +0%, no liq @1.6m | +0%, no liq @5.3m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 27 s | SCAT | Starknet Cat | starknet | price not recorded |  |  |  |  |
+| 69 s | SCAT | Starknet Cat | starknet | price not recorded |  |  |  |  |
+| 405 s | STARKFUN | Starknet | starknet | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-07 18:04:40 UTC (post 2130000553518440833)
+> From 4 days ago. https://t.co/mL3VbQC4V7
 
 No matching launch in the next 10 minutes.
 
