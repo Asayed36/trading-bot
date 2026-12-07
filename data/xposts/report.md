@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-06 22:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-06 23:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-277 post(s), 475 matching launch(es).
+281 post(s), 489 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,17 +42,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 16 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 24 | 15 | 15 other | 2014: 2014 per-account limit |
+| @a1lon9 | 18 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 24 | 15 | 15 other | 2044: 2044 per-account limit |
 | @cz_binance | 22 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4510: 4510 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4540: 4540 per-account limit |
 | @justinsuntron | 36 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 27 | 0 | – | 32: 32 per-account limit |
+| @pumpfun | 28 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4931: 4930 per-account limit, 1 X error or pause |
+| @saylor | 20 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4961: 4960 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 8 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2570,4 +2570,61 @@ No matching launch in the next 10 minutes.
 > this market drop is irrational. this is a rare buying opportunity.
 
 No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-06 22:26:33 UTC (post 2129704073649631249)
+> Bitcoin is secure today. The Quantum Transition is about giving holders new ways to protect their bitcoin before they need them. The consens
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-06 22:39:50 UTC (post 2129707416010756305)
+> Another $1,000,000 has just been paid out in Callout Rewards. Today, over 2,100 people who each have less than 250 trader followers averaged
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CALLOUT | callout | +0%, no liq @1.1m | +9%, no liq @5.6m | -1%, no liq @15.5m | – | – | no |
+| CALLOUT | callout, rewards | +0%, no liq @1.1m | +0%, no liq @5.6m | +0%, no liq @15.5m | – | – | no |
+| Callout | callout, rewards | +0%, no liq @2.7m | +0%, no liq @6.1m | +0%, no liq @16.0m | – | – | no |
+| CALLOUT | callout, rewards | +0%, no liq @1.6m | +0%, no liq @5.0m | +0%, no liq @16.1m | – | – | no |
+| CAT | callout | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| GETPAID | paid | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.8m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | CALLOUT | Callout | callout | price not recorded |  |  |  |  |
+| 3 s | CALLOUT | Callout Rewards | callout, rewards | price not recorded |  |  |  |  |
+| 39 s | Callout | Callout Rewards | callout, rewards | price not recorded |  |  |  |  |
+| 103 s | CALLOUT | Callout Rewards | callout, rewards | price not recorded |  |  |  |  |
+| 292 s | CAT | Callout and Tail | callout | price not recorded |  |  |  |  |
+| 316 s | GETPAID | You guys are getting paid? | paid | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-06 22:40:50 UTC (post 2129707667392532731)
+> https://t.co/MoDRRCqhUq
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-06 23:03:35 UTC (post 2129713391250055385)
+> “Make your followers money is the method” Real. https://t.co/64fBv70NDO
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| MYFM | followers | +0%, no liq @1.7m | – | – | – | – | no |
+| FOLLOWERS | followers | +0%, no liq @1.6m | – | – | – | – | no |
+| METHOD | method | +0%, no liq @1.6m | – | – | – | – | no |
+| MYFM | followers | +0%, no liq @1.4m | – | – | – | – | no |
+| MYFM | followers | +0%, no liq @1.1m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | IRL | IN REAL LIFE COIN | real | price not recorded |  |  |  |  |
+| 5 s | MYFM | Make your followers money | followers, money | price not recorded |  |  |  |  |
+| 6 s | METHOD | Method | method | price not recorded |  |  |  |  |
+| 6 s | FOLLOWERS | Make your followers money | followers, money | price not recorded |  |  |  |  |
+| 24 s | MYFM | Make your followers money | followers, money | price not recorded |  |  |  |  |
+| 38 s | IRL | In Real Life COIN | real | price not recorded |  |  |  |  |
+| 173 s | MYFM | Make Your Followers Money | followers, money | price not recorded |  |  |  |  |
+| 217 s | IRL | In Real Life | real | price not recorded |  |  |  |  |
 
