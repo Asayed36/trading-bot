@@ -1,20 +1,21 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 04:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 05:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-269 post(s), 544 matching launch(es).
+270 post(s), 544 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-13 mention(s) in 8 post(s): 5 identified, 8 no traded pair.
+14 mention(s) in 9 post(s): 6 identified, 8 no traded pair.
 
 Corrected here from the saved files (10 mention(s) recorded before the 2026-12-06 fix, when the most liquid pair was taken even if nobody traded it, so its price never moved and every change read 0.00%): 2 $BTC/$ETH/$SOL mention(s) recomputed from the Binance minute log at the same times; 8 on an untraded pool now counted as "no traded pair" (left out of the averages: the saved data cannot say what a traded pair did).
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | -0.22% / -0.22% (1) | -0.22% / -0.22% | +0.90% / +0.90% (1) | +0.90% / +0.90% | +3.17% / +3.17% (1) | +3.17% / +3.17% |
+| @blknoiz06 | small | 1 | +3.81% / +3.81% (1) | +0.30% / +0.30% | +1.94% / +1.94% (1) | +0.24% / +0.24% | – | – |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | +0.02% / +0.02% (1) | +0.02% / +0.02% | -0.90% / -0.90% (1) | -0.90% / -0.90% |
 | @saylor | small | 3 | +0.01% / +0.00% (3) | -0.04% / -0.02% | -0.02% / +0.00% (3) | -0.09% / +0.02% | -0.39% / +0.00% (3) | -0.49% / -0.90% |
 
@@ -22,6 +23,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 04:27 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 0.7 min | +1.0% | +3.8% | +1.9% | – | – |
 | 2026-12-05 05:08 | @blknoiz06 | $ZEC | no traded pair: ZEC (solana) | 21 | no | 1.7 min | – | – | – | – | – |
 | 2026-12-05 05:08 | @blknoiz06 | $HYPE | no traded pair: HYPE (solana) | 30 | no | 1.7 min | – | – | – | – | – |
 | 2026-12-04 19:53 | @blknoiz06 | $ANSEM | no traded pair: ANSEM (solana) | 20 | no | 249.0 min | – | – | – | – | – |
@@ -43,16 +45,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 28 | 19 | 19 other | 2069: 2069 per-account limit |
+| @blknoiz06 | 29 | 19 | 19 other | 2069: 2069 per-account limit |
 | @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4089: 4089 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4119: 4119 per-account limit |
 | @justinsuntron | 31 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4399: 4398 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4429: 4428 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 7 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2622,6 +2624,11 @@ post_match flags (DexScreener, recording only):
 
 ## @toly 2026-12-07 00:24:05 UTC (post 2129733649662943663)
 > Based https://t.co/UkUJwwENcL
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-07 04:27:34 UTC (post 2129794925474803879)
+> creator coins are probably my biggest non-consensus bet rn i believe the convergence of social media, trading and the creator economy will e
 
 No matching launch in the next 10 minutes.
 
