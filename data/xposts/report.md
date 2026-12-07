@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 13:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 14:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-282 post(s), 568 matching launch(es).
+283 post(s), 569 matching launch(es).
 
 ## Ticker mentions
 
@@ -16,16 +16,16 @@ Corrected here from the saved files (10 mention(s) recorded before the 2026-12-0
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | -0.22% / -0.22% (1) | -0.22% / -0.22% | +0.90% / +0.90% (1) | +0.90% / +0.90% | +3.17% / +3.17% (1) | +3.17% / +3.17% |
 | @blknoiz06 | small | 1 | +3.81% / +3.81% (1) | +0.30% / +0.30% | +1.94% / +1.94% (1) | +0.24% / +0.24% | +7.50% / +7.50% (1) | +1.31% / +1.31% |
-| @saylor | large | 2 | -0.02% / -0.02% (1) | -0.02% / -0.02% | +0.02% / +0.02% (1) | +0.02% / +0.02% | -0.90% / -0.90% (1) | -0.90% / -0.90% |
-| @saylor | small | 4 | +0.01% / +0.00% (3) | -0.04% / -0.02% | -0.02% / +0.00% (3) | -0.09% / +0.02% | -0.39% / +0.00% (3) | -0.49% / -0.90% |
+| @saylor | large | 2 | +0.03% / +0.03% (2) | +0.03% / +0.03% | -0.26% / -0.26% (2) | -0.26% / -0.26% | -0.55% / -0.55% (2) | -0.55% / -0.55% |
+| @saylor | small | 4 | +0.04% / +0.01% (4) | -0.01% / -0.02% | -0.28% / -0.04% (4) | -0.20% / -0.14% | -0.41% / -0.24% (4) | -0.42% / -0.55% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-07 13:02 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
-| 2026-12-07 13:02 | @saylor | $MSTR | MSTR (robinhood) | 14 | no | 1.3 min | -1.9% | – | – | – | – |
-| 2026-12-07 13:02 | @saylor | $BTC | BTC (binance) | 1 | yes | 1.3 min | -1.3% | – | – | – | – |
+| 2026-12-07 13:02 | @saylor | $MSTR | MSTR (robinhood) | 14 | no | 1.3 min | -1.9% | +0.1% | -1.0% | -0.5% | – |
+| 2026-12-07 13:02 | @saylor | $BTC | BTC (binance) | 1 | yes | 1.3 min | -1.3% | +0.1% | -0.5% | -0.2% | – |
 | 2026-12-07 04:27 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 0.7 min | +1.0% | +3.8% | +1.9% | +7.5% | – |
 | 2026-12-05 05:08 | @blknoiz06 | $ZEC | no traded pair: ZEC (solana) | 21 | no | 1.7 min | – | – | – | – | – |
 | 2026-12-05 05:08 | @blknoiz06 | $HYPE | no traded pair: HYPE (solana) | 30 | no | 1.7 min | – | – | – | – | – |
@@ -48,17 +48,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 30 | 19 | 19 other | 2303: 2303 per-account limit |
+| @blknoiz06 | 30 | 19 | 19 other | 2333: 2333 per-account limit |
 | @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4359: 4359 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4389: 4389 per-account limit |
 | @justinsuntron | 33 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
-| @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 21 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4669: 4668 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 13 | 0 | – | 237: 237 per-account limit |
+| @toly | 48 | 38 | 38 other | 4699: 4698 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 13 | 0 | – | 267: 267 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2762,4 +2762,17 @@ No matching launch in the next 10 minutes.
 > TRON Academy with @ucblockchain and @JustinSunPrize. https://t.co/6rrxvDOIfa
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-07 13:41:03 UTC (post 2129934214447742977)
+> Crypto has forgotten how to dream. SPX6900 is bringing that back. $69 Trillion and not a cent less.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| dream | dream | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 52 s | dream | time to dream again | dream | price not recorded |  |  |  |  |
 
