@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 10:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 11:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 278 post(s), 561 matching launch(es).
 
@@ -45,17 +45,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 30 | 19 | 19 other | 2213: 2213 per-account limit |
+| @blknoiz06 | 30 | 19 | 19 other | 2243: 2243 per-account limit |
 | @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4269: 4269 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4299: 4299 per-account limit |
 | @justinsuntron | 32 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4579: 4578 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 13 | 0 | – | 147: 147 per-account limit |
+| @toly | 48 | 38 | 38 other | 4609: 4608 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 13 | 0 | – | 177: 177 per-account limit |
 
 ## Posts and the launches after them
 
