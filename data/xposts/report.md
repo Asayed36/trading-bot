@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 11:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 12:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-278 post(s), 561 matching launch(es).
+279 post(s), 568 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,17 +45,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 30 | 19 | 19 other | 2243: 2243 per-account limit |
+| @blknoiz06 | 30 | 19 | 19 other | 2273: 2273 per-account limit |
 | @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4299: 4299 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4329: 4329 per-account limit |
 | @justinsuntron | 32 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
-| @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4609: 4608 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 13 | 0 | – | 177: 177 per-account limit |
+| @toly | 48 | 38 | 38 other | 4639: 4638 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 13 | 0 | – | 207: 207 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2719,4 +2719,29 @@ post_match flags (DexScreener, recording only):
 > 火币听劝，持续更新 https://t.co/OyJmdVxb02
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-07 11:11:05 UTC (post 2129896474825691536)
+> Most of Crypto is still in the TECH + TRADING mindset. I am the MEME + HODL mindset. Soon everyone will understand why.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| MEME+HODL | hodl, meme | missed | missed | missed | – | – | no |
+| MODL | hodl, meme | missed | missed | missed | – | – | no |
+| Hodl | hodl | missed | missed | missed | – | – | no |
+| Hodl | hodl | missed | missed | missed | – | – | no |
+| MODL | hodl, meme | missed | missed | missed | – | – | no |
+| MODL | hodl, meme | missed | missed | missed | – | – | no |
+| BUY | everyone | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | MEME+HODL | MEME + HODL | hodl, meme | price not recorded |  |  |  |  |
+| 6 s | MODL | MEME + HODL | hodl, meme | price not recorded |  |  |  |  |
+| 47 s | Hodl | Hodl | hodl | price not recorded |  |  |  |  |
+| 50 s | Hodl | Hodl | hodl | price not recorded |  |  |  |  |
+| 124 s | MODL | MEME + HODL | hodl, meme | price not recorded |  |  |  |  |
+| 129 s | MODL | MEME + HODL | hodl, meme | price not recorded |  |  |  |  |
+| 407 s | BUY | EVERYONE BUY | everyone | price not recorded |  |  |  |  |
 
