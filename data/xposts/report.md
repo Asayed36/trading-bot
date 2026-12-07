@@ -1,14 +1,14 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 12:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 13:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-279 post(s), 568 matching launch(es).
+282 post(s), 568 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-14 mention(s) in 9 post(s): 6 identified, 8 no traded pair.
+17 mention(s) in 10 post(s): 8 identified, 9 no traded pair.
 
 Corrected here from the saved files (10 mention(s) recorded before the 2026-12-06 fix, when the most liquid pair was taken even if nobody traded it, so its price never moved and every change read 0.00%): 2 $BTC/$ETH/$SOL mention(s) recomputed from the Binance minute log at the same times; 8 on an untraded pool now counted as "no traded pair" (left out of the averages: the saved data cannot say what a traded pair did).
 
@@ -16,13 +16,16 @@ Corrected here from the saved files (10 mention(s) recorded before the 2026-12-0
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | -0.22% / -0.22% (1) | -0.22% / -0.22% | +0.90% / +0.90% (1) | +0.90% / +0.90% | +3.17% / +3.17% (1) | +3.17% / +3.17% |
 | @blknoiz06 | small | 1 | +3.81% / +3.81% (1) | +0.30% / +0.30% | +1.94% / +1.94% (1) | +0.24% / +0.24% | +7.50% / +7.50% (1) | +1.31% / +1.31% |
-| @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | +0.02% / +0.02% (1) | +0.02% / +0.02% | -0.90% / -0.90% (1) | -0.90% / -0.90% |
-| @saylor | small | 3 | +0.01% / +0.00% (3) | -0.04% / -0.02% | -0.02% / +0.00% (3) | -0.09% / +0.02% | -0.39% / +0.00% (3) | -0.49% / -0.90% |
+| @saylor | large | 2 | -0.02% / -0.02% (1) | -0.02% / -0.02% | +0.02% / +0.02% (1) | +0.02% / +0.02% | -0.90% / -0.90% (1) | -0.90% / -0.90% |
+| @saylor | small | 4 | +0.01% / +0.00% (3) | -0.04% / -0.02% | -0.02% / +0.00% (3) | -0.09% / +0.02% | -0.39% / +0.00% (3) | -0.49% / -0.90% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 13:02 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
+| 2026-12-07 13:02 | @saylor | $MSTR | MSTR (robinhood) | 14 | no | 1.3 min | -1.9% | – | – | – | – |
+| 2026-12-07 13:02 | @saylor | $BTC | BTC (binance) | 1 | yes | 1.3 min | -1.3% | – | – | – | – |
 | 2026-12-07 04:27 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 0.7 min | +1.0% | +3.8% | +1.9% | +7.5% | – |
 | 2026-12-05 05:08 | @blknoiz06 | $ZEC | no traded pair: ZEC (solana) | 21 | no | 1.7 min | – | – | – | – | – |
 | 2026-12-05 05:08 | @blknoiz06 | $HYPE | no traded pair: HYPE (solana) | 30 | no | 1.7 min | – | – | – | – | – |
@@ -45,17 +48,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 30 | 19 | 19 other | 2273: 2273 per-account limit |
+| @blknoiz06 | 30 | 19 | 19 other | 2303: 2303 per-account limit |
 | @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4329: 4329 per-account limit |
-| @justinsuntron | 32 | 2 | 2 other | 958: 958 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4359: 4359 per-account limit |
+| @justinsuntron | 33 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4639: 4638 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 13 | 0 | – | 207: 207 per-account limit |
+| @saylor | 21 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4669: 4668 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 13 | 0 | – | 237: 237 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2727,13 +2730,13 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| MEME+HODL | hodl, meme | missed | missed | missed | – | – | no |
-| MODL | hodl, meme | missed | missed | missed | – | – | no |
-| Hodl | hodl | missed | missed | missed | – | – | no |
-| Hodl | hodl | missed | missed | missed | – | – | no |
-| MODL | hodl, meme | missed | missed | missed | – | – | no |
-| MODL | hodl, meme | missed | missed | missed | – | – | no |
-| BUY | everyone | missed | missed | missed | – | – | no |
+| MEME+HODL | hodl, meme | missed | missed | missed | missed | – | no |
+| MODL | hodl, meme | missed | missed | missed | missed | – | no |
+| Hodl | hodl | missed | missed | missed | missed | – | no |
+| Hodl | hodl | missed | missed | missed | missed | – | no |
+| MODL | hodl, meme | missed | missed | missed | missed | – | no |
+| MODL | hodl, meme | missed | missed | missed | missed | – | no |
+| BUY | everyone | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2744,4 +2747,19 @@ post_match flags (DexScreener, recording only):
 | 124 s | MODL | MEME + HODL | hodl, meme | price not recorded |  |  |  |  |
 | 129 s | MODL | MEME + HODL | hodl, meme | price not recorded |  |  |  |  |
 | 407 s | BUY | EVERYONE BUY | everyone | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-07 13:02:57 UTC (post 2129924626583023969)
+> Strategy has acquired 500 $BTC and repurchased $293M of $STRC. As of 12/6/26, we hold 853,000 BTC and $4.5B of USD Assets. $MSTR https://t.c
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-07 13:02:58 UTC (post 2129924628768587889)
+> Our trades increased Net Reserve by $330M and Net BPS by 289 sats/share before preferred dividends, measured at our average BTC purchase pri
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-07 13:03:44 UTC (post 2129924824588026153)
+> TRON Academy with @ucblockchain and @JustinSunPrize. https://t.co/6rrxvDOIfa
+
+No matching launch in the next 10 minutes.
 
