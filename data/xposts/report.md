@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 15:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 16:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-283 post(s), 569 matching launch(es).
+285 post(s), 569 matching launch(es).
 
 ## Ticker mentions
 
@@ -48,17 +48,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 30 | 19 | 19 other | 2363: 2363 per-account limit |
-| @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4419: 4419 per-account limit |
-| @justinsuntron | 33 | 2 | 2 other | 958: 958 per-account limit |
+| @blknoiz06 | 30 | 19 | 19 other | 2393: 2393 per-account limit |
+| @cz_binance | 22 | 1 | 1 other | 274: 274 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4449: 4449 per-account limit |
+| @justinsuntron | 34 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 21 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4729: 4728 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 13 | 0 | – | 297: 297 per-account limit |
+| @toly | 48 | 38 | 38 other | 4759: 4758 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 13 | 0 | – | 327: 327 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2775,4 +2775,14 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 52 s | dream | time to dream again | dream | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-07 15:30:44 UTC (post 2129961815492919403)
+> Block by block... https://t.co/XzgQ3edMHR
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-07 15:45:00 UTC (post 2129965406362497033)
+> A notice is not an award. #JustinSunPrize https://t.co/auFuyjdrRb
+
+No matching launch in the next 10 minutes.
 
