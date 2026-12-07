@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 05:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 06:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-270 post(s), 544 matching launch(es).
+277 post(s), 561 matching launch(es).
 
 ## Ticker mentions
 
@@ -15,7 +15,7 @@ Corrected here from the saved files (10 mention(s) recorded before the 2026-12-0
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | -0.22% / -0.22% (1) | -0.22% / -0.22% | +0.90% / +0.90% (1) | +0.90% / +0.90% | +3.17% / +3.17% (1) | +3.17% / +3.17% |
-| @blknoiz06 | small | 1 | +3.81% / +3.81% (1) | +0.30% / +0.30% | +1.94% / +1.94% (1) | +0.24% / +0.24% | – | – |
+| @blknoiz06 | small | 1 | +3.81% / +3.81% (1) | +0.30% / +0.30% | +1.94% / +1.94% (1) | +0.24% / +0.24% | +7.50% / +7.50% (1) | +1.31% / +1.31% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | +0.02% / +0.02% (1) | +0.02% / +0.02% | -0.90% / -0.90% (1) | -0.90% / -0.90% |
 | @saylor | small | 3 | +0.01% / +0.00% (3) | -0.04% / -0.02% | -0.02% / +0.00% (3) | -0.09% / +0.02% | -0.39% / +0.00% (3) | -0.49% / -0.90% |
 
@@ -23,7 +23,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 04:27 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 0.7 min | +1.0% | +3.8% | +1.9% | – | – |
+| 2026-12-07 04:27 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 0.7 min | +1.0% | +3.8% | +1.9% | +7.5% | – |
 | 2026-12-05 05:08 | @blknoiz06 | $ZEC | no traded pair: ZEC (solana) | 21 | no | 1.7 min | – | – | – | – | – |
 | 2026-12-05 05:08 | @blknoiz06 | $HYPE | no traded pair: HYPE (solana) | 30 | no | 1.7 min | – | – | – | – | – |
 | 2026-12-04 19:53 | @blknoiz06 | $ANSEM | no traded pair: ANSEM (solana) | 20 | no | 249.0 min | – | – | – | – | – |
@@ -45,17 +45,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 29 | 19 | 19 other | 2069: 2069 per-account limit |
+| @blknoiz06 | 30 | 19 | 19 other | 2093: 2093 per-account limit |
 | @cz_binance | 21 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4119: 4119 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4149: 4149 per-account limit |
 | @justinsuntron | 31 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4429: 4428 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 7 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4459: 4458 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 13 | 0 | – | 27: 27 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2631,4 +2631,87 @@ No matching launch in the next 10 minutes.
 > creator coins are probably my biggest non-consensus bet rn i believe the convergence of social media, trading and the creator economy will e
 
 No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-07 05:10:22 UTC (post 2129805696602697800)
+> Oh and then you tensor the dimensions. And then you replace the inner "multiply by sqrt(NOT)" with a recursive sub-Walsh. Anyway, there's a 
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-07 05:10:23 UTC (post 2129805700419481989)
+> Now, the bigger conclusions. These algorithms are made up of building blocks we've known for decades. But they're complicated *combinations*
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-07 05:10:24 UTC (post 2129805704311734305)
+> The fact that they're complicated is also exactly where the galacticness comes from. We saw this before with obfuscation. Both with sub-n-lo
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-07 05:10:25 UTC (post 2129805709319815611)
+> For elliptic curves, I've been predicting for a while that more complex algos exist to break them faster than existing black box algos - tha
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-07 05:10:26 UTC (post 2129805714311053609)
+> My hopeful long-term prediction for cryptography: https://t.co/igoPWQ0jaB
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ACA | cryptography | +0%, no liq @2.0m | +0%, no liq @5.3m | +1%, no liq @15.2m | – | – | no |
+| ACA | cryptography | +0%, no liq @1.2m | +220%, no liq @5.6m | -45%, no liq @15.5m | – | – | no |
+| ACA | cryptography | +0%, no liq @2.1m | -19%, no liq @5.3m | -13%, no liq @15.3m | – | – | no |
+| AICA | cryptography | +0%, no liq @2.0m | +0%, no liq @5.2m | -1%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 146 s | ACA | AI cryptography apocalypse | cryptography | price not recorded |  |  |  |  |
+| 461 s | ACA | AI Cryptography Apocalypse | cryptography | price not recorded |  |  |  |  |
+| 475 s | ACA | AI Cryptography Apocalypse | cryptography | price not recorded |  |  |  |  |
+| 481 s | AICA | AI Cryptography Apocalypse | cryptography | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-07 05:12:40 UTC (post 2129806275651539413)
+> Part of why I believe that cryptography will survive, and the "AI cryptography apocalypse" will look have smarter and smarter AIs that keep 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ACA | apocalypse, cryptography | +0%, no liq @2.0m | +0%, no liq @5.3m | -14%, no liq @15.2m | – | – | no |
+| ACT:AI | apocalypse, cryptography | +0%, no liq @1.7m | +0%, no liq @6.0m | +0%, no liq @16.0m | – | – | no |
+| Apocalypse | apocalypse, cryptography | +0%, no liq @1.1m | -10%, no liq @5.5m | -11%, no liq @15.4m | – | – | no |
+| ACA | apocalypse, cryptography | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| Apocalypse | apocalypse, cryptography | +0%, no liq @1.6m | -1%, no liq @6.0m | -1%, no liq @15.9m | – | – | no |
+| ACA | apocalypse, cryptography | +0%, no liq @1.4m | +9%, no liq @5.8m | -13%, no liq @15.7m | – | – | no |
+| ACT:Ai | apocalypse, cryptography | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 12 s | ACA | AI cryptography apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 327 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 341 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 347 s | AICA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 477 s | ACA | AI cryptography apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 496 s | ACT:AI | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 532 s | Apocalypse | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 547 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 565 s | Apocalypse | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 576 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 579 s | ACT:Ai | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-07 05:19:22 UTC (post 2129807961631695056)
+> fastest horse in 2027
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| HORSE | horse | +0%, no liq @1.0m | -26%, no liq @5.4m | -26%, no liq @15.3m | – | – | no |
+| HORSE | horse | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | HORSE | horsecoin | horse | price not recorded |  |  |  |  |
+| 15 s | HORSE | Horsecoin | horse | price not recorded |  |  |  |  |
 
