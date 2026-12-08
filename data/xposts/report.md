@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-08 14:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 15:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-303 post(s), 617 matching launch(es).
+307 post(s), 618 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,16 +46,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 19 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 36 | 22 | 22 other | 2979: 2979 per-account limit |
+| @blknoiz06 | 36 | 22 | 22 other | 3009: 3009 per-account limit |
 | @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 33 | 33 other | 4517: 4517 per-account limit |
-| @justinsuntron | 36 | 2 | 2 other | 958: 958 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4547: 4547 per-account limit |
+| @justinsuntron | 38 | 2 | 2 other | 969: 969 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
-| @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 34 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4722: 4721 per-account limit, 1 X error or pause |
+| @saylor | 20 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4752: 4751 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2975,6 +2975,34 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-08 12:10:07 UTC (post 2130273718513307922)
 > Top Tier "Memecoins" will outperform all other crypto categories.
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-08 14:13:15 UTC (post 2130304706975072369)
+> We’re living through the Quantum Panic. The irony is that investors are fleeing Bitcoin, the world’s most secure monetary network, for less 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Vault | quantum | +0%, no liq @1.7m | +0%, no liq @5.4m | +0%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 598 s | Vault | Post Quantum Vault | quantum | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-08 14:40:16 UTC (post 2130311503513547249)
+> The Bull Run is coming.
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-08 14:44:31 UTC (post 2130312571580489901)
+> Eleven hours a day, Jacky Liang Jie Cai stood at a stove in a Brooklyn kitchen so that the people he loved would never go hungry. After one 
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-08 14:45:04 UTC (post 2130312713792585925)
+> https://t.co/cBWSTYpTA9
 
 No matching launch in the next 10 minutes.
 
