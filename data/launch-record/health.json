@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-08T07:03:03Z",
+ "updated": "2026-12-08T08:00:03Z",
  "feed_up": true,
- "endpoint": "api.mainnet-beta.solana.com",
- "last_message": "2026-12-08T07:03:03Z",
- "feed_silent_seconds": 0,
- "last_row": "2026-12-08T07:03:03Z",
- "last_row_ts": 1796713383.1255677,
+ "endpoint": "solana-rpc.publicnode.com",
+ "last_message": "2026-12-08T07:59:55Z",
+ "feed_silent_seconds": 7,
+ "last_row": "2026-12-08T08:00:03Z",
+ "last_row_ts": 1796716803.2288842,
  "since_last_row_seconds": 0,
- "launches_seen_last_hour": 1106,
- "in_flight": 1106,
- "rows_written_today": 1179,
- "rows_skipped_by_cap_today": 3885,
+ "launches_seen_last_hour": 1137,
+ "in_flight": 1137,
+ "rows_written_today": 1341,
+ "rows_skipped_by_cap_today": 4408,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 397,
- "gap_seconds_today": 436,
+ "feed_disconnects_today": 398,
+ "gap_seconds_today": 440,
  "started": "2026-12-06T22:05:32Z",
  "dropped_at_last_restart": 1546,
  "days": {
@@ -190,37 +190,31 @@
    "skipped_by_cap": 13553
   },
   "2026-12-08": {
-   "launches_seen": 9395,
-   "feed_disconnects": 397,
-   "gap_seconds": 436,
-   "finished": 8289,
-   "watched_60": 8289,
-   "watched_60_ge_1": 6864,
-   "buyers_qualified": 4990,
-   "watched_60_ge_2": 5804,
-   "watched_60_ge_3": 4990,
-   "watched_60_ge_4": 4301,
-   "watched_60_ge_5": 3799,
-   "qualified": 5009,
-   "nonsample_rows": 1028,
-   "rows_written": 1179,
-   "watched_60_ge_8": 2667,
-   "watched_60_ge_10": 2202,
-   "watched_60_ge_15": 1437,
-   "watched_60_ge_20": 984,
-   "watched_60_ge_30": 607,
-   "watched_60_ge_50": 357,
-   "sample": 151,
-   "skipped_by_cap": 3885
+   "launches_seen": 10463,
+   "feed_disconnects": 398,
+   "gap_seconds": 440,
+   "finished": 9326,
+   "watched_60": 9326,
+   "watched_60_ge_1": 7772,
+   "buyers_qualified": 5668,
+   "watched_60_ge_2": 6606,
+   "watched_60_ge_3": 5668,
+   "watched_60_ge_4": 4870,
+   "watched_60_ge_5": 4292,
+   "qualified": 5688,
+   "nonsample_rows": 1168,
+   "rows_written": 1341,
+   "watched_60_ge_8": 3012,
+   "watched_60_ge_10": 2475,
+   "watched_60_ge_15": 1613,
+   "watched_60_ge_20": 1108,
+   "watched_60_ge_30": 688,
+   "watched_60_ge_50": 403,
+   "sample": 173,
+   "skipped_by_cap": 4408
   }
  },
  "feed_counts": {
-  "2026-12-07T07": {
-   "messages": 876589,
-   "trades": 131417,
-   "creations": 995,
-   "undecoded": 126688
-  },
   "2026-12-07T08": {
    "messages": 802342,
    "undecoded": 76876,
@@ -360,21 +354,30 @@
    "creations": 1082
   },
   "2026-12-08T07": {
-   "messages": 33254,
-   "trades": 5612,
-   "undecoded": 519,
-   "creations": 72
+   "messages": 899952,
+   "trades": 146168,
+   "undecoded": 10987,
+   "creations": 1140
   }
  },
  "endpoints": {
   "api.mainnet-beta.solana.com": {
-   "attempts": 2248,
-   "successes": 2248,
-   "failures": 2248,
+   "attempts": 2242,
+   "successes": 2241,
+   "failures": 2243,
    "top_failure": "closed without a close frame (code 1006); we sent code 1002 (invalid status code)",
-   "top_failure_count": 2246,
-   "avg_connected_seconds": 37.0,
-   "ended_connections": 2248
+   "top_failure_count": 2240,
+   "avg_connected_seconds": 37.4,
+   "ended_connections": 2242
+  },
+  "solana-rpc.publicnode.com": {
+   "attempts": 1,
+   "successes": 1,
+   "failures": 0,
+   "top_failure": null,
+   "top_failure_count": 0,
+   "avg_connected_seconds": null,
+   "ended_connections": 0
   }
  },
  "endpoint_hours": {
@@ -664,6 +667,25 @@
     },
     "ended": 14,
     "connected_seconds": 2812.626741170883
+   }
+  },
+  "2026-12-08T07": {
+   "api.mainnet-beta.solana.com": {
+    "attempts": 1,
+    "successes": 0,
+    "failures": {
+     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 1,
+     "HTTP 413 Request Entity Too Large, Retry-After 30": 1
+    },
+    "ended": 1,
+    "connected_seconds": 4623.995102405548
+   },
+   "solana-rpc.publicnode.com": {
+    "attempts": 1,
+    "successes": 1,
+    "failures": {},
+    "ended": 0,
+    "connected_seconds": 0.0
    }
   }
  }
