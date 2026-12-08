@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-08T18:03:09Z",
+ "updated": "2026-12-08T19:00:44Z",
  "feed_up": true,
  "endpoint": "solana-rpc.publicnode.com",
- "last_message": "2026-12-08T18:02:53Z",
- "feed_silent_seconds": 15,
- "last_row": "2026-12-08T17:41:27Z",
- "last_row_ts": 1796751687.3097546,
- "since_last_row_seconds": 1302,
- "launches_seen_last_hour": 15,
- "in_flight": 15,
- "rows_written_today": 2400,
+ "last_message": "2026-12-08T19:00:41Z",
+ "feed_silent_seconds": 3,
+ "last_row": "2026-12-08T18:58:12Z",
+ "last_row_ts": 1796756292.97597,
+ "since_last_row_seconds": 152,
+ "launches_seen_last_hour": 0,
+ "in_flight": 0,
+ "rows_written_today": 2408,
  "rows_skipped_by_cap_today": 5632,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 2025,
- "gap_seconds_today": 2187,
+ "feed_disconnects_today": 2221,
+ "gap_seconds_today": 2397,
  "started": "2026-12-06T22:05:32Z",
  "dropped_at_last_restart": 1546,
  "days": {
@@ -191,21 +191,21 @@
   },
   "2026-12-08": {
    "launches_seen": 12736,
-   "feed_disconnects": 2025,
-   "gap_seconds": 2187,
-   "finished": 12721,
-   "watched_60": 12721,
-   "watched_60_ge_1": 10787,
-   "buyers_qualified": 7933,
-   "watched_60_ge_2": 9214,
-   "watched_60_ge_3": 7933,
-   "watched_60_ge_4": 6814,
-   "watched_60_ge_5": 5969,
-   "qualified": 7955,
-   "nonsample_rows": 2170,
-   "rows_written": 2400,
-   "watched_60_ge_8": 4158,
-   "watched_60_ge_10": 3389,
+   "feed_disconnects": 2221,
+   "gap_seconds": 2397,
+   "finished": 12736,
+   "watched_60": 12736,
+   "watched_60_ge_1": 10801,
+   "buyers_qualified": 7941,
+   "watched_60_ge_2": 9222,
+   "watched_60_ge_3": 7941,
+   "watched_60_ge_4": 6821,
+   "watched_60_ge_5": 5974,
+   "qualified": 7963,
+   "nonsample_rows": 2178,
+   "rows_written": 2408,
+   "watched_60_ge_8": 4161,
+   "watched_60_ge_10": 3391,
    "watched_60_ge_15": 2201,
    "watched_60_ge_20": 1524,
    "watched_60_ge_30": 945,
@@ -215,12 +215,6 @@
   }
  },
  "feed_counts": {
-  "2026-12-07T18": {
-   "messages": 1687400,
-   "undecoded": 67173,
-   "trades": 143208,
-   "creations": 1678
-  },
   "2026-12-07T19": {
    "messages": 1866993,
    "trades": 136094,
@@ -362,36 +356,25 @@
  },
  "endpoints": {
   "api.mainnet-beta.solana.com": {
-   "attempts": 1337,
-   "successes": 1336,
-   "failures": 1338,
+   "attempts": 1132,
+   "successes": 1131,
+   "failures": 1133,
    "top_failure": "closed without a close frame (code 1006); we sent code 1002 (invalid status code)",
-   "top_failure_count": 1336,
-   "avg_connected_seconds": 36.5,
-   "ended_connections": 1337
+   "top_failure_count": 1131,
+   "avg_connected_seconds": 40.2,
+   "ended_connections": 1132
   },
   "solana-rpc.publicnode.com": {
-   "attempts": 1628,
-   "successes": 1628,
-   "failures": 1627,
+   "attempts": 1824,
+   "successes": 1824,
+   "failures": 1823,
    "top_failure": "ConnectionError: no message for 15 s",
-   "top_failure_count": 1625,
-   "avg_connected_seconds": 21.1,
-   "ended_connections": 1627
+   "top_failure_count": 1821,
+   "avg_connected_seconds": 20.6,
+   "ended_connections": 1823
   }
  },
  "endpoint_hours": {
-  "2026-12-07T16": {
-   "api.mainnet-beta.solana.com": {
-    "attempts": 150,
-    "successes": 150,
-    "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 150
-    },
-    "ended": 150,
-    "connected_seconds": 3429.9380004405975
-   }
-  },
   "2026-12-07T17": {
    "api.mainnet-beta.solana.com": {
     "attempts": 258,
@@ -679,13 +662,24 @@
   },
   "2026-12-08T18": {
    "solana-rpc.publicnode.com": {
-    "attempts": 11,
-    "successes": 11,
+    "attempts": 204,
+    "successes": 204,
     "failures": {
-     "ConnectionError: no message for 15 s": 10
+     "ConnectionError: no message for 15 s": 203
     },
-    "ended": 10,
-    "connected_seconds": 161.8604974746704
+    "ended": 203,
+    "connected_seconds": 3348.806807756424
+   }
+  },
+  "2026-12-08T19": {
+   "solana-rpc.publicnode.com": {
+    "attempts": 3,
+    "successes": 3,
+    "failures": {
+     "ConnectionError: no message for 15 s": 3
+    },
+    "ended": 3,
+    "connected_seconds": 48.12388515472412
    }
   }
  }

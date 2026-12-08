@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-08 17:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 18:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-308 post(s), 618 matching launch(es).
+314 post(s), 618 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,17 +45,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 19 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 36 | 22 | 22 other | 3069: 3069 per-account limit |
+| @a1lon9 | 20 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 36 | 22 | 22 other | 3099: 3099 per-account limit |
 | @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 33 | 33 other | 4607: 4607 per-account limit |
-| @justinsuntron | 38 | 2 | 2 other | 1029: 1029 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4637: 4637 per-account limit |
+| @justinsuntron | 38 | 2 | 2 other | 1059: 1059 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 2: 2 X error or pause |
-| @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
+| @pumpfun | 31 | 0 | – | 50: 50 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 20 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4812: 4811 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4842: 4841 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -3008,6 +3008,36 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-08 17:03:29 UTC (post 2130347544009912619)
 > If you do your research, it becomes obvious which crypto assets will be the biggest winners. The only remaining battle is You vs. You Do you
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-08 17:29:53 UTC (post 2130354188093988962)
+> We're giving away $1,000,000 to the BEST 30 eligible traders on Pumpfun who achieve the highest spot PnL by Christmas Eve with a starting ba
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-08 17:30:01 UTC (post 2130354224433361246)
+> How your $10,000 starting balance works The $10,000 competition balance tracks all of your trades which you opt to count towards the competi
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-08 17:30:02 UTC (post 2130354229214859634)
+> Rules Traders are ranked by total spot PnL (realized + unrealized) at the end of the competition. Perps, prediction markets &amp; packs PnL 
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-08 17:30:03 UTC (post 2130354233358921845)
+> Competition starts Thursday, December 10 at 16:00 UTC and ends Thursday, December 24 at 16:00 UTC. You can join at any point before it ends.
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-08 17:30:06 UTC (post 2130354244805181476)
+> https://t.co/bLMV9me3pS
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-08 17:32:21 UTC (post 2130354808469025017)
+> This is one of the hardest stretches the trenches have ever been through, and it's exactly why we’re doing everything we can to keep the eco
 
 No matching launch in the next 10 minutes.
 
