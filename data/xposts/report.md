@@ -1,28 +1,29 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 23:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 00:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-293 post(s), 579 matching launch(es).
+285 post(s), 588 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-17 mention(s) in 10 post(s): 8 identified, 9 no traded pair.
+15 mention(s) in 10 post(s): 6 identified, 9 no traded pair.
 
-Corrected here from the saved files (10 mention(s) recorded before the 2026-12-06 fix, when the most liquid pair was taken even if nobody traded it, so its price never moved and every change read 0.00%): 2 $BTC/$ETH/$SOL mention(s) recomputed from the Binance minute log at the same times; 8 on an untraded pool now counted as "no traded pair" (left out of the averages: the saved data cannot say what a traded pair did).
+Corrected here from the saved files (9 mention(s) recorded before the 2026-12-06 fix, when the most liquid pair was taken even if nobody traded it, so its price never moved and every change read 0.00%): 1 $BTC/$ETH/$SOL mention(s) recomputed from the Binance minute log at the same times; 8 on an untraded pool now counted as "no traded pair" (left out of the averages: the saved data cannot say what a traded pair did).
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | -0.22% / -0.22% (1) | -0.22% / -0.22% | +0.90% / +0.90% (1) | +0.90% / +0.90% | +3.17% / +3.17% (1) | +3.17% / +3.17% |
-| @blknoiz06 | small | 1 | +3.81% / +3.81% (1) | +0.30% / +0.30% | +1.94% / +1.94% (1) | +0.24% / +0.24% | +7.50% / +7.50% (1) | +1.31% / +1.31% |
-| @saylor | large | 2 | +0.03% / +0.03% (2) | +0.03% / +0.03% | -0.26% / -0.26% (2) | -0.26% / -0.26% | -0.55% / -0.55% (2) | -0.55% / -0.55% |
-| @saylor | small | 4 | +0.04% / +0.01% (4) | -0.01% / -0.02% | -0.28% / -0.04% (4) | -0.20% / -0.14% | -0.41% / -0.24% (4) | -0.42% / -0.55% |
+| @blknoiz06 | small | 2 | +3.81% / +3.81% (1), 1 missed | +0.30% / +0.30% | +1.94% / +1.94% (1), 1 missed | +0.24% / +0.24% | +7.50% / +7.50% (1), 1 missed | +1.31% / +1.31% |
+| @saylor | large | 1 | +0.08% / +0.08% (1) | +0.08% / +0.08% | -0.54% / -0.54% (1) | -0.54% / -0.54% | -0.20% / -0.20% (1) | -0.20% / -0.20% |
+| @saylor | small | 2 | +0.07% / +0.07% (2) | +0.01% / +0.01% | -0.52% / -0.52% (2) | -0.42% / -0.42% | -0.24% / -0.24% (2) | +0.06% / +0.06% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 21:11 | @blknoiz06 | $ANT | ANT (robinhood) | 9 | no | 171.1 min | -2.0% | missed | missed | missed | – |
 | 2026-12-07 13:02 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
 | 2026-12-07 13:02 | @saylor | $MSTR | MSTR (robinhood) | 14 | no | 1.3 min | -1.9% | +0.1% | -1.0% | -0.5% | – |
 | 2026-12-07 13:02 | @saylor | $BTC | BTC (binance) | 1 | yes | 1.3 min | -1.3% | +0.1% | -0.5% | -0.2% | – |
@@ -37,9 +38,6 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | 2026-12-02 18:23 | @saylor | $SGOV | SGOV (robinhood) | 2 | no | 0.8 min | +0.1% | +0.0% | +0.0% | +0.0% | +0.1% |
 | 2026-12-02 15:42 | @saylor | $STRC | no traded pair: STRC (base) | 6 | no | 1.4 min | – | – | – | – | – |
 | 2026-12-02 13:38 | @saylor | $STRC | no traded pair: STRC (base) | 6 | no | 1.4 min | – | – | – | – | – |
-| 2026-11-30 13:03 | @saylor | $STRC | STRC (solana) | 6 | no | 0.8 min | – | +0.0% | +0.0% | +0.0% | -59.8% |
-| 2026-11-30 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.5% | +0.0% | -0.1% | -1.2% | +8.6% |
-| 2026-11-30 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 0.8 min | +0.5% | -0.0% | +0.0% | -0.9% | +2.6% |
 
 ## Posts seen late
 
@@ -48,202 +46,19 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 19 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 30 | 19 | 19 other | 2603: 2603 per-account limit |
+| @blknoiz06 | 34 | 22 | 22 other | 2628: 2628 per-account limit |
 | @cz_binance | 24 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4659: 4659 per-account limit |
-| @justinsuntron | 34 | 2 | 2 other | 958: 958 per-account limit |
+| @elonmusk | 47 | 33 | 33 other | 4115: 4115 per-account limit |
+| @justinsuntron | 32 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
-| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 28 | 0 | – | 32: 32 per-account limit |
+| @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
+| @pumpfun | 25 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 21 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4969: 4968 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 13 | 0 | – | 537: 537 per-account limit |
+| @saylor | 19 | 0 | – | – |
+| @toly | 47 | 38 | 38 other | 4313: 4312 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 15 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
-
-## @toly 2026-11-30 01:15:39 UTC (post 2127209914183610643)
-> You are worse at steering ai then ai itself. It best to talk to it as if you are a child.
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| CI | child | +0%, no liq @1.8m | +14%, no liq @6.0m | -2%, no liq @15.6m | -2%, no liq @61.0m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 8 s | CI | Child Inu | child | -7% | -7% | -9% | -9% | +35% (0 s) |
-
-## @elonmusk 2026-11-30 04:58:49 UTC (post 2127266074580426900)
-> A classic 😂 https://t.co/nrjawSlfjl
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-30 07:39:29 UTC (post 2127306507369021840)
-> 小 TRX 来了 https://t.co/Etwjjv9t0L
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-30 08:37:45 UTC (post 2127321169439428942)
-> If you don’t think that another cryptoasset will inevitably have Bitcoin scale success You are in for a big surprise.
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-11-30 09:47:09 UTC (post 2127338634923970696)
-> What a week in Bangkok. Thank you to everyone who made it happen. 🇹🇭 https://t.co/E8vZq2W1DV
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-30 11:15:53 UTC (post 2127360967872762007)
-> There are years when nothing happens. And there are weeks when life-changing things happen. Only those who persist through the former, will 
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 106 s | trench | trench life | life | +31% | +31% | +31% | +31% | +258% (38 s) |
-
-## @saylor 2026-11-30 13:03:20 UTC (post 2127388006688669732)
-> Strategy has acquired 1,195 $BTC and repurchased $227M of $STRC. As of 11/29/26, we hold 852,500 BTC and $4.5B of USD Assets. $MSTR https://
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| BTC | btc | +0%, no liq @1.6m | -4%, no liq @6.0m | -4%, no liq @15.7m | -4%, no liq @60.1m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 427 s | BTC | Buy The Cat | btc | -30% | -85% | -85% | -85% | +152% (0 s) |
-
-## @saylor 2026-11-30 13:03:20 UTC (post 2127388008240533827)
-> Our trades increased Net Reserve by $27M and Net BPS by 23 sats/share before preferred dividends, measured at our average BTC purchase price
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 427 s | BTC | Buy The Cat | btc | -30% | -85% | -85% | -85% | +152% (0 s) |
-
-## @MustStopMurad 2026-11-30 13:21:10 UTC (post 2127392495890043084)
-> The Crypto market rewards patience more than anything else.
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| patience | patience | +0%, no liq @1.3m | -1%, no liq @5.6m | -1%, no liq @15.3m | -1%, no liq @60.9m | – | no |
-| patience | patience | +0%, no liq @1.2m | +1%, no liq @5.6m | -2%, no liq @15.3m | -3%, no liq @60.8m | – | no |
-| PATIENCE | patience | +0%, no liq @1.2m | -4%, no liq @5.6m | -4%, no liq @15.2m | -5%, no liq @60.8m | – | no |
-| PATIENCE | patience | missed | missed | missed | missed | – | no |
-| patience | patience | missed | missed | missed | missed | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 27 s | patience | patience | patience | price not recorded |  |  |  |  |
-| 30 s | patience | patience | patience | -17% | -16% | -16% | -19% | +33% (0 s) |
-| 31 s | PATIENCE | Patience | patience | price not recorded |  |  |  |  |
-| 53 s | PATIENCE | Patience | patience | price not recorded |  |  |  |  |
-| 117 s | patience | patience | patience | price not recorded |  |  |  |  |
-
-## @elonmusk 2026-11-30 15:40:04 UTC (post 2127427450988892245)
-> USAID caused great harm in Africa https://t.co/QfkfUmmtEL
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 26 s | USAID | USAID | usaid | price not recorded |  |  |  |  |
-
-## @elonmusk 2026-11-30 15:43:37 UTC (post 2127428344585114036)
-> Starlink saves lives https://t.co/T0MzPUVTTP
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-30 15:46:50 UTC (post 2127429152923853011)
-> Some of my very best crypto entries and DCAs happened in late 2018 and late 2022 (you can scroll back to my tweets) Think hard about this. T
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-30 16:51:42 UTC (post 2127445477880979782)
-> USAID sent $2.5B of your money to the Taliban https://t.co/cpjm2xXOg1
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 585 s | FREEMONEY | PRINTING FREE MONEY | money | -79% | -64% | -64% | -64% | +317% (50 s) |
-
-## @elonmusk 2026-11-30 16:56:00 UTC (post 2127446558535028880)
-> True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell https://t.co/GncDqPWzGL
-
-No matching launch in the next 10 minutes.
-
-## @Pumpfun 2026-11-30 18:27:16 UTC (post 2127469527906849187)
-> Perps trading via the Pumpfun app has crossed $2,000,000,000 in volume! Compete in the $1M Perps Open trading competition before it ends on 
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| PERPS | perps | +0%, no liq @2.1m | -10%, no liq @5.5m | -10%, no liq @16.0m | -10%, no liq @60.4m | – | no |
-| PUMPFUN | pumpfun | +0%, no liq @2.1m | +0%, no liq @5.5m | +0%, no liq @16.0m | +0%, no liq @60.3m | – | no |
-| MOGDOG | pumpfun | missed | missed | missed | missed | – | no |
-| PERPS | open, perps | +0%, no liq @2.0m | +0%, no liq @6.8m | +0%, no liq @16.1m | +0%, no liq @60.2m | – | no |
-| PUMPDOG | pumpfun | +0%, no liq @1.5m | +0%, no liq @6.3m | +0%, no liq @15.5m | +0%, no liq @60.8m | – | no |
-| BC | before | +0%, no liq @1.2m | +58%, liq $5,396 @6.0m | -37%, liq $3,049 @15.3m | -48%, liq $2,473 @60.6m | $5,396 | no |
-| Alon | pumpfun | +0%, no liq @2.1m | +0%, no liq @5.8m | +0%, no liq @15.0m | +0%, no liq @60.3m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 44 s | PERPS | Perps | perps | price not recorded |  |  |  |  |
-| 47 s | PUMPFUN | Pump.fun | pumpfun | price not recorded |  |  |  |  |
-| 457 s | MOGDOG | Pumpfun MOGDOG | pumpfun | price not recorded |  |  |  |  |
-| 458 s | PERPS | The Perps Are Open | open, perps | -82% | -82% | -82% | -82% | +0% (3 s) |
-| 490 s | PUMPDOG | Pumpfun Dog Mascot | pumpfun | -68% | -68% | -68% | -68% | +145% (2 s) |
-| 504 s | BC | Before Chatgpt | before | +28% | +490% | +490% | +490% | +529% (236 s) |
-| 520 s | Alon | Pumpfun Dog Mascot | pumpfun | +0% | +0% | +0% | +0% | +63% (0 s) |
-
-## @Pumpfun 2026-11-30 18:27:28 UTC (post 2127469576657232365)
-> Learn more about the $1M Perps Open: https://t.co/qs3moPTEEJ
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 32 s | PERPS | Perps | perps | price not recorded |  |  |  |  |
-| 446 s | PERPS | The Perps Are Open | open, perps | -82% | -82% | -82% | -82% | +0% (3 s) |
-
-## @Pumpfun 2026-11-30 18:28:41 UTC (post 2127469884766654678)
-> https://t.co/8FQEDOVs5Z
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-11-30 19:46:33 UTC (post 2127489480630096320)
-> Crazy that spx6900 has a 262,357x to go from here. There is no other asset you can say this about with a straight face.
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-30 20:46:23 UTC (post 2127504537502257327)
-> Huge if activated https://t.co/tim7m8RDx2
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-30 22:35:52 UTC (post 2127532090287952177)
-> Didn’t know this wasn’t obvious. Protecting your own stash is important. https://t.co/aDQNfEhW1R
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-11-30 23:13:05 UTC (post 2127541454490730841)
-> Banger 😂 https://t.co/MNsLt7qLXG
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-30 23:30:00 UTC (post 2127545714549145978)
-> 🎄🎄🎄 https://t.co/cQvgvP6MU5
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-30 23:30:38 UTC (post 2127545871390982350)
-> 🧠🧠🧠 https://t.co/JHDXYaGXe9
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-11-30 23:36:55 UTC (post 2127547452043718914)
-> Is burning non pq coins rev? https://t.co/aDQNfEhW1R
-
-No matching launch in the next 10 minutes.
 
 ## @cz_binance 2026-12-01 00:14:13 UTC (post 2127556840234119292)
 > TLDR A method of protecting data with complex encryption... unsolvable by quantum computers. making cryptographic security harder to attack.
@@ -2703,6 +2518,24 @@ post_match flags (DexScreener, recording only):
 | 576 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
 | 579 s | ACT:Ai | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
 
+## @VitalikButerin 2026-12-07 05:17:03 UTC (post 2129807379802018193)
+> Part of why I believe that cryptography will survive, and the "AI cryptography apocalypse" will not look like smarter and smarter AIs that k
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 64 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 78 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 84 s | AICA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 214 s | ACA | AI cryptography apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 233 s | ACT:AI | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 269 s | Apocalypse | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 284 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 302 s | Apocalypse | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 313 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 316 s | ACT:Ai | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 366 s | Apocalypse | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+| 380 s | ACA | AI Cryptography Apocalypse | apocalypse, cryptography | price not recorded |  |  |  |  |
+
 ## @blknoiz06 2026-12-07 05:19:22 UTC (post 2129807961631695056)
 > fastest horse in 2027
 
@@ -2717,6 +2550,11 @@ post_match flags (DexScreener, recording only):
 |---|---|---|---|---|---|---|---|---|
 | 2 s | HORSE | horsecoin | horse | -21% | -26% | -26% | -26% | +0% (0 s) |
 | 15 s | HORSE | Horsecoin | horse | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-07 06:36:22 UTC (post 2129827340578640150)
+> Aztec has a layer of protection against BN254 risk because (if you use the right bridges) it does a 2-of-2 between cryptography and TEEs. I 
+
+No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-07 07:48:10 UTC (post 2129845408369369217)
 > 火币听劝，持续更新 https://t.co/OyJmdVxb02
@@ -2818,6 +2656,16 @@ post_match flags (DexScreener, recording only):
 
 No matching launch in the next 10 minutes.
 
+## @elonmusk 2026-12-07 18:11:27 UTC (post 2130002262634434794)
+> Interesting https://t.co/OvwANp8jIT
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-07 18:12:59 UTC (post 2130002646883049713)
+> Yes https://t.co/iJcGyUiXJf
+
+No matching launch in the next 10 minutes.
+
 ## @MustStopMurad 2026-12-07 18:56:32 UTC (post 2130013607182340564)
 > SPX6900 isn't just the "final evolution" of Memecoins. SPX6900 is the "final evolution" of Crypto. Sounds “delusional” today, but will be de
 
@@ -2833,6 +2681,42 @@ post_match flags (DexScreener, recording only):
 | 49 s | SPX6900 | SPX6900 | spx6900 | price not recorded |  |  |  |  |
 | 220 s | SPX6900 | final evolution | evolution, final, spx6900 | price not recorded |  |  |  |  |
 
+## @elonmusk 2026-12-07 19:11:35 UTC (post 2130017394873840005)
+> Robotaxi Miami https://t.co/qmvSr4KEAx
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 6 s | ROBOTAXI | Robotaxi Miami | miami, robotaxi | price not recorded |  |  |  |  |
+| 339 s | ROTX | Robotaxi Miami | miami, robotaxi | price not recorded |  |  |  |  |
+| 524 s | ROTX | Robotaxi Miami | miami, robotaxi | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-07 19:42:30 UTC (post 2130025175446159395)
+> We’re so BACK!! 🤣🤣 https://t.co/XlmLR5tmVH
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-07 19:44:16 UTC (post 2130025618704421222)
+> The ECHR system has been abused to a catastrophic level. All countries should leave it. https://t.co/AI57Y3olOI
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 28 s | ECHR | ECHR | echr | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-07 21:11:16 UTC (post 2130047515605295315)
+> so they ousted jensen for being publicly supportive of open source models while fearmongering the death of every cybersecurity system on the
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-07 21:48:56 UTC (post 2130056994438721925)
+> machine god flow https://t.co/gw3m5ZBmnQ
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-07 21:50:12 UTC (post 2130057310718583154)
+> yep https://t.co/x4K0KC0Iik
+
+No matching launch in the next 10 minutes.
+
 ## @Pumpfun 2026-12-07 22:23:41 UTC (post 2130065740606935448)
 > More NEW perps features on the Pumpfun app! - Scale into a price range with up to 20 limit orders - Drag your take profit and watch the PNL 
 
@@ -2840,11 +2724,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PUMPFUN | perps, pumpfun | +0%, no liq @1.3m | +0%, no liq @5.9m | +0%, no liq @15.0m | – | – | no |
-| 👍 | watch | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.6m | – | – | no |
-| 👍 | watch | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @15.2m | – | – | no |
-| 👍 | watch | +0%, no liq @1.5m | +0%, no liq @6.0m | +0%, no liq @15.1m | – | – | no |
-| PUMP.FUN | pumpfun | missed | missed | missed | – | – | no |
+| PUMPFUN | perps, pumpfun | +0%, no liq @1.3m | +0%, no liq @5.9m | +0%, no liq @15.0m | -7%, no liq @60.1m | – | no |
+| 👍 | watch | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.6m | -0%, no liq @60.7m | – | no |
+| 👍 | watch | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @15.2m | -0%, no liq @60.3m | – | no |
+| 👍 | watch | +0%, no liq @1.5m | +0%, no liq @6.0m | +0%, no liq @15.1m | -0%, no liq @60.1m | – | no |
+| PUMP.FUN | pumpfun | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2859,8 +2743,54 @@ post_match flags (DexScreener, recording only):
 
 No matching launch in the next 10 minutes.
 
+## @toly 2026-12-07 22:39:49 UTC (post 2130069799883718876)
+> 🧠🧠🧠 https://t.co/tRczOctofL
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-07 22:45:24 UTC (post 2130071204459638980)
+> It’s actually really challenging to prompt correctly in a way that a human can understand. Find a practical user story: * Alice is long at $
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 14 s | Alice | Be Like Alice | alice | price not recorded |  |  |  |  |
+| 16 s | BOB | Be Like Bob | bob | price not recorded |  |  |  |  |
+| 38 s | B&A | Be like Bob and Alice | alice | price not recorded |  |  |  |  |
+| 41 s | Alice | Be Like Alice | alice | price not recorded |  |  |  |  |
+| 42 s | Alice | This is Alice | alice | price not recorded |  |  |  |  |
+| 50 s | ALICE | Be Like Alice | alice | price not recorded |  |  |  |  |
+| 51 s | Alice | Be like alice | alice | price not recorded |  |  |  |  |
+
+## @toly 2026-12-07 22:49:34 UTC (post 2130072250737103310)
+> Imagine a future where you can tell your trading clanker to only take on chain positions that provably have zero smart contract risk.
+
+No matching launch in the next 10 minutes.
+
 ## @a1lon9 2026-12-07 22:56:40 UTC (post 2130074040811344192)
 > We've been working hard to give you the best possible experience for trading perps on mobile, and that's echoed in the tens of updates we've
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-07 23:20:04 UTC (post 2130079928741921044)
+> I think it’s going to end cheaper for banks to go pqai by just using crypto rails than to update legacy systems. https://t.co/uK8zCocMbD
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | PQAI | Post Quantum Artificial Inu | pqai | price not recorded |  |  |  |  |
+| 91 s | PQAI | Post Quantum Artificial Inu | pqai | price not recorded |  |  |  |  |
+| 352 s | PQAI | Post Quantum Artificial Inu | pqai | price not recorded |  |  |  |  |
+
+## @toly 2026-12-07 23:23:24 UTC (post 2130080765363011655)
+> We’ll have falcon and ml-dsa and sphincs. https://t.co/jVmGkLSs8W
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 13 s | FALCON | The Falcon | falcon | price not recorded |  |  |  |  |
+| 72 s | FALCON | The Falcon | falcon | price not recorded |  |  |  |  |
+| 302 s | QTAPIR | Falcon Tapir | falcon | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-08 00:07:24 UTC (post 2130091840044958041)
+> https://t.co/3nxIDIzaDr
 
 No matching launch in the next 10 minutes.
 
