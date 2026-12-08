@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-08 20:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 21:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-314 post(s), 618 matching launch(es).
+320 post(s), 618 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,17 +45,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 20 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 36 | 22 | 22 other | 3159: 3159 per-account limit |
+| @a1lon9 | 24 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 36 | 22 | 22 other | 3189: 3189 per-account limit |
 | @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 33 | 33 other | 4697: 4697 per-account limit |
-| @justinsuntron | 38 | 2 | 2 other | 1119: 1119 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4727: 4727 per-account limit |
+| @justinsuntron | 38 | 2 | 2 other | 1149: 1149 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
-| @muststopmurad | 35 | 0 | – | 2: 2 X error or pause |
-| @pumpfun | 31 | 0 | – | 110: 110 per-account limit |
+| @muststopmurad | 36 | 0 | – | 2: 2 X error or pause |
+| @pumpfun | 31 | 0 | – | 140: 140 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
-| @saylor | 20 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4902: 4901 per-account limit, 1 X error or pause |
+| @saylor | 21 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4932: 4931 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -3038,6 +3038,36 @@ No matching launch in the next 10 minutes.
 
 ## @a1lon9 2026-12-08 17:32:21 UTC (post 2130354808469025017)
 > This is one of the hardest stretches the trenches have ever been through, and it's exactly why we’re doing everything we can to keep the eco
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-08 20:12:49 UTC (post 2130395194805657938)
+> SPX6900 will flip the stock market. It will be everywhere, and the world will readjust. https://t.co/I2m8uXONxv
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-08 20:26:54 UTC (post 2130398739177357802)
+> Very cool story here that proves anyone can earn Callout Rewards if they're willing to put the work in. We often see claims that "only KOLs 
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-08 20:32:36 UTC (post 2130400171187995064)
+> W https://t.co/OQ44YxAPSD
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-08 20:33:40 UTC (post 2130400439526891853)
+> anyone can do it if you're willing to put the work in! https://t.co/NzVMjoUu8F
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-08 20:33:50 UTC (post 2130400483151933556)
+> definition of making a name for yourself on the Pumpfun app https://t.co/A8yY5LYpFQ
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-08 20:51:37 UTC (post 2130404956431651159)
+> Bitcoiners Are Back https://t.co/AVte6D0Thm
 
 No matching launch in the next 10 minutes.
 
