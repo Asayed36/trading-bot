@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-08 04:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 05:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-292 post(s), 614 matching launch(es).
+296 post(s), 615 matching launch(es).
 
 ## Ticker mentions
 
@@ -27,7 +27,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | 2026-12-07 13:02 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
 | 2026-12-07 13:02 | @saylor | $MSTR | MSTR (robinhood) | 14 | no | 1.3 min | -1.9% | +0.1% | -1.0% | -0.5% | – |
 | 2026-12-07 13:02 | @saylor | $BTC | BTC (binance) | 1 | yes | 1.3 min | -1.3% | +0.1% | -0.5% | -0.2% | – |
-| 2026-12-07 04:27 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 0.7 min | +1.0% | +3.8% | +1.9% | +7.5% | – |
+| 2026-12-07 04:27 | @blknoiz06 | $ANSEM | ANSEM (solana) | 20 | no | 0.7 min | +1.0% | +3.8% | +1.9% | +7.5% | +28.0% |
 | 2026-12-05 05:08 | @blknoiz06 | $ZEC | no traded pair: ZEC (solana) | 21 | no | 1.7 min | – | – | – | – | – |
 | 2026-12-05 05:08 | @blknoiz06 | $HYPE | no traded pair: HYPE (solana) | 30 | no | 1.7 min | – | – | – | – | – |
 | 2026-12-04 19:53 | @blknoiz06 | $ANSEM | no traded pair: ANSEM (solana) | 20 | no | 249.0 min | – | – | – | – | – |
@@ -46,17 +46,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 19 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 36 | 22 | 22 other | 2679: 2679 per-account limit |
+| @blknoiz06 | 36 | 22 | 22 other | 2709: 2709 per-account limit |
 | @cz_binance | 24 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 33 | 33 other | 4217: 4217 per-account limit |
-| @justinsuntron | 32 | 2 | 2 other | 958: 958 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4247: 4247 per-account limit |
+| @justinsuntron | 34 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4422: 4421 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 15 | 2 | 2 other | 562: 562 per-account limit |
+| @toly | 48 | 38 | 38 other | 4452: 4451 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2904,4 +2904,32 @@ post_match flags (DexScreener, recording only):
 | 24 s | ECC | Elliptic Curved Cock | elliptic | price not recorded |  |  |  |  |
 | 27 s | ECC | Elliptic Curved Cock | elliptic | price not recorded |  |  |  |  |
 | 76 s | ECC | Elliptic Curved Cock | elliptic | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-08 04:15:21 UTC (post 2130154239066562998)
+> AI summary of yesterday's ACDT in pictures, courtesy of Qwen4:35B running on my laptop. It finished in under a minute. It really is feeling 
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-08 04:32:06 UTC (post 2130158454014939477)
+> DEX volume on TRON. 🔻 https://t.co/c2DtxtoxKf
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-08 04:34:31 UTC (post 2130159061694119978)
+> My current opinion is also that we should sprint an I* containing just EIP-8288 with leanPCS and maybe one or two other tiny things and get 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| SI | super | +0%, no liq @2.1m | -1%, no liq @5.5m | -2%, no liq @16.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 285 s | SI | Super Idiocracy | super | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-08 04:54:00 UTC (post 2130163965552411092)
+> TRON keep building. 🔻 https://t.co/zS3GMPL5K6
+
+No matching launch in the next 10 minutes.
 
