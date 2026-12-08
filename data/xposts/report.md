@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-08 05:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 06:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-296 post(s), 615 matching launch(es).
+299 post(s), 617 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,16 +46,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 19 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 36 | 22 | 22 other | 2709: 2709 per-account limit |
-| @cz_binance | 24 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 33 | 33 other | 4247: 4247 per-account limit |
-| @justinsuntron | 34 | 2 | 2 other | 958: 958 per-account limit |
+| @blknoiz06 | 36 | 22 | 22 other | 2739: 2739 per-account limit |
+| @cz_binance | 26 | 1 | 1 other | 274: 274 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4277: 4277 per-account limit |
+| @justinsuntron | 35 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4452: 4451 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4482: 4481 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2922,14 +2922,39 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| SI | super | +0%, no liq @2.1m | -1%, no liq @5.5m | -2%, no liq @16.1m | – | – | no |
+| SI | super | +0%, no liq @2.1m | -1%, no liq @5.5m | -2%, no liq @16.1m | -2%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 285 s | SI | Super Idiocracy | super | price not recorded |  |  |  |  |
+| 285 s | SI | Super Idiocracy | super | -2% | -2% | -3% | -3% | +60% (1 s) |
 
 ## @justinsuntron 2026-12-08 04:54:00 UTC (post 2130163965552411092)
 > TRON keep building. 🔻 https://t.co/zS3GMPL5K6
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-08 05:13:40 UTC (post 2130168915754156081)
+> Liang Jie Cai should have made it home safely; I’m donating in his memory to support his wife, 11-year-old son and 75-year-old mother, who d
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| FSD | fully | +0%, no liq @2.0m | +0%, no liq @5.5m | +0%, no liq @16.1m | – | – | no |
+| 梁杰财 | liang | +0%, no liq @2.1m | +0%, no liq @5.7m | +0%, no liq @15.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 104 s | FSD | Fully Sentient Driving | fully | price not recorded |  |  |  |  |
+| 167 s | 梁杰财 | Justice for Liang Jie Cai | liang | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-08 05:17:20 UTC (post 2130169835678281932)
+> (Some) Blockchains are going through constant streams of upgrades. https://t.co/aMZVzTf4bh
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-08 05:45:00 UTC (post 2130176798516249051)
+> MiniMax M4 on @BAI_AGI, with @MiniMax_AI. https://t.co/FyYKj120ap
 
 No matching launch in the next 10 minutes.
 
