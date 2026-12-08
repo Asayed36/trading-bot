@@ -110,76 +110,80 @@
     "0xa7a7c2f7cea8f9bb3b5b85802f0cd844fa9b7586"
   ],
   "running_total_pnl_usd": -341.19861901705434,
-  "watch": {},
-  "checked": {},
+  "watch": {
+    "onchain:0x354534ca672904ea1eb40dfe085c84e52ef47330": {
+      "pool": null,
+      "dex": "pons-v2-dex",
+      "token": "0x354534ca672904ea1eb40dfe085c84e52ef47330",
+      "name": "SIRIUS",
+      "created": "2026-12-08T15:05:54.926000+00:00",
+      "source": "chain"
+    },
+    "onchain:0x11202b87e14a0a6779332afa681693866630b53e": {
+      "pool": null,
+      "dex": "pons-v2-dex",
+      "token": "0x11202b87e14a0a6779332afa681693866630b53e",
+      "name": "hug",
+      "created": "2026-12-08T16:02:36.573000+00:00",
+      "source": "chain"
+    }
+  },
+  "checked": {
+    "onchain:0x354534ca672904ea1eb40dfe085c84e52ef47330": {
+      "at": "2026-12-08T16:45:44.474571+00:00",
+      "passed": false,
+      "failed": [
+        "Liquidity"
+      ]
+    },
+    "onchain:0x11202b87e14a0a6779332afa681693866630b53e": {
+      "at": "2026-12-08T16:45:44.474571+00:00",
+      "passed": false,
+      "failed": [
+        "Top 10 holders"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-08T05:12:26.878791+00:00",
+      "at": "2026-12-08T16:45:44.474571+00:00",
       "used_this_run": true
     },
     "dexscreener": {
-      "calls": 1,
+      "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-04T05:41:32.503536+00:00",
-      "used_this_run": false
+      "at": "2026-12-08T16:45:44.474571+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-03T07:01:58.794818+00:00",
-      "used_this_run": false
+      "at": "2026-12-08T16:45:44.474571+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
-      "errors": 0,
-      "rate_limited": 0,
+      "calls": 10,
+      "errors": 2,
+      "rate_limited": 2,
+      "error": "Robinhood Chain RPC said 'too many requests' (HTTP 429)",
       "ok": true,
-      "at": "2026-12-08T05:12:26.878791+00:00",
+      "at": "2026-12-08T16:45:44.474571+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x8e0f68a3b5adc9afe4b3ed4b8997cc1c9e21c74a2afd57deab9b4dcb8381ebbd": "FAIL|Liquidity: $3,664 (need $10,000+ on Pons)"
+    "onchain:0x354534ca672904ea1eb40dfe085c84e52ef47330": "FAIL|Liquidity: $5,305 (need $10,000+ on Pons)",
+    "onchain:0x11202b87e14a0a6779332afa681693866630b53e": "FAIL|Top 10 holders: 31.3% (need under 30%; pools, launchpad and burn addresses left out)"
   },
   "launchpad_tokens": {
-    "0x2e0e8014d95ad1d504d1cba06ad629294883b406": {
-      "dex": "uniswap-pools-trade",
-      "graduated": "2026-12-01T06:54:36Z",
-      "symbol": "iwcwstest",
-      "title": "iwcwstest",
-      "seen": "2026-12-03T12:11:12.300720+00:00",
-      "source": "geckoterminal",
-      "liquidity_usd": 3814.9378,
-      "market_cap_usd": 4199.013084
-    },
-    "0x7ada4a1faaafe5bb5a8edd13403e78151df4315d": {
-      "dex": "uniswap-pools-trade",
-      "graduated": "2026-12-01T07:12:23Z",
-      "symbol": "iwwstest",
-      "title": "iwcwtest",
-      "seen": "2026-12-02T07:31:52.563002+00:00",
-      "source": "geckoterminal",
-      "market_cap_usd": 4265.23148,
-      "liquidity_usd": 4187.4845
-    },
-    "0x7d42f00d20920e5cedf3e39d1e575684f08b8da5": {
-      "dex": "pons-v2-dex",
-      "graduated": "2026-12-01T09:52:26Z",
-      "symbol": "HEDGE",
-      "title": "Hedge the Hedgehog",
-      "seen": "2026-12-01T10:21:39.700000+00:00",
-      "source": "geckoterminal",
-      "liquidity_usd": 16021.7395,
-      "market_cap_usd": 43772.88283
-    },
     "0x9aa68a205954083361669187e79809b459658c14": {
       "dex": "pons-v2-dex",
       "graduated": "2026-12-01T15:49:44.982400+00:00",
@@ -268,26 +272,48 @@
       "seen": "2026-12-04T00:51:22.754960+00:00",
       "source": "geckoterminal",
       "market_cap_usd": 4175.606974
+    },
+    "0x11202b87e14a0a6779332afa681693866630b53e": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-08T16:02:36.573000+00:00",
+      "symbol": "hug",
+      "title": "hug",
+      "seen": "2026-12-08T16:45:44.474571+00:00",
+      "source": "chain",
+      "liquidity_usd": 15904.21,
+      "market_cap_usd": 45187.0
+    },
+    "0x354534ca672904ea1eb40dfe085c84e52ef47330": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-08T15:05:54.926000+00:00",
+      "symbol": "SIRIUS",
+      "title": "The First Bitcoin Cat",
+      "seen": "2026-12-08T16:45:44.474571+00:00",
+      "source": "chain",
+      "liquidity_usd": 5304.81,
+      "market_cap_usd": 6305.0
     }
   },
   "graduations": {
-    "at": "2026-12-08T05:12:26.878791+00:00",
+    "at": "2026-12-08T16:45:44.474571+00:00",
     "hours": 24,
-    "seen": {},
-    "tokens": [],
-    "scanned_to": 132824048,
+    "seen": {
+      "0x354534ca672904ea1eb40dfe085c84e52ef47330": "2026-12-08T15:05:54.926000+00:00",
+      "0x11202b87e14a0a6779332afa681693866630b53e": "2026-12-08T16:02:36.573000+00:00"
+    },
+    "tokens": [
+      "0x11202b87e14a0a6779332afa681693866630b53e",
+      "0x354534ca672904ea1eb40dfe085c84e52ef47330"
+    ],
+    "scanned_to": 133217072,
     "complete": true
   },
   "issues_to_close": [],
   "onchain_lookups": {
-    "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880": "2026-12-03T06:31:22.317492+00:00"
+    "0x11202b87e14a0a6779332afa681693866630b53e": "2026-12-08T16:45:44.474571+00:00",
+    "0x354534ca672904ea1eb40dfe085c84e52ef47330": "2026-12-08T16:45:44.474571+00:00"
   },
   "gecko_hours": {
-    "2026-12-06 21:00": [
-      6,
-      1,
-      0
-    ],
     "2026-12-06 22:00": [
       6,
       0,
@@ -399,6 +425,11 @@
       0
     ],
     "2026-12-08 05:00": [
+      1,
+      0,
+      0
+    ],
+    "2026-12-08 16:00": [
       1,
       0,
       0
