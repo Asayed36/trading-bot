@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-08 03:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 04:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 292 post(s), 614 matching launch(es).
 
@@ -46,16 +46,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 19 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 36 | 22 | 22 other | 2649: 2649 per-account limit |
+| @blknoiz06 | 36 | 22 | 22 other | 2679: 2679 per-account limit |
 | @cz_binance | 24 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 33 | 33 other | 4187: 4187 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4217: 4217 per-account limit |
 | @justinsuntron | 32 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4392: 4391 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4422: 4421 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 15 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2866,15 +2866,15 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CAT | callout | missed | missed | missed | – | – | no |
-| CALLING | calling, start | +0%, no liq @1.4m | -7%, no liq @5.9m | -21%, no liq @15.9m | – | – | no |
-| PILL | callout | +0%, no liq @1.8m | +0%, no liq @5.2m | -7%, no liq @15.2m | – | – | no |
-| CALLING | calling, start | +0%, no liq @1.6m | +9%, no liq @5.0m | +0%, no liq @16.1m | – | – | no |
-| CP | callout | +0%, no liq @1.2m | +0%, no liq @5.7m | +0%, no liq @15.7m | – | – | no |
-| CALLING | calling, start | +0%, no liq @1.0m | -41%, liq $2,639 @5.5m | -59%, liq $2,035 @15.5m | – | $4,082 | no |
-| CALLING | calling, start | +0%, no liq @1.8m | -53%, no liq @5.1m | -64%, no liq @15.1m | – | – | no |
-| CALLING | calling, start | +0%, no liq @1.8m | -54%, no liq @5.1m | -82%, no liq @15.1m | – | – | no |
-| JohnCaller | calling | +0%, no liq @1.5m | +0%, no liq @6.0m | +0%, no liq @15.9m | – | – | no |
+| CAT | callout | missed | missed | missed | missed | – | no |
+| CALLING | calling, start | +0%, no liq @1.4m | -7%, no liq @5.9m | -21%, no liq @15.9m | -21%, no liq @60.3m | – | no |
+| PILL | callout | +0%, no liq @1.8m | +0%, no liq @5.2m | -7%, no liq @15.2m | -7%, no liq @60.7m | – | no |
+| CALLING | calling, start | +0%, no liq @1.6m | +9%, no liq @5.0m | +0%, no liq @16.1m | +0%, no liq @60.5m | – | no |
+| CP | callout | +0%, no liq @1.2m | +0%, no liq @5.7m | +0%, no liq @15.7m | +0%, no liq @60.1m | – | no |
+| CALLING | calling, start | +0%, no liq @1.0m | -41%, liq $2,639 @5.5m | -59%, liq $2,035 @15.5m | -60%, liq $1,991 @61.0m | $4,082 | no |
+| CALLING | calling, start | +0%, no liq @1.8m | -53%, no liq @5.1m | -64%, no liq @15.1m | -64%, no liq @60.7m | – | no |
+| CALLING | calling, start | +0%, no liq @1.8m | -54%, no liq @5.1m | -82%, no liq @15.1m | -88%, no liq @60.6m | – | no |
+| JohnCaller | calling | +0%, no liq @1.5m | +0%, no liq @6.0m | +0%, no liq @15.9m | +0%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2895,9 +2895,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| ECC | elliptic | missed | missed | missed | – | – | no |
-| ECC | elliptic | missed | missed | missed | – | – | no |
-| ECC | elliptic | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.0m | – | – | no |
+| ECC | elliptic | missed | missed | missed | missed | – | no |
+| ECC | elliptic | missed | missed | missed | missed | – | no |
+| ECC | elliptic | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.0m | +0%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
