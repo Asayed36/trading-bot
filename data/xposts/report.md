@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-08 10:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 11:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-300 post(s), 617 matching launch(es).
+302 post(s), 617 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,16 +46,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 19 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 36 | 22 | 22 other | 2859: 2859 per-account limit |
+| @blknoiz06 | 36 | 22 | 22 other | 2889: 2889 per-account limit |
 | @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 33 | 33 other | 4397: 4397 per-account limit |
-| @justinsuntron | 35 | 2 | 2 other | 958: 958 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4427: 4427 per-account limit |
+| @justinsuntron | 36 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
-| @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4602: 4601 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4632: 4631 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2960,6 +2960,16 @@ No matching launch in the next 10 minutes.
 
 ## @cz_binance 2026-12-08 07:26:16 UTC (post 2130202285020192879)
 > Donated $20,000 (through my lawyer).
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-08 10:14:37 UTC (post 2130244651206705596)
+> Markets used to reward High IQ people Going forward, markets will reward High EQ people.
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-08 11:00:04 UTC (post 2130256090613141798)
+> 495 open submissions. #JustinSunPrize https://t.co/EHweoTZpVI
 
 No matching launch in the next 10 minutes.
 
