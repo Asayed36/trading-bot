@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-07 22:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-07 23:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-290 post(s), 574 matching launch(es).
+293 post(s), 579 matching launch(es).
 
 ## Ticker mentions
 
@@ -47,18 +47,18 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 18 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 30 | 19 | 19 other | 2573: 2573 per-account limit |
+| @a1lon9 | 19 | 0 | – | 3: 3 X error or pause |
+| @blknoiz06 | 30 | 19 | 19 other | 2603: 2603 per-account limit |
 | @cz_binance | 24 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 48 | 33 | 33 other | 4629: 4629 per-account limit |
+| @elonmusk | 48 | 33 | 33 other | 4659: 4659 per-account limit |
 | @justinsuntron | 34 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 26 | 0 | – | 32: 32 per-account limit |
+| @pumpfun | 28 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 21 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4939: 4938 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 13 | 0 | – | 507: 507 per-account limit |
+| @toly | 48 | 38 | 38 other | 4969: 4968 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 13 | 0 | – | 537: 537 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2832,4 +2832,35 @@ post_match flags (DexScreener, recording only):
 |---|---|---|---|---|---|---|---|---|
 | 49 s | SPX6900 | SPX6900 | spx6900 | price not recorded |  |  |  |  |
 | 220 s | SPX6900 | final evolution | evolution, final, spx6900 | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-07 22:23:41 UTC (post 2130065740606935448)
+> More NEW perps features on the Pumpfun app! - Scale into a price range with up to 20 limit orders - Drag your take profit and watch the PNL 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PUMPFUN | perps, pumpfun | +0%, no liq @1.3m | +0%, no liq @5.9m | +0%, no liq @15.0m | – | – | no |
+| 👍 | watch | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.6m | – | – | no |
+| 👍 | watch | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @15.2m | – | – | no |
+| 👍 | watch | +0%, no liq @1.5m | +0%, no liq @6.0m | +0%, no liq @15.1m | – | – | no |
+| PUMP.FUN | pumpfun | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | PUMPFUN | Pumpfun Perps | perps, pumpfun | price not recorded |  |  |  |  |
+| 33 s | 👍 | THIS WILL CRIME TO A MIL WATCH | watch | price not recorded |  |  |  |  |
+| 57 s | 👍 | THIS WILL CRIME TO A MIL WATCH | watch | price not recorded |  |  |  |  |
+| 68 s | 👍 | THIS WILL CRIME TO A MIL WATCH | watch | price not recorded |  |  |  |  |
+| 106 s | PUMP.FUN | Pump.fun Newsletter | pumpfun | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-07 22:23:42 UTC (post 2130065745010925834)
+> https://t.co/q2aEtaQ7gM
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-07 22:56:40 UTC (post 2130074040811344192)
+> We've been working hard to give you the best possible experience for trading perps on mobile, and that's echoed in the tens of updates we've
+
+No matching launch in the next 10 minutes.
 
