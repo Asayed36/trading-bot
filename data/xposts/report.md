@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-08 00:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 01:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-285 post(s), 588 matching launch(es).
+290 post(s), 602 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,16 +46,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 19 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 34 | 22 | 22 other | 2628: 2628 per-account limit |
+| @blknoiz06 | 35 | 22 | 22 other | 2628: 2628 per-account limit |
 | @cz_binance | 24 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 47 | 33 | 33 other | 4115: 4115 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4127: 4127 per-account limit |
 | @justinsuntron | 32 | 2 | 2 other | 958: 958 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 25 | 0 | – | 32: 32 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 19 | 0 | – | – |
-| @toly | 47 | 38 | 38 other | 4313: 4312 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4332: 4331 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 15 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2793,4 +2793,69 @@ No matching launch in the next 10 minutes.
 > https://t.co/3nxIDIzaDr
 
 No matching launch in the next 10 minutes.
+
+## @toly 2026-12-08 00:28:04 UTC (post 2130097040369877431)
+> 🧠🧠🧠 https://t.co/KXOvxtDOZE
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-08 00:42:33 UTC (post 2130100684318290370)
+> Starship launches from Cape Canaveral for the first time next month https://t.co/5vJDsjNMJW
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| STARSHIP | cape, starship | +0%, no liq @1.8m | -2%, no liq @5.2m | -2%, no liq @15.1m | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+| OG | month | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 131 s | STARSHIP | Starship Cape | cape, starship | price not recorded |  |  |  |  |
+| 345 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+| 345 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+| 352 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+| 352 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+| 355 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+| 355 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+| 364 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+| 364 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+| 370 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+| 370 s | OG | 9 MONTH OLD OG | month | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-08 00:43:23 UTC (post 2130100895849574465)
+> They’re hiding shady activities https://t.co/NptZiN3hBq
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-08 00:43:35 UTC (post 2130100945577230821)
+> Exactly https://t.co/FbclJRMxJz
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-08 00:45:31 UTC (post 2130101432791527889)
+> just don't die
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| die | die | +0%, no liq @2.0m | -2%, no liq @5.4m | -3%, no liq @15.3m | – | – | no |
+| die | die | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| DIE | die | +0%, no liq @1.9m | -2%, no liq @5.2m | -3%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 6 s | die | just don't die | die | price not recorded |  |  |  |  |
+| 9 s | die | just don't die | die | price not recorded |  |  |  |  |
+| 15 s | DIE | just don't die | die | price not recorded |  |  |  |  |
 
