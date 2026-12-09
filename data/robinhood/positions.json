@@ -110,55 +110,23 @@
     "0xa7a7c2f7cea8f9bb3b5b85802f0cd844fa9b7586"
   ],
   "running_total_pnl_usd": -341.19861901705434,
-  "watch": {
-    "onchain:0x354534ca672904ea1eb40dfe085c84e52ef47330": {
-      "pool": null,
-      "dex": "pons-v2-dex",
-      "token": "0x354534ca672904ea1eb40dfe085c84e52ef47330",
-      "name": "SIRIUS",
-      "created": "2026-12-08T15:05:54.926000+00:00",
-      "source": "chain"
-    },
-    "onchain:0x11202b87e14a0a6779332afa681693866630b53e": {
-      "pool": null,
-      "dex": "pons-v2-dex",
-      "token": "0x11202b87e14a0a6779332afa681693866630b53e",
-      "name": "hug",
-      "created": "2026-12-08T16:02:36.573000+00:00",
-      "source": "chain"
-    }
-  },
-  "checked": {
-    "onchain:0x354534ca672904ea1eb40dfe085c84e52ef47330": {
-      "at": "2026-12-08T16:45:44.474571+00:00",
-      "passed": false,
-      "failed": [
-        "Liquidity"
-      ]
-    },
-    "onchain:0x11202b87e14a0a6779332afa681693866630b53e": {
-      "at": "2026-12-08T16:45:44.474571+00:00",
-      "passed": false,
-      "failed": [
-        "Top 10 holders"
-      ]
-    }
-  },
+  "watch": {},
+  "checked": {},
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-08T16:45:44.474571+00:00",
+      "at": "2026-12-09T02:11:13.117557+00:00",
       "used_this_run": true
     },
     "dexscreener": {
-      "calls": 2,
+      "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-08T16:45:44.474571+00:00",
+      "at": "2026-12-09T02:11:13.117557+00:00",
       "used_this_run": true
     },
     "goplus": {
@@ -167,15 +135,14 @@
       "rate_limited": 0,
       "ok": true,
       "at": "2026-12-08T16:45:44.474571+00:00",
-      "used_this_run": true
+      "used_this_run": false
     },
     "rpc": {
-      "calls": 10,
-      "errors": 2,
-      "rate_limited": 2,
-      "error": "Robinhood Chain RPC said 'too many requests' (HTTP 429)",
+      "calls": 4,
+      "errors": 0,
+      "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-08T16:45:44.474571+00:00",
+      "at": "2026-12-09T02:11:13.117557+00:00",
       "used_this_run": true
     }
   },
@@ -184,16 +151,6 @@
     "onchain:0x11202b87e14a0a6779332afa681693866630b53e": "FAIL|Top 10 holders: 31.3% (need under 30%; pools, launchpad and burn addresses left out)"
   },
   "launchpad_tokens": {
-    "0x9aa68a205954083361669187e79809b459658c14": {
-      "dex": "pons-v2-dex",
-      "graduated": "2026-12-01T15:49:44.982400+00:00",
-      "symbol": "TGRD",
-      "title": "TensorGrid",
-      "seen": "2026-12-01T16:01:26.061180+00:00",
-      "source": "geckoterminal",
-      "liquidity_usd": 14086.2486,
-      "market_cap_usd": 33875.15022
-    },
     "0x86810c4e2dabc24a45fb0c41402f14330c029f1c": {
       "dex": "pons-v2-dex",
       "graduated": "2026-12-01T21:58:16Z",
@@ -292,33 +249,54 @@
       "source": "chain",
       "liquidity_usd": 5304.81,
       "market_cap_usd": 6305.0
+    },
+    "0x5f1637c4ad068f4ac79c20935f882f63bab9f85a": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-08T19:26:10.174800+00:00",
+      "symbol": "AUSPEX",
+      "title": "Auspex Agent",
+      "seen": "2026-12-09T02:11:13.117557+00:00",
+      "source": "chain",
+      "liquidity_usd": 9268.9,
+      "market_cap_usd": 16181.0
+    },
+    "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-08T17:30:07.723200+00:00",
+      "symbol": "401k",
+      "title": "Buy and retire",
+      "seen": "2026-12-09T02:11:13.117557+00:00",
+      "source": "chain",
+      "liquidity_usd": 15664.71,
+      "market_cap_usd": 41601.0
     }
   },
   "graduations": {
-    "at": "2026-12-08T16:45:44.474571+00:00",
+    "at": "2026-12-09T02:11:13.117557+00:00",
     "hours": 24,
     "seen": {
       "0x354534ca672904ea1eb40dfe085c84e52ef47330": "2026-12-08T15:05:54.926000+00:00",
-      "0x11202b87e14a0a6779332afa681693866630b53e": "2026-12-08T16:02:36.573000+00:00"
+      "0x11202b87e14a0a6779332afa681693866630b53e": "2026-12-08T16:02:36.573000+00:00",
+      "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7": "2026-12-08T17:30:07.723200+00:00",
+      "0x5f1637c4ad068f4ac79c20935f882f63bab9f85a": "2026-12-08T19:26:10.174800+00:00"
     },
     "tokens": [
       "0x11202b87e14a0a6779332afa681693866630b53e",
-      "0x354534ca672904ea1eb40dfe085c84e52ef47330"
+      "0x354534ca672904ea1eb40dfe085c84e52ef47330",
+      "0x5f1637c4ad068f4ac79c20935f882f63bab9f85a",
+      "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7"
     ],
-    "scanned_to": 133217072,
+    "scanned_to": 133542159,
     "complete": true
   },
   "issues_to_close": [],
   "onchain_lookups": {
     "0x11202b87e14a0a6779332afa681693866630b53e": "2026-12-08T16:45:44.474571+00:00",
-    "0x354534ca672904ea1eb40dfe085c84e52ef47330": "2026-12-08T16:45:44.474571+00:00"
+    "0x354534ca672904ea1eb40dfe085c84e52ef47330": "2026-12-08T16:45:44.474571+00:00",
+    "0x5f1637c4ad068f4ac79c20935f882f63bab9f85a": "2026-12-09T02:11:13.117557+00:00",
+    "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7": "2026-12-09T02:11:13.117557+00:00"
   },
   "gecko_hours": {
-    "2026-12-06 22:00": [
-      6,
-      0,
-      0
-    ],
     "2026-12-06 23:00": [
       6,
       1,
@@ -430,6 +408,11 @@
       0
     ],
     "2026-12-08 16:00": [
+      1,
+      0,
+      0
+    ],
+    "2026-12-09 02:00": [
       1,
       0,
       0
