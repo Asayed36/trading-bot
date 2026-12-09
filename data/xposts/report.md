@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 08:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 09:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 311 post(s), 574 matching launch(es).
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3450: 3450 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 3480: 3480 per-account limit |
 | @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 32 | 32 other | 4396: 4396 per-account limit |
-| @justinsuntron | 38 | 4 | 4 other | 866: 866 per-account limit |
+| @elonmusk | 50 | 32 | 32 other | 4426: 4426 per-account limit |
+| @justinsuntron | 38 | 4 | 4 other | 896: 896 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 25 | 0 | – | 193: 193 per-account limit |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4551: 4550 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4581: 4580 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2875,12 +2875,12 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| beer | beer | +0%, no liq @1.8m | +0%, no liq @5.9m | +0%, no liq @15.1m | – | – | no |
-| beer | beer | +0%, no liq @1.0m | +12%, no liq @5.1m | +12%, no liq @15.3m | – | – | no |
+| beer | beer | +0%, no liq @1.8m | +0%, no liq @5.9m | +0%, no liq @15.1m | +0%, no liq @60.4m | – | no |
+| beer | beer | +0%, no liq @1.0m | +12%, no liq @5.1m | +12%, no liq @15.3m | +12%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 191 s | beer | beer | beer | price not recorded |  |  |  |  |
+| 191 s | beer | beer | beer | -79% | -79% | -79% | -79% | +21% (7 s) |
 | 302 s | beer | beer | beer | price not recorded |  |  |  |  |
 
 ## @justinsuntron 2026-12-09 07:44:09 UTC (post 2130569172660985874)
