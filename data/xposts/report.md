@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 21:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 22:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-321 post(s), 596 matching launch(es).
+322 post(s), 597 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,16 +45,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3840: 3840 per-account limit |
+| @a1lon9 | 23 | 0 | – | – |
+| @blknoiz06 | 42 | 25 | 25 other | 3870: 3870 per-account limit |
 | @cz_binance | 29 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 32 | 32 other | 4786: 4786 per-account limit |
-| @justinsuntron | 38 | 4 | 4 other | 1256: 1256 per-account limit |
+| @elonmusk | 50 | 32 | 32 other | 4816: 4816 per-account limit |
+| @justinsuntron | 38 | 4 | 4 other | 1286: 1286 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 26 | 0 | – | 193: 193 per-account limit |
 | @saylor | 20 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4941: 4940 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4971: 4970 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -3010,4 +3010,17 @@ post_match flags (DexScreener, recording only):
 > SPX6900 will be so big that it will cause ETH to flip BTC due to the raw insatiable demand for an Ethereum based memecoin called SPX6900 htt
 
 No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-09 21:27:59 UTC (post 2130776497015398789)
+> The block0 fee has only been live for a few days, and we transparently didn't see any reason for a 1% fee to have an impact on block0 snipin
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BLOCK0 | block0 | +0%, no liq @2.1m | +6%, no liq @5.3m | -3%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | BLOCK0 | Block0 | block0 | price not recorded |  |  |  |  |
 
