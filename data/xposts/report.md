@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 20:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 21:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-320 post(s), 596 matching launch(es).
+321 post(s), 596 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3810: 3810 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 3840: 3840 per-account limit |
 | @cz_binance | 29 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 32 | 32 other | 4756: 4756 per-account limit |
-| @justinsuntron | 38 | 4 | 4 other | 1226: 1226 per-account limit |
+| @elonmusk | 50 | 32 | 32 other | 4786: 4786 per-account limit |
+| @justinsuntron | 38 | 4 | 4 other | 1256: 1256 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 35 | 0 | – | 2: 2 X error or pause |
+| @muststopmurad | 36 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 26 | 0 | – | 193: 193 per-account limit |
 | @saylor | 20 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4911: 4910 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4941: 4940 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -3005,4 +3005,9 @@ post_match flags (DexScreener, recording only):
 | 331 s | PQPI | Post Quantum Private DIH | post | price not recorded |  |  |  |  |
 | 504 s | SMALL | Small Accounts | accounts | price not recorded |  |  |  |  |
 | 520 s | PQP | Post Quantum Puppy | post | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-09 20:15:36 UTC (post 2130758279760658648)
+> SPX6900 will be so big that it will cause ETH to flip BTC due to the raw insatiable demand for an Ethereum based memecoin called SPX6900 htt
+
+No matching launch in the next 10 minutes.
 
