@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-09T12:04:18Z",
+ "updated": "2026-12-09T13:03:25Z",
  "feed_up": true,
  "endpoint": "solana-rpc.publicnode.com",
- "last_message": "2026-12-09T12:03:57Z",
- "feed_silent_seconds": 21,
- "last_row": "2026-12-09T12:04:18Z",
- "last_row_ts": 1796817858.1253574,
- "since_last_row_seconds": 0,
- "launches_seen_last_hour": 1115,
- "in_flight": 1115,
- "rows_written_today": 2008,
- "rows_skipped_by_cap_today": 1474,
+ "last_message": "2026-12-09T13:03:14Z",
+ "feed_silent_seconds": 12,
+ "last_row": "2026-12-09T13:01:24Z",
+ "last_row_ts": 1796821284.693168,
+ "since_last_row_seconds": 121,
+ "launches_seen_last_hour": 0,
+ "in_flight": 0,
+ "rows_written_today": 2180,
+ "rows_skipped_by_cap_today": 2008,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 1192,
- "gap_seconds_today": 1339,
+ "feed_disconnects_today": 1393,
+ "gap_seconds_today": 1548,
  "started": "2026-12-09T07:13:54Z",
  "dropped_at_last_restart": 1557,
  "days": {
@@ -189,38 +189,32 @@
    "skipped_by_cap": 5632
   },
   "2026-12-09": {
-   "feed_disconnects": 1192,
-   "gap_seconds": 1339,
+   "feed_disconnects": 1393,
+   "gap_seconds": 1548,
    "launches_seen": 9034,
-   "finished": 6139,
-   "watched_60": 6139,
-   "buyers_qualified": 3406,
-   "watched_60_ge_1": 5372,
-   "watched_60_ge_2": 4336,
-   "watched_60_ge_3": 3406,
-   "watched_60_ge_4": 2756,
-   "watched_60_ge_5": 2287,
-   "watched_60_ge_8": 1500,
-   "watched_60_ge_10": 1201,
-   "qualified": 3417,
-   "nonsample_rows": 1871,
-   "watched_60_ge_15": 732,
-   "watched_60_ge_20": 567,
-   "watched_60_ge_30": 411,
-   "watched_60_ge_50": 241,
-   "rows_written": 2008,
-   "sample": 137,
+   "finished": 7254,
+   "watched_60": 7254,
+   "buyers_qualified": 4105,
+   "watched_60_ge_1": 6377,
+   "watched_60_ge_2": 5168,
+   "watched_60_ge_3": 4105,
+   "watched_60_ge_4": 3348,
+   "watched_60_ge_5": 2808,
+   "watched_60_ge_8": 1866,
+   "watched_60_ge_10": 1485,
+   "qualified": 4117,
+   "nonsample_rows": 2020,
+   "watched_60_ge_15": 903,
+   "watched_60_ge_20": 686,
+   "watched_60_ge_30": 489,
+   "watched_60_ge_50": 287,
+   "rows_written": 2180,
+   "sample": 160,
    "dropped_at_restart": 1780,
-   "skipped_by_cap": 1474
+   "skipped_by_cap": 2008
   }
  },
  "feed_counts": {
-  "2026-12-08T12": {
-   "messages": 56449,
-   "trades": 6656,
-   "creations": 113,
-   "undecoded": 548
-  },
   "2026-12-08T13": {
    "messages": 43726,
    "undecoded": 347,
@@ -353,35 +347,16 @@
    "ended_connections": 27
   },
   "solana-rpc.publicnode.com": {
-   "attempts": 3510,
-   "successes": 3510,
-   "failures": 3509,
+   "attempts": 3523,
+   "successes": 3523,
+   "failures": 3522,
    "top_failure": "ConnectionError: no message for 15 s",
-   "top_failure_count": 3506,
+   "top_failure_count": 3519,
    "avg_connected_seconds": 17.5,
-   "ended_connections": 3510
+   "ended_connections": 3523
   }
  },
  "endpoint_hours": {
-  "2026-12-08T07": {
-   "api.mainnet-beta.solana.com": {
-    "attempts": 1,
-    "successes": 0,
-    "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 1,
-     "HTTP 413 Request Entity Too Large, Retry-After 30": 1
-    },
-    "ended": 1,
-    "connected_seconds": 4623.995102405548
-   },
-   "solana-rpc.publicnode.com": {
-    "attempts": 1,
-    "successes": 1,
-    "failures": {},
-    "ended": 0,
-    "connected_seconds": 0.0
-   }
-  },
   "2026-12-08T08": {
    "solana-rpc.publicnode.com": {
     "attempts": 154,
@@ -683,13 +658,24 @@
     "connected_seconds": 5948.59147644043
    },
    "solana-rpc.publicnode.com": {
-    "attempts": 10,
-    "successes": 10,
+    "attempts": 199,
+    "successes": 199,
     "failures": {
-     "ConnectionError: no message for 15 s": 9
+     "ConnectionError: no message for 15 s": 198
     },
-    "ended": 9,
-    "connected_seconds": 144.64366817474365
+    "ended": 198,
+    "connected_seconds": 3272.073941707611
+   }
+  },
+  "2026-12-09T13": {
+   "solana-rpc.publicnode.com": {
+    "attempts": 12,
+    "successes": 12,
+    "failures": {
+     "ConnectionError: no message for 15 s": 12
+    },
+    "ended": 12,
+    "connected_seconds": 200.30435633659363
    }
   }
  }

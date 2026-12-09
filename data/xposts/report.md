@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 11:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 12:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 313 post(s), 579 matching launch(es).
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3540: 3540 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 3570: 3570 per-account limit |
 | @cz_binance | 28 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 32 | 32 other | 4486: 4486 per-account limit |
-| @justinsuntron | 38 | 4 | 4 other | 956: 956 per-account limit |
+| @elonmusk | 50 | 32 | 32 other | 4516: 4516 per-account limit |
+| @justinsuntron | 38 | 4 | 4 other | 986: 986 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 25 | 0 | – | 193: 193 per-account limit |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4641: 4640 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4671: 4670 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2900,11 +2900,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| OHOD | hold | missed | missed | missed | – | – | no |
-| OHOD | hold | missed | missed | missed | – | – | no |
-| OHOD | hold | +0%, no liq @1.2m | -0%, no liq @5.3m | -0%, no liq @15.9m | – | – | no |
-| OHOD | hold | +0%, no liq @1.1m | +0%, no liq @5.2m | +0%, no liq @15.8m | – | – | no |
-| hodlll | hold | +0%, no liq @1.3m | -41%, no liq @5.5m | -41%, no liq @16.0m | – | – | no |
+| OHOD | hold | missed | missed | missed | missed | – | no |
+| OHOD | hold | missed | missed | missed | missed | – | no |
+| OHOD | hold | +0%, no liq @1.2m | -0%, no liq @5.3m | -0%, no liq @15.9m | -0%, no liq @60.8m | – | no |
+| OHOD | hold | +0%, no liq @1.1m | +0%, no liq @5.2m | +0%, no liq @15.8m | +0%, no liq @60.7m | – | no |
+| hodlll | hold | +0%, no liq @1.3m | -41%, no liq @5.5m | -41%, no liq @16.0m | -41%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
