@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-08 22:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-08 23:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 320 post(s), 618 matching launch(es).
 
@@ -46,16 +46,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 24 | 0 | – | 3: 3 X error or pause |
-| @blknoiz06 | 36 | 22 | 22 other | 3219: 3219 per-account limit |
+| @blknoiz06 | 36 | 22 | 22 other | 3249: 3249 per-account limit |
 | @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 33 | 33 other | 4757: 4757 per-account limit |
-| @justinsuntron | 38 | 2 | 2 other | 1179: 1179 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4787: 4787 per-account limit |
+| @justinsuntron | 38 | 2 | 2 other | 1209: 1209 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 2: 2 X error or pause |
-| @pumpfun | 31 | 0 | – | 170: 170 per-account limit |
+| @pumpfun | 31 | 0 | – | 200: 200 per-account limit |
 | @realdonaldtrump | 0 | 0 | – | 1: 1 X error or pause |
 | @saylor | 21 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4962: 4961 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4992: 4991 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
