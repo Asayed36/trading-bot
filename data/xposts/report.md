@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 19:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 20:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 320 post(s), 596 matching launch(es).
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3780: 3780 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 3810: 3810 per-account limit |
 | @cz_binance | 29 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 32 | 32 other | 4726: 4726 per-account limit |
-| @justinsuntron | 38 | 4 | 4 other | 1196: 1196 per-account limit |
+| @elonmusk | 50 | 32 | 32 other | 4756: 4756 per-account limit |
+| @justinsuntron | 38 | 4 | 4 other | 1226: 1226 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 26 | 0 | – | 193: 193 per-account limit |
 | @saylor | 20 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4881: 4880 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4911: 4910 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2978,18 +2978,18 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CALLOUT | callout, rewards | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
-| LOW | following, low | +0%, no liq @1.5m | +0%, no liq @5.8m | -7%, no liq @15.6m | – | – | no |
-| smol | trader | +0%, no liq @1.2m | -3%, no liq @5.5m | -14%, no liq @15.3m | – | – | no |
-| smol | trader | missed | missed | missed | – | – | no |
-| smol | trader | +0%, no liq @1.6m | +8%, no liq @6.0m | -1%, no liq @15.8m | – | – | no |
-| CAT | callout | missed | missed | missed | – | – | no |
-| CALLOUT | callout | +0%, no liq @1.9m | +6%, no liq @5.2m | -3%, no liq @16.1m | – | – | no |
-| PQPI | post | +0%, no liq @1.0m | +0%, no liq @5.4m | -0%, no liq @15.2m | – | – | no |
-| PQPC | post | missed | missed | missed | – | – | no |
-| PQPI | post | missed | missed | missed | – | – | no |
-| SMALL | accounts | +0%, no liq @1.8m | +0%, no liq @5.1m | -7%, no liq @15.9m | – | – | no |
-| PQP | post | +0%, no liq @1.6m | +0%, no liq @5.9m | +0%, no liq @15.7m | – | – | no |
+| CALLOUT | callout, rewards | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | +0%, no liq @60.2m | – | no |
+| LOW | following, low | +0%, no liq @1.5m | +0%, no liq @5.8m | -7%, no liq @15.6m | -7%, no liq @60.2m | – | no |
+| smol | trader | +0%, no liq @1.2m | -3%, no liq @5.5m | -14%, no liq @15.3m | -14%, no liq @61.0m | – | no |
+| smol | trader | missed | missed | missed | missed | – | no |
+| smol | trader | +0%, no liq @1.6m | +8%, no liq @6.0m | -1%, no liq @15.8m | -1%, no liq @60.4m | – | no |
+| CAT | callout | missed | missed | missed | missed | – | no |
+| CALLOUT | callout | +0%, no liq @1.9m | +6%, no liq @5.2m | -3%, no liq @16.1m | -3%, no liq @60.6m | – | no |
+| PQPI | post | +0%, no liq @1.0m | +0%, no liq @5.4m | -0%, no liq @15.2m | -0%, no liq @60.8m | – | no |
+| PQPC | post | missed | missed | missed | missed | – | no |
+| PQPI | post | missed | missed | missed | missed | – | no |
+| SMALL | accounts | +0%, no liq @1.8m | +0%, no liq @5.1m | -7%, no liq @15.9m | -7%, no liq @60.5m | – | no |
+| PQP | post | +0%, no liq @1.6m | +0%, no liq @5.9m | +0%, no liq @15.7m | +0%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
