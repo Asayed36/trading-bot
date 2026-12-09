@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 14:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 15:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-314 post(s), 579 matching launch(es).
+316 post(s), 582 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3630: 3630 per-account limit |
-| @cz_binance | 28 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 32 | 32 other | 4576: 4576 per-account limit |
-| @justinsuntron | 38 | 4 | 4 other | 1046: 1046 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 3660: 3660 per-account limit |
+| @cz_binance | 29 | 1 | 1 other | 274: 274 per-account limit |
+| @elonmusk | 50 | 32 | 32 other | 4606: 4606 per-account limit |
+| @justinsuntron | 38 | 4 | 4 other | 1076: 1076 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 25 | 0 | – | 193: 193 per-account limit |
-| @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4731: 4730 per-account limit, 1 X error or pause |
+| @saylor | 20 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4761: 4760 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2923,4 +2923,26 @@ No matching launch in the next 10 minutes.
 > Community has always been the most important source of value for every Crypto Asset. Because of AI, Community will become a 1,000x more impo
 
 No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-09 14:36:46 UTC (post 2130673012446015775)
+> 👇 https://t.co/5mLmpcSogg
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-09 14:48:58 UTC (post 2130676081732788502)
+> AI will take your job long before it takes your Bitcoin.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BITCAT | bitcoin | +0%, no liq @2.0m | +1%, no liq @5.2m | +1%, no liq @15.8m | – | – | no |
+| BITCAT | bitcoin | +0%, no liq @1.9m | +33%, no liq @5.1m | -88%, no liq @15.7m | – | – | no |
+| NEEB | bitcoin | +0%, no liq @1.5m | -3%, no liq @5.7m | -3%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 82 s | BITCAT | Bitcoin Cat | bitcoin | price not recorded |  |  |  |  |
+| 152 s | BITCAT | Bitcoin Cat | bitcoin | price not recorded |  |  |  |  |
+| 433 s | NEEB | Not Employed Earning Bitcoin | bitcoin | price not recorded |  |  |  |  |
 
