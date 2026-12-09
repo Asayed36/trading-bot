@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 17:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 18:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-317 post(s), 582 matching launch(es).
+319 post(s), 584 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3720: 3720 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 3750: 3750 per-account limit |
 | @cz_binance | 29 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 32 | 32 other | 4666: 4666 per-account limit |
-| @justinsuntron | 38 | 4 | 4 other | 1136: 1136 per-account limit |
-| @mrbeast | 2 | 0 | – | – |
-| @muststopmurad | 34 | 0 | – | 2: 2 X error or pause |
+| @elonmusk | 50 | 32 | 32 other | 4696: 4696 per-account limit |
+| @justinsuntron | 38 | 4 | 4 other | 1166: 1166 per-account limit |
+| @mrbeast | 3 | 0 | – | – |
+| @muststopmurad | 35 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 25 | 0 | – | 193: 193 per-account limit |
 | @saylor | 20 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4821: 4820 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4851: 4850 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2950,4 +2950,24 @@ post_match flags (DexScreener, recording only):
 > You have no idea how lucky you are to be here in Crypto at this moment. I genuinely hope you are able to see the right asset and Hold it for
 
 No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-09 17:32:34 UTC (post 2130717251494162783)
+> For 1,500 years nobody played games here. UNTIL NOW. Beast Games: World Champions drops December 16 on Prime Video https://t.co/lIQ8spDuhG
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-09 17:39:12 UTC (post 2130718923242844559)
+> Here are my thoughts: - ETH will outperform BTC - Altseason is coming - It will be more concentrated than ever - The biggest Altcoin of this
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Memecoin | memecoin | missed | missed | missed | – | – | no |
+| ALTCOIN | altcoin | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 9 s | Memecoin | Memecoin | memecoin | price not recorded |  |  |  |  |
+| 13 s | ALTCOIN | ALTCOIN | altcoin | price not recorded |  |  |  |  |
 
