@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 18:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 19:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-319 post(s), 584 matching launch(es).
+320 post(s), 596 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3750: 3750 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 3780: 3780 per-account limit |
 | @cz_binance | 29 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 32 | 32 other | 4696: 4696 per-account limit |
-| @justinsuntron | 38 | 4 | 4 other | 1166: 1166 per-account limit |
+| @elonmusk | 50 | 32 | 32 other | 4726: 4726 per-account limit |
+| @justinsuntron | 38 | 4 | 4 other | 1196: 1196 per-account limit |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 2: 2 X error or pause |
-| @pumpfun | 25 | 0 | – | 193: 193 per-account limit |
+| @pumpfun | 26 | 0 | – | 193: 193 per-account limit |
 | @saylor | 20 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4851: 4850 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4881: 4880 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2963,11 +2963,46 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Memecoin | memecoin | missed | missed | missed | – | – | no |
-| ALTCOIN | altcoin | missed | missed | missed | – | – | no |
+| Memecoin | memecoin | missed | missed | missed | missed | – | no |
+| ALTCOIN | altcoin | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 9 s | Memecoin | Memecoin | memecoin | price not recorded |  |  |  |  |
 | 13 s | ALTCOIN | ALTCOIN | altcoin | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-09 18:27:05 UTC (post 2130730970567639416)
+> Traders with a low following have never had opportunities this good Since inception, smaller accounts have taken more of the Callout Rewards
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CALLOUT | callout, rewards | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+| LOW | following, low | +0%, no liq @1.5m | +0%, no liq @5.8m | -7%, no liq @15.6m | – | – | no |
+| smol | trader | +0%, no liq @1.2m | -3%, no liq @5.5m | -14%, no liq @15.3m | – | – | no |
+| smol | trader | missed | missed | missed | – | – | no |
+| smol | trader | +0%, no liq @1.6m | +8%, no liq @6.0m | -1%, no liq @15.8m | – | – | no |
+| CAT | callout | missed | missed | missed | – | – | no |
+| CALLOUT | callout | +0%, no liq @1.9m | +6%, no liq @5.2m | -3%, no liq @16.1m | – | – | no |
+| PQPI | post | +0%, no liq @1.0m | +0%, no liq @5.4m | -0%, no liq @15.2m | – | – | no |
+| PQPC | post | missed | missed | missed | – | – | no |
+| PQPI | post | missed | missed | missed | – | – | no |
+| SMALL | accounts | +0%, no liq @1.8m | +0%, no liq @5.1m | -7%, no liq @15.9m | – | – | no |
+| PQP | post | +0%, no liq @1.6m | +0%, no liq @5.9m | +0%, no liq @15.7m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | CALLOUT | Callout Rewards | callout, rewards | price not recorded |  |  |  |  |
+| 3 s | LOW | low following | following, low | price not recorded |  |  |  |  |
+| 19 s | smol | smol trader | trader | price not recorded |  |  |  |  |
+| 22 s | smol | smol trader | trader | price not recorded |  |  |  |  |
+| 58 s | smol | smol trader | trader | price not recorded |  |  |  |  |
+| 142 s | CAT | Callout and Tail | callout | price not recorded |  |  |  |  |
+| 171 s | CALLOUT | Official Callout Coin | callout | price not recorded |  |  |  |  |
+| 290 s | PQPI | Post Quantum Private Inu | post | price not recorded |  |  |  |  |
+| 296 s | PQPC | Post Quantum Private Cat | post | price not recorded |  |  |  |  |
+| 331 s | PQPI | Post Quantum Private DIH | post | price not recorded |  |  |  |  |
+| 504 s | SMALL | Small Accounts | accounts | price not recorded |  |  |  |  |
+| 520 s | PQP | Post Quantum Puppy | post | price not recorded |  |  |  |  |
 
