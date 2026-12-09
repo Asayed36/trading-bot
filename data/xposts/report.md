@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 03:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 04:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-303 post(s), 572 matching launch(es).
+305 post(s), 572 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3296: 3296 per-account limit |
-| @cz_binance | 25 | 1 | 1 other | 274: 274 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 3326: 3326 per-account limit |
+| @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
 | @elonmusk | 48 | 32 | 32 other | 4278: 4278 per-account limit |
 | @justinsuntron | 34 | 4 | 4 other | 854: 854 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 25 | 0 | – | 193: 193 per-account limit |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4397: 4396 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4427: 4426 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2840,6 +2840,16 @@ No matching launch in the next 10 minutes.
 
 ## @blknoiz06 2026-12-09 02:21:50 UTC (post 2130488059296694391)
 > https://t.co/NBOFM9P4F6
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-09 03:31:28 UTC (post 2130505584499929204)
+> FYI: Akamai, Imperva, AWS CloudFront + AWS WAF, and Fastly are all alternatives to Cloudflare. https://t.co/M3DmANvjPz
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-09 03:41:05 UTC (post 2130508004432973994)
+> There seems to be a bit of unhealthy “donation competition” among a few Chinese donors, driven by self publicity reasons. Donations should c
 
 No matching launch in the next 10 minutes.
 
