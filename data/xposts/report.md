@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 07:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 08:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-308 post(s), 572 matching launch(es).
+311 post(s), 574 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 42 | 25 | 25 other | 3420: 3420 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 3450: 3450 per-account limit |
 | @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 32 | 32 other | 4366: 4366 per-account limit |
-| @justinsuntron | 35 | 4 | 4 other | 854: 854 per-account limit |
+| @elonmusk | 50 | 32 | 32 other | 4396: 4396 per-account limit |
+| @justinsuntron | 38 | 4 | 4 other | 866: 866 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 25 | 0 | – | 193: 193 per-account limit |
 | @saylor | 19 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4521: 4520 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4551: 4550 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2865,6 +2865,31 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-09 07:06:41 UTC (post 2130559745094476225)
 > 我的团队已经与@RoofKorean7 取得联系，并且正在积极的跟当地组织和志愿者沟通协调。一切已经串起来了，请关注我们最后的行程安排，会尽快发出。 12/12 Jacky Day 谢谢 My team has connected with @RoofKorean7 and is
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-09 07:40:36 UTC (post 2130568280587034661)
+> Let's just grab a beer on a rooftop together. Keep it chill. 🍻 https://t.co/EdJp7qUzNI
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| beer | beer | +0%, no liq @1.8m | +0%, no liq @5.9m | +0%, no liq @15.1m | – | – | no |
+| beer | beer | +0%, no liq @1.0m | +12%, no liq @5.1m | +12%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 191 s | beer | beer | beer | price not recorded |  |  |  |  |
+| 302 s | beer | beer | beer | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-09 07:44:09 UTC (post 2130569172660985874)
+> https://t.co/Id9VsXTy4C is teaming up with @BAI_AGI! https://t.co/dOYyEc4CU3
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-09 07:47:48 UTC (post 2130570091611996384)
+> https://t.co/Id9VsXTy4C is teaming up with @Baidu_Inc ! https://t.co/dOYyEc4CU3
 
 No matching launch in the next 10 minutes.
 
