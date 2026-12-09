@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-09 00:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-09 01:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-299 post(s), 572 matching launch(es).
+302 post(s), 572 matching launch(es).
 
 ## Ticker mentions
 
@@ -46,15 +46,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 22 | 0 | – | – |
-| @blknoiz06 | 40 | 25 | 25 other | 3274: 3274 per-account limit |
-| @cz_binance | 24 | 1 | 1 other | 274: 274 per-account limit |
+| @blknoiz06 | 41 | 25 | 25 other | 3274: 3274 per-account limit |
+| @cz_binance | 25 | 1 | 1 other | 274: 274 per-account limit |
 | @elonmusk | 48 | 32 | 32 other | 4278: 4278 per-account limit |
 | @justinsuntron | 34 | 4 | 4 other | 854: 854 per-account limit |
 | @mrbeast | 2 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 2: 2 X error or pause |
 | @pumpfun | 25 | 0 | – | 193: 193 per-account limit |
 | @saylor | 19 | 0 | – | – |
-| @toly | 47 | 38 | 38 other | 4336: 4335 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4337: 4336 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2820,6 +2820,21 @@ No matching launch in the next 10 minutes.
 
 ## @blknoiz06 2026-12-09 00:02:50 UTC (post 2130453078025679062)
 > jokes aside next year how all of this is handled is going to be very important, hopefully everybody aligns in the best way possible https://
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-09 00:25:27 UTC (post 2130458771709210888)
+> there's infinite bangers in here https://t.co/ixQG0Xbtty
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-09 00:36:34 UTC (post 2130461567041114132)
+> Their CEO was worried about bitcoin... 🤣 https://t.co/tFcyoJu1zn
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-09 01:04:40 UTC (post 2130468637513535898)
+> A higher level language like lean is its own jevons paradox for models. The weaker models, flash-light or qwen, are able to deterministicall
 
 No matching launch in the next 10 minutes.
 
