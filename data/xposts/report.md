@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-10 08:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-10 10:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-311 post(s), 605 matching launch(es).
+315 post(s), 613 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,15 +42,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 30 | 30 other | 4026: 4026 per-account limit |
-| @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 49 | 34 | 34 other | 4267: 4267 per-account limit |
-| @justinsuntron | 34 | 4 | 4 other | 1062: 1062 per-account limit |
+| @blknoiz06 | 48 | 30 | 30 other | 4086: 4086 per-account limit |
+| @cz_binance | 28 | 1 | 1 other | 274: 274 per-account limit |
+| @elonmusk | 50 | 34 | 34 other | 4326: 4326 per-account limit |
+| @justinsuntron | 36 | 4 | 4 other | 1062: 1062 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 24 | 0 | – | 193: 193 per-account limit |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4540: 4539 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4600: 4599 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2961,4 +2961,46 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 492 s | $BTC | BITCOIN COMEBACK | btc | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-10 08:04:52 UTC (post 2130936776105828399)
+> Compliment sandwich 😂 https://t.co/3PmjGojpX6
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CSAN | compliment, sandwich | +0%, no liq @1.6m | -3%, no liq @5.9m | -3%, no liq @15.8m | -10%, no liq @60.3m | – | no |
+| CS | compliment, sandwich | +0%, no liq @1.6m | -6%, no liq @5.9m | -6%, no liq @15.8m | -6%, no liq @60.3m | – | no |
+| Sandwich | sandwich | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | +0%, no liq @60.3m | – | no |
+| SANDWICH | compliment, sandwich | +0%, no liq @1.5m | -13%, no liq @5.9m | -18%, no liq @15.7m | -18%, no liq @60.3m | – | no |
+| SANDWICH | compliment, sandwich | +0%, no liq @1.4m | +0%, no liq @5.7m | -1%, no liq @15.6m | -1%, no liq @60.1m | – | no |
+| CSAN | compliment, sandwich | missed | missed | missed | missed | – | no |
+| CSAN | compliment, sandwich | missed | missed | missed | missed | – | no |
+| Compliment | compliment, sandwich | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | +0%, no liq @60.5m | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | CSAN | Compliment Sandwich | compliment, sandwich | price not recorded |  |  |  |  |
+| 2 s | CS | Compliment Sandwich | compliment, sandwich | price not recorded |  |  |  |  |
+| 6 s | SANDWICH | Compliment Sandwich | compliment, sandwich | price not recorded |  |  |  |  |
+| 6 s | Sandwich | The Sandwich Heist | sandwich | price not recorded |  |  |  |  |
+| 15 s | SANDWICH | Compliment sandwich | compliment, sandwich | -14% | -14% | -14% | -14% | +33% (0 s) |
+| 79 s | CSAN | Compliment Sandwich | compliment, sandwich | price not recorded |  |  |  |  |
+| 186 s | CSAN | Compliment Sandwich | compliment, sandwich | price not recorded |  |  |  |  |
+| 252 s | Compliment | Sandwich | compliment, sandwich | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-10 08:43:03 UTC (post 2130946383326876062)
+> The real story emerges after all the FUD, and all that damage. https://t.co/yGWcJx2IQK
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-10 08:45:00 UTC (post 2130946873343324448)
+> Stablecoins on TRON. 🔻 https://t.co/R9IUaPvhjz
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-10 09:32:29 UTC (post 2130958822630207692)
+> 从2018年坚持在全球做公益与慈善已经有八年时间了。 https://t.co/jz6Q8IpyEA
+
+No matching launch in the next 10 minutes.
 
