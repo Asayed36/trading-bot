@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-10 12:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-10 13:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-316 post(s), 615 matching launch(es).
+317 post(s), 620 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,15 +42,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 30 | 30 other | 4146: 4146 per-account limit |
+| @blknoiz06 | 48 | 30 | 30 other | 4176: 4176 per-account limit |
 | @cz_binance | 28 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 34 | 34 other | 4386: 4386 per-account limit |
+| @elonmusk | 50 | 34 | 34 other | 4416: 4416 per-account limit |
 | @justinsuntron | 36 | 4 | 4 other | 1062: 1062 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 24 | 0 | – | 193: 193 per-account limit |
-| @saylor | 16 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4660: 4659 per-account limit, 1 X error or pause |
+| @saylor | 17 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4690: 4689 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -3011,11 +3011,32 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Religion | religion | +0%, no liq @1.8m | -4%, no liq @5.0m | -4%, no liq @15.9m | – | – | no |
-| RELIGION | religion | +0%, no liq @1.6m | -4%, no liq @5.9m | -4%, no liq @15.7m | – | – | no |
+| Religion | religion | +0%, no liq @1.8m | -4%, no liq @5.0m | -4%, no liq @15.9m | -4%, no liq @60.5m | – | no |
+| RELIGION | religion | +0%, no liq @1.6m | -4%, no liq @5.9m | -4%, no liq @15.7m | -6%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 51 s | Religion | Religion Coin | religion | price not recorded |  |  |  |  |
-| 323 s | RELIGION | Religion Coin | religion | price not recorded |  |  |  |  |
+| 51 s | Religion | Religion Coin | religion | +0% | -53% | -53% | -53% | +41% (17 s) |
+| 323 s | RELIGION | Religion Coin | religion | -44% | -47% | -47% | -47% | +14% (4 s) |
+
+## @saylor 2026-12-10 12:33:57 UTC (post 2131004491939901531)
+> If you want to ride the rocket, you have to pull the Gs.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CHAROC | rocket | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
+| Rocket | rocket | +0%, no liq @2.1m | -9%, no liq @5.3m | -29%, no liq @15.2m | – | – | no |
+| Rocket | rocket | +0%, no liq @1.9m | +0%, no liq @5.1m | +0%, no liq @16.0m | – | – | no |
+| DOOROC | rocket | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
+| DOOROC | rocket | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 9 s | CHAROC | Chaotic Rocket | rocket | price not recorded |  |  |  |  |
+| 19 s | Rocket | Rocketcoin | rocket | price not recorded |  |  |  |  |
+| 31 s | Rocket | Rocketcoin | rocket | price not recorded |  |  |  |  |
+| 93 s | DOOROC | Doomed Rocket | rocket | price not recorded |  |  |  |  |
+| 188 s | DOOROC | Doomed Rocket | rocket | price not recorded |  |  |  |  |
 
