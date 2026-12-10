@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-10 17:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-10 18:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-329 post(s), 635 matching launch(es).
+332 post(s), 645 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,16 +41,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 30 | 30 other | 4296: 4296 per-account limit |
+| @a1lon9 | 22 | 0 | – | – |
+| @blknoiz06 | 48 | 30 | 30 other | 4326: 4326 per-account limit |
 | @cz_binance | 29 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 34 | 34 other | 4536: 4536 per-account limit |
+| @elonmusk | 50 | 34 | 34 other | 4566: 4566 per-account limit |
 | @justinsuntron | 36 | 4 | 4 other | 1062: 1062 per-account limit |
 | @mrbeast | 6 | 0 | – | – |
-| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 30 | 0 | – | 207: 207 per-account limit |
+| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
+| @pumpfun | 30 | 0 | – | 237: 237 per-account limit |
 | @saylor | 17 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4810: 4809 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4840: 4839 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 18 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -3087,7 +3087,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BG | beast, games | +0%, no liq @1.2m | -0%, no liq @5.5m | -0%, no liq @15.3m | – | – | no |
+| BG | beast, games | +0%, no liq @1.2m | -0%, no liq @5.5m | -0%, no liq @15.3m | -0%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -3108,9 +3108,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Christmas | christmas, comp | +0%, no liq @1.7m | +7%, no liq @6.0m | -3%, no liq @15.8m | – | – | no |
-| XMASTREE | christmas | +0%, no liq @1.4m | +0%, no liq @5.8m | -69%, no liq @15.6m | – | – | no |
-| CHR | christmas | +0%, no liq @1.2m | +1%, no liq @5.6m | -0%, no liq @15.4m | – | – | no |
+| Christmas | christmas, comp | +0%, no liq @1.7m | +7%, no liq @6.0m | -3%, no liq @15.8m | -3%, no liq @60.6m | – | no |
+| XMASTREE | christmas | +0%, no liq @1.4m | +0%, no liq @5.8m | -69%, no liq @15.6m | -69%, no liq @60.3m | – | no |
+| CHR | christmas | +0%, no liq @1.2m | +1%, no liq @5.6m | -0%, no liq @15.4m | -0%, no liq @60.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -3134,7 +3134,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Cutebob | check | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
+| Cutebob | check | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | +0%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -3154,4 +3154,50 @@ No matching launch in the next 10 minutes.
 > https://t.co/jnwHiB2EAy
 
 No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-10 17:22:18 UTC (post 2131077055324487750)
+> literally a once in a lifetime moment during the final minute of the last spot trading competition on Pumpfun shoutout @tofikyeah &amp; @tar
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| TARZAN | tarzan | +0%, no liq @1.4m | -1%, no liq @5.8m | -1%, no liq @15.6m | – | – | no |
+| MCAFEE | literally | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+| MCAFEE | literally | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+| NAP | trading | +0%, no liq @1.1m | -99%, no liq @5.5m | -99%, no liq @15.3m | – | – | no |
+| CCR | christmas, competition | +0%, no liq @1.1m | +66%, no liq @5.5m | +76%, no liq @15.3m | – | – | no |
+| 1 | once | +0%, no liq @1.2m | -64%, no liq @5.6m | -64%, no liq @15.4m | – | – | no |
+| 1 | once | +0%, no liq @1.1m | -0%, no liq @5.5m | -0%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 57 s | TARZAN | Pumpchan | tarzan | price not recorded |  |  |  |  |
+| 71 s | TMWL | Test Multi Wallet Live | live | price not recorded |  |  |  |  |
+| 120 s | MCAFEE | McAfee literally posted it | literally | price not recorded |  |  |  |  |
+| 120 s | MCAFEE | McAfee literally posted it | literally | price not recorded |  |  |  |  |
+| 468 s | NAP | trading school | trading | price not recorded |  |  |  |  |
+| 469 s | CCR | Christmas Competition Runner | christmas, competition | price not recorded |  |  |  |  |
+| 527 s | 1 | You only have to get rich once | once | price not recorded |  |  |  |  |
+| 598 s | 1 | You only have to get rich once | once | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-10 17:22:19 UTC (post 2131077062320595357)
+> Join the next one, live NOW! https://t.co/wydicdPimb
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 70 s | TMWL | Test Multi Wallet Live | live | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-10 17:41:52 UTC (post 2131081981287121114)
+> The bear market is coming to an end.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Nongdamgom | bear | +0%, no liq @1.2m | -39%, no liq @5.6m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 464 s | Nongdamgom | Dancing Bear | bear | price not recorded |  |  |  |  |
 
