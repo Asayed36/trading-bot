@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-10 00:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-10 01:12 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-307 post(s), 604 matching launch(es).
+309 post(s), 604 matching launch(es).
 
 ## Ticker mentions
 
@@ -50,8 +50,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 24 | 0 | – | 193: 193 per-account limit |
 | @saylor | 16 | 0 | – | – |
-| @toly | 47 | 38 | 38 other | 4325: 4324 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
+| @toly | 48 | 38 | 38 other | 4335: 4334 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2933,4 +2933,14 @@ post_match flags (DexScreener, recording only):
 | 169 s | creatore | the creator | creator | price not recorded |  |  |  |  |
 | 245 s | creatore | the creator | creator | price not recorded |  |  |  |  |
 | 365 s | PQC | Post Quantum Cat | post | price not recorded |  |  |  |  |
+
+## @toly 2026-12-10 00:49:58 UTC (post 2130827326313333180)
+> 🤯🤯🤯 https://t.co/grJazMYMMy
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-10 01:03:58 UTC (post 2130830849767829834)
+> There is recently strong mood for greater than 128 bit security in Ethereum. It's worth following through on the full set of implications of
+
+No matching launch in the next 10 minutes.
 
