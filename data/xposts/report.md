@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-10 11:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-10 12:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-315 post(s), 613 matching launch(es).
+316 post(s), 615 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,15 +42,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 30 | 30 other | 4116: 4116 per-account limit |
+| @blknoiz06 | 48 | 30 | 30 other | 4146: 4146 per-account limit |
 | @cz_binance | 28 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 34 | 34 other | 4356: 4356 per-account limit |
+| @elonmusk | 50 | 34 | 34 other | 4386: 4386 per-account limit |
 | @justinsuntron | 36 | 4 | 4 other | 1062: 1062 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 24 | 0 | – | 193: 193 per-account limit |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4630: 4629 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4660: 4659 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -3003,4 +3003,19 @@ No matching launch in the next 10 minutes.
 > 从2018年坚持在全球做公益与慈善已经有八年时间了。 https://t.co/jz6Q8IpyEA
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-10 11:04:29 UTC (post 2130981975980904876)
+> The best investments of the future will look like noticing an emerging new religion before its popularity 1000x’s.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Religion | religion | +0%, no liq @1.8m | -4%, no liq @5.0m | -4%, no liq @15.9m | – | – | no |
+| RELIGION | religion | +0%, no liq @1.6m | -4%, no liq @5.9m | -4%, no liq @15.7m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 51 s | Religion | Religion Coin | religion | price not recorded |  |  |  |  |
+| 323 s | RELIGION | Religion Coin | religion | price not recorded |  |  |  |  |
 
