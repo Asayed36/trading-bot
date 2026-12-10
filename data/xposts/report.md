@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-10 16:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-10 17:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-321 post(s), 624 matching launch(es).
+329 post(s), 635 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,15 +42,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 30 | 30 other | 4266: 4266 per-account limit |
+| @blknoiz06 | 48 | 30 | 30 other | 4296: 4296 per-account limit |
 | @cz_binance | 29 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 34 | 34 other | 4506: 4506 per-account limit |
+| @elonmusk | 50 | 34 | 34 other | 4536: 4536 per-account limit |
 | @justinsuntron | 36 | 4 | 4 other | 1062: 1062 per-account limit |
-| @mrbeast | 4 | 0 | – | – |
+| @mrbeast | 6 | 0 | – | – |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 24 | 0 | – | 193: 193 per-account limit |
+| @pumpfun | 30 | 0 | – | 207: 207 per-account limit |
 | @saylor | 17 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4780: 4779 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4810: 4809 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 18 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -3067,8 +3067,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| HODL | hodl | +0%, no liq @1.4m | -37%, no liq @5.8m | -37%, no liq @17.0m | – | – | no |
-| REVENUE | revenue | missed | missed | missed | – | – | no |
+| HODL | hodl | +0%, no liq @1.4m | -37%, no liq @5.8m | -37%, no liq @17.0m | -37%, no liq @60.6m | – | no |
+| REVENUE | revenue | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -3077,6 +3077,81 @@ post_match flags (DexScreener, recording only):
 
 ## @VitalikButerin 2026-12-10 15:38:03 UTC (post 2131050822008263015)
 > At the ACD that just finished, core devs agreed on removing non-critical EIPs from H*, to clear the way for a fast path upgrade to PQAI cons
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-10 16:17:40 UTC (post 2131060789532573748)
+> THE NATIONS COMPETING IN BEAST GAMES WORLD CHAMPIONS! WHO DO YOU WANT TO WIN? Afghanistan Albania Algeria American Samoa Andorra Angola Anti
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BG | beast, games | +0%, no liq @1.2m | -0%, no liq @5.5m | -0%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 164 s | PROJECTW | Project World | world | price not recorded |  |  |  |  |
+| 418 s | BG | beast games | beast, games | price not recorded |  |  |  |  |
+
+## @MrBeast 2026-12-10 16:24:17 UTC (post 2131062455753420957)
+> THE NATIONS COMPETING IN BEAST GAMES WORLD CHAMPIONS! WHO DO YOU WANT TO WIN? Afghanistan Albania Algeria American Samoa Andorra Angola Anti
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 21 s | BG | beast games | beast, games | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-10 16:33:48 UTC (post 2131064853251158095)
+> The $1,000,000 Christmas Comp is LIVE 🎄🏆 Use up to $10k to compete for $1,000,000 in prizes. The Top 30 eligible traders with the highest sp
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Christmas | christmas, comp | +0%, no liq @1.7m | +7%, no liq @6.0m | -3%, no liq @15.8m | – | – | no |
+| XMASTREE | christmas | +0%, no liq @1.4m | +0%, no liq @5.8m | -69%, no liq @15.6m | – | – | no |
+| CHR | christmas | +0%, no liq @1.2m | +1%, no liq @5.6m | -0%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 7 s | Christmas | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
+| 134 s | NBC100 | NBC100: The Live Celebration | live | price not recorded |  |  |  |  |
+| 232 s | BIG | go big or go home | home | price not recorded |  |  |  |  |
+| 241 s | NBC100 | NBC100: The Live Celebration | live | price not recorded |  |  |  |  |
+| 350 s | XMASTREE | The Crypto Christmas Tree | christmas | price not recorded |  |  |  |  |
+| 427 s | CHR | Christmas | christmas | price not recorded |  |  |  |  |
+| 465 s | NBC100 | NBC100: The Live Celebration | live | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-10 16:33:50 UTC (post 2131064858225602824)
+> To join, open the leaderboard tab in the Pumpfun app, tap the trophy icon and sign up. The Top 30 eligible traders win: 🥇 $300,000 🥈 $150,00
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-10 16:33:58 UTC (post 2131064894632157542)
+> How your $10k comp balance works You trade with your own money and keep using your normal Pumpfun balance as usual. Check "Count in comp" on
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Cutebob | check | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 36 s | Cutebob | CHECK THE # OF TIKTOK OG 6d ago | check | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-10 16:33:59 UTC (post 2131064899044577652)
+> Rules Traders are ranked by total spot PnL (realized + unrealized) at the end of the competition. Perps, prediction markets &amp; packs PnL 
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-10 16:34:00 UTC (post 2131064903494668575)
+> The competition ends Thursday, December 24 at 16:00 UTC. You can join at any point before it ends. 18+. Not available in the UK or other res
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-10 16:34:03 UTC (post 2131064916354445359)
+> https://t.co/jnwHiB2EAy
 
 No matching launch in the next 10 minutes.
 
