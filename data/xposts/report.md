@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-10 15:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-10 16:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-319 post(s), 622 matching launch(es).
+321 post(s), 624 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,16 +42,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 30 | 30 other | 4236: 4236 per-account limit |
+| @blknoiz06 | 48 | 30 | 30 other | 4266: 4266 per-account limit |
 | @cz_binance | 29 | 1 | 1 other | 274: 274 per-account limit |
-| @elonmusk | 50 | 34 | 34 other | 4476: 4476 per-account limit |
+| @elonmusk | 50 | 34 | 34 other | 4506: 4506 per-account limit |
 | @justinsuntron | 36 | 4 | 4 other | 1062: 1062 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 24 | 0 | – | 193: 193 per-account limit |
 | @saylor | 17 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4750: 4749 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
+| @toly | 48 | 38 | 38 other | 4780: 4779 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 18 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
 
@@ -3057,6 +3057,26 @@ post_match flags (DexScreener, recording only):
 
 ## @cz_binance 2026-12-10 13:36:23 UTC (post 2131020204042064364)
 > 💯 https://t.co/46VRA2mpoZ
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-10 15:37:07 UTC (post 2131050587810672767)
+> You have to HODL to Win. But that’s not enough. You also have to HODL *the right thing* So what SHOULD YOU HOLD? There are different kinds o
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| HODL | hodl | +0%, no liq @1.4m | -37%, no liq @5.8m | -37%, no liq @17.0m | – | – | no |
+| REVENUE | revenue | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | HODL | HODL | hodl | price not recorded |  |  |  |  |
+| 17 s | REVENUE | Revenue coin | revenue | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-10 15:38:03 UTC (post 2131050822008263015)
+> At the ACD that just finished, core devs agreed on removing non-critical EIPs from H*, to clear the way for a fast path upgrade to PQAI cons
 
 No matching launch in the next 10 minutes.
 
