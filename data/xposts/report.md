@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-10 04:03 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-10 05:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-309 post(s), 604 matching launch(es).
+311 post(s), 605 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,15 +42,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 47 | 30 | 30 other | 3923: 3923 per-account limit |
+| @blknoiz06 | 48 | 30 | 30 other | 3936: 3936 per-account limit |
 | @cz_binance | 27 | 1 | 1 other | 274: 274 per-account limit |
 | @elonmusk | 49 | 34 | 34 other | 4267: 4267 per-account limit |
-| @justinsuntron | 33 | 4 | 4 other | 1062: 1062 per-account limit |
+| @justinsuntron | 34 | 4 | 4 other | 1062: 1062 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 24 | 0 | – | 193: 193 per-account limit |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4420: 4419 per-account limit, 1 X error or pause |
+| @toly | 48 | 38 | 38 other | 4450: 4449 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2943,4 +2943,22 @@ No matching launch in the next 10 minutes.
 > There is recently strong mood for greater than 128 bit security in Ethereum. It's worth following through on the full set of implications of
 
 No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-10 04:25:35 UTC (post 2130881588183580982)
+> 419 million accounts. 🔻 https://t.co/5TvQhRYXAz
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-10 04:37:14 UTC (post 2130884522455552189)
+> hyperliquid has held previous range lows area of low 50s extremely well during this selloff, didnt make a lower low when btc went -30% in 3 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| $BTC | btc | +0%, no liq @1.3m | +1%, no liq @5.7m | -1%, no liq @15.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 492 s | $BTC | BITCOIN COMEBACK | btc | price not recorded |  |  |  |  |
 

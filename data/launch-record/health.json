@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-10T05:03:44Z",
+ "updated": "2026-12-10T06:01:20Z",
  "feed_up": true,
  "endpoint": "api.mainnet-beta.solana.com",
- "last_message": "2026-12-10T05:03:44Z",
+ "last_message": "2026-12-10T06:01:20Z",
  "feed_silent_seconds": 0,
- "last_row": "2026-12-10T04:00:43Z",
- "last_row_ts": 1796875243.622977,
- "since_last_row_seconds": 3781,
- "launches_seen_last_hour": 1385,
- "in_flight": 1385,
- "rows_written_today": 613,
- "rows_skipped_by_cap_today": 2150,
+ "last_row": "2026-12-10T06:01:20Z",
+ "last_row_ts": 1796882480.638833,
+ "since_last_row_seconds": 0,
+ "launches_seen_last_hour": 1388,
+ "in_flight": 1388,
+ "rows_written_today": 974,
+ "rows_skipped_by_cap_today": 2607,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 288,
- "gap_seconds_today": 309,
+ "feed_disconnects_today": 296,
+ "gap_seconds_today": 318,
  "started": "2026-12-10T04:04:01Z",
  "dropped_at_last_restart": 1639,
  "days": {
@@ -189,38 +189,32 @@
    "skipped_by_cap": 7875
   },
   "2026-12-10": {
-   "launches_seen": 8306,
-   "feed_disconnects": 288,
-   "gap_seconds": 309,
-   "finished": 5280,
-   "watched_60": 5280,
-   "buyers_qualified": 2699,
-   "watched_60_ge_1": 4315,
-   "watched_60_ge_2": 3587,
-   "watched_60_ge_3": 2699,
-   "qualified": 2714,
-   "nonsample_rows": 509,
-   "watched_60_ge_4": 2312,
-   "watched_60_ge_5": 2016,
-   "watched_60_ge_8": 1434,
-   "watched_60_ge_10": 1129,
-   "watched_60_ge_15": 673,
-   "rows_written": 613,
-   "watched_60_ge_20": 460,
-   "watched_60_ge_30": 291,
-   "watched_60_ge_50": 163,
-   "sample": 104,
-   "skipped_by_cap": 2150,
+   "launches_seen": 9644,
+   "feed_disconnects": 296,
+   "gap_seconds": 318,
+   "finished": 6615,
+   "watched_60": 6615,
+   "buyers_qualified": 3500,
+   "watched_60_ge_1": 5464,
+   "watched_60_ge_2": 4552,
+   "watched_60_ge_3": 3500,
+   "qualified": 3522,
+   "nonsample_rows": 848,
+   "watched_60_ge_4": 2979,
+   "watched_60_ge_5": 2594,
+   "watched_60_ge_8": 1833,
+   "watched_60_ge_10": 1456,
+   "watched_60_ge_15": 884,
+   "rows_written": 974,
+   "watched_60_ge_20": 616,
+   "watched_60_ge_30": 389,
+   "watched_60_ge_50": 222,
+   "sample": 126,
+   "skipped_by_cap": 2607,
    "dropped_at_restart": 1639
   }
  },
  "feed_counts": {
-  "2026-12-09T05": {
-   "messages": 71000,
-   "undecoded": 2407,
-   "trades": 17410,
-   "creations": 215
-  },
   "2026-12-09T06": {
    "messages": 648934,
    "trades": 114483,
@@ -360,30 +354,36 @@
    "creations": 1335
   },
   "2026-12-10T05": {
-   "messages": 56367,
-   "undecoded": 2218,
-   "trades": 10487,
-   "creations": 75
+   "messages": 931832,
+   "undecoded": 19891,
+   "trades": 150362,
+   "creations": 1386
+  },
+  "2026-12-10T06": {
+   "messages": 17747,
+   "trades": 3087,
+   "creations": 27,
+   "undecoded": 128
   }
  },
  "endpoints": {
   "api.mainnet-beta.solana.com": {
-   "attempts": 1443,
-   "successes": 1442,
-   "failures": 1439,
+   "attempts": 1451,
+   "successes": 1450,
+   "failures": 1447,
    "top_failure": "closed without a close frame (code 1006); we sent code 1002 (invalid status code)",
-   "top_failure_count": 1435,
-   "avg_connected_seconds": 50.6,
-   "ended_connections": 1441
+   "top_failure_count": 1443,
+   "avg_connected_seconds": 52.5,
+   "ended_connections": 1449
   },
   "solana-rpc.publicnode.com": {
-   "attempts": 593,
-   "successes": 593,
-   "failures": 593,
+   "attempts": 409,
+   "successes": 409,
+   "failures": 409,
    "top_failure": "ConnectionError: no message for 15 s",
-   "top_failure_count": 593,
-   "avg_connected_seconds": 18.1,
-   "ended_connections": 594
+   "top_failure_count": 409,
+   "avg_connected_seconds": 18.0,
+   "ended_connections": 410
   }
  },
  "endpoint_hours": {
@@ -703,6 +703,17 @@
     },
     "ended": 39,
     "connected_seconds": 3328.3110070228577
+   }
+  },
+  "2026-12-10T05": {
+   "api.mainnet-beta.solana.com": {
+    "attempts": 8,
+    "successes": 8,
+    "failures": {
+     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 8
+    },
+    "ended": 8,
+    "connected_seconds": 3170.4298861026764
    }
   }
  }
