@@ -110,77 +110,63 @@
     "0xa7a7c2f7cea8f9bb3b5b85802f0cd844fa9b7586"
   ],
   "running_total_pnl_usd": -341.19861901705434,
-  "watch": {},
-  "checked": {},
+  "watch": {
+    "onchain:0x11582724a2ff273b156a88e349b453c6c4288ab4": {
+      "pool": null,
+      "dex": "pons-v2-dex",
+      "token": "0x11582724a2ff273b156a88e349b453c6c4288ab4",
+      "name": "KOMP",
+      "created": "2026-12-10T02:40:37.224000+00:00",
+      "source": "chain"
+    }
+  },
+  "checked": {
+    "onchain:0x11582724a2ff273b156a88e349b453c6c4288ab4": {
+      "at": "2026-12-10T05:23:33.760213+00:00",
+      "passed": false,
+      "failed": [
+        "Top 10 holders"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-09T14:53:21.982658+00:00",
+      "at": "2026-12-10T05:23:33.760213+00:00",
       "used_this_run": true
     },
     "dexscreener": {
-      "calls": 1,
+      "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-09T02:11:13.117557+00:00",
-      "used_this_run": false
+      "at": "2026-12-10T05:23:33.760213+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-08T16:45:44.474571+00:00",
-      "used_this_run": false
+      "at": "2026-12-10T05:23:33.760213+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
+      "calls": 8,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-09T14:53:21.982658+00:00",
+      "at": "2026-12-10T05:23:33.760213+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "onchain:0x354534ca672904ea1eb40dfe085c84e52ef47330": "FAIL|Liquidity: $5,305 (need $10,000+ on Pons)",
-    "onchain:0x11202b87e14a0a6779332afa681693866630b53e": "FAIL|Top 10 holders: 31.3% (need under 30%; pools, launchpad and burn addresses left out)"
+    "onchain:0x11582724a2ff273b156a88e349b453c6c4288ab4": "FAIL|Top 10 holders: 32.5% (need under 30%; pools, launchpad and burn addresses left out)"
   },
   "launchpad_tokens": {
-    "0x55c3c07a5ae88f7e54df1249c35f95ea82e8f50f": {
-      "dex": "pons-v2-dex",
-      "graduated": "2026-12-02T12:51:58Z",
-      "symbol": "VYTH",
-      "title": "Vythea",
-      "seen": "2026-12-02T13:02:11.255761+00:00",
-      "source": "geckoterminal",
-      "liquidity_usd": 10715.5798,
-      "market_cap_usd": 19916.21872
-    },
-    "0x23a3141de742a54a397a0cac3083bd2c8f437735": {
-      "dex": "pons-v2-dex",
-      "graduated": "2026-12-02T15:58:04Z",
-      "symbol": "ENCLAUS",
-      "title": "Enclaus Private",
-      "seen": "2026-12-02T16:11:21.532103+00:00",
-      "source": "geckoterminal",
-      "liquidity_usd": 17867.12,
-      "market_cap_usd": 50750.54339
-    },
-    "0x41560d89c7dbf3acdcae24230b5248b0bc7b9789": {
-      "dex": "pons-v2-dex",
-      "graduated": "2026-12-02T17:00:05Z",
-      "symbol": "FLASET",
-      "title": "Flaset",
-      "seen": "2026-12-02T17:11:31.056133+00:00",
-      "source": "geckoterminal",
-      "liquidity_usd": 20783.9549,
-      "market_cap_usd": 66062.20445
-    },
     "0xbffd399c3b2a575b3dbbb89b4f77c257bd5254cc": {
       "dex": "pons-v2-dex",
       "graduated": "2026-12-03T00:47:26Z",
@@ -255,42 +241,116 @@
       "graduated": "2026-12-09T07:20:44Z",
       "symbol": "RHPI",
       "title": "RhPoolsInst",
-      "seen": "2026-12-09T14:53:21.982658+00:00",
+      "seen": "2026-12-10T05:23:33.760213+00:00",
       "source": "geckoterminal",
-      "market_cap_usd": 3598.742211
+      "market_cap_usd": 3779.460399
+    },
+    "0x11582724a2ff273b156a88e349b453c6c4288ab4": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-10T02:40:37.224000+00:00",
+      "symbol": "KOMP",
+      "title": "Kompyutah",
+      "seen": "2026-12-10T05:23:33.760213+00:00",
+      "source": "chain",
+      "liquidity_usd": 13239.57,
+      "market_cap_usd": 34165.0
+    },
+    "0x8c545f5b6f2ec8dbf47eaf973d0c1c60dd04d2d5": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-09T20:26:05.320000+00:00",
+      "symbol": "PURRPS",
+      "title": "Purrps",
+      "seen": "2026-12-10T05:23:33.760213+00:00",
+      "source": "chain",
+      "liquidity_usd": 3507.29,
+      "market_cap_usd": 2085.0
+    },
+    "0xe3653d8f49748530e24c3b870eddf284532f8b00": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-09T20:03:01.336000+00:00",
+      "symbol": "HI",
+      "title": "Hood Inu",
+      "seen": "2026-12-10T05:23:33.760213+00:00",
+      "source": "chain",
+      "liquidity_usd": 4084.97,
+      "market_cap_usd": 2829.0
+    },
+    "0x5de3ad9b71a4c54555fdd6909fc405c081f7a663": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-09T19:04:29.240000+00:00",
+      "symbol": "wuf",
+      "title": "wuf street",
+      "seen": "2026-12-10T05:23:33.760213+00:00",
+      "source": "chain",
+      "liquidity_usd": 3524.23,
+      "market_cap_usd": 2053.0
+    },
+    "0x5fc5ddcc7725a4f0b81f79b0301dc2924866adb3": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-09T17:42:15.752000+00:00",
+      "symbol": "HOOD",
+      "title": "HoodCoin",
+      "seen": "2026-12-10T05:23:33.760213+00:00",
+      "source": "chain",
+      "liquidity_usd": 3423.51,
+      "market_cap_usd": 1987.0
+    },
+    "0xeee8a8f8230261b542bb2b1652467df7c09069db": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-09T16:05:20.376000+00:00",
+      "symbol": "VLAD",
+      "title": "Robinhood Of Finance",
+      "seen": "2026-12-10T05:23:33.760213+00:00",
+      "source": "chain",
+      "liquidity_usd": 3926.62,
+      "market_cap_usd": 2614.0
+    },
+    "0x72b5af75b9b59de9a2cb8884df52904f3ef541b9": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-09T14:47:36.360000+00:00",
+      "symbol": "KWANTA",
+      "title": "Kwanta",
+      "seen": "2026-12-10T05:23:33.760213+00:00",
+      "source": "chain",
+      "liquidity_usd": 3041.04,
+      "market_cap_usd": 1782.0
     }
   },
   "graduations": {
-    "at": "2026-12-09T14:53:21.982658+00:00",
+    "at": "2026-12-10T05:23:33.760213+00:00",
     "hours": 24,
     "seen": {
-      "0x354534ca672904ea1eb40dfe085c84e52ef47330": "2026-12-08T15:05:54.926000+00:00",
-      "0x11202b87e14a0a6779332afa681693866630b53e": "2026-12-08T16:02:36.573000+00:00",
-      "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7": "2026-12-08T17:30:07.723200+00:00",
-      "0x5f1637c4ad068f4ac79c20935f882f63bab9f85a": "2026-12-08T19:26:10.174800+00:00"
+      "0x72b5af75b9b59de9a2cb8884df52904f3ef541b9": "2026-12-09T14:47:36.360000+00:00",
+      "0xeee8a8f8230261b542bb2b1652467df7c09069db": "2026-12-09T16:05:20.376000+00:00",
+      "0x5fc5ddcc7725a4f0b81f79b0301dc2924866adb3": "2026-12-09T17:42:15.752000+00:00",
+      "0x5de3ad9b71a4c54555fdd6909fc405c081f7a663": "2026-12-09T19:04:29.240000+00:00",
+      "0xe3653d8f49748530e24c3b870eddf284532f8b00": "2026-12-09T20:03:01.336000+00:00",
+      "0x8c545f5b6f2ec8dbf47eaf973d0c1c60dd04d2d5": "2026-12-09T20:26:05.320000+00:00",
+      "0x11582724a2ff273b156a88e349b453c6c4288ab4": "2026-12-10T02:40:37.224000+00:00"
     },
     "tokens": [
-      "0x11202b87e14a0a6779332afa681693866630b53e",
-      "0x354534ca672904ea1eb40dfe085c84e52ef47330",
-      "0x5f1637c4ad068f4ac79c20935f882f63bab9f85a",
-      "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7"
+      "0x11582724a2ff273b156a88e349b453c6c4288ab4",
+      "0x5de3ad9b71a4c54555fdd6909fc405c081f7a663",
+      "0x5fc5ddcc7725a4f0b81f79b0301dc2924866adb3",
+      "0x72b5af75b9b59de9a2cb8884df52904f3ef541b9",
+      "0x8c545f5b6f2ec8dbf47eaf973d0c1c60dd04d2d5",
+      "0xe3653d8f49748530e24c3b870eddf284532f8b00",
+      "0xeee8a8f8230261b542bb2b1652467df7c09069db"
     ],
-    "scanned_to": 133973515,
+    "scanned_to": 134472764,
     "complete": true
   },
   "issues_to_close": [],
   "onchain_lookups": {
-    "0x11202b87e14a0a6779332afa681693866630b53e": "2026-12-08T16:45:44.474571+00:00",
-    "0x354534ca672904ea1eb40dfe085c84e52ef47330": "2026-12-08T16:45:44.474571+00:00",
-    "0x5f1637c4ad068f4ac79c20935f882f63bab9f85a": "2026-12-09T02:11:13.117557+00:00",
-    "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7": "2026-12-09T02:11:13.117557+00:00"
+    "0x11582724a2ff273b156a88e349b453c6c4288ab4": "2026-12-10T05:23:33.760213+00:00",
+    "0x8c545f5b6f2ec8dbf47eaf973d0c1c60dd04d2d5": "2026-12-10T05:23:33.760213+00:00",
+    "0xe3653d8f49748530e24c3b870eddf284532f8b00": "2026-12-10T05:23:33.760213+00:00",
+    "0x5de3ad9b71a4c54555fdd6909fc405c081f7a663": "2026-12-10T05:23:33.760213+00:00",
+    "0x5fc5ddcc7725a4f0b81f79b0301dc2924866adb3": "2026-12-10T05:23:33.760213+00:00",
+    "0xeee8a8f8230261b542bb2b1652467df7c09069db": "2026-12-10T05:23:33.760213+00:00",
+    "0x72b5af75b9b59de9a2cb8884df52904f3ef541b9": "2026-12-10T05:23:33.760213+00:00"
   },
   "gecko_hours": {
-    "2026-12-07 00:00": [
-      6,
-      0,
-      0
-    ],
     "2026-12-07 01:00": [
       6,
       0,
@@ -402,6 +462,11 @@
       0
     ],
     "2026-12-09 14:00": [
+      1,
+      0,
+      0
+    ],
+    "2026-12-10 05:00": [
       1,
       0,
       0
