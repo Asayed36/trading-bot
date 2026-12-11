@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-11 17:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-11 18:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-307 post(s), 578 matching launch(es).
+310 post(s), 592 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 4935: 4935 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4965: 4965 per-account limit |
 | @cz_binance | 25 | 1 | 1 other | 1: 1 X error or pause |
-| @elonmusk | 50 | 36 | 36 other | 4517: 4517 per-account limit |
+| @elonmusk | 50 | 36 | 36 other | 4547: 4547 per-account limit |
 | @justinsuntron | 34 | 4 | 4 other | 761: 761 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 28 | 2 | 2 other | 414: 414 per-account limit |
+| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
+| @pumpfun | 30 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 14 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4848: 4847 per-account limit, 1 X error or pause |
+| @toly | 48 | 37 | 37 other | 4878: 4877 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2945,6 +2945,61 @@ post_match flags (DexScreener, recording only):
 
 ## @MustStopMurad 2026-12-11 15:09:22 UTC (post 2131405989983424596)
 > Crypto will bottom before Stocks.
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-11 17:14:27 UTC (post 2131437469526536660)
+> In the coming Bull Run you will be tempted to lose your mind. Many of you will make more money than you’ve ever seen in your life. Be prepar
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PLOG | greed, peaceful | missed | missed | missed | – | – | no |
+| GREED | always, choose, greed, peaceful | missed | missed | missed | – | – | no |
+| BULL | bull | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
+| GUTES | bull | +0%, no liq @1.2m | -0%, no liq @5.6m | -0%, no liq @15.4m | – | – | no |
+| GUTES | bull | +0%, no liq @2.0m | +0%, no liq @5.2m | -0%, no liq @15.1m | – | – | no |
+| GUTES | bull | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
+| GUTES | bull | +0%, no liq @1.7m | +7%, no liq @6.0m | -7%, no liq @15.8m | – | – | no |
+| TTB | bull | +0%, no liq @1.2m | -100%, no liq @5.6m | -100%, no liq @15.4m | – | – | no |
+| GUTES | bull | +0%, no liq @1.1m | -4%, no liq @5.5m | -4%, no liq @15.3m | – | – | no |
+| GUTES | bull | +0%, no liq @1.8m | +0%, no liq @5.1m | -1%, no liq @16.0m | – | – | no |
+| GUTES | bull | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 15 s | PLOG | Peaceful Life Over Greed | greed, life, peaceful | price not recorded |  |  |  |  |
+| 24 s | GREED | Always Choose Peaceful Life Over | always, choose, greed, life, peaceful | price not recorded |  |  |  |  |
+| 138 s | BULL | Neon Bull | bull | price not recorded |  |  |  |  |
+| 243 s | GUTES | Bull Gutes | bull | price not recorded |  |  |  |  |
+| 265 s | GUTES | Bull Gutes | bull | price not recorded |  |  |  |  |
+| 317 s | GUTES | Bull Gutes | bull | price not recorded |  |  |  |  |
+| 349 s | GUTES | Bull Gutes | bull | price not recorded |  |  |  |  |
+| 374 s | TTB | The Tech Bull | bull | price not recorded |  |  |  |  |
+| 380 s | GUTES | Bull Gutes | bull | price not recorded |  |  |  |  |
+| 473 s | GUTES | Bull Gutes | bull | price not recorded |  |  |  |  |
+| 520 s | GUTES | Bull Gutes | bull | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-11 17:32:34 UTC (post 2131442027170836641)
+> Day 1 of the $1M Christmas Comp is a wrap 🎄🏆 @ilyunow sits at the top of the leaderboard after spending 19 of the first 24 hours in 1st plac
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| COMP | christmas, comp | +0%, no liq @2.4m | +0%, no liq @5.7m | +0%, no liq @15.5m | – | – | no |
+| WRAP | wrap | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| COMP | christmas, comp | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | COMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
+| 23 s | WRAP | WRAP | wrap | price not recorded |  |  |  |  |
+| 487 s | COMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-11 17:32:36 UTC (post 2131442035915891039)
+> Learn more: https://t.co/KKUk78yR6T
 
 No matching launch in the next 10 minutes.
 
