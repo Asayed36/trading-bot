@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-11T20:02:11Z",
+ "updated": "2026-12-11T21:04:49Z",
  "feed_up": true,
  "endpoint": "api.mainnet-beta.solana.com",
- "last_message": "2026-12-11T20:02:11Z",
+ "last_message": "2026-12-11T21:04:49Z",
  "feed_silent_seconds": 0,
- "last_row": "2026-12-11T19:27:00Z",
- "last_row_ts": 1797017220.249713,
- "since_last_row_seconds": 2112,
- "launches_seen_last_hour": 1104,
- "in_flight": 1104,
- "rows_written_today": 3607,
- "rows_skipped_by_cap_today": 10240,
+ "last_row": "2026-12-11T21:04:49Z",
+ "last_row_ts": 1797023089.425619,
+ "since_last_row_seconds": 0,
+ "launches_seen_last_hour": 1634,
+ "in_flight": 1634,
+ "rows_written_today": 3897,
+ "rows_skipped_by_cap_today": 10597,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 1230,
- "gap_seconds_today": 1311,
+ "feed_disconnects_today": 1386,
+ "gap_seconds_today": 1478,
  "started": "2026-12-11T19:27:17Z",
  "dropped_at_last_restart": 2979,
  "days": {
@@ -189,38 +189,32 @@
    "dropped_at_restart": 3859
   },
   "2026-12-11": {
-   "launches_seen": 31157,
-   "feed_disconnects": 1230,
-   "gap_seconds": 1311,
-   "finished": 22684,
-   "watched_60": 22684,
-   "buyers_qualified": 13604,
-   "watched_60_ge_1": 19538,
-   "watched_60_ge_2": 16383,
-   "watched_60_ge_3": 13604,
-   "watched_60_ge_4": 11522,
-   "watched_60_ge_5": 9944,
-   "watched_60_ge_8": 6814,
-   "qualified": 13658,
-   "nonsample_rows": 3147,
-   "watched_60_ge_10": 5450,
-   "watched_60_ge_15": 3348,
-   "watched_60_ge_20": 2281,
-   "watched_60_ge_30": 1391,
-   "watched_60_ge_50": 853,
-   "rows_written": 3607,
-   "sample": 460,
-   "skipped_by_cap": 10240,
+   "launches_seen": 32870,
+   "feed_disconnects": 1386,
+   "gap_seconds": 1478,
+   "finished": 23867,
+   "watched_60": 23867,
+   "buyers_qualified": 14237,
+   "watched_60_ge_1": 20530,
+   "watched_60_ge_2": 17177,
+   "watched_60_ge_3": 14237,
+   "watched_60_ge_4": 12037,
+   "watched_60_ge_5": 10362,
+   "watched_60_ge_8": 7076,
+   "qualified": 14294,
+   "nonsample_rows": 3415,
+   "watched_60_ge_10": 5645,
+   "watched_60_ge_15": 3453,
+   "watched_60_ge_20": 2342,
+   "watched_60_ge_30": 1431,
+   "watched_60_ge_50": 874,
+   "rows_written": 3897,
+   "sample": 482,
+   "skipped_by_cap": 10597,
    "dropped_at_restart": 7368
   }
  },
  "feed_counts": {
-  "2026-12-10T20": {
-   "messages": 1405515,
-   "trades": 180460,
-   "undecoded": 37220,
-   "creations": 1639
-  },
   "2026-12-10T21": {
    "messages": 1328869,
    "trades": 153748,
@@ -360,21 +354,27 @@
    "creations": 2107
   },
   "2026-12-11T20": {
-   "messages": 42140,
-   "trades": 5752,
-   "undecoded": 660,
-   "creations": 64
+   "messages": 1157266,
+   "trades": 157512,
+   "undecoded": 28783,
+   "creations": 1632
+  },
+  "2026-12-11T21": {
+   "messages": 92338,
+   "trades": 11284,
+   "undecoded": 803,
+   "creations": 145
   }
  },
  "endpoints": {
   "api.mainnet-beta.solana.com": {
-   "attempts": 1372,
-   "successes": 1371,
-   "failures": 1369,
+   "attempts": 1427,
+   "successes": 1426,
+   "failures": 1424,
    "top_failure": "closed without a close frame (code 1006); we sent code 1002 (invalid status code)",
-   "top_failure_count": 1365,
-   "avg_connected_seconds": 56.6,
-   "ended_connections": 1371
+   "top_failure_count": 1419,
+   "avg_connected_seconds": 54.5,
+   "ended_connections": 1426
   },
   "solana-rpc.publicnode.com": {
    "attempts": 317,
@@ -387,17 +387,6 @@
   }
  },
  "endpoint_hours": {
-  "2026-12-10T18": {
-   "api.mainnet-beta.solana.com": {
-    "attempts": 175,
-    "successes": 175,
-    "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 175
-    },
-    "ended": 175,
-    "connected_seconds": 3385.396236181259
-   }
-  },
   "2026-12-10T19": {
    "api.mainnet-beta.solana.com": {
     "attempts": 124,
@@ -696,13 +685,25 @@
   },
   "2026-12-11T20": {
    "api.mainnet-beta.solana.com": {
-    "attempts": 1,
-    "successes": 1,
+    "attempts": 143,
+    "successes": 143,
     "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 1
+     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 143,
+     "closed without a close frame (code 1006)": 1
     },
-    "ended": 1,
-    "connected_seconds": 98.82589673995972
+    "ended": 144,
+    "connected_seconds": 3470.474917650223
+   }
+  },
+  "2026-12-11T21": {
+   "api.mainnet-beta.solana.com": {
+    "attempts": 14,
+    "successes": 14,
+    "failures": {
+     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 13
+    },
+    "ended": 13,
+    "connected_seconds": 267.31120800971985
    }
   }
  }
