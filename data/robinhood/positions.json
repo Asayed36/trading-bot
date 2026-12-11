@@ -147,6 +147,13 @@
       "failed": [
         "Top 10 holders"
       ]
+    },
+    "onchain:0x3f4d90a145afc01496d5dcf440ebb452f1a23fb1": {
+      "at": "2026-12-11T18:01:34.775009+00:00",
+      "passed": false,
+      "failed": [
+        "Liquidity"
+      ]
     }
   },
   "sources": {
@@ -155,7 +162,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-11T17:51:51.335958+00:00",
+      "at": "2026-12-11T18:01:34.775009+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -163,7 +170,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-11T17:51:51.335958+00:00",
+      "at": "2026-12-11T18:01:34.775009+00:00",
       "used_this_run": true
     },
     "goplus": {
@@ -172,19 +179,20 @@
       "rate_limited": 0,
       "ok": true,
       "at": "2026-12-11T17:51:51.335958+00:00",
-      "used_this_run": true
+      "used_this_run": false
     },
     "rpc": {
-      "calls": 8,
+      "calls": 4,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-11T17:51:51.335958+00:00",
+      "at": "2026-12-11T18:01:34.775009+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x9e4ec8cfd314275d5927e1b1dca4ea59ede40340dd439b1b6ad471b37fb6aee4": "FAIL|Top 10 holders: 31.0% (need under 30%; pools, launchpad and burn addresses left out)"
+    "0x9e4ec8cfd314275d5927e1b1dca4ea59ede40340dd439b1b6ad471b37fb6aee4": "FAIL|Top 10 holders: 31.0% (need under 30%; pools, launchpad and burn addresses left out)",
+    "onchain:0x3f4d90a145afc01496d5dcf440ebb452f1a23fb1": "FAIL|Liquidity: $6,113 (need $10,000+ on Pons)"
   },
   "launchpad_tokens": {
     "0x11202b87e14a0a6779332afa681693866630b53e": {
@@ -232,7 +240,7 @@
       "graduated": "2026-12-09T07:20:44Z",
       "symbol": "RHPI",
       "title": "RhPoolsInst",
-      "seen": "2026-12-11T17:51:51.335958+00:00",
+      "seen": "2026-12-11T18:01:34.775009+00:00",
       "source": "geckoterminal",
       "market_cap_usd": 3629.946056
     },
@@ -358,7 +366,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-11T17:51:51.335958+00:00",
+    "at": "2026-12-11T18:01:34.775009+00:00",
     "hours": 24,
     "seen": {
       "0xd9902f39fdab33fc237156f2e5e48d2799fa7fea": "2026-12-11T07:38:52.961400+00:00",
@@ -372,7 +380,7 @@
       "0xe26b0909f143b8a3bb0858c5448d41402c9c74a4",
       "0xf1fcb80e7314e478b31679f5d4d8194a5c6ec3fe"
     ],
-    "scanned_to": 135710937,
+    "scanned_to": 135716652,
     "complete": true
   },
   "issues_to_close": [],
@@ -380,11 +388,6 @@
     "0x3f4d90a145afc01496d5dcf440ebb452f1a23fb1": "2026-12-11T17:31:32.573611+00:00"
   },
   "gecko_hours": {
-    "2026-12-10 18:00": [
-      6,
-      0,
-      0
-    ],
     "2026-12-10 19:00": [
       6,
       0,
@@ -497,6 +500,11 @@
     ],
     "2026-12-11 17:00": [
       6,
+      0,
+      0
+    ],
+    "2026-12-11 18:00": [
+      1,
       0,
       0
     ]
