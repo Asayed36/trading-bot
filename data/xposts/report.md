@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-11 10:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-11 11:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-303 post(s), 563 matching launch(es).
+304 post(s), 567 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 4725: 4725 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4755: 4755 per-account limit |
 | @cz_binance | 25 | 1 | 1 other | – |
-| @elonmusk | 50 | 36 | 36 other | 4307: 4307 per-account limit |
+| @elonmusk | 50 | 36 | 36 other | 4337: 4337 per-account limit |
 | @justinsuntron | 34 | 4 | 4 other | 761: 761 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 28 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 13 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4638: 4637 per-account limit, 1 X error or pause |
+| @toly | 48 | 37 | 37 other | 4668: 4667 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2885,4 +2885,23 @@ post_match flags (DexScreener, recording only):
 > The Pulse: Money Onchain, with @john3gan and @0xPolygon. https://t.co/Byvj5kguqb
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-11 11:01:52 UTC (post 2131343705592545568)
+> Cult Memecoins are the most post-AGI ready assets in the entire Crypto Space.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CULT | cult, memecoins | +0%, no liq @2.8m | +0%, no liq @6.0m | – | – | – | no |
+| Cult | cult | +0%, no liq @2.5m | -2%, no liq @5.8m | – | – | – | no |
+| CULT | cult | +0%, no liq @1.9m | -48%, no liq @5.1m | – | – | – | no |
+| Cultcoin | cult | +0%, no liq @1.1m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 1 s | CULT | Cult Memecoins | cult, memecoins | price not recorded |  |  |  |  |
+| 16 s | Cult | Cult Coin | cult | price not recorded |  |  |  |  |
+| 56 s | CULT | Cultcoin | cult | price not recorded |  |  |  |  |
+| 103 s | Cultcoin | The Murad Cult | cult | price not recorded |  |  |  |  |
 

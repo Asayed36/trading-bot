@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-11T10:56:04Z",
+ "updated": "2026-12-11T12:04:45Z",
  "feed_up": true,
- "endpoint": "solana-rpc.publicnode.com",
- "last_message": "2026-12-11T10:56:04Z",
+ "endpoint": "api.mainnet-beta.solana.com",
+ "last_message": "2026-12-11T12:04:44Z",
  "feed_silent_seconds": 0,
  "last_row": "2026-12-11T10:15:38Z",
  "last_row_ts": 1796984138.9275348,
- "since_last_row_seconds": 2426,
- "launches_seen_last_hour": 177,
- "in_flight": 177,
+ "since_last_row_seconds": 6546,
+ "launches_seen_last_hour": 966,
+ "in_flight": 966,
  "rows_written_today": 1852,
  "rows_skipped_by_cap_today": 4364,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 656,
- "gap_seconds_today": 708,
- "started": "2026-12-11T06:46:03Z",
- "dropped_at_last_restart": 2167,
+ "feed_disconnects_today": 666,
+ "gap_seconds_today": 718,
+ "started": "2026-12-11T11:16:43Z",
+ "dropped_at_last_restart": 452,
  "days": {
   "2026-12-04": {
    "launches_seen": 36538,
@@ -189,9 +189,9 @@
    "dropped_at_restart": 3859
   },
   "2026-12-11": {
-   "launches_seen": 14260,
-   "feed_disconnects": 656,
-   "gap_seconds": 708,
+   "launches_seen": 15501,
+   "feed_disconnects": 666,
+   "gap_seconds": 718,
    "finished": 10145,
    "watched_60": 10145,
    "buyers_qualified": 6110,
@@ -211,22 +211,10 @@
    "rows_written": 1852,
    "sample": 185,
    "skipped_by_cap": 4364,
-   "dropped_at_restart": 3937
+   "dropped_at_restart": 4389
   }
  },
  "feed_counts": {
-  "2026-12-10T10": {
-   "messages": 972435,
-   "trades": 125871,
-   "undecoded": 30266,
-   "creations": 1075
-  },
-  "2026-12-10T11": {
-   "messages": 926642,
-   "trades": 122432,
-   "undecoded": 26616,
-   "creations": 1165
-  },
   "2026-12-10T12": {
    "messages": 892370,
    "trades": 121091,
@@ -360,44 +348,45 @@
    "creations": 286
   },
   "2026-12-11T10": {
-   "messages": 93471,
-   "trades": 18430,
-   "undecoded": 1034,
-   "creations": 177
+   "messages": 132339,
+   "trades": 26075,
+   "undecoded": 1707,
+   "creations": 241
+  },
+  "2026-12-11T11": {
+   "messages": 492305,
+   "undecoded": 11200,
+   "trades": 106157,
+   "creations": 1088
+  },
+  "2026-12-11T12": {
+   "messages": 46819,
+   "trades": 8656,
+   "undecoded": 1001,
+   "creations": 90
   }
  },
  "endpoints": {
   "api.mainnet-beta.solana.com": {
-   "attempts": 1536,
-   "successes": 1535,
-   "failures": 1534,
+   "attempts": 1521,
+   "successes": 1520,
+   "failures": 1518,
    "top_failure": "closed without a close frame (code 1006); we sent code 1002 (invalid status code)",
-   "top_failure_count": 1529,
-   "avg_connected_seconds": 53.8,
-   "ended_connections": 1536
+   "top_failure_count": 1513,
+   "avg_connected_seconds": 50.2,
+   "ended_connections": 1520
   },
   "solana-rpc.publicnode.com": {
-   "attempts": 307,
-   "successes": 307,
-   "failures": 306,
+   "attempts": 317,
+   "successes": 317,
+   "failures": 316,
    "top_failure": "ConnectionError: no message for 15 s",
-   "top_failure_count": 306,
-   "avg_connected_seconds": 17.9,
-   "ended_connections": 306
+   "top_failure_count": 315,
+   "avg_connected_seconds": 21.4,
+   "ended_connections": 317
   }
  },
  "endpoint_hours": {
-  "2026-12-10T09": {
-   "api.mainnet-beta.solana.com": {
-    "attempts": 15,
-    "successes": 15,
-    "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 15
-    },
-    "ended": 15,
-    "connected_seconds": 2844.3332459926605
-   }
-  },
   "2026-12-10T10": {
    "api.mainnet-beta.solana.com": {
     "attempts": 8,
@@ -685,6 +674,25 @@
     },
     "ended": 159,
     "connected_seconds": 3063.403802871704
+   }
+  },
+  "2026-12-11T11": {
+   "solana-rpc.publicnode.com": {
+    "attempts": 10,
+    "successes": 10,
+    "failures": {
+     "closed by the server with code 1000; we sent code 1000": 1,
+     "ConnectionError: no message for 15 s": 9
+    },
+    "ended": 11,
+    "connected_seconds": 1330.5832533836365
+   },
+   "api.mainnet-beta.solana.com": {
+    "attempts": 1,
+    "successes": 1,
+    "failures": {},
+    "ended": 0,
+    "connected_seconds": 0.0
    }
   }
  }
