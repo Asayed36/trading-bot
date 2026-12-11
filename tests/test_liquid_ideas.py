@@ -1,6 +1,7 @@
 """Checks for the liquid paper versions added on 2026-12-06 as new ideas (config.toml, CLAUDE.md
 "Testing new strategy ideas"): l7 "calm market", l8 "tighter stop", l9 "faster exit", l10 "best
-setups" (1-hour volume at least $200,000, chosen on l3's past trades and fixed). Each is
+setups" (1-hour volume at least $200,000, chosen on l3's past trades and fixed), l11 "no crash
+days" (2026-12-11: no buy when Bitcoin's 24 h change is at or below -5%, fixed). Each is
 an exact copy of l3 with exactly one change, trades forward from its own start and is one idea in
 lab/results/history.csv. l3 itself never changes. Paper trading only.
 Run with:  python -m unittest -v
@@ -24,7 +25,8 @@ from tests.test_liquid import (CFG, HERE, NOW, FilteredApi, buy_at, result, rows
                                trader)
 
 IDEAS = {"l7": {"min_btc_change_1h_pct": 0}, "l8": {"stop_loss_pct": 15},
-         "l9": {"max_hold_minutes": 15}, "l10": {"min_volume_1h_usd": 200_000}}
+         "l9": {"max_hold_minutes": 15}, "l10": {"min_volume_1h_usd": 200_000},
+         "l11": {"above_btc_change_24h_pct": -5}}
 SAME = ("name", "label", "folder", "track_start")       # what may differ besides the one change
 
 
@@ -57,7 +59,7 @@ class ConfigTests(unittest.TestCase):
             history = list(csv.DictReader(fh))
         mine = {r["rule"]: r for r in history if r["source"] == "paper version"}
         for rule in ("liquid_l7_calm_market", "liquid_l8_tighter_stop", "liquid_l9_faster_exit",
-                     "liquid_l10_best_setups"):
+                     "liquid_l10_best_setups", "liquid_l11_no_crash_days"):
             self.assertEqual(mine[rule]["ideas_added"], "1", rule)
         numbers = [int(r["idea_number"]) for r in history]
         self.assertEqual(sorted(int(mine[r]["idea_number"]) for r in mine),
@@ -206,6 +208,83 @@ class BestSetupsTests(unittest.TestCase):
         self.assertTrue(all(float(r["volume_1h_usd"]) >= 200_000 for r in l10))
         self.assertEqual(day["failed_volume_1h"], len(l3) - len(l10))
         self.assertEqual(day["bought"], len(l10))
+
+
+class NoCrashDaysTests(unittest.TestCase):
+    """l11: no buy when Bitcoin's last 24 hours are at or below -5%, or unknown (fixed level)."""
+
+    entry = {"above_btc_change_24h_pct": -5.0}
+
+    def test_the_condition_at_and_around_the_level(self):
+        r = result()
+        for value, expected in ((-5.0, [("btc_change_24h", "failed")]),       # AT -5: skipped
+                                (-7.3, [("btc_change_24h", "failed")]),
+                                (-4.99, []), (0, []), (3.2, [])):
+            self.assertEqual(entry_filter_problems(r, NOW, self.entry,
+                                                   {"btc_change_24h_pct": value}), expected, value)
+        for market in (None, {}, {"btc_change_24h_pct": None},
+                       {"btc_change_1h_pct": 1.0}):              # only the 1 h value: still missing
+            self.assertEqual(entry_filter_problems(r, NOW, self.entry, market),
+                             [("btc_change_24h", "missing")], market)
+
+    def test_the_level_is_fixed_in_config_with_its_note(self):
+        self.assertEqual(versions()["l11"]["above_btc_change_24h_pct"], -5)
+        with open(os.path.join(HERE, "config.toml")) as fh:
+            text = fh.read()
+        note = text[text.index('# L11 "no crash days"'):text.index('name = "l11"')]
+        for words in ("at or below -5%", "when that value is missing", "FIXED",
+                      "never tuned after the start"):
+            self.assertIn(words, note)
+
+    def run_bot(self, d, backdrop):
+        with unittest.mock.patch.object(m1.PaperTrader, "backdrop", backdrop):
+            m1.MainOneMinute(CFG, d, FilteredApi()).run_once(NOW, lambda *a: None)
+        with open(os.path.join(d, "main-1min", "liquid", "l11", "positions.json")) as fh:
+            day = json.load(fh)["filter_skips"]["2026-10-04"]
+        return (rows(os.path.join(d, "main-1min", "liquid", "l3", "journal.csv")),
+                rows(os.path.join(d, "main-1min", "liquid", "l11", "journal.csv")), day)
+
+    def test_a_crash_day_skips_l11_only_and_counts_why(self):
+        with tempfile.TemporaryDirectory() as d:
+            l3, l11, day = self.run_bot(d, lambda: {"btc_change_24h_pct": -5.0,
+                                                    "btc_change_1h_pct": 0.2})
+        self.assertTrue(l3)
+        self.assertEqual(l11, [])
+        self.assertEqual((day["considered"], day["skipped"], day["failed_btc_change_24h"]),
+                         (len(l3), len(l3), len(l3)))
+
+    def test_an_unknown_market_skips_too(self):
+        with tempfile.TemporaryDirectory() as d:
+            l3, l11, day = self.run_bot(d, lambda: {"btc_change_1h_pct": 0.2})
+        self.assertEqual(l11, [])
+        self.assertEqual(day["missing_btc_change_24h"], len(l3))
+
+    def test_any_other_day_buys_like_l3(self):
+        with tempfile.TemporaryDirectory() as d:
+            l3, l11, day = self.run_bot(d, lambda: {"btc_change_24h_pct": -4.9})
+        self.assertEqual([(r["token_address"], r["price_usd"]) for r in l11],
+                         [(r["token_address"], r["price_usd"]) for r in l3])
+        self.assertEqual(day["bought"], len(l3))
+
+    def test_the_daily_comparison_and_the_health_row(self):
+        import compare
+        from screener.health import health_lines
+        with tempfile.TemporaryDirectory() as d:
+            self.run_bot(d, lambda: {"btc_change_24h_pct": -6.0})
+            cfg = dict(CFG, files={"data_folder": d})
+            with unittest.mock.patch.object(compare, "load_config", lambda: cfg), \
+                    unittest.mock.patch.dict(os.environ, {"GITHUB_TOKEN": "", "GITHUB_REPOSITORY": ""}), \
+                    unittest.mock.patch("sys.argv", ["compare.py", "--date", "2026-10-04"]), \
+                    unittest.mock.patch("sys.stdout", io.StringIO()) as out:
+                self.assertEqual(compare.main(), 0)
+            health = "\n".join(health_lines(d, CFG, NOW + timedelta(minutes=2)))
+        text = out.getvalue()
+        header = next(x for x in text.splitlines() if x.startswith("| | main"))
+        self.assertIn("| main (1 min) liquid l11 |", header)
+        self.assertIn("**main (1 min) liquid l11 entry filter** (started 2026-10-04 12:00 UTC", text)
+        self.assertIn("Bitcoin's 24 h change at or below -5%:", text)
+        self.assertIn("| main (1 min) liquid l11: server |", health)
+        self.assertIn("Bitcoin's 24 h change above -5% (all needed, no missing value)", health)
 
 
 class ExitTests(unittest.TestCase):

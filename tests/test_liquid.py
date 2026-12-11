@@ -26,7 +26,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = running(load_config())
 NOW = datetime(2026, 10, 4, 12, 0, tzinfo=timezone.utc)
 VERSIONS = ("l1", "l2", "l3", "l4")
-NEW = ("l5", "l6", "l7", "l8", "l9", "l10")  # added later; l1-l4 are unchanged by them
+NEW = ("l5", "l6", "l7", "l8", "l9", "l10", "l11")  # added later; l1-l4 are unchanged by them
 
 
 def rows(path):
@@ -618,8 +618,9 @@ class NewVersionBotTests(BotTests):
                 for p in pairs:
                     p.setdefault("volume", {})["h1"] = 300_000
                 return pairs
-        with unittest.mock.patch.object(m1.PaperTrader, "backdrop",       # a calm market for l7
-                                        lambda: {"btc_change_1h_pct": 0.5}):
+        with unittest.mock.patch.object(m1.PaperTrader, "backdrop",       # calm for l7 and l11
+                                        lambda: {"btc_change_1h_pct": 0.5,
+                                                 "btc_change_24h_pct": 1.0}):
             self.bot(api=Busy()).run_once(NOW, lambda *a: None)
         for n in NEW:
             for name in ("journal.csv", "entries.csv", "positions.json"):
@@ -657,7 +658,7 @@ class NewVersionReportTests(unittest.TestCase):
         header = next(x for x in text.splitlines() if x.startswith("| | main"))
         self.assertIn("main (1 min) liquid l4 | main (1 min) liquid l5 | main (1 min) liquid l6 "
                       "| main (1 min) liquid l7 | main (1 min) liquid l8 | main (1 min) liquid l9 "
-                      "| main (1 min) liquid l10 | early", header)
+                      "| main (1 min) liquid l10 | main (1 min) liquid l11 | early", header)
         self.assertIn("| main (1 min) liquid l5: server |", text)
         self.assertIn("| main (1 min) liquid l6: server |", text)
         self.assertIn("**main (1 min) liquid l5 entry filter** (started 2026-10-04 12:00 UTC", text)

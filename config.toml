@@ -337,6 +337,27 @@ trailing_stop_pct = 15
 stop_loss_pct = 25
 max_hold_minutes = 30
 
+# ---- Added 2026-12-11: l11, an exact copy of l3 with exactly one change (the same rules for new
+# ideas as l7-l10 above: its own start, judged only after it, fixed, one idea in history.csv).
+
+# L11 "no crash days": l3, but it skips the buy when Bitcoin's change over the last 24 hours
+# (btc_change_24h_pct, the market backdrop: screener/backdrop.py, Binance, cached up to 15
+# minutes) is at or below -5% at that check, and when that value is missing. The -5 level was
+# set on 2026-12-11 and is FIXED: it is never tuned after the start (a different level is a new
+# version). The tokens it skipped, and why, are counted in positions.json ("filter_skips") and
+# shown in the daily comparison. One idea (no. 14) in lab/results/history.csv.
+[[liquid.versions]]
+name = "l11"
+label = "main (1 min) liquid l11"
+folder = "main-1min/liquid/l11"
+track_start = true
+above_btc_change_24h_pct = -5
+take_profit_pct = 50
+take_profit_sell_fraction = 0.5
+trailing_stop_pct = 15
+stop_loss_pct = 25
+max_hold_minutes = 30
+
 # ---------------------------------------------------------------------
 # EARLY STRATEGY: a second paper strategy that runs alongside the one above
 # (its own positions and journal in data/early/). It looks for tokens under

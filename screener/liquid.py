@@ -10,7 +10,8 @@ A version can add an entry filter of its own (l5: min_pool_age_minutes,
 max_price_change_5m_pct, min_market_cap_usd, read from the same DexScreener pair as the
 candidates.csv columns pool_age_minutes, price_change_5m_pct, market_cap_usd; l7:
 min_btc_change_1h_pct, Bitcoin's change over the last hour from the market backdrop, the
-candidates.csv column btc_change_1h_pct; l10: min_volume_1h_usd, the token's trading volume over
+candidates.csv column btc_change_1h_pct; l11: above_btc_change_24h_pct, Bitcoin's change over
+the last 24 hours from the same backdrop, the column btc_change_24h_pct; l10: min_volume_1h_usd, the token's trading volume over
 the last hour, the candidates.csv and entries.csv column volume_1h_usd): it buys only when ALL of its conditions hold at that
 moment, and not when a value is missing. How many
 tokens each condition skipped is kept in the version's positions.json ("filter_skips", per
@@ -37,14 +38,18 @@ from screener.token_record import pair_facts
 PRICE_KEYS = ("take_profit_pct", "take_profit_sell_fraction", "trailing_stop_pct",
               "stop_loss_pct", "max_hold_minutes")
 # A version's own entry filter: config key -> (the value's name, how a failure reads in the daily
-# comparison). min_* fails below the number, max_* above it; a missing value always fails.
+# comparison). min_* fails below the number, max_* above it, above_* at or below it; a missing
+# value always fails.
 ENTRY = {
     "min_pool_age_minutes": ("pool_age", "pool age under {:g} min"),
     "max_price_change_5m_pct": ("price_change_5m", "5-minute price change above {:g}%"),
     "min_market_cap_usd": ("market_cap", "market cap under ${:,.0f}"),
     "min_btc_change_1h_pct": ("btc_change_1h", "Bitcoin's 1 h change below {:g}%"),
     "min_volume_1h_usd": ("volume_1h", "1-hour volume under ${:,.0f}"),
+    "above_btc_change_24h_pct": ("btc_change_24h", "Bitcoin's 24 h change at or below {:g}%"),
 }
+# The conditions read from the market backdrop (screener/backdrop.py) rather than the token's pair.
+MARKET_KEYS = ("min_btc_change_1h_pct", "above_btc_change_24h_pct")
 ENTRY_KEYS = tuple(ENTRY)
 
 
@@ -130,7 +135,7 @@ class LiquidVersion:
         # An optional entry filter of its own (all of its conditions must hold), and whether
         # to keep this version's start time in its positions.json.
         self.entry = {k: float(v[k]) for k in ENTRY_KEYS if v.get(k) is not None}
-        self.needs_market = "min_btc_change_1h_pct" in self.entry
+        self.needs_market = any(k in self.entry for k in MARKET_KEYS)
         self.track_start = bool(v.get("track_start"))
 
 
@@ -160,6 +165,7 @@ def entry_filter_problems(result, now, entry, market=None):
     values = {"pool_age": facts["pool_age_minutes"], "price_change_5m": change,
               "market_cap": facts["market_cap_usd"],
               "btc_change_1h": to_float((market or {}).get("btc_change_1h_pct")),
+              "btc_change_24h": to_float((market or {}).get("btc_change_24h_pct")),
               "volume_1h": to_float(((result.pair or {}).get("volume") or {}).get("h1"))}
     problems = []
     for key, (name, _) in ENTRY.items():
@@ -171,6 +177,8 @@ def entry_filter_problems(result, now, entry, market=None):
         elif key.startswith("min_") and value < entry[key]:
             problems.append((name, "failed"))
         elif key.startswith("max_") and value > entry[key]:
+            problems.append((name, "failed"))
+        elif key.startswith("above_") and value <= entry[key]:
             problems.append((name, "failed"))
     return problems
 
