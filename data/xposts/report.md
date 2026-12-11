@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-11 08:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-11 09:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-302 post(s), 563 matching launch(es).
+303 post(s), 563 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 4665: 4665 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4695: 4695 per-account limit |
 | @cz_binance | 25 | 1 | 1 other | – |
-| @elonmusk | 50 | 36 | 36 other | 4247: 4247 per-account limit |
-| @justinsuntron | 33 | 4 | 4 other | 761: 761 per-account limit |
+| @elonmusk | 50 | 36 | 36 other | 4277: 4277 per-account limit |
+| @justinsuntron | 34 | 4 | 4 other | 761: 761 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 28 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 13 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4578: 4577 per-account limit, 1 X error or pause |
+| @toly | 48 | 37 | 37 other | 4608: 4607 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2880,4 +2880,9 @@ post_match flags (DexScreener, recording only):
 | 4 s | UNITED | decentralized but united | decentralized, united | price not recorded |  |  |  |  |
 | 7 s | UNITED | Decentralized United | decentralized, united | price not recorded |  |  |  |  |
 | 36 s | DECENTRALIZED | Decentralized | decentralized | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-11 08:30:01 UTC (post 2131305489514549420)
+> The Pulse: Money Onchain, with @john3gan and @0xPolygon. https://t.co/Byvj5kguqb
+
+No matching launch in the next 10 minutes.
 
