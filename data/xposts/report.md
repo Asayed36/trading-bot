@@ -1,21 +1,21 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-11 00:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-11 02:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-291 post(s), 552 matching launch(es).
+297 post(s), 557 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-9 mention(s) in 6 post(s): 5 identified, 4 no traded pair.
+10 mention(s) in 7 post(s): 6 identified, 4 no traded pair.
 
 Corrected here from the saved files (3 mention(s) recorded before the 2026-12-06 fix, when the most liquid pair was taken even if nobody traded it, so its price never moved and every change read 0.00%): 0 $BTC/$ETH/$SOL mention(s) recomputed from the Binance minute log at the same times; 3 on an untraded pool now counted as "no traded pair" (left out of the averages: the saved data cannot say what a traded pair did).
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
-| @blknoiz06 | large | 1 | –, 1 missed | – | – | – | – | – |
-| @blknoiz06 | small | 2 | +3.81% / +3.81% (1), 1 missed | +0.30% / +0.30% | +1.94% / +1.94% (1), 1 missed | +0.24% / +0.24% | +7.50% / +7.50% (1), 1 missed | +1.31% / +1.31% |
+| @blknoiz06 | large | 1 | –, 1 missed | – | -0.15% / -0.15% (1) | -0.15% / -0.15% | +0.70% / +0.70% (1) | +0.70% / +0.70% |
+| @blknoiz06 | small | 3 | +1.91% / +1.91% (2), 1 missed | +0.13% / +0.13% | +0.96% / +0.96% (2), 1 missed | +0.10% / +0.10% | +3.70% / +3.70% (2), 1 missed | +1.11% / +1.11% |
 | @saylor | large | 1 | +0.08% / +0.08% (1) | +0.08% / +0.08% | -0.54% / -0.54% (1) | -0.54% / -0.54% | -0.20% / -0.20% (1) | -0.20% / -0.20% |
 | @saylor | small | 1 | +0.14% / +0.14% (1) | +0.08% / +0.08% | -1.04% / -1.04% (1) | -0.54% / -0.54% | -0.48% / -0.48% (1) | -0.20% / -0.20% |
 
@@ -23,7 +23,8 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 23:51 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 10.9 min | +0.2% | missed | – | – | – |
+| 2026-12-11 00:07 | @blknoiz06 | $ANT | ANT (bsc) | 10 | no | 1.3 min | +0.1% | +0.0% | -0.0% | -0.1% | – |
+| 2026-12-10 23:51 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 10.9 min | +0.2% | missed | -0.1% | +0.7% | – |
 | 2026-12-07 21:11 | @blknoiz06 | $ANT | ANT (robinhood) | 9 | no | 171.1 min | -2.0% | missed | missed | missed | +4.3% |
 | 2026-12-07 13:02 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
 | 2026-12-07 13:02 | @saylor | $MSTR | MSTR (robinhood) | 14 | no | 1.3 min | -1.9% | +0.1% | -1.0% | -0.5% | +0.9% |
@@ -40,16 +41,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 47 | 35 | 35 other | 4424: 4424 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4482: 4482 per-account limit |
 | @cz_binance | 23 | 1 | 1 other | – |
 | @elonmusk | 48 | 36 | 36 other | 4201: 4201 per-account limit |
-| @justinsuntron | 30 | 4 | 4 other | 761: 761 per-account limit |
+| @justinsuntron | 32 | 4 | 4 other | 761: 761 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 28 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 13 | 0 | – | – |
-| @toly | 46 | 37 | 37 other | 4363: 4362 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 16 | 2 | 2 other | 562: 562 per-account limit |
+| @toly | 48 | 37 | 37 other | 4395: 4394 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2755,10 +2756,10 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GOLDINU | gold | missed | +0%, no liq @6.8m | – | – | – | no |
-| BTG | better, gold | missed | +0%, no liq @6.3m | – | – | – | no |
-| Anime | bitcoin | +0%, no liq @2.3m | – | – | – | – | no |
-| BTC2 | bitcoin | – | – | – | – | – | no |
+| GOLDINU | gold | missed | +0%, no liq @6.8m | +0%, no liq @15.5m | +0%, no liq @60.2m | – | no |
+| BTG | better, gold | missed | +0%, no liq @6.3m | +1%, no liq @15.0m | -24%, no liq @60.8m | – | no |
+| Anime | bitcoin | +0%, no liq @2.3m | -82%, no liq @5.5m | -86%, no liq @15.4m | -86%, no liq @61.0m | – | no |
+| BTC2 | bitcoin | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2766,4 +2767,62 @@ post_match flags (DexScreener, recording only):
 | 268 s | BTG | BETTER THAN GOLD | better, gold | price not recorded |  |  |  |  |
 | 511 s | Anime | Anime Bitcoin | bitcoin | price not recorded |  |  |  |  |
 | 574 s | BTC2 | Bitcoin 2 | bitcoin | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-11 00:07:00 UTC (post 2131178901854630143)
+> still heavily short $ANT from $118-$119 and holding puts, i expect the stock to go significantly lower on Solana, i agree with @goodalexande
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| QMC | quantum | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.8m | +0%, no liq @60.4m | – | no |
+| SHRINCSnet | post, quantum | +0%, no liq @1.8m | -0%, no liq @5.1m | -2%, no liq @16.0m | -2%, no liq @60.6m | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 268 s | QMC | Quantum Moon Coin | quantum | price not recorded |  |  |  |  |
+| 523 s | SHRINCSnet | Post-Quantum Signet | post, quantum | price not recorded |  |  |  |  |
+
+## @toly 2026-12-11 00:12:20 UTC (post 2131180244002595316)
+> Super intelligence doesn’t exist, if it actually existed it would make no difference who asks this question and who answers https://t.co/2ir
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Intelligence | intelligence | +0%, no liq @1.3m | +0%, no liq @5.7m | -22%, no liq @15.4m | -22%, no liq @60.0m | – | no |
+| SS | super | +0%, no liq @1.1m | +20%, no liq @5.4m | +20%, no liq @15.2m | +20%, no liq @60.9m | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 38 s | Intelligence | Intelligence | intelligence | price not recorded |  |  |  |  |
+| 313 s | SS | Super Shark | super | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-11 00:43:59 UTC (post 2131188210223198663)
+> Today, the California federal court overseeing my case against World Liberty Financial said that World Liberty and its lawyers had been reck
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-11 00:45:31 UTC (post 2131188595478454666)
+> 美国联邦法官刚刚追究了 World Liberty Financial 及其律师的责任。 今天，审理我案件的加州联邦法院认定：World Liberty 及其律师隐瞒公司的外国公民身份，属于鲁莽行为。他们曾想把我的案子强行推进秘密仲裁，法院命令他们赔付我为此花的费用。 事情是这样
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-11 00:58:09 UTC (post 2131191773427077390)
+> Omg. https://t.co/bMJP0WQvOf https://t.co/kX9XrCQbDa
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-11 01:57:44 UTC (post 2131206770555334997)
+> Good reminder that anyone can just pop in and provide some helpful analysis! https://t.co/YwqEP99n6X
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ANALYSIS | analysis, helpful, provide | +0%, no liq @1.4m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 171 s | ANALYSIS | Provide Helpful Analysis | analysis, helpful, provide | price not recorded |  |  |  |  |
 
