@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-11 21:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-11 22:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-312 post(s), 593 matching launch(es).
+313 post(s), 593 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,16 +40,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 5055: 5055 per-account limit |
+| @a1lon9 | 21 | 0 | – | – |
+| @blknoiz06 | 48 | 35 | 35 other | 5085: 5085 per-account limit |
 | @cz_binance | 25 | 1 | 1 other | 1: 1 X error or pause |
-| @elonmusk | 50 | 36 | 36 other | 4637: 4637 per-account limit |
+| @elonmusk | 50 | 36 | 36 other | 4667: 4667 per-account limit |
 | @justinsuntron | 34 | 4 | 4 other | 761: 761 per-account limit |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 30 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 14 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4968: 4967 per-account limit, 1 X error or pause |
+| @toly | 48 | 37 | 37 other | 4998: 4997 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -3012,6 +3012,11 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-11 19:50:31 UTC (post 2131476746411323592)
 > I am *extremely bullish* on SPX6900
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-11 22:03:47 UTC (post 2131510283676098840)
+> Perps via Pumpfun have crossed $3.36B in volume just 76 days after launch, making Pumpfun the fastest Hyperliquid frontend to reach this mil
 
 No matching launch in the next 10 minutes.
 
