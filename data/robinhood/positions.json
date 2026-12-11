@@ -134,10 +134,11 @@
   "sources": {
     "geckoterminal": {
       "calls": 2,
-      "errors": 0,
-      "rate_limited": 0,
-      "ok": true,
-      "at": "2026-12-11T10:54:56.183014+00:00",
+      "errors": 2,
+      "rate_limited": 2,
+      "error": "api.geckoterminal.com said 'too many requests' (HTTP 429)",
+      "ok": false,
+      "at": "2026-12-11T11:11:35.561775+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -161,8 +162,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-11T10:51:23.623388+00:00",
-      "used_this_run": false
+      "at": "2026-12-11T11:11:35.561775+00:00",
+      "used_this_run": true
     }
   },
   "logged": {
@@ -310,7 +311,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-11T10:51:23.623388+00:00",
+    "at": "2026-12-11T11:11:35.561775+00:00",
     "hours": 24,
     "seen": {
       "0x91f71da8666308b0e82fd549db3e52323425d63c": "2026-12-10T17:06:41.542000+00:00",
@@ -320,7 +321,7 @@
       "0x91f71da8666308b0e82fd549db3e52323425d63c",
       "0xd9902f39fdab33fc237156f2e5e48d2799fa7fea"
     ],
-    "scanned_to": 135462152,
+    "scanned_to": 135474329,
     "complete": true
   },
   "issues_to_close": [],
@@ -334,11 +335,6 @@
     "0x72b5af75b9b59de9a2cb8884df52904f3ef541b9": "2026-12-10T05:23:33.760213+00:00"
   },
   "gecko_hours": {
-    "2026-12-10 11:00": [
-      6,
-      1,
-      0
-    ],
     "2026-12-10 12:00": [
       6,
       1,
@@ -453,6 +449,11 @@
       7,
       0,
       0
+    ],
+    "2026-12-11 11:00": [
+      1,
+      1,
+      1
     ]
   }
 }
