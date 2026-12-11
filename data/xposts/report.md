@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-11 18:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-11 19:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-310 post(s), 592 matching launch(es).
+311 post(s), 593 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 4965: 4965 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4995: 4995 per-account limit |
 | @cz_binance | 25 | 1 | 1 other | 1: 1 X error or pause |
-| @elonmusk | 50 | 36 | 36 other | 4547: 4547 per-account limit |
+| @elonmusk | 50 | 36 | 36 other | 4577: 4577 per-account limit |
 | @justinsuntron | 34 | 4 | 4 other | 761: 761 per-account limit |
-| @mrbeast | 4 | 0 | – | – |
+| @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 30 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 14 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4878: 4877 per-account limit, 1 X error or pause |
+| @toly | 48 | 37 | 37 other | 4908: 4907 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2955,17 +2955,17 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PLOG | greed, peaceful | missed | missed | missed | – | – | no |
-| GREED | always, choose, greed, peaceful | missed | missed | missed | – | – | no |
-| BULL | bull | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
-| GUTES | bull | +0%, no liq @1.2m | -0%, no liq @5.6m | -0%, no liq @15.4m | – | – | no |
-| GUTES | bull | +0%, no liq @2.0m | +0%, no liq @5.2m | -0%, no liq @15.1m | – | – | no |
-| GUTES | bull | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
-| GUTES | bull | +0%, no liq @1.7m | +7%, no liq @6.0m | -7%, no liq @15.8m | – | – | no |
-| TTB | bull | +0%, no liq @1.2m | -100%, no liq @5.6m | -100%, no liq @15.4m | – | – | no |
-| GUTES | bull | +0%, no liq @1.1m | -4%, no liq @5.5m | -4%, no liq @15.3m | – | – | no |
-| GUTES | bull | +0%, no liq @1.8m | +0%, no liq @5.1m | -1%, no liq @16.0m | – | – | no |
-| GUTES | bull | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
+| PLOG | greed, peaceful | missed | missed | missed | missed | – | no |
+| GREED | always, choose, greed, peaceful | missed | missed | missed | missed | – | no |
+| BULL | bull | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | +0%, no liq @60.9m | – | no |
+| GUTES | bull | +0%, no liq @1.2m | -0%, no liq @5.6m | -0%, no liq @15.4m | -0%, no liq @60.2m | – | no |
+| GUTES | bull | +0%, no liq @2.0m | +0%, no liq @5.2m | -0%, no liq @15.1m | -0%, no liq @61.0m | – | no |
+| GUTES | bull | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | -3%, no liq @60.1m | – | no |
+| GUTES | bull | +0%, no liq @1.7m | +7%, no liq @6.0m | -7%, no liq @15.8m | -7%, no liq @60.6m | – | no |
+| TTB | bull | +0%, no liq @1.2m | -100%, no liq @5.6m | -100%, no liq @15.4m | -100%, no liq @60.2m | – | no |
+| GUTES | bull | +0%, no liq @1.1m | -4%, no liq @5.5m | -4%, no liq @15.3m | -4%, no liq @60.1m | – | no |
+| GUTES | bull | +0%, no liq @1.8m | +0%, no liq @5.1m | -1%, no liq @16.0m | -1%, no liq @60.8m | – | no |
+| GUTES | bull | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.2m | +0%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2988,9 +2988,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| COMP | christmas, comp | +0%, no liq @2.4m | +0%, no liq @5.7m | +0%, no liq @15.5m | – | – | no |
-| WRAP | wrap | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
-| COMP | christmas, comp | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| COMP | christmas, comp | +0%, no liq @2.4m | +0%, no liq @5.7m | +0%, no liq @15.5m | +0%, no liq @60.3m | – | no |
+| WRAP | wrap | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @61.1m | – | no |
+| COMP | christmas, comp | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @15.1m | +0%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -3002,4 +3002,11 @@ post_match flags (DexScreener, recording only):
 > Learn more: https://t.co/KKUk78yR6T
 
 No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-11 18:09:31 UTC (post 2131451326844575852)
+> We really took Beast Games: World Champions to a whole new level :) I can't wait for you to see these 196 nations compete for the $5 million
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 138 s | RESTWORL | Rest World | world | price not recorded |  |  |  |  |
 
