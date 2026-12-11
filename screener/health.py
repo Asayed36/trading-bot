@@ -696,6 +696,8 @@ def add_liquid(add, folder, cfg, now):
             own.append(f"1-hour volume at least ${v['min_volume_1h_usd']:,.0f}")
         if v.get("min_btc_change_1h_pct") is not None:
             own.append(f"Bitcoin's 1 h change at least {v['min_btc_change_1h_pct']:g}%")
+        if v.get("above_btc_change_24h_pct") is not None:
+            own.append(f"Bitcoin's 24 h change above {v['above_btc_change_24h_pct']:g}%")
         rule = base_rule + (" and " + ", ".join(own) + " (all needed, no missing value)"
                             if own else "")
         if v.get("stopped"):

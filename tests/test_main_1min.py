@@ -625,7 +625,7 @@ class CompareTests(unittest.TestCase):
             "main (1 min) liquid l1 | main (1 min) liquid l2 | main (1 min) liquid l3 | "
             "main (1 min) liquid l4 | main (1 min) liquid l5 | main (1 min) liquid l6 | "
             "main (1 min) liquid l7 | main (1 min) liquid l8 | main (1 min) liquid l9 | "
-            "main (1 min) liquid l10 | early"),
+            "main (1 min) liquid l10 | main (1 min) liquid l11 | early"),
             header)
         self.assertIn("| main (1 min): server |", text)
         self.assertIn("| main (1 min) A: server |", text)
