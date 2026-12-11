@@ -186,6 +186,11 @@
       "failed": [
         "Market cap"
       ]
+    },
+    "onchain:0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2": {
+      "at": "2026-12-11T20:41:32.781202+00:00",
+      "passed": true,
+      "failed": []
     }
   },
   "sources": {
@@ -194,7 +199,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-11T20:31:31.105889+00:00",
+      "at": "2026-12-11T20:41:32.781202+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -202,23 +207,24 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-11T20:21:10.156066+00:00",
-      "used_this_run": false
+      "at": "2026-12-11T20:41:32.781202+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-11T20:11:26.022978+00:00",
-      "used_this_run": false
+      "at": "2026-12-11T20:41:32.781202+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
-      "errors": 0,
-      "rate_limited": 0,
+      "calls": 9,
+      "errors": 1,
+      "rate_limited": 1,
+      "error": "Robinhood Chain RPC said 'too many requests' (HTTP 429)",
       "ok": true,
-      "at": "2026-12-11T20:31:31.105889+00:00",
+      "at": "2026-12-11T20:41:32.781202+00:00",
       "used_this_run": true
     }
   },
@@ -226,7 +232,8 @@
     "0x9e4ec8cfd314275d5927e1b1dca4ea59ede40340dd439b1b6ad471b37fb6aee4": "FAIL|Top 10 holders: 30.8% (need under 30%; pools, launchpad and burn addresses left out)",
     "onchain:0x3f4d90a145afc01496d5dcf440ebb452f1a23fb1": "FAIL|Liquidity: $2,841 (need $10,000+ on Pons)",
     "0xbb85c769b631319d20d430bf52641eab60338014681edd65156f95f8219fa1a7": "FAIL|Liquidity: $3,132 (need $10,000+ on Pons)",
-    "0xe05dcd6d88f4c16819fb2acf12d1ebc438d6c355ace420b77d6ad25085945084": "FAIL|Market cap: $21,235 (need $25,000+)"
+    "0xe05dcd6d88f4c16819fb2acf12d1ebc438d6c355ace420b77d6ad25085945084": "FAIL|Market cap: $21,235 (need $25,000+)",
+    "onchain:0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2": "PASS|"
   },
   "launchpad_tokens": {
     "0x11202b87e14a0a6779332afa681693866630b53e": {
@@ -274,7 +281,7 @@
       "graduated": "2026-12-09T07:20:44Z",
       "symbol": "RHPI",
       "title": "RhPoolsInst",
-      "seen": "2026-12-11T20:31:31.105889+00:00",
+      "seen": "2026-12-11T20:41:32.781202+00:00",
       "source": "geckoterminal",
       "market_cap_usd": 3629.946056
     },
@@ -420,7 +427,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-11T20:31:31.105889+00:00",
+    "at": "2026-12-11T20:41:32.781202+00:00",
     "hours": 24,
     "seen": {
       "0xd9902f39fdab33fc237156f2e5e48d2799fa7fea": "2026-12-11T07:38:52.961400+00:00",
@@ -438,7 +445,7 @@
       "0xf1fcb80e7314e478b31679f5d4d8194a5c6ec3fe",
       "0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2"
     ],
-    "scanned_to": 135803241,
+    "scanned_to": 135809213,
     "complete": true
   },
   "issues_to_close": [],
@@ -563,7 +570,7 @@
       0
     ],
     "2026-12-11 20:00": [
-      4,
+      5,
       0,
       0
     ]
