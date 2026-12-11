@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-11 02:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-11 02:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 297 post(s), 557 matching launch(es).
 
@@ -41,7 +41,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 4482: 4482 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4485: 4485 per-account limit |
 | @cz_binance | 23 | 1 | 1 other | – |
 | @elonmusk | 48 | 36 | 36 other | 4201: 4201 per-account limit |
 | @justinsuntron | 32 | 4 | 4 other | 761: 761 per-account limit |
@@ -49,7 +49,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 28 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 13 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4395: 4394 per-account limit, 1 X error or pause |
+| @toly | 48 | 37 | 37 other | 4398: 4397 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2820,7 +2820,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| ANALYSIS | analysis, helpful, provide | +0%, no liq @1.4m | – | – | – | – | no |
+| ANALYSIS | analysis, helpful, provide | +0%, no liq @1.4m | +0%, no liq @6.0m | – | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
