@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-11 12:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-11 13:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-304 post(s), 571 matching launch(es).
+305 post(s), 571 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 20 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 4785: 4785 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4815: 4815 per-account limit |
 | @cz_binance | 25 | 1 | 1 other | – |
-| @elonmusk | 50 | 36 | 36 other | 4367: 4367 per-account limit |
+| @elonmusk | 50 | 36 | 36 other | 4397: 4397 per-account limit |
 | @justinsuntron | 34 | 4 | 4 other | 761: 761 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 28 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 13 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4698: 4697 per-account limit, 1 X error or pause |
+| @toly | 48 | 37 | 37 other | 4728: 4727 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 17 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2897,10 +2897,10 @@ post_match flags (DexScreener, recording only):
 | Cult | cult | +0%, no liq @2.5m | -2%, no liq @5.8m | -2%, no liq @15.8m | -2%, no liq @60.3m | – | no |
 | CULT | cult | +0%, no liq @1.9m | -48%, no liq @5.1m | -56%, no liq @15.1m | -56%, no liq @60.7m | – | no |
 | Cultcoin | cult | +0%, no liq @1.1m | +90%, no liq @5.4m | -49%, no liq @15.4m | -49%, no liq @61.0m | – | no |
-| monke | cult | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | – | – | no |
-| monke | cult | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | – | – | no |
-| monke | cult | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | – | – | no |
-| monke | cult | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | – | – | no |
+| monke | cult | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | +0%, no liq @60.8m | – | no |
+| monke | cult | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | +0%, no liq @60.8m | – | no |
+| monke | cult | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | +0%, no liq @60.8m | – | no |
+| monke | cult | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | +0%, no liq @60.8m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2912,4 +2912,9 @@ post_match flags (DexScreener, recording only):
 | 378 s | monke | punch pfp cult !! | cult | price not recorded |  |  |  |  |
 | 378 s | monke | punch pfp cult !! | cult | price not recorded |  |  |  |  |
 | 379 s | monke | punch pfp cult !! | cult | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-11 12:56:58 UTC (post 2131372672315785294)
+> https://t.co/SJVjUmF5cN
+
+No matching launch in the next 10 minutes.
 
