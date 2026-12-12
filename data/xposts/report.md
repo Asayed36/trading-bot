@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-12 13:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-12 14:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-304 post(s), 422 matching launch(es).
+309 post(s), 424 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,15 +40,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 4719: 4719 per-account limit |
-| @cz_binance | 23 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 33 | 33 other | 4394: 4394 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4749: 4749 per-account limit |
+| @cz_binance | 27 | 0 | – | 1: 1 X error or pause |
+| @elonmusk | 50 | 33 | 33 other | 4424: 4424 per-account limit |
 | @justinsuntron | 33 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 6 | 0 | – | – |
-| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 36 | 36 other | 4793: 4792 per-account limit, 1 X error or pause |
+| @toly | 48 | 36 | 36 other | 4823: 4822 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 19 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2664,4 +2664,39 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 10 s | FIRMWARE | Update Firmware Apps | apps, firmware, update | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-12 13:15:41 UTC (post 2131739769575227743)
+> The coins that will do best are the ones that inspire you to persist for reasons beyond your personal enrichment.
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-12 13:21:13 UTC (post 2131741160272277587)
+> Saw a few mentions of Ray Youssef's tweet, the quoted post 👇 sums it up. A few points to add: I never committed to donating to Ray Youssef’s
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 377 s | HISTEAMRAY | His Team Ray | team | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-12 13:22:37 UTC (post 2131741513059328018)
+> 👇 https://t.co/SkiSYGNjKK
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-12 13:34:17 UTC (post 2131744452238794837)
+> Smart man! https://t.co/vfMxBPytOi
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| SMARTMAN | smart | +0%, no liq @2.4m | +0%, no liq @5.7m | +0%, no liq @15.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 12 s | SMARTMAN | Smart Man | smart | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-12 13:37:38 UTC (post 2131745293591040186)
+> We want to see more of these. https://t.co/LoFVqnlG8V
+
+No matching launch in the next 10 minutes.
 
