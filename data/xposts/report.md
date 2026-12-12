@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-12 03:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-12 04:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-292 post(s), 406 matching launch(es).
+296 post(s), 413 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,15 +40,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | – |
-| @blknoiz06 | 47 | 35 | 35 other | 4427: 4427 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4449: 4449 per-account limit |
 | @cz_binance | 22 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 47 | 33 | 33 other | 4122: 4122 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4124: 4124 per-account limit |
 | @justinsuntron | 31 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 6 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 36 | 36 other | 4493: 4492 per-account limit, 1 X error or pause |
+| @toly | 48 | 36 | 36 other | 4523: 4522 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 15 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2530,7 +2530,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BEAST | beast | +0%, no liq @1.2m | +0%, no liq @5.5m | -5%, no liq @15.3m | – | – | no |
+| BEAST | beast | +0%, no liq @1.2m | +0%, no liq @5.5m | -5%, no liq @15.3m | -5%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2543,9 +2543,49 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| STATIONS | adds, stations | +0%, no liq @1.3m | +0%, no liq @5.7m | – | – | – | no |
+| STATIONS | adds, stations | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.4m | +0%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 71 s | STATIONS | Adds Stations | adds, stations | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-12 03:12:09 UTC (post 2131587883739861226)
+> Starlink is awesome https://t.co/iqpWT53Jgp
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-12 03:22:36 UTC (post 2131590515191918823)
+> banger https://t.co/WIlSFT58o1
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-12 04:02:06 UTC (post 2131600455297892381)
+> How to find out which airlines have Starlink https://t.co/v2aHbpv3Wf
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| AISTARLINK | starlink | +0%, no liq @1.9m | – | – | – | – | no |
+| AIRLINES | airlines, find | +0%, no liq @1.4m | – | – | – | – | no |
+| AIRLINK | starlink | +0%, no liq @2.0m | – | – | – | – | no |
+| SF | starlink | +0%, no liq @1.5m | – | – | – | – | no |
+| STARLINKFINDR | starlink | +0%, no liq @1.9m | – | – | – | – | no |
+| SF | starlink | – | – | – | – | – | no |
+| SF | starlink | – | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 84 s | AISTARLINK | AI starlink plane | starlink | price not recorded |  |  |  |  |
+| 117 s | AIRLINES | Find Airlines | airlines, find | price not recorded |  |  |  |  |
+| 143 s | AIRLINK | Ai Starlink Plane | starlink | price not recorded |  |  |  |  |
+| 173 s | SF | Starlink Finder | starlink | price not recorded |  |  |  |  |
+| 212 s | STARLINKFINDR | Starlink Finder | starlink | price not recorded |  |  |  |  |
+| 278 s | SF | Starlink Finder | starlink | price not recorded |  |  |  |  |
+| 306 s | SF | Starlink Finder | starlink | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-12 04:03:15 UTC (post 2131600744344404187)
+> True https://t.co/73Rm7nGEwt
+
+No matching launch in the next 10 minutes.
 
