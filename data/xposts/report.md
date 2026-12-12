@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-12 08:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-12 09:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-300 post(s), 418 matching launch(es).
+301 post(s), 421 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,16 +40,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 4569: 4569 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4599: 4599 per-account limit |
 | @cz_binance | 22 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 33 | 33 other | 4244: 4244 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4274: 4274 per-account limit |
 | @justinsuntron | 32 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 6 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 36 | 36 other | 4643: 4642 per-account limit, 1 X error or pause |
-| @vitalikbuterin | 18 | 2 | 2 other | 562: 562 per-account limit |
+| @toly | 48 | 36 | 36 other | 4673: 4672 per-account limit, 1 X error or pause |
+| @vitalikbuterin | 19 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2617,11 +2617,28 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| QC | quantum | +0%, no liq @1.2m | -12%, no liq @5.6m | -12%, no liq @15.4m | – | – | no |
-| QRCOIN | quantum | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | – | – | no |
+| QC | quantum | +0%, no liq @1.2m | -12%, no liq @5.6m | -12%, no liq @15.4m | -12%, no liq @61.1m | – | no |
+| QRCOIN | quantum | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | -0%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 417 s | QC | Quantum Cord | quantum | price not recorded |  |  |  |  |
+| 417 s | QC | Quantum Cord | quantum | -16% | -26% | -26% | -26% | +3% (1 s) |
 | 441 s | QRCOIN | Quantum Resistant Coin | quantum | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-12 08:12:58 UTC (post 2131663586212606177)
+> One reason why these mandatory backdoor proposals are an even more awful idea now than before is that we're currently going through a cybers
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CA | apocalypse, cybersecurity | +0%, no liq @1.4m | +0%, no liq @5.8m | -1%, no liq @15.6m | – | – | no |
+| CA | apocalypse, cybersecurity | +0%, no liq @1.0m | -0%, no liq @5.4m | -0%, no liq @15.2m | – | – | no |
+| COLLECTION | collection, data, period | +0%, no liq @1.1m | -0%, no liq @5.4m | -0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 78 s | CA | Cybersecurity Apocalypse | apocalypse, cybersecurity | price not recorded |  |  |  |  |
+| 169 s | CA | Cybersecurity Apocalypse | apocalypse, cybersecurity | price not recorded |  |  |  |  |
+| 429 s | COLLECTION | Data Collection Period | collection, data, period | price not recorded |  |  |  |  |
 
