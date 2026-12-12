@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-12 15:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-12 16:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-309 post(s), 424 matching launch(es).
+310 post(s), 424 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,15 +40,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | – |
-| @blknoiz06 | 48 | 35 | 35 other | 4779: 4779 per-account limit |
+| @blknoiz06 | 48 | 35 | 35 other | 4809: 4809 per-account limit |
 | @cz_binance | 27 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 33 | 33 other | 4454: 4454 per-account limit |
+| @elonmusk | 50 | 33 | 33 other | 4484: 4484 per-account limit |
 | @justinsuntron | 33 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 6 | 0 | – | – |
-| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 36 | 36 other | 4853: 4852 per-account limit, 1 X error or pause |
+| @toly | 48 | 36 | 36 other | 4883: 4882 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 19 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2697,6 +2697,11 @@ post_match flags (DexScreener, recording only):
 
 ## @cz_binance 2026-12-12 13:37:38 UTC (post 2131745293591040186)
 > We want to see more of these. https://t.co/LoFVqnlG8V
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-12 15:17:20 UTC (post 2131770381744717977)
+> My view on the future of Crypto: Purely symbolic community belief movements without any unnecessary technical utility are the future of cryp
 
 No matching launch in the next 10 minutes.
 
