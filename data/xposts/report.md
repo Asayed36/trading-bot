@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-12 00:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-12 01:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-285 post(s), 401 matching launch(es).
+287 post(s), 402 matching launch(es).
 
 ## Ticker mentions
 
@@ -48,7 +48,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 12 | 0 | – | – |
-| @toly | 46 | 36 | 36 other | 4408: 4407 per-account limit, 1 X error or pause |
+| @toly | 48 | 36 | 36 other | 4433: 4432 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 15 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2479,4 +2479,22 @@ No matching launch in the next 10 minutes.
 > I bet he hasn’t heard of a little thing I’d like to call, defAI https://t.co/n8q9LlaK8t Singularity is here. It’s not really here, but it is
 
 No matching launch in the next 10 minutes.
+
+## @toly 2026-12-12 00:10:34 UTC (post 2131542187875934400)
+> $500 a month. Respect @sama
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-12 00:15:56 UTC (post 2131543540991975734)
+> You as a developer can add a hard rule to protocol development. Assume code is frozen, no upgrade authority * assume deployment is frozen, f
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PROMPT | rule | +0%, no liq @1.9m | -29%, no liq @5.2m | -43%, no liq @15.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 79 s | PROMPT | One Prompt to rule them all | rule | price not recorded |  |  |  |  |
 
