@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-12 02:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-12 03:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-290 post(s), 404 matching launch(es).
+292 post(s), 406 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,13 +42,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 17 | 0 | – | – |
 | @blknoiz06 | 47 | 35 | 35 other | 4427: 4427 per-account limit |
 | @cz_binance | 22 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 46 | 33 | 33 other | 4122: 4122 per-account limit |
+| @elonmusk | 47 | 33 | 33 other | 4122: 4122 per-account limit |
 | @justinsuntron | 31 | 3 | 3 other | 761: 761 per-account limit |
-| @mrbeast | 5 | 0 | – | – |
+| @mrbeast | 6 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 26 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 36 | 36 other | 4463: 4462 per-account limit, 1 X error or pause |
+| @toly | 48 | 36 | 36 other | 4493: 4492 per-account limit, 1 X error or pause |
 | @vitalikbuterin | 15 | 2 | 2 other | 562: 562 per-account limit |
 
 ## Posts and the launches after them
@@ -2517,9 +2517,35 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| MINI | mini, starlink | +0%, no liq @1.7m | -1%, no liq @6.0m | -1%, no liq @15.8m | – | – | no |
+| MINI | mini, starlink | +0%, no liq @1.7m | -1%, no liq @6.0m | -1%, no liq @15.8m | +1%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 13 s | MINI | Starlink Mini 2 | mini, starlink | price not recorded |  |  |  |  |
+
+## @MrBeast 2026-12-12 02:33:55 UTC (post 2131578265605468279)
+> Every year we build a city for the Beast Games contestants to live in while competing for $5,000,000! 5 days until the new season 🥰 https://
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BEAST | beast | +0%, no liq @1.2m | +0%, no liq @5.5m | -5%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 136 s | BEAST | BEASTTOWN | beast | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-12 02:53:20 UTC (post 2131583150673322473)
+> Boring Company adds two more stations in Vegas! https://t.co/KFtIoNlxTi
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| STATIONS | adds, stations | +0%, no liq @1.3m | +0%, no liq @5.7m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 71 s | STATIONS | Adds Stations | adds, stations | price not recorded |  |  |  |  |
 
