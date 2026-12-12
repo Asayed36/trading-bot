@@ -111,16 +111,6 @@
   ],
   "running_total_pnl_usd": -341.19861901705434,
   "watch": {
-    "0xe05dcd6d88f4c16819fb2acf12d1ebc438d6c355ace420b77d6ad25085945084": {
-      "pool": "0xe05dcd6d88f4c16819fb2acf12d1ebc438d6c355ace420b77d6ad25085945084",
-      "dex": "pons-v2-dex",
-      "token": "0x3452f128ad620f91ef36aebac68f168a7e1ad51c",
-      "name": "Pizza",
-      "title": "Pizzacoin",
-      "created": "2026-12-11T18:17:07Z",
-      "liquidity_usd": 15543.2844,
-      "market_cap_usd": 47025.6658
-    },
     "onchain:0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2": {
       "pool": null,
       "dex": "pons-v2-dex",
@@ -141,17 +131,17 @@
     }
   },
   "checked": {
-    "0xe05dcd6d88f4c16819fb2acf12d1ebc438d6c355ace420b77d6ad25085945084": {
-      "at": "2026-12-12T00:11:44.039545+00:00",
-      "passed": false,
-      "failed": [
-        "Liquidity"
-      ]
-    },
     "onchain:0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2": {
       "at": "2026-12-11T20:41:32.781202+00:00",
       "passed": true,
       "failed": []
+    },
+    "0xc665dbbabdff5bbc8bc65682e790a9405073b557df9b31571d5eaa2ae053bd72": {
+      "at": "2026-12-12T00:21:28.766200+00:00",
+      "passed": false,
+      "failed": [
+        "Liquidity"
+      ]
     }
   },
   "sources": {
@@ -160,7 +150,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-12T00:11:44.039545+00:00",
+      "at": "2026-12-12T00:21:28.766200+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -168,7 +158,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-12T00:11:44.039545+00:00",
+      "at": "2026-12-12T00:21:28.766200+00:00",
       "used_this_run": true
     },
     "goplus": {
@@ -184,13 +174,13 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-12T00:11:44.039545+00:00",
+      "at": "2026-12-12T00:21:28.766200+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0xe05dcd6d88f4c16819fb2acf12d1ebc438d6c355ace420b77d6ad25085945084": "FAIL|Liquidity: $5,869 (need $10,000+ on Pons)",
-    "onchain:0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2": "PASS|"
+    "onchain:0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2": "PASS|",
+    "0xc665dbbabdff5bbc8bc65682e790a9405073b557df9b31571d5eaa2ae053bd72": "FAIL|Liquidity: $7,375 (need $10,000+ on Pons)"
   },
   "launchpad_tokens": {
     "0x11202b87e14a0a6779332afa681693866630b53e": {
@@ -238,7 +228,7 @@
       "graduated": "2026-12-09T07:20:44Z",
       "symbol": "RHPI",
       "title": "RhPoolsInst",
-      "seen": "2026-12-12T00:11:44.039545+00:00",
+      "seen": "2026-12-12T00:21:28.766200+00:00",
       "source": "geckoterminal",
       "market_cap_usd": 3629.946056
     },
@@ -394,7 +384,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-12T00:11:44.039545+00:00",
+    "at": "2026-12-12T00:21:28.766200+00:00",
     "hours": 24,
     "seen": {
       "0xd9902f39fdab33fc237156f2e5e48d2799fa7fea": "2026-12-11T07:38:52.961400+00:00",
@@ -414,7 +404,7 @@
       "0xf1fcb80e7314e478b31679f5d4d8194a5c6ec3fe",
       "0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2"
     ],
-    "scanned_to": 135927734,
+    "scanned_to": 135933046,
     "complete": true
   },
   "issues_to_close": [],
@@ -539,7 +529,7 @@
       0
     ],
     "2026-12-12 00:00": [
-      2,
+      3,
       0,
       0
     ]
