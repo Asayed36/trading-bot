@@ -110,7 +110,16 @@
     "0xa7a7c2f7cea8f9bb3b5b85802f0cd844fa9b7586"
   ],
   "running_total_pnl_usd": -341.19861901705434,
-  "watch": {},
+  "watch": {
+    "onchain:0x8d059b48950dc9f9b7a21648cd390ecd023b7de7": {
+      "pool": null,
+      "dex": "pons-v2-dex",
+      "token": "0x8d059b48950dc9f9b7a21648cd390ecd023b7de7",
+      "name": "STOCKPIT",
+      "created": "2026-12-14T15:01:42.784000+00:00",
+      "source": "chain"
+    }
+  },
   "checked": {},
   "sources": {
     "geckoterminal": {
@@ -118,7 +127,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-14T14:51:32.011454+00:00",
+      "at": "2026-12-14T15:01:37.329898+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -126,8 +135,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-12T04:51:37.630936+00:00",
-      "used_this_run": false
+      "at": "2026-12-14T15:01:37.329898+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
@@ -142,7 +151,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-14T14:51:32.011454+00:00",
+      "at": "2026-12-14T15:01:37.329898+00:00",
       "used_this_run": true
     }
   },
@@ -348,27 +357,35 @@
       "source": "geckoterminal",
       "liquidity_usd": 9085.982,
       "market_cap_usd": 14906.08373
+    },
+    "0x8d059b48950dc9f9b7a21648cd390ecd023b7de7": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-14T15:01:42.784000+00:00",
+      "symbol": "STOCKPIT",
+      "title": "Stockpit",
+      "seen": "2026-12-14T15:01:37.329898+00:00",
+      "source": "chain",
+      "liquidity_usd": 3.53,
+      "market_cap_usd": 8815.0
     }
   },
   "graduations": {
-    "at": "2026-12-14T14:51:32.011454+00:00",
+    "at": "2026-12-14T15:01:37.329898+00:00",
     "hours": 24,
-    "seen": {},
-    "tokens": [],
-    "scanned_to": 137932544,
+    "seen": {
+      "0x8d059b48950dc9f9b7a21648cd390ecd023b7de7": "2026-12-14T15:01:42.784000+00:00"
+    },
+    "tokens": [
+      "0x8d059b48950dc9f9b7a21648cd390ecd023b7de7"
+    ],
+    "scanned_to": 137938567,
     "complete": true
   },
   "issues_to_close": [],
   "onchain_lookups": {
-    "0x3f4d90a145afc01496d5dcf440ebb452f1a23fb1": "2026-12-11T17:31:32.573611+00:00",
-    "0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2": "2026-12-11T20:11:26.022978+00:00"
+    "0x8d059b48950dc9f9b7a21648cd390ecd023b7de7": "2026-12-14T15:01:37.329898+00:00"
   },
   "gecko_hours": {
-    "2026-12-13 15:00": [
-      6,
-      0,
-      0
-    ],
     "2026-12-13 16:00": [
       6,
       0,
@@ -481,6 +498,11 @@
     ],
     "2026-12-14 14:00": [
       6,
+      0,
+      0
+    ],
+    "2026-12-14 15:00": [
+      1,
       0,
       0
     ]
