@@ -4,6 +4,7 @@ older version left a rebase stuck (no git identity). Run with:
 python -m unittest -v
 """
 
+import json
 import os
 import shutil
 import subprocess
@@ -67,6 +68,8 @@ class PushScriptTests(unittest.TestCase):
         os.makedirs(os.path.join(dev, "deploy"))
         os.makedirs(os.path.join(dev, "data", "launch"))
         shutil.copy(SCRIPT, os.path.join(dev, "deploy", "push_results.sh"))
+        shutil.copy(os.path.join(HERE, "deploy", "push_status.py"),
+                    os.path.join(dev, "deploy", "push_status.py"))
         self.write("dev/code.py", "v1\n")
         self.write("dev/old.py", "old\n")
         self.write("dev/data/launch/journal.csv", "row1\n")
@@ -136,6 +139,105 @@ class PushScriptTests(unittest.TestCase):
 
         # Nothing new: nothing pushed.
         self.assertIn("No new server results.", self.push().stdout)
+
+    # ---- the push status (deploy/push_status.py), published on its own branch ----
+
+    # A pump.fun address that looks like a VolcEngine key, built at run time so this file never
+    # contains one (push protection would refuse this repository's own push).
+    LOOKALIKE = "AKA" + "P" + "bH1k" + "Q7wXyZ3mN8vR2tL5pK9sD4fG6hJ" + "pump"
+
+    def refuse_lookalikes(self):
+        """origin.git answers like GitHub's push protection for a push to main that adds the
+        look-alike address; other pushes (the status branch) go through."""
+        hook = self.path("origin.git/hooks/pre-receive")
+        self.write("origin.git/hooks/pre-receive", f"""#!/bin/sh
+while read old new ref; do
+  [ "$ref" = "refs/heads/main" ] || continue
+  if git diff "$old" "$new" | grep -q "{self.LOOKALIKE}"; then
+    echo "error: GH013: Repository rule violations found for refs/heads/main."
+    echo "- GITHUB PUSH PROTECTION"
+    echo "  —— VolcEngine Access Key ID ——————————————————————"
+    echo "    locations:"
+    echo "      - commit: $new"
+    echo "        path: data/launch/journal.csv:2"
+    echo "    (?) To push, remove secret from commit(s) or follow this URL to allow the secret."
+    echo "    https://github.com/o/r/security/secret-scanning/unblock-secret/2qAbCdEfGhIjKlMnOpQrSt"
+    echo "error: failed to push some refs"
+    exit 1
+  fi
+done
+exit 0
+""")
+        os.chmod(hook, 0o755)
+
+    def published(self):
+        """The status file as published on origin's server-push-status branch."""
+        shown = self.git("--git-dir", self.path("origin.git"), "show",
+                         "server-push-status:data/server-push-status.json")
+        return json.loads(shown.stdout)
+
+    def test_a_good_push_publishes_its_status_on_the_branch(self):
+        self.write("server/data/launch/journal.csv", "row2\n", "a")
+        result = self.push()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        status = self.published()
+        self.assertEqual((status["result"], status["blocked_since"], status["reason"]),
+                         ("pushed", None, None))
+        self.assertEqual(status["last_ok"], status["updated"])
+        # the branch is main's tree plus the status file only
+        main = self.git("--git-dir", self.path("origin.git"), "rev-parse", "main").stdout.strip()
+        parent = self.git("--git-dir", self.path("origin.git"), "rev-parse",
+                          "server-push-status^").stdout.strip()
+        self.assertEqual(parent, main)
+        changed = self.git("--git-dir", self.path("origin.git"), "diff", "--name-only", "main",
+                           "server-push-status").stdout.split()
+        self.assertEqual(changed, ["data/server-push-status.json"])
+        # the status file never goes to main
+        self.assertNotIn("server-push-status.json",
+                         self.git("--git-dir", self.path("origin.git"), "ls-tree", "-r",
+                                  "--name-only", "main").stdout)
+
+    def test_a_refused_push_is_not_retried_and_its_reason_reaches_github(self):
+        self.refuse_lookalikes()
+        self.write("server/data/launch/journal.csv", f"{self.LOOKALIKE},launch\n", "a")
+        main_before = self.git("--git-dir", self.path("origin.git"), "rev-parse", "main").stdout
+        result = self.push()
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("GitHub refused the server results", result.stderr)
+        self.assertIn("not retried", result.stderr)
+        self.assertNotIn("after 4 attempts", result.stderr)
+        self.assertEqual(self.git("--git-dir", self.path("origin.git"), "rev-parse", "main").stdout,
+                         main_before)                            # main unchanged...
+        status = self.published()                                # ...the status still arrived
+        self.assertEqual(status["result"], "blocked")
+        self.assertEqual(status["blocked_since"], status["updated"])
+        self.assertIn("GH013: Repository rule violations found", status["reason"])
+        self.assertIn("VolcEngine Access Key ID", status["reason"])
+        self.assertIn("path: data/launch/journal.csv:2", status["reason"])
+        for leak in (self.LOOKALIKE, "unblock-secret", "2qAbCdEfGhIjKlMnOpQrSt"):
+            self.assertNotIn(leak, json.dumps(status))
+        first = status["blocked_since"]
+
+        # Still refused an hour later: blocked since the FIRST refusal.
+        with open(self.path("server/data/server-push-status.json")) as fh:
+            saved = json.load(fh)
+        saved["blocked_since"] = "2026-12-12T03:00:00Z"
+        with open(self.path("server/data/server-push-status.json"), "w") as fh:
+            json.dump(saved, fh)
+        self.assertEqual(self.push().returncode, 1)
+        self.assertEqual(self.published()["blocked_since"], "2026-12-12T03:00:00Z")
+        self.assertNotEqual(first, None)
+
+        # The exclusion takes effect (here: the hook is gone): the backlog goes through and
+        # the status clears.
+        os.remove(self.path("origin.git/hooks/pre-receive"))
+        result = self.push()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.dev("pull", "-q", "origin", "main")
+        self.assertIn(self.LOOKALIKE, self.read("dev/data/launch/journal.csv"))
+        status = self.published()
+        self.assertEqual((status["result"], status["blocked_since"], status["reason"]),
+                         ("pushed", None, None))
 
     def test_clears_a_stuck_cherry_pick(self):
         self.write("server/data/launch/journal.csv", "row2\n", "a")

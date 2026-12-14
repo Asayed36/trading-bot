@@ -32,7 +32,8 @@ from screener.filters import (best_pair, current_prices, evaluate,  # noqa: F401
 from screener.convergence import ConvergenceStrategy
 from screener.early import EarlyStrategy
 from screener.github_issues import GitHubIssues, issue_details, sync
-from screener.health import record_health
+from screener.health import (SERVER_PUSH_BRANCH, SERVER_PUSH_FILE, record_health,
+                             record_server_push)
 from screener.backdrop import MarketBackdrop
 from screener.btc import BtcTrend
 from screener.jupiter import JupiterOrganic
@@ -405,6 +406,15 @@ def main():
         PaperTrader.market = BtcTrend(coingecko_key)
         # BTC/ETH/SOL moves from Binance's public data, no key (logging only).
         PaperTrader.backdrop = MarketBackdrop(os.path.join(folder, "backdrop_cache.json"))
+
+    if issues is not None:
+        # The server's push status (deploy/push_results.sh), into data/health.json for the
+        # daily comparison: never stops the run.
+        try:
+            record_server_push(folder, issues.file_json(SERVER_PUSH_FILE, SERVER_PUSH_BRANCH),
+                               now_utc())
+        except Exception as exc:
+            print(f"(server push status not read: {str(exc)[:120]})\n")
 
     try:
         run(api, cfg, folder, issues=issues, helius_key=helius_key, rpc_factory=rpc_factory,

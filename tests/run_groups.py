@@ -30,6 +30,7 @@ SETUP_FILES = (
     "test_precheck.py",
     "test_repair.py",
     "test_robinhood_probe.py",
+    "test_server_push.py",
     "test_scanner_alert.py",
     "test_trade_feed_probe.py",
 )

@@ -141,6 +141,58 @@ def record_health(data_folder, now, outcomes):
     os.replace(tmp, path)
 
 
+# The server's push status (deploy/push_results.sh publishes it on this branch, even when GitHub
+# refuses the data push itself; deploy/push_status.py says what is in it).
+SERVER_PUSH_BRANCH = "server-push-status"
+SERVER_PUSH_FILE = "data/server-push-status.json"
+
+
+def record_server_push(data_folder, status, now):
+    """Copy the server's push status (from its branch) into data/health.json ("server_push"),
+    with the time it was read. `status` None: nothing published yet, nothing changed."""
+    if not isinstance(status, dict):
+        return
+    path = os.path.join(data_folder, "health.json")
+    data = _load(path) or {}
+    data["server_push"] = dict(status, read_at=now.isoformat())
+    os.makedirs(data_folder, exist_ok=True)
+    with open(path + ".tmp", "w") as fh:
+        json.dump(data, fh, indent=2)
+    os.replace(path + ".tmp", path)
+
+
+def add_server_push(add, folder, cfg, now):
+    """One row: is the server's hourly push getting through? From data/health.json
+    "server_push" (the server's own status, copied by the scheduled run). A warning when a push
+    has failed since the last good one ("server push blocked since ..., with the reason), or
+    when the server has said nothing for longer than [health] launch_stale_hours."""
+    name = "server push"
+    status = (_load(os.path.join(folder, "health.json")) or {}).get("server_push")
+    if not status:
+        add(name, INFO, "no status from the server yet (it is published with the next hourly "
+            "push after this change reaches the server)")
+        return
+    late_after = timedelta(hours=cfg.get("health", {}).get("launch_stale_hours", 3))
+    updated, last_ok = _utc(status.get("updated")), _utc(status.get("last_ok"))
+    blocked = _utc(status.get("blocked_since"))
+    ok_text = f"last good push {_at(last_ok, now)}" if last_ok else "no good push recorded yet"
+    if blocked:
+        detail = (f"server push blocked since {_at(blocked, now)}: "
+                  f"{status.get('reason') or 'no reason given'}; {ok_text}; the server's "
+                  "results are not reaching GitHub")
+        add(name, WARN, detail.replace("|", "/"),
+            f"server push blocked since {blocked:%Y-%m-%d %H:%M} UTC: "
+            + (status.get("reason") or "no reason given")[:160].replace("|", "/"))
+        return
+    if updated is None or now - updated > late_after:
+        add(name, WARN, f"no status from the server since {_at(updated, now) if updated else 'ever'}"
+            f" (older than {late_after.total_seconds() / 3600:.0f} h): is the hourly push "
+            f"running?; {ok_text}", "server push: no status from the server for "
+            f"{late_after.total_seconds() / 3600:.0f} h")
+        return
+    add(name, OK, f"last attempt {_at(updated, now)}: {status.get('result', '?')}; {ok_text}")
+
+
 # ---------------------------------------------------------------------
 # The report
 # ---------------------------------------------------------------------
@@ -925,6 +977,10 @@ def health_lines(folder, cfg, now, github=None, found=None):
             if late:
                 detail += f" (older than {launch_stale.total_seconds() / 3600:.0f} h)"
             add("launch: server push", WARN if late else OK, detail)
+
+    # 6b. The server's hourly push itself (it pushes every server strategy's results).
+    if cfg.get("launch", {}).get("enabled"):
+        add_server_push(add, folder, cfg, now)
 
     # 7. The main (1 min) strategy on your server, and its paper versions.
     if cfg.get("main_1min", {}).get("enabled"):
