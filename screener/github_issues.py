@@ -129,6 +129,19 @@ class GitHubIssues:
                              f"{quote(span)}&event={event}&per_page=1")
         return resp.json().get("total_count", 0)
 
+    def file_json(self, path, ref):
+        """A JSON file of the repository on branch `ref`, or None when the branch or the file
+        does not exist (the server's push status: deploy/push_results.sh)."""
+        import base64
+        import json
+        resp = self._request("GET", f"/contents/{quote(path)}?ref={quote(ref)}", allow_404=True)
+        if resp is None:
+            return None
+        try:
+            return json.loads(base64.b64decode(resp.json().get("content") or ""))
+        except (ValueError, TypeError):
+            return None
+
     def last_commit_time(self, path):
         """When the newest commit touching `path` was made, or None."""
         resp = self._request("GET", f"/commits?path={quote(path)}&per_page=1")
