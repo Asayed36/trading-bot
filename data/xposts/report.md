@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 01:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 02:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-282 post(s), 335 matching launch(es).
+284 post(s), 338 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,7 +40,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @cz_binance | 21 | 0 | – | 1: 1 X error or pause |
 | @elonmusk | 48 | 26 | 26 other | 3657: 3657 per-account limit |
 | @justinsuntron | 30 | 3 | 3 other | 761: 761 per-account limit |
-| @mrbeast | 8 | 0 | – | – |
+| @mrbeast | 10 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 22 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 10 | 0 | – | – |
@@ -2420,4 +2420,24 @@ post_match flags (DexScreener, recording only):
 | 44 s | РQS | Post Quantum Simulator | post | price not recorded |  |  |  |  |
 | 121 s | MIA | Made in America | made | price not recorded |  |  |  |  |
 | 175 s | MIA | Made in America | made | price not recorded |  |  |  |  |
+
+## @MrBeast 2026-12-15 01:38:21 UTC (post 2132651443622670342)
+> Beast Games: World Champions drops in just TWO DAYS! :) Before it does, I want you to meet a few of the people competing for $5 million 👇
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| TWO | beast, games | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 132 s | WCR | World Callout Record | world | price not recorded |  |  |  |  |
+| 198 s | TWO | Beast Games | beast, games | price not recorded |  |  |  |  |
+| 337 s | SCWD | Super Cyborg World Dominator | world | price not recorded |  |  |  |  |
+
+## @MrBeast 2026-12-15 01:38:26 UTC (post 2132651465873502648)
+> Charles (North Korea) - A 32-year-old software engineer and human rights activist who has escaped North Korea twice. Shikha (India) - A TV a
+
+No matching launch in the next 10 minutes.
 
