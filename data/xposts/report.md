@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 05:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 06:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-293 post(s), 338 matching launch(es).
+294 post(s), 338 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4515: 4515 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4545: 4545 per-account limit |
 | @cz_binance | 21 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 26 | 26 other | 3657: 3657 per-account limit |
+| @elonmusk | 49 | 26 | 26 other | 3657: 3657 per-account limit |
 | @justinsuntron | 31 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 10 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 22 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4940: 4940 per-account limit |
+| @toly | 48 | 38 | 38 other | 4970: 4970 per-account limit |
 | @vitalikbuterin | 19 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2483,6 +2483,11 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-15 05:01:57 UTC (post 2132702681211048275)
 > Stablecoins for everyday use. @felix_fan @aarontarnold https://t.co/BQ05TSbggr
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-15 05:58:44 UTC (post 2132716968897634747)
+> True https://t.co/FJCBKVtx9V
 
 No matching launch in the next 10 minutes.
 
