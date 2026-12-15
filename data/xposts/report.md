@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 02:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 03:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-284 post(s), 338 matching launch(es).
+285 post(s), 338 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,7 +44,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 22 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 10 | 0 | – | – |
-| @toly | 47 | 38 | 38 other | 4863: 4863 per-account limit |
+| @toly | 48 | 38 | 38 other | 4880: 4880 per-account limit |
 | @vitalikbuterin | 14 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2428,7 +2428,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| TWO | beast, games | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+| TWO | beast, games | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | +0%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2438,6 +2438,11 @@ post_match flags (DexScreener, recording only):
 
 ## @MrBeast 2026-12-15 01:38:26 UTC (post 2132651465873502648)
 > Charles (North Korea) - A 32-year-old software engineer and human rights activist who has escaped North Korea twice. Shikha (India) - A TV a
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-15 02:33:53 UTC (post 2132665418779353123)
+> All i did was not get in the way, ask them about the tps reports, and let em know about the upcoming hard quarter https://t.co/xASarbdDti ht
 
 No matching launch in the next 10 minutes.
 
