@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 00:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 01:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 282 post(s), 335 matching launch(es).
 
@@ -2411,9 +2411,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| РQS | post | +0%, no liq @1.8m | +0%, no liq @5.1m | -3%, no liq @16.1m | – | – | no |
-| MIA | made | +0%, no liq @1.6m | -8%, no liq @6.0m | -6%, no liq @15.9m | – | – | no |
-| MIA | made | +0%, no liq @1.8m | +1%, no liq @5.1m | -8%, no liq @15.0m | – | – | no |
+| РQS | post | +0%, no liq @1.8m | +0%, no liq @5.1m | -3%, no liq @16.1m | -3%, no liq @60.9m | – | no |
+| MIA | made | +0%, no liq @1.6m | -8%, no liq @6.0m | -6%, no liq @15.9m | -15%, no liq @60.7m | – | no |
+| MIA | made | +0%, no liq @1.8m | +1%, no liq @5.1m | -8%, no liq @15.0m | -9%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
