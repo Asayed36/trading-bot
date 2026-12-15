@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 12:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 13:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-301 post(s), 348 matching launch(es).
+303 post(s), 352 matching launch(es).
 
 ## Ticker mentions
 
@@ -22,8 +22,8 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-14 13:03 | @saylor | $STRC | no traded pair | 1 | – | – | – | – | – | – | – |
-| 2026-12-14 13:03 | @saylor | $MSTR | MSTR (robinhood) | 10 | no | 0.8 min | -0.8% | +0.0% | -0.3% | -0.1% | – |
-| 2026-12-14 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 0.8 min | -0.2% | +0.0% | -0.2% | +0.1% | – |
+| 2026-12-14 13:03 | @saylor | $MSTR | MSTR (robinhood) | 10 | no | 0.8 min | -0.8% | +0.0% | -0.3% | -0.1% | -2.3% |
+| 2026-12-14 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 0.8 min | -0.2% | +0.0% | -0.2% | +0.1% | -1.8% |
 | 2026-12-13 15:28 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 514.2 min | -0.6% | missed | missed | missed | -1.2% |
 | 2026-12-13 00:27 | @blknoiz06 | $KRE | not found | 0 | – | – | – | – | – | – | – |
 | 2026-12-11 00:07 | @blknoiz06 | $ANT | ANT (bsc) | 10 | no | 1.3 min | +0.1% | +0.0% | -0.0% | -0.1% | -0.1% |
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4725: 4725 per-account limit |
-| @cz_binance | 23 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 26 | 26 other | 3816: 3816 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4755: 4755 per-account limit |
+| @cz_binance | 25 | 0 | – | 1: 1 X error or pause |
+| @elonmusk | 50 | 26 | 26 other | 3846: 3846 per-account limit |
 | @justinsuntron | 34 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 10 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 22 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 5150: 5150 per-account limit |
+| @toly | 48 | 38 | 38 other | 5180: 5180 per-account limit |
 | @vitalikbuterin | 19 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2550,11 +2550,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| THEGOAL | goal | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.3m | – | – | no |
-| THEGOAL | goal | +0%, no liq @1.1m | -0%, no liq @5.4m | -0%, no liq @15.2m | – | – | no |
-| BTC | cancer | +0%, no liq @1.9m | -0%, no liq @5.2m | -5%, no liq @16.0m | – | – | no |
-| CANCER | cancer, cure | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
-| CURE | cancer, cure, goal | +0%, no liq @2.0m | +0%, no liq @5.3m | +1%, no liq @15.1m | – | – | no |
+| THEGOAL | goal | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.3m | +0%, no liq @60.0m | – | no |
+| THEGOAL | goal | +0%, no liq @1.1m | -0%, no liq @5.4m | -0%, no liq @15.2m | -0%, no liq @61.0m | – | no |
+| BTC | cancer | +0%, no liq @1.9m | -0%, no liq @5.2m | -5%, no liq @16.0m | -5%, no liq @60.7m | – | no |
+| CANCER | cancer, cure | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | +0%, no liq @61.0m | – | no |
+| CURE | cancer, cure, goal | +0%, no liq @2.0m | +0%, no liq @5.3m | +1%, no liq @15.1m | +1%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2563,4 +2563,28 @@ post_match flags (DexScreener, recording only):
 | 176 s | BTC | Beat The Cancer | cancer | price not recorded |  |  |  |  |
 | 226 s | CANCER | Cure Cancer | cancer, cure | price not recorded |  |  |  |  |
 | 296 s | CURE | The Goal Was To Cure Cancer | cancer, cure, goal | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-15 13:01:48 UTC (post 2132823438771527923)
+> Upbit lists #BNB https://t.co/DoS6nxrqX0
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| LISTS | lists, upbit | +0%, no liq @1.9m | +0%, no liq @5.2m | – | – | – | no |
+| BNB | bnb | missed | – | – | – | – | no |
+| UPBIT | upbit | +0%, no liq @1.5m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 7 s | LISTS | Upbit Lists | lists, upbit | price not recorded |  |  |  |  |
+| 10 s | BNB | BNB | bnb | price not recorded |  |  |  |  |
+| 164 s | UPBIT | Upbit | upbit | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-15 13:04:25 UTC (post 2132824096920809936)
+> Upbit 💛 #BNB https://t.co/rihcBL3IPp
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 7 s | UPBIT | Upbit | upbit | price not recorded |  |  |  |  |
 
