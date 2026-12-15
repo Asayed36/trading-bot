@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 13:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 14:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-303 post(s), 352 matching launch(es).
+307 post(s), 358 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4755: 4755 per-account limit |
-| @cz_binance | 25 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 26 | 26 other | 3846: 3846 per-account limit |
-| @justinsuntron | 34 | 3 | 3 other | 761: 761 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4785: 4785 per-account limit |
+| @cz_binance | 26 | 0 | – | 1: 1 X error or pause |
+| @elonmusk | 50 | 26 | 26 other | 3876: 3876 per-account limit |
+| @justinsuntron | 35 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 10 | 0 | – | – |
-| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 22 | 2 | 2 other | 414: 414 per-account limit |
-| @saylor | 10 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 5180: 5180 per-account limit |
+| @saylor | 11 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 5210: 5210 per-account limit |
 | @vitalikbuterin | 19 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2571,9 +2571,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| LISTS | lists, upbit | +0%, no liq @1.9m | +0%, no liq @5.2m | – | – | – | no |
-| BNB | bnb | missed | – | – | – | – | no |
-| UPBIT | upbit | +0%, no liq @1.5m | – | – | – | – | no |
+| LISTS | lists, upbit | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | +0%, no liq @60.6m | – | no |
+| BNB | bnb | missed | missed | missed | – | – | no |
+| UPBIT | upbit | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | +0%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2587,4 +2587,48 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 7 s | UPBIT | Upbit | upbit | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-15 13:13:52 UTC (post 2132826476613419419)
+> Bitcoin is on sale. https://t.co/90X0MPqSzP
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| bitcoin | bitcoin | +0%, no liq @2.7m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
+| Sale | sale | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+| Sale | sale | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | – | – | no |
+| Sale | sale | +0%, no liq @1.9m | -3%, no liq @5.2m | -3%, no liq @16.1m | – | – | no |
+| SALE | sale | +0%, no liq @1.6m | +1%, no liq @5.9m | +1%, no liq @15.7m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 20 s | bitcoin | bitcoin | bitcoin | price not recorded |  |  |  |  |
+| 62 s | Sale | Salecoin | sale | price not recorded |  |  |  |  |
+| 67 s | Sale | Salecoin | sale | price not recorded |  |  |  |  |
+| 67 s | Sale | Salecoin | sale | price not recorded |  |  |  |  |
+| 89 s | SALE | Salecoin | sale | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-15 13:25:29 UTC (post 2132829398978216054)
+> 💯 https://t.co/15Tat4fmGq
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-15 13:33:32 UTC (post 2132831426059854002)
+> Community will be the only thing that matters in the end.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Community | community | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 177 s | Community | Community Coin | community | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-15 13:45:00 UTC (post 2132834311032496535)
+> Status and Lean proof, listed separately. #JustinSunPrize https://t.co/cF1F0EeaRM
+
+No matching launch in the next 10 minutes.
 
