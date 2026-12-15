@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 16:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 18:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-309 post(s), 361 matching launch(es).
+310 post(s), 370 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4845: 4845 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4905: 4905 per-account limit |
 | @cz_binance | 26 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 26 | 26 other | 3936: 3936 per-account limit |
+| @elonmusk | 50 | 26 | 26 other | 3996: 3996 per-account limit |
 | @justinsuntron | 35 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 11 | 0 | – | – |
-| @muststopmurad | 38 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 22 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 5270: 5270 per-account limit |
+| @toly | 48 | 38 | 38 other | 5330: 5330 per-account limit |
 | @vitalikbuterin | 19 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2644,13 +2644,42 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| LMONK | little | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| TINASHE | cover | +0%, no liq @1.0m | -1%, no liq @5.5m | -1%, no liq @15.3m | – | – | no |
-| LMONK | little | +0%, no liq @1.8m | +70%, no liq @5.0m | +70%, no liq @15.9m | – | – | no |
+| LMONK | little | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.7m | – | no |
+| TINASHE | cover | +0%, no liq @1.0m | -1%, no liq @5.5m | -1%, no liq @15.3m | -1%, no liq @60.3m | – | no |
+| LMONK | little | +0%, no liq @1.8m | +70%, no liq @5.0m | +70%, no liq @15.9m | +70%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 250 s | LMONK | Little MONKEY | little | price not recorded |  |  |  |  |
 | 473 s | TINASHE | Tinashe Rolling Stone Wet Cover | cover | price not recorded |  |  |  |  |
 | 564 s | LMONK | Little MONKEY | little | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-15 17:35:42 UTC (post 2132892369091739947)
+> We are so early
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| early | early | missed | missed | missed | – | – | no |
+| early | early | +0%, no liq @1.4m | -3%, no liq @5.8m | -3%, no liq @15.7m | – | – | no |
+| early | early | missed | missed | missed | – | – | no |
+| early | early | missed | missed | missed | – | – | no |
+| early | early | +0%, no liq @1.9m | -1%, no liq @5.2m | -1%, no liq @15.1m | – | – | no |
+| early | early | +0%, no liq @1.5m | -0%, no liq @5.9m | -3%, no liq @15.7m | – | – | no |
+| early | early | +0%, no liq @1.3m | +0%, no liq @5.7m | -2%, no liq @15.5m | – | – | no |
+| early | early | +0%, no liq @1.0m | +0%, no liq @5.5m | -2%, no liq @15.3m | – | – | no |
+| early | early | +0%, no liq @1.8m | -1%, no liq @5.1m | -1%, no liq @16.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | early | We are so early | early | price not recorded |  |  |  |  |
+| 5 s | early | we're so early | early | price not recorded |  |  |  |  |
+| 13 s | early | We are so early | early | price not recorded |  |  |  |  |
+| 14 s | early | we're so early | early | price not recorded |  |  |  |  |
+| 41 s | early | We are so early | early | price not recorded |  |  |  |  |
+| 67 s | early | We are so early | early | price not recorded |  |  |  |  |
+| 78 s | early | We are so early | early | price not recorded |  |  |  |  |
+| 93 s | early | We are so early | early | price not recorded |  |  |  |  |
+| 114 s | early | We are so early | early | price not recorded |  |  |  |  |
 
