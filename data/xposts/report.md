@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 07:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 08:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-297 post(s), 341 matching launch(es).
+298 post(s), 341 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4575: 4575 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4605: 4605 per-account limit |
 | @cz_binance | 21 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 26 | 26 other | 3666: 3666 per-account limit |
-| @justinsuntron | 33 | 3 | 3 other | 761: 761 per-account limit |
+| @elonmusk | 50 | 26 | 26 other | 3696: 3696 per-account limit |
+| @justinsuntron | 34 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 10 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 22 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 5000: 5000 per-account limit |
+| @toly | 48 | 38 | 38 other | 5030: 5030 per-account limit |
 | @vitalikbuterin | 19 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2508,13 +2508,18 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GROK | grok | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.0m | – | – | no |
-| MANAGE | apps, manage | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
-| Grok Bot | grok | +0%, no liq @1.3m | -24%, no liq @5.6m | -25%, no liq @15.4m | – | – | no |
+| GROK | grok | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.0m | +0%, no liq @60.5m | – | no |
+| MANAGE | apps, manage | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | +1%, no liq @60.7m | – | no |
+| Grok Bot | grok | +0%, no liq @1.3m | -24%, no liq @5.6m | -25%, no liq @15.4m | -25%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 12 s | GROK | Grok | grok | price not recorded |  |  |  |  |
+| 12 s | GROK | Grok | grok | +0% | +0% | +0% | +0% | +0% (3 s) |
 | 132 s | MANAGE | Manage Apps | apps, manage | price not recorded |  |  |  |  |
 | 176 s | Grok Bot | Grok Bot | grok | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-15 08:00:01 UTC (post 2132747492038939093)
+> TRC-3009 on TRON. 🔻 https://t.co/PLvnd7wABy
+
+No matching launch in the next 10 minutes.
 
