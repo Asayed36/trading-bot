@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 20:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 21:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-313 post(s), 378 matching launch(es).
+317 post(s), 381 matching launch(es).
 
 ## Ticker mentions
 
@@ -35,16 +35,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4965: 4965 per-account limit |
+| @a1lon9 | 17 | 0 | – | – |
+| @blknoiz06 | 49 | 34 | 34 other | 4995: 4995 per-account limit |
 | @cz_binance | 26 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 26 | 26 other | 4056: 4056 per-account limit |
+| @elonmusk | 50 | 26 | 26 other | 4086: 4086 per-account limit |
 | @justinsuntron | 35 | 3 | 3 other | 761: 761 per-account limit |
-| @mrbeast | 12 | 0 | – | – |
-| @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
+| @mrbeast | 13 | 0 | – | – |
+| @muststopmurad | 40 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 23 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 5390: 5390 per-account limit |
+| @toly | 48 | 38 | 38 other | 5420: 5420 per-account limit |
 | @vitalikbuterin | 19 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2725,4 +2725,42 @@ post_match flags (DexScreener, recording only):
 > I built the biggest video games IRL and had Beast Games contestants play them! Tomorrow’s video is awesome :D https://t.co/foBLxL0421
 
 No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-15 20:08:40 UTC (post 2132930863264641418)
+> Over 50,000 traders have joined the $1M Christmas Trading Competition already... I have yet to see any other platform put this much skin in 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| JooJaehyunid | joined | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 86 s | JooJaehyunid | Joined Pois Worldwide | joined | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-15 20:08:42 UTC (post 2132930873326764229)
+> Still plenty of time left! https://t.co/DJzFTPQpuS
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-15 20:37:42 UTC (post 2132938170522292347)
+> In case you’re curious, yes, to stay true to the game we dropped a giant bomb on Nuketown after we played it.
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-15 20:45:42 UTC (post 2132940184752910778)
+> SPX6900 will go from Top 97 to Top 1 biggest coin.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| TOP | top | +0%, no liq @1.1m | +219%, no liq @5.4m | +219%, no liq @15.2m | – | – | no |
+| TOP | top | +0%, no liq @1.1m | -33%, no liq @5.5m | -33%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 25 s | TOP | ONLY TOP | top | price not recorded |  |  |  |  |
+| 87 s | TOP | ONLY TOP | top | price not recorded |  |  |  |  |
 
