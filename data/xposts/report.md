@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 14:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 15:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-307 post(s), 358 matching launch(es).
+308 post(s), 358 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4785: 4785 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4815: 4815 per-account limit |
 | @cz_binance | 26 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 26 | 26 other | 3876: 3876 per-account limit |
+| @elonmusk | 50 | 26 | 26 other | 3906: 3906 per-account limit |
 | @justinsuntron | 35 | 3 | 3 other | 761: 761 per-account limit |
-| @mrbeast | 10 | 0 | – | – |
+| @mrbeast | 11 | 0 | – | – |
 | @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 22 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 5210: 5210 per-account limit |
+| @toly | 48 | 38 | 38 other | 5240: 5240 per-account limit |
 | @vitalikbuterin | 19 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2572,7 +2572,7 @@ post_match flags (DexScreener, recording only):
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
 | LISTS | lists, upbit | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | +0%, no liq @60.6m | – | no |
-| BNB | bnb | missed | missed | missed | – | – | no |
+| BNB | bnb | missed | missed | missed | missed | – | no |
 | UPBIT | upbit | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | +0%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
@@ -2595,11 +2595,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| bitcoin | bitcoin | +0%, no liq @2.7m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
-| Sale | sale | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
-| Sale | sale | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | – | – | no |
-| Sale | sale | +0%, no liq @1.9m | -3%, no liq @5.2m | -3%, no liq @16.1m | – | – | no |
-| SALE | sale | +0%, no liq @1.6m | +1%, no liq @5.9m | +1%, no liq @15.7m | – | – | no |
+| bitcoin | bitcoin | +0%, no liq @2.7m | +0%, no liq @6.0m | +0%, no liq @15.8m | +0%, no liq @60.4m | – | no |
+| Sale | sale | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | +0%, no liq @60.7m | – | no |
+| Sale | sale | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | +0%, no liq @60.6m | – | no |
+| Sale | sale | +0%, no liq @1.9m | -3%, no liq @5.2m | -3%, no liq @16.1m | -3%, no liq @60.6m | – | no |
+| SALE | sale | +0%, no liq @1.6m | +1%, no liq @5.9m | +1%, no liq @15.7m | +1%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2621,7 +2621,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Community | community | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
+| Community | community | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | +0%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2629,6 +2629,11 @@ post_match flags (DexScreener, recording only):
 
 ## @justinsuntron 2026-12-15 13:45:00 UTC (post 2132834311032496535)
 > Status and Lean proof, listed separately. #JustinSunPrize https://t.co/cF1F0EeaRM
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-15 14:28:47 UTC (post 2132845328386965531)
+> BEAST GAMES WORLD CHAMPIONS DROPS TOMORROW!
 
 No matching launch in the next 10 minutes.
 
