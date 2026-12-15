@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 19:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 20:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-312 post(s), 378 matching launch(es).
+313 post(s), 378 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4935: 4935 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4965: 4965 per-account limit |
 | @cz_binance | 26 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 26 | 26 other | 4026: 4026 per-account limit |
+| @elonmusk | 50 | 26 | 26 other | 4056: 4056 per-account limit |
 | @justinsuntron | 35 | 3 | 3 other | 761: 761 per-account limit |
-| @mrbeast | 11 | 0 | – | – |
+| @mrbeast | 12 | 0 | – | – |
 | @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 23 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 5360: 5360 per-account limit |
+| @toly | 48 | 38 | 38 other | 5390: 5390 per-account limit |
 | @vitalikbuterin | 19 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2690,11 +2690,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PIZZA | pizza, skeptic | missed | missed | missed | – | – | no |
-| PIZZA | pizza | +0%, no liq @2.2m | +0%, no liq @5.4m | -3%, no liq @15.2m | – | – | no |
-| PIZZA | pizza | missed | missed | missed | – | – | no |
-| PIZZA | pizza | +0%, no liq @1.9m | -0%, no liq @5.2m | -0%, no liq @15.0m | – | – | no |
-| EVERY | skeptic | +0%, no liq @1.9m | +0%, no liq @5.2m | -0%, no liq @16.1m | – | – | no |
+| PIZZA | pizza, skeptic | missed | missed | missed | missed | – | no |
+| PIZZA | pizza | +0%, no liq @2.2m | +0%, no liq @5.4m | -3%, no liq @15.2m | -3%, no liq @60.1m | – | no |
+| PIZZA | pizza | missed | missed | missed | missed | – | no |
+| PIZZA | pizza | +0%, no liq @1.9m | -0%, no liq @5.2m | -0%, no liq @15.0m | -2%, no liq @60.9m | – | no |
+| EVERY | skeptic | +0%, no liq @1.9m | +0%, no liq @5.2m | -0%, no liq @16.1m | -0%, no liq @60.8m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2711,13 +2711,18 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| AMC | christmas | +0%, no liq @1.9m | -9%, no liq @5.2m | -10%, no liq @15.0m | – | – | no |
-| AMC | christmas | +0%, no liq @1.9m | +0%, no liq @5.2m | -0%, no liq @15.1m | – | – | no |
-| AMC | christmas | +0%, no liq @1.5m | -57%, no liq @5.9m | -57%, no liq @15.8m | – | – | no |
+| AMC | christmas | +0%, no liq @1.9m | -9%, no liq @5.2m | -10%, no liq @15.0m | -10%, no liq @60.9m | – | no |
+| AMC | christmas | +0%, no liq @1.9m | +0%, no liq @5.2m | -0%, no liq @15.1m | -36%, no liq @60.9m | – | no |
+| AMC | christmas | +0%, no liq @1.5m | -57%, no liq @5.9m | -57%, no liq @15.8m | -57%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 208 s | AMC | A Merry Christmas | christmas | price not recorded |  |  |  |  |
 | 271 s | AMC | A Merry Christmas | christmas | price not recorded |  |  |  |  |
 | 427 s | AMC | A Merry Christmas | christmas | price not recorded |  |  |  |  |
+
+## @MrBeast 2026-12-15 19:26:39 UTC (post 2132920291143946733)
+> I built the biggest video games IRL and had Beast Games contestants play them! Tomorrow’s video is awesome :D https://t.co/foBLxL0421
+
+No matching launch in the next 10 minutes.
 
