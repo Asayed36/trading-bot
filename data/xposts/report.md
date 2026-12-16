@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-16 04:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-16 05:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-287 post(s), 393 matching launch(es).
+289 post(s), 398 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,10 +36,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 48 | 36 | 36 other | 4434: 4434 per-account limit |
+| @blknoiz06 | 49 | 36 | 36 other | 4453: 4453 per-account limit |
 | @cz_binance | 23 | 0 | – | 1: 1 X error or pause |
 | @elonmusk | 47 | 26 | 26 other | 3474: 3474 per-account limit |
-| @justinsuntron | 30 | 3 | 3 other | 485: 485 per-account limit |
+| @justinsuntron | 31 | 3 | 3 other | 485: 485 per-account limit |
 | @mrbeast | 16 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | – |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
@@ -2582,6 +2582,22 @@ post_match flags (DexScreener, recording only):
 
 ## @justinsuntron 2026-12-16 02:48:44 UTC (post 2133031545439220097)
 > Early USDT days. https://t.co/swrBpeBr6U
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-16 04:29:35 UTC (post 2133056925055262857)
+> the bar for what makes an interesting crypto investment is much higher than in previous cycles equities now offer the kind of volatility and
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 10 s | RealCopyPu | Real CopyPurr Too | real | price not recorded |  |  |  |  |
+| 118 s | RealMeowC2 | Real MeowCopy 2.0 | real | price not recorded |  |  |  |  |
+| 155 s | RealKopiCa | Real KopiCat Sr | real | price not recorded |  |  |  |  |
+| 405 s | RealCOPYc4 | Real COPYcat AI | real | price not recorded |  |  |  |  |
+| 494 s | RealCoppyK | Real CoppyKat Pro | real | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-16 04:36:09 UTC (post 2133058577527108076)
+> DeepSeek 最强模型全网最低价 https://t.co/3YpcMGnUGQ
 
 No matching launch in the next 10 minutes.
 
