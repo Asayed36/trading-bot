@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-16 00:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-16 01:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 283 post(s), 392 matching launch(es).
 
@@ -2539,9 +2539,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GLAMSTERDAM | glamsterdam | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
-| GLAMSTERDAM | glamsterdam | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.9m | – | – | no |
-| PQAI | pqai, signatures | +0%, no liq @1.9m | +0%, no liq @5.2m | -1%, no liq @15.0m | – | – | no |
+| GLAMSTERDAM | glamsterdam | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | -3%, no liq @60.6m | – | no |
+| GLAMSTERDAM | glamsterdam | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.9m | +0%, no liq @60.6m | – | no |
+| PQAI | pqai, signatures | +0%, no liq @1.9m | +0%, no liq @5.2m | -1%, no liq @15.0m | -1%, no liq @60.8m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2555,5 +2555,5 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 2 s | RIDE | Wild Ride | ride, wild | price not recorded |  |  |  |  |
-| 374 s | RIDE | Wild Ride | ride, wild | price not recorded |  |  |  |  |
+| 374 s | RIDE | Wild Ride | ride, wild | +0% | +0% | +0% | +0% | +0% (0 s) |
 
