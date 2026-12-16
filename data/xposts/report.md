@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-16 07:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-16 08:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-289 post(s), 398 matching launch(es).
+294 post(s), 398 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,16 +36,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 49 | 36 | 36 other | 4513: 4513 per-account limit |
+| @blknoiz06 | 49 | 36 | 36 other | 4543: 4543 per-account limit |
 | @cz_binance | 23 | 0 | – | 1: 1 X error or pause |
 | @elonmusk | 47 | 26 | 26 other | 3474: 3474 per-account limit |
-| @justinsuntron | 31 | 3 | 3 other | 485: 485 per-account limit |
+| @justinsuntron | 35 | 3 | 3 other | 494: 494 per-account limit |
 | @mrbeast | 16 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | – |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 10 | 0 | – | – |
 | @toly | 46 | 37 | 37 other | 4801: 4801 per-account limit |
-| @vitalikbuterin | 16 | 0 | – | 16: 16 per-account limit |
+| @vitalikbuterin | 17 | 0 | – | 16: 16 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2598,6 +2598,31 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-16 04:36:09 UTC (post 2133058577527108076)
 > DeepSeek 最强模型全网最低价 https://t.co/3YpcMGnUGQ
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-16 07:14:22 UTC (post 2133098391324459202)
+> There are countermeasures, but the problem is that anything defensive is bottlenecked by wide adoption but anything offensive can be deploye
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-16 07:43:37 UTC (post 2133105753510842474)
+> 1/ @ZachWitkoff Read the transcript. Judge Donato on WLF’s disclosures: “You violated the local rule twice and it’s had substantial conseque
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-16 07:44:34 UTC (post 2133105991151431776)
+> 1/ @ZachWitkoff 去读庭审记录吧。Donato 法官这样评价 WLF 的披露：“你们两次违反了本地规则，而且已经造成了实质性后果。”还说：“这不只是一个小小的技术性错误。你们搞出了一大堆麻烦。” 2/ “我们同意了”？法官当时对 WLF https://t.co/d
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-16 07:46:41 UTC (post 2133106526298734629)
+> Coming soon! https://t.co/34xTxz3gIi
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-16 07:48:43 UTC (post 2133107038452609293)
+> 我们的慈善最早起步的很晚，在行业中一律与最为声誉卓著的机构合作，确保慈善的每一分钱，都能最终被收到受帮助的人手中。 https://t.co/u6BHg7q7Gz
 
 No matching launch in the next 10 minutes.
 
