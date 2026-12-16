@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-16 13:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-16 14:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-297 post(s), 403 matching launch(es).
+298 post(s), 405 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,14 +36,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 49 | 36 | 36 other | 4693: 4693 per-account limit |
+| @blknoiz06 | 49 | 36 | 36 other | 4723: 4723 per-account limit |
 | @cz_binance | 23 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 26 | 26 other | 3585: 3585 per-account limit |
-| @justinsuntron | 35 | 3 | 3 other | 644: 644 per-account limit |
+| @elonmusk | 48 | 26 | 26 other | 3615: 3615 per-account limit |
+| @justinsuntron | 35 | 3 | 3 other | 674: 674 per-account limit |
 | @mrbeast | 16 | 0 | – | – |
 | @muststopmurad | 37 | 0 | – | – |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
-| @saylor | 10 | 0 | – | – |
+| @saylor | 11 | 0 | – | – |
 | @toly | 46 | 37 | 37 other | 4801: 4801 per-account limit |
 | @vitalikbuterin | 17 | 0 | – | 16: 16 per-account limit |
 
@@ -2651,10 +2651,10 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| COIN | movement | missed | missed | – | – | – | no |
-| movement | coins, movement | +0%, no liq @1.9m | -1%, no liq @5.2m | – | – | – | no |
-| MOVEMENT | coins, movement | missed | missed | – | – | – | no |
-| MOVEMENT | coins, movement | +0%, no liq @1.8m | +0%, no liq @5.1m | – | – | – | no |
+| COIN | movement | missed | missed | missed | – | – | no |
+| movement | coins, movement | +0%, no liq @1.9m | -1%, no liq @5.2m | -1%, no liq @15.1m | -1%, no liq @60.1m | – | no |
+| MOVEMENT | coins, movement | missed | missed | missed | – | – | no |
+| MOVEMENT | coins, movement | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.0m | -4%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2662,4 +2662,19 @@ post_match flags (DexScreener, recording only):
 | 4 s | movement | movement coins | coins, movement | price not recorded |  |  |  |  |
 | 7 s | MOVEMENT | Movement Coins⁠ | coins, movement | price not recorded |  |  |  |  |
 | 7 s | MOVEMENT | movement coins | coins, movement | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-16 13:20:22 UTC (post 2133190497514754405)
+> The sky is not falling, Laura. https://t.co/HD3rHhzoGv
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| FALLIN | falling | +0%, no liq @1.0m | +0%, no liq @5.5m | +0%, no liq @15.2m | – | – | no |
+| fg | falling | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 216 s | FALLIN | Falling | falling | price not recorded |  |  |  |  |
+| 589 s | fg | falling guy | falling | price not recorded |  |  |  |  |
 
