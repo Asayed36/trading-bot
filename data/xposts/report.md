@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-16 20:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-16 21:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-306 post(s), 422 matching launch(es).
+308 post(s), 429 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | – |
-| @blknoiz06 | 49 | 36 | 36 other | 4903: 4903 per-account limit |
+| @blknoiz06 | 49 | 36 | 36 other | 4933: 4933 per-account limit |
 | @cz_binance | 23 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 26 | 26 other | 3795: 3795 per-account limit |
-| @justinsuntron | 35 | 3 | 3 other | 854: 854 per-account limit |
-| @mrbeast | 19 | 0 | – | 28: 28 per-account limit |
-| @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
+| @elonmusk | 48 | 26 | 26 other | 3825: 3825 per-account limit |
+| @justinsuntron | 35 | 3 | 3 other | 884: 884 per-account limit |
+| @mrbeast | 19 | 0 | – | 58: 58 per-account limit |
+| @muststopmurad | 40 | 0 | – | 1: 1 X error or pause |
+| @pumpfun | 19 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4902: 4902 per-account limit |
+| @toly | 48 | 37 | 37 other | 4932: 4932 per-account limit |
 | @vitalikbuterin | 17 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2764,9 +2764,45 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BEASTGAMES | beast, champions, games | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @16.0m | – | – | no |
+| BEASTGAMES | beast, champions, games | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @16.0m | +0%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 335 s | BEASTGAMES | Beast Games: World Champions | beast, champions, games, world | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-16 20:14:43 UTC (post 2133294772819567043)
+> Kimchi, Clavicular and Lil Pump are doing so much for our industry https://t.co/7pm9CMVGCy
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Kimchi | kimchi | +0%, no liq @1.4m | -69%, no liq @5.8m | -78%, no liq @15.6m | – | – | no |
+| QUANTS | clavicular, kimchi | +0%, no liq @1.2m | -4%, no liq @5.6m | -4%, no liq @15.4m | – | – | no |
+| LARPERS | clavicular, kimchi | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.0m | – | – | no |
+| KTBB | kimchi | +0%, no liq @2.2m | -1%, no liq @5.5m | -1%, no liq @15.3m | – | – | no |
+| IP | industry | +0%, no liq @1.7m | -47%, no liq @5.0m | -53%, no liq @15.9m | – | – | no |
+| IP | industry | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 19 s | Kimchi | Larp Final Boss | kimchi | price not recorded |  |  |  |  |
+| 30 s | QUANTS | Kimchi Clavicular Lil Pump | clavicular, kimchi | price not recorded |  |  |  |  |
+| 62 s | LARPERS | Kimchi Clavicular Lil Pump | clavicular, kimchi | price not recorded |  |  |  |  |
+| 105 s | KTBB | Kimchi The Bitcoin Bear | kimchi | price not recorded |  |  |  |  |
+| 263 s | IP | Industry Plant | industry | price not recorded |  |  |  |  |
+| 267 s | IP | Industry Plant | industry | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-16 20:39:51 UTC (post 2133301097267703860)
+> SPX6900 will be bigger than Peak DOGE, Peak SHIB and Peak GME combined.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| DOGE PAID | doge | +0%, no liq @2.6m | +0%, no liq @5.9m | +0%, no liq @15.7m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 477 s | DOGE PAID | DOGE PAID | doge | price not recorded |  |  |  |  |
 
