@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-16 19:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-16 20:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-305 post(s), 421 matching launch(es).
+306 post(s), 422 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | – |
-| @blknoiz06 | 49 | 36 | 36 other | 4873: 4873 per-account limit |
+| @blknoiz06 | 49 | 36 | 36 other | 4903: 4903 per-account limit |
 | @cz_binance | 23 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 26 | 26 other | 3765: 3765 per-account limit |
-| @justinsuntron | 35 | 3 | 3 other | 824: 824 per-account limit |
-| @mrbeast | 18 | 0 | – | – |
+| @elonmusk | 48 | 26 | 26 other | 3795: 3795 per-account limit |
+| @justinsuntron | 35 | 3 | 3 other | 854: 854 per-account limit |
+| @mrbeast | 19 | 0 | – | 28: 28 per-account limit |
 | @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4872: 4872 per-account limit |
+| @toly | 48 | 37 | 37 other | 4902: 4902 per-account limit |
 | @vitalikbuterin | 17 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2749,11 +2749,24 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Unite | unite | +0%, no liq @1.5m | +1%, no liq @5.8m | +1%, no liq @15.6m | – | – | no |
-| CAT | mega | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
+| Unite | unite | +0%, no liq @1.5m | +1%, no liq @5.8m | +1%, no liq @15.6m | -0%, no liq @60.6m | – | no |
+| CAT | mega | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 12 s | Unite | Unitecoin | unite | price not recorded |  |  |  |  |
+| 12 s | Unite | Unitecoin | unite | -22% | -21% | -21% | -21% | +36% (0 s) |
 | 404 s | CAT | Mega Cat | mega | price not recorded |  |  |  |  |
+
+## @MrBeast 2026-12-16 19:09:53 UTC (post 2133278457039831101)
+> First 3 minutes of Beast Games World Champions! https://t.co/BjqYR9QeT9
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BEASTGAMES | beast, champions, games | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @16.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 335 s | BEASTGAMES | Beast Games: World Champions | beast, champions, games, world | price not recorded |  |  |  |  |
 
