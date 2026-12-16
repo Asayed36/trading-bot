@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-16 02:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-16 03:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-283 post(s), 392 matching launch(es).
+287 post(s), 393 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,8 +39,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 48 | 36 | 36 other | 4434: 4434 per-account limit |
 | @cz_binance | 23 | 0 | – | 1: 1 X error or pause |
 | @elonmusk | 47 | 26 | 26 other | 3474: 3474 per-account limit |
-| @justinsuntron | 29 | 3 | 3 other | 485: 485 per-account limit |
-| @mrbeast | 13 | 0 | – | – |
+| @justinsuntron | 30 | 3 | 3 other | 485: 485 per-account limit |
+| @mrbeast | 16 | 0 | – | – |
 | @muststopmurad | 35 | 0 | – | – |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 10 | 0 | – | – |
@@ -2556,4 +2556,32 @@ post_match flags (DexScreener, recording only):
 |---|---|---|---|---|---|---|---|---|
 | 2 s | RIDE | Wild Ride | ride, wild | price not recorded |  |  |  |  |
 | 374 s | RIDE | Wild Ride | ride, wild | +0% | +0% | +0% | +0% | +0% (0 s) |
+
+## @MrBeast 2026-12-16 02:12:49 UTC (post 2133022504977621064)
+> We’ve made the FIRST THREE episodes of Beast Games World Champions copyright free to react to on stream! To celebrate we’ll be donating $50,
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-16 02:14:47 UTC (post 2133022997967691835)
+> Drops tomorrow, trust me it will make good content ❤️
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-16 02:36:11 UTC (post 2133028385094041702)
+> And to be clear this is JUST for streaming, if you reupload it afterwards we will have to block it worldwide. We spent a lot on this and I n
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| VIVO | video | +0%, no liq @2.2m | +0%, no liq @5.5m | +1%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 17 s | VIVO | Video Voice | video | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-16 02:48:44 UTC (post 2133031545439220097)
+> Early USDT days. https://t.co/swrBpeBr6U
+
+No matching launch in the next 10 minutes.
 
