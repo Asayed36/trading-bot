@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-15 22:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-15 23:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 318 post(s), 384 matching launch(es).
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 17 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 5025: 5025 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 5055: 5055 per-account limit |
 | @cz_binance | 26 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 50 | 26 | 26 other | 4116: 4116 per-account limit |
+| @elonmusk | 50 | 26 | 26 other | 4146: 4146 per-account limit |
 | @justinsuntron | 35 | 3 | 3 other | 761: 761 per-account limit |
 | @mrbeast | 13 | 0 | – | – |
 | @muststopmurad | 40 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 24 | 2 | 2 other | 414: 414 per-account limit |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 5450: 5450 per-account limit |
+| @toly | 48 | 38 | 38 other | 5480: 5480 per-account limit |
 | @vitalikbuterin | 19 | 2 | 2 other | – |
 
 ## Posts and the launches after them
@@ -2771,9 +2771,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| REWARDS | callout, rewards | +0%, no liq @2.6m | -1%, no liq @5.9m | -1%, no liq @15.7m | – | – | no |
-| REWARDS | callout, rewards | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
-| CALLOUT | callout | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
+| REWARDS | callout, rewards | +0%, no liq @2.6m | -1%, no liq @5.9m | -1%, no liq @15.7m | -1%, no liq @60.3m | – | no |
+| REWARDS | callout, rewards | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.4m | +0%, no liq @60.0m | – | no |
+| CALLOUT | callout | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | +0%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
