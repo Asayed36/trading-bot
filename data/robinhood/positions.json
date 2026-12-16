@@ -139,6 +139,13 @@
       "failed": [
         "Liquidity"
       ]
+    },
+    "0x7188356f672c03cff18ba9bc462e6be54a94ed356d39e468b8b7e907e4c6cb27": {
+      "at": "2026-12-16T08:51:34.769837+00:00",
+      "passed": false,
+      "failed": [
+        "Top 10 holders"
+      ]
     }
   },
   "sources": {
@@ -147,7 +154,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-16T08:41:35.857324+00:00",
+      "at": "2026-12-16T08:51:34.769837+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -155,28 +162,29 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-16T08:31:35.442143+00:00",
-      "used_this_run": false
+      "at": "2026-12-16T08:51:34.769837+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-15T19:01:31.290778+00:00",
-      "used_this_run": false
+      "at": "2026-12-16T08:51:34.769837+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
+      "calls": 8,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-16T08:41:35.857324+00:00",
+      "at": "2026-12-16T08:51:34.769837+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x1850a86c13b7386c24be1b2706521098e4befc149dedbcc38598744495ceb30e": "FAIL|Liquidity: $3,596 (need $5,000+ on Pools.trade)"
+    "0x1850a86c13b7386c24be1b2706521098e4befc149dedbcc38598744495ceb30e": "FAIL|Liquidity: $3,596 (need $5,000+ on Pools.trade)",
+    "0x7188356f672c03cff18ba9bc462e6be54a94ed356d39e468b8b7e907e4c6cb27": "FAIL|Top 10 holders: 82.7% (need under 30%; pools, launchpad and burn addresses left out)"
   },
   "launchpad_tokens": {
     "0xa64f0d861c066cc038035ef793aa5dc4097f39a6": {
@@ -393,7 +401,7 @@
       "graduated": "2026-12-16T03:33:08Z",
       "symbol": "botany",
       "title": "botany",
-      "seen": "2026-12-16T08:41:35.857324+00:00",
+      "seen": "2026-12-16T08:51:34.769837+00:00",
       "source": "geckoterminal",
       "liquidity_usd": 3534.2268,
       "market_cap_usd": 3564.913781
@@ -410,7 +418,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-16T08:41:35.857324+00:00",
+    "at": "2026-12-16T08:51:34.769837+00:00",
     "hours": 24,
     "seen": {
       "0x5a26a63f9b33d67dd1d0cf5d947a86222eb3ab3c": "2026-12-15T16:29:20.283000+00:00",
@@ -420,7 +428,7 @@
       "0x5a26a63f9b33d67dd1d0cf5d947a86222eb3ab3c",
       "0xab74d7ede59cf5f830c94d79bea4df88709b0d68"
     ],
-    "scanned_to": 139364755,
+    "scanned_to": 139370437,
     "complete": true
   },
   "issues_to_close": [],
@@ -544,7 +552,7 @@
       0
     ],
     "2026-12-16 08:00": [
-      5,
+      6,
       0,
       0
     ]
