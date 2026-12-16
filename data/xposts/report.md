@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-16 11:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-16 12:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 296 post(s), 399 matching launch(es).
 
@@ -36,10 +36,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 49 | 36 | 36 other | 4633: 4633 per-account limit |
+| @blknoiz06 | 49 | 36 | 36 other | 4663: 4663 per-account limit |
 | @cz_binance | 23 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 26 | 26 other | 3525: 3525 per-account limit |
-| @justinsuntron | 35 | 3 | 3 other | 584: 584 per-account limit |
+| @elonmusk | 48 | 26 | 26 other | 3555: 3555 per-account limit |
+| @justinsuntron | 35 | 3 | 3 other | 614: 614 per-account limit |
 | @mrbeast | 16 | 0 | – | – |
 | @muststopmurad | 36 | 0 | – | – |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
