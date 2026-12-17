@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 14:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 15:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-293 post(s), 417 matching launch(es).
+294 post(s), 417 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,13 +38,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 45 | 34 | 34 other | 4369: 4369 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3730: 3730 per-account limit |
-| @justinsuntron | 36 | 6 | 6 other | 805: 805 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3760: 3760 per-account limit |
+| @justinsuntron | 36 | 6 | 6 other | 835: 835 per-account limit |
 | @mrbeast | 18 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
-| @saylor | 10 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4578: 4578 per-account limit |
+| @saylor | 11 | 0 | – | – |
+| @toly | 48 | 37 | 37 other | 4608: 4608 per-account limit |
 | @vitalikbuterin | 18 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2677,13 +2677,18 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| 👍 | hold | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | – | – | no |
-| 👍 | hold | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| 👍 | hold | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+| 👍 | hold | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | -0%, no liq @60.5m | – | no |
+| 👍 | hold | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | -0%, no liq @60.5m | – | no |
+| 👍 | hold | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | -0%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 94 s | 👍 | BEST LONGTERM HOLD | hold | price not recorded |  |  |  |  |
 | 95 s | 👍 | BEST LONGTERM HOLD | hold | price not recorded |  |  |  |  |
 | 96 s | 👍 | BEST LONGTERM HOLD | hold | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-17 15:02:16 UTC (post 2133578529522769931)
+> They’ll remember who stayed. https://t.co/7OnLDWOun8
+
+No matching launch in the next 10 minutes.
 
