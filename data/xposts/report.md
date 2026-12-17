@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 21:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 22:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 304 post(s), 437 matching launch(es).
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4501: 4501 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4531: 4531 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3940: 3940 per-account limit |
-| @justinsuntron | 36 | 6 | 6 other | 1015: 1015 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3970: 3970 per-account limit |
+| @justinsuntron | 36 | 6 | 6 other | 1045: 1045 per-account limit |
 | @mrbeast | 19 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 40 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 20 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4788: 4788 per-account limit |
+| @toly | 48 | 37 | 37 other | 4818: 4818 per-account limit |
 | @vitalikbuterin | 18 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2819,9 +2819,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| SPX6900 | spx6900 | +0%, no liq @1.1m | -16%, no liq @5.5m | -16%, no liq @15.5m | – | – | no |
-| SPX6900 | spx6900 | missed | missed | missed | – | – | no |
-| ABTC | bitcoin | missed | missed | missed | – | – | no |
+| SPX6900 | spx6900 | +0%, no liq @1.1m | -16%, no liq @5.5m | -16%, no liq @15.5m | -16%, no liq @60.6m | – | no |
+| SPX6900 | spx6900 | missed | missed | missed | missed | – | no |
+| ABTC | bitcoin | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
