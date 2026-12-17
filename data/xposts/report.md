@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 00:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 01:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-283 post(s), 400 matching launch(es).
+284 post(s), 401 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,7 +38,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 44 | 34 | 34 other | 4369: 4369 per-account limit |
 | @cz_binance | 18 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 47 | 27 | 27 other | 3319: 3319 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3329: 3329 per-account limit |
 | @justinsuntron | 34 | 6 | 6 other | 484: 484 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
@@ -2579,4 +2579,17 @@ No matching launch in the next 10 minutes.
 > 🤯🤯🤯 https://t.co/A1ULi1XKyh
 
 No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-17 00:45:58 UTC (post 2133363037746966872)
+> Interesting analysis. But one should always assume failure is the default outcome, in order to avoid complacency and entitlement. https://t.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ASSUME | assume, failure | +0%, no liq @1.6m | +0%, no liq @5.9m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 513 s | ASSUME | Assume Failure | assume, failure | price not recorded |  |  |  |  |
 
