@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 19:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 20:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 303 post(s), 434 matching launch(es).
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 49 | 34 | 34 other | 4441: 4441 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4471: 4471 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3880: 3880 per-account limit |
-| @justinsuntron | 36 | 6 | 6 other | 955: 955 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3910: 3910 per-account limit |
+| @justinsuntron | 36 | 6 | 6 other | 985: 985 per-account limit |
 | @mrbeast | 19 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 20 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4728: 4728 per-account limit |
+| @toly | 48 | 37 | 37 other | 4758: 4758 per-account limit |
 | @vitalikbuterin | 18 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2766,9 +2766,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| MEMECOINS | transfer, wealth | +0%, no liq @2.0m | -2%, no liq @5.3m | -2%, no liq @15.2m | – | – | no |
-| MEMECOINS | transfer, wealth | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
-| MEMECOINS | transfer, wealth | +0%, no liq @1.7m | -0%, no liq @5.0m | -1%, no liq @16.1m | – | – | no |
+| MEMECOINS | transfer, wealth | +0%, no liq @2.0m | -2%, no liq @5.3m | -2%, no liq @15.2m | -2%, no liq @60.0m | – | no |
+| MEMECOINS | transfer, wealth | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @61.1m | – | no |
+| MEMECOINS | transfer, wealth | +0%, no liq @1.7m | -0%, no liq @5.0m | -1%, no liq @16.1m | -1%, no liq @60.8m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2783,7 +2783,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BETRAY | betray, button | +0%, no liq @1.9m | -3%, no liq @5.3m | -3%, no liq @15.2m | – | – | no |
+| BETRAY | betray, button | +0%, no liq @1.9m | -3%, no liq @5.3m | -3%, no liq @15.2m | -3%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2796,12 +2796,12 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| WALLET | wallet | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| PUMPFUNPILL | pumpfun | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.5m | – | – | no |
-| Bull | pumpfun | +0%, no liq @2.1m | -3%, no liq @5.4m | – | – | – | no |
-| PPC | pumpfun | +0%, no liq @1.4m | +0%, no liq @5.8m | – | – | – | no |
-| WN | wallet | +0%, no liq @1.7m | +0%, no liq @5.0m | – | – | – | no |
-| PFP | pfp | +0%, no liq @1.6m | +0%, no liq @6.0m | – | – | – | no |
+| WALLET | wallet | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.1m | – | no |
+| PUMPFUNPILL | pumpfun | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.5m | +0%, no liq @61.0m | – | no |
+| Bull | pumpfun | +0%, no liq @2.1m | -3%, no liq @5.4m | -3%, no liq @15.4m | -3%, no liq @60.8m | – | no |
+| PPC | pumpfun | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.8m | +0%, no liq @60.1m | – | no |
+| WN | wallet | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @16.1m | +0%, no liq @60.5m | – | no |
+| PFP | pfp | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @16.0m | +0%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
