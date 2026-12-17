@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 03:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 04:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-285 post(s), 408 matching launch(es).
+288 post(s), 411 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,10 +36,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 44 | 34 | 34 other | 4369: 4369 per-account limit |
+| @blknoiz06 | 45 | 34 | 34 other | 4369: 4369 per-account limit |
 | @cz_binance | 18 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3389: 3389 per-account limit |
-| @justinsuntron | 34 | 6 | 6 other | 484: 484 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3419: 3419 per-account limit |
+| @justinsuntron | 36 | 6 | 6 other | 494: 494 per-account limit |
 | @mrbeast | 18 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
@@ -2605,4 +2605,30 @@ post_match flags (DexScreener, recording only):
 | 469 s | SCRAPER | World of scrapers | world | price not recorded |  |  |  |  |
 | 514 s | SCRAPER | World of scrapers | world | price not recorded |  |  |  |  |
 | 575 s | MEW | Cat in a Dogs World | world | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-17 03:17:10 UTC (post 2133401087910826019)
+> my goat https://t.co/tdpPCLIYuY
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-17 03:47:17 UTC (post 2133408666737095089)
+> Thank you for taking the time to see another side of me, and for the kind words about my team. I really liked the painter story at the end. 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| mogstory | story | +0%, no liq @1.8m | -81%, no liq @5.0m | -81%, no liq @15.9m | – | – | no |
+| mogstory | story | +0%, no liq @1.4m | -25%, no liq @5.8m | -25%, no liq @15.6m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 46 s | SPERMRACE | Sperm Racint Team | team | price not recorded |  |  |  |  |
+| 200 s | mogstory | The MOG Story | story | price not recorded |  |  |  |  |
+| 285 s | mogstory | The MOG Story | story | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-17 03:47:28 UTC (post 2133408710638932265)
+> 谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。 同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。 https://t.co/TXiWytWlfl
+
+No matching launch in the next 10 minutes.
 
