@@ -110,7 +110,16 @@
     "0xa7a7c2f7cea8f9bb3b5b85802f0cd844fa9b7586"
   ],
   "running_total_pnl_usd": -341.19861901705434,
-  "watch": {},
+  "watch": {
+    "onchain:0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": {
+      "pool": null,
+      "dex": "pons-v2-dex",
+      "token": "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc",
+      "name": "FIM",
+      "created": "2026-12-17T13:35:04.088400+00:00",
+      "source": "chain"
+    }
+  },
   "checked": {},
   "sources": {
     "geckoterminal": {
@@ -118,7 +127,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-17T13:31:41.264123+00:00",
+      "at": "2026-12-17T13:41:46.472466+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -126,8 +135,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-17T04:11:30.689720+00:00",
-      "used_this_run": false
+      "at": "2026-12-17T13:41:46.472466+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
@@ -142,7 +151,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-17T13:31:41.264123+00:00",
+      "at": "2026-12-17T13:41:46.472466+00:00",
       "used_this_run": true
     }
   },
@@ -309,23 +318,35 @@
       "source": "geckoterminal",
       "liquidity_usd": 277530.8292,
       "market_cap_usd": 11684005.15
+    },
+    "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": {
+      "dex": "pons-v2-dex",
+      "graduated": "2026-12-17T13:35:04.088400+00:00",
+      "symbol": "FIM",
+      "title": "FIM One",
+      "seen": "2026-12-17T13:41:46.472466+00:00",
+      "source": "chain",
+      "liquidity_usd": 11200.38,
+      "market_cap_usd": 25158.0
     }
   },
   "graduations": {
-    "at": "2026-12-17T13:31:41.264123+00:00",
+    "at": "2026-12-17T13:41:46.472466+00:00",
     "hours": 24,
     "seen": {
-      "0xa25b2ab5e74227445177479216626ccffc42019a": "2026-12-16T22:56:49.734400+00:00"
+      "0xa25b2ab5e74227445177479216626ccffc42019a": "2026-12-16T22:56:49.734400+00:00",
+      "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": "2026-12-17T13:35:04.088400+00:00"
     },
     "tokens": [
-      "0xa25b2ab5e74227445177479216626ccffc42019a"
+      "0xa25b2ab5e74227445177479216626ccffc42019a",
+      "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc"
     ],
-    "scanned_to": 140342932,
+    "scanned_to": 140348794,
     "complete": true
   },
   "issues_to_close": [],
   "onchain_lookups": {
-    "0xab74d7ede59cf5f830c94d79bea4df88709b0d68": "2026-12-16T08:21:30.599035+00:00"
+    "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": "2026-12-17T13:41:46.472466+00:00"
   },
   "gecko_hours": {
     "2026-12-16 14:00": [
@@ -444,7 +465,7 @@
       0
     ],
     "2026-12-17 13:00": [
-      4,
+      5,
       0,
       0
     ]
