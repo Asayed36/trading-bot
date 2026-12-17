@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 16:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 17:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-296 post(s), 419 matching launch(es).
+300 post(s), 424 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 45 | 34 | 34 other | 4369: 4369 per-account limit |
+| @blknoiz06 | 49 | 34 | 34 other | 4381: 4381 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3790: 3790 per-account limit |
-| @justinsuntron | 36 | 6 | 6 other | 865: 865 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3820: 3820 per-account limit |
+| @justinsuntron | 36 | 6 | 6 other | 895: 895 per-account limit |
 | @mrbeast | 18 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 38 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 19 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4638: 4638 per-account limit |
+| @toly | 48 | 37 | 37 other | 4668: 4668 per-account limit |
 | @vitalikbuterin | 18 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2704,11 +2704,58 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Christmas | christmas, comp | +0%, no liq @1.1m | – | – | – | – | no |
-| 1ST | trader | +0%, no liq @1.1m | – | – | – | – | no |
+| Christmas | christmas, comp | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.4m | +0%, no liq @60.6m | – | no |
+| 1ST | trader | +0%, no liq @1.1m | +12%, no liq @5.5m | -0%, no liq @15.4m | -0%, no liq @60.6m | – | no |
+| ZORMOT | trader | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.8m | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 7 s | Christmas | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
 | 7 s | 1ST | 1St Place Trader | trader | price not recorded |  |  |  |  |
+| 575 s | ZORMOT | ZORMO TRADER | trader | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-17 17:01:03 UTC (post 2133608425921855874)
+> qwerty really came back and max longed the bottom
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BOWL | bottom | +0%, no liq @1.1m | -5%, no liq @5.5m | -5%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 397 s | BOWL | Bottom Cat | bottom | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-17 17:01:35 UTC (post 2133608556536672393)
+> ggs g https://t.co/5sy7f6eMz0
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-17 17:02:10 UTC (post 2133608703869718648)
+> noodle bob also bottom ticked this pretty nasty https://t.co/A4vzOWKPdF
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CTTTND | noodle | +0%, no liq @1.5m | +146%, no liq @5.8m | +146%, no liq @15.8m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 330 s | BOWL | Bottom Cat | bottom | price not recorded |  |  |  |  |
+| 372 s | CTTTND | Catette NOODLE | noodle | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-17 17:02:28 UTC (post 2133608779459768719)
+> correct https://t.co/pL5tkVDbvS
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CORRECT | correct | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 331 s | CORRECT | Correct | correct | price not recorded |  |  |  |  |
 
