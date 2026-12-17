@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 04:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 05:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 288 post(s), 411 matching launch(es).
 
@@ -38,8 +38,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 45 | 34 | 34 other | 4369: 4369 per-account limit |
 | @cz_binance | 18 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3419: 3419 per-account limit |
-| @justinsuntron | 36 | 6 | 6 other | 494: 494 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3449: 3449 per-account limit |
+| @justinsuntron | 36 | 6 | 6 other | 524: 524 per-account limit |
 | @mrbeast | 18 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
@@ -2618,8 +2618,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| mogstory | story | +0%, no liq @1.8m | -81%, no liq @5.0m | -81%, no liq @15.9m | – | – | no |
-| mogstory | story | +0%, no liq @1.4m | -25%, no liq @5.8m | -25%, no liq @15.6m | – | – | no |
+| mogstory | story | +0%, no liq @1.8m | -81%, no liq @5.0m | -81%, no liq @15.9m | -81%, no liq @60.6m | – | no |
+| mogstory | story | +0%, no liq @1.4m | -25%, no liq @5.8m | -25%, no liq @15.6m | -25%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
