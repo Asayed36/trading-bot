@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 05:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 06:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-288 post(s), 411 matching launch(es).
+289 post(s), 411 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,13 +38,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 45 | 34 | 34 other | 4369: 4369 per-account limit |
 | @cz_binance | 18 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3449: 3449 per-account limit |
-| @justinsuntron | 36 | 6 | 6 other | 524: 524 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3490: 3490 per-account limit |
+| @justinsuntron | 36 | 6 | 6 other | 565: 565 per-account limit |
 | @mrbeast | 18 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 10 | 0 | – | – |
-| @toly | 47 | 37 | 37 other | 4329: 4329 per-account limit |
+| @toly | 48 | 37 | 37 other | 4338: 4338 per-account limit |
 | @vitalikbuterin | 17 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2629,6 +2629,11 @@ post_match flags (DexScreener, recording only):
 
 ## @justinsuntron 2026-12-17 03:47:28 UTC (post 2133408710638932265)
 > 谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。 同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。 https://t.co/TXiWytWlfl
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-17 06:10:21 UTC (post 2133444668830736533)
+> 🇺🇸🇺🇸🇺🇸 https://t.co/3cbbiz22NQ
 
 No matching launch in the next 10 minutes.
 
