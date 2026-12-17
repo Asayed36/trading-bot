@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 01:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 03:08 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-284 post(s), 401 matching launch(es).
+285 post(s), 408 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,9 +38,9 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 44 | 34 | 34 other | 4369: 4369 per-account limit |
 | @cz_binance | 18 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3329: 3329 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3389: 3389 per-account limit |
 | @justinsuntron | 34 | 6 | 6 other | 484: 484 per-account limit |
-| @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
+| @mrbeast | 18 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 10 | 0 | – | – |
@@ -2587,9 +2587,22 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| ASSUME | assume, failure | +0%, no liq @1.6m | +0%, no liq @5.9m | – | – | – | no |
+| ASSUME | assume, failure | +0%, no liq @1.6m | +0%, no liq @5.9m | +0%, no liq @15.4m | +0%, no liq @60.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 513 s | ASSUME | Assume Failure | assume, failure | price not recorded |  |  |  |  |
+
+## @MrBeast 2026-12-17 02:17:59 UTC (post 2133386193345921166)
+> Thoughts on Beast Games World Champions? 👀
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 122 s | AIWORLD | Ai World | world | price not recorded |  |  |  |  |
+| 253 s | DOZER | World of pushers | world | price not recorded |  |  |  |  |
+| 351 s | TRENCHER | World of trenchers | world | price not recorded |  |  |  |  |
+| 441 s | SCRAPER | World of scrapers | world | price not recorded |  |  |  |  |
+| 469 s | SCRAPER | World of scrapers | world | price not recorded |  |  |  |  |
+| 514 s | SCRAPER | World of scrapers | world | price not recorded |  |  |  |  |
+| 575 s | MEW | Cat in a Dogs World | world | price not recorded |  |  |  |  |
 
