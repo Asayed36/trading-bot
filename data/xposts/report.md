@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 09:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 10:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-289 post(s), 411 matching launch(es).
+290 post(s), 413 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,14 +38,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 45 | 34 | 34 other | 4369: 4369 per-account limit |
 | @cz_binance | 18 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3580: 3580 per-account limit |
-| @justinsuntron | 36 | 6 | 6 other | 655: 655 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3610: 3610 per-account limit |
+| @justinsuntron | 36 | 6 | 6 other | 685: 685 per-account limit |
 | @mrbeast | 18 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4428: 4428 per-account limit |
-| @vitalikbuterin | 17 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
+| @toly | 48 | 37 | 37 other | 4458: 4458 per-account limit |
+| @vitalikbuterin | 18 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
 
@@ -2636,4 +2636,19 @@ No matching launch in the next 10 minutes.
 > 🇺🇸🇺🇸🇺🇸 https://t.co/3cbbiz22NQ
 
 No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-17 09:48:17 UTC (post 2133499513226539240)
+> I really appreciate everyone working hard to make the PQAI transition on Ethereum happen as fast and safe as possible. There are at least th
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ETHHARD | hard | +0%, no liq @2.7m | +0%, no liq @5.9m | +0%, no liq @15.8m | – | – | no |
+| ETH3.0 | ethereum | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 6 s | ETHHARD | ETH HARD | hard | price not recorded |  |  |  |  |
+| 156 s | ETH3.0 | Ethereum 3.0 | ethereum | price not recorded |  |  |  |  |
 
