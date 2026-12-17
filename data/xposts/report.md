@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-17 15:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-17 16:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-294 post(s), 417 matching launch(es).
+296 post(s), 419 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,13 +38,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 45 | 34 | 34 other | 4369: 4369 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 3760: 3760 per-account limit |
-| @justinsuntron | 36 | 6 | 6 other | 835: 835 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3790: 3790 per-account limit |
+| @justinsuntron | 36 | 6 | 6 other | 865: 865 per-account limit |
 | @mrbeast | 18 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 18 | 2 | 2 other | 221: 221 per-account limit |
+| @muststopmurad | 38 | 0 | – | 1: 1 X error or pause |
+| @pumpfun | 19 | 2 | 2 other | 221: 221 per-account limit |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4608: 4608 per-account limit |
+| @toly | 48 | 37 | 37 other | 4638: 4638 per-account limit |
 | @vitalikbuterin | 18 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2691,4 +2691,24 @@ post_match flags (DexScreener, recording only):
 > They’ll remember who stayed. https://t.co/7OnLDWOun8
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-17 16:14:07 UTC (post 2133596613931147509)
+> The way Holding works is that years of one’s persistence materialize into massive results within a matter of days. Only the truly patient on
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-17 16:25:33 UTC (post 2133599490645106928)
+> Here’s every trader who's taken the #1 spot in the $1M Christmas Comp so far Who's taking home the grand prize on Christmas Eve? https://t.c
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Christmas | christmas, comp | +0%, no liq @1.1m | – | – | – | – | no |
+| 1ST | trader | +0%, no liq @1.1m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 7 s | Christmas | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
+| 7 s | 1ST | 1St Place Trader | trader | price not recorded |  |  |  |  |
 
