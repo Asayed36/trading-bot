@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-18 03:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-18 04:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-285 post(s), 402 matching launch(es).
+286 post(s), 402 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,13 +37,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 46 | 32 | 32 other | 3996: 3996 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 24 | 24 other | 3571: 3571 per-account limit |
-| @justinsuntron | 38 | 9 | 9 other | 1108: 1108 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3601: 3601 per-account limit |
+| @justinsuntron | 38 | 9 | 9 other | 1138: 1138 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 2 | 2 other | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 47 | 37 | 37 other | 4171: 4171 per-account limit |
+| @toly | 48 | 37 | 37 other | 4197: 4197 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2621,19 +2621,24 @@ post_match flags (DexScreener, recording only):
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
 | EA | accounts | +0%, no liq @1.5m | -7%, no liq @5.9m | -7%, no liq @15.7m | -7%, no liq @60.7m | – | no |
-| SPACEX GIFT | spacex | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | – | – | no |
-| SPCXmas | shares | +0%, no liq @1.4m | -4%, no liq @5.8m | -4%, no liq @15.6m | – | – | no |
-| SPCXmas | shares | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.5m | – | – | no |
+| SPACEX GIFT | spacex | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | -47%, no liq @61.0m | – | no |
+| SPCXmas | shares | +0%, no liq @1.4m | -4%, no liq @5.8m | -4%, no liq @15.6m | -4%, no liq @60.5m | – | no |
+| SPCXmas | shares | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.5m | +0%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 180 s | EA | Elon Accounts | accounts | price not recorded |  |  |  |  |
 | 289 s | SPACEX GIFT | SpaceX Christmas | spacex | price not recorded |  |  |  |  |
 | 318 s | SPCXmas | space X shares | shares | price not recorded |  |  |  |  |
-| 326 s | SPCXmas | space X shares | shares | price not recorded |  |  |  |  |
+| 326 s | SPCXmas | space X shares | shares | -1% | -1% | -1% | -1% | +81% (1 s) |
 
 ## @justinsuntron 2026-12-18 02:50:20 UTC (post 2133756720405221428)
 > 完全同意 https://t.co/EMdWzCIDNu
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-18 03:35:21 UTC (post 2133768052626128911)
+> ❤️❤️❤️ https://t.co/xxm8Uo6Ycx
 
 No matching launch in the next 10 minutes.
 
