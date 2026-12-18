@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-18 06:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-18 07:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-286 post(s), 402 matching launch(es).
+287 post(s), 407 matching launch(es).
 
 ## Ticker mentions
 
@@ -35,15 +35,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | – |
-| @blknoiz06 | 46 | 32 | 32 other | 3996: 3996 per-account limit |
+| @blknoiz06 | 47 | 32 | 32 other | 3996: 3996 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 24 | 24 other | 3661: 3661 per-account limit |
-| @justinsuntron | 38 | 9 | 9 other | 1198: 1198 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3691: 3691 per-account limit |
+| @justinsuntron | 38 | 9 | 9 other | 1228: 1228 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 2 | 2 other | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4257: 4257 per-account limit |
+| @toly | 48 | 37 | 37 other | 4287: 4287 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2641,4 +2641,25 @@ No matching launch in the next 10 minutes.
 > ❤️❤️❤️ https://t.co/xxm8Uo6Ycx
 
 No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-18 07:20:01 UTC (post 2133824588924539193)
+> madness, as you know, is like gravity, all it takes is a little push
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| madness | madness | missed | +0%, no liq @5.3m | – | – | – | no |
+| MADNESS | madness | missed | +0%, no liq @5.3m | – | – | – | no |
+| MADNESS | madness | +0%, no liq @3.0m | -2%, no liq @5.2m | – | – | – | no |
+| MADNESS | madness | +0%, no liq @1.1m | -2%, no liq @5.5m | – | – | – | no |
+| Callout | little | – | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | madness | madness | madness | price not recorded |  |  |  |  |
+| 6 s | MADNESS | madness | madness | price not recorded |  |  |  |  |
+| 14 s | MADNESS | madness | madness | price not recorded |  |  |  |  |
+| 123 s | MADNESS | Madness | madness | price not recorded |  |  |  |  |
+| 436 s | Callout | Little Guy Callout Coin | little | price not recorded |  |  |  |  |
 
