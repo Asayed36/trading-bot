@@ -122,14 +122,22 @@
       "market_cap_usd": 3588.000776
     }
   },
-  "checked": {},
+  "checked": {
+    "0x689c63305e22839505fbde6a19d440375062b7052ede6a8b200ef5e01b17a4d9": {
+      "at": "2026-12-18T07:01:21.802347+00:00",
+      "passed": false,
+      "failed": [
+        "Liquidity"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-18T06:51:31.751595+00:00",
+      "at": "2026-12-18T07:01:21.802347+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -137,8 +145,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-17T19:31:45.666731+00:00",
-      "used_this_run": false
+      "at": "2026-12-18T07:01:21.802347+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
@@ -153,13 +161,12 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-18T06:51:31.751595+00:00",
+      "at": "2026-12-18T07:01:21.802347+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "onchain:0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": "FAIL|Liquidity: $5,601 (need $10,000+ on Pons)",
-    "0x298e8b0da5345fd24205a218e37ae96ad37937ce6a4b74deee280fc47d33a329": "PASS|"
+    "0x689c63305e22839505fbde6a19d440375062b7052ede6a8b200ef5e01b17a4d9": "FAIL|Liquidity: $3,597 (need $5,000+ on Pools.trade)"
   },
   "launchpad_tokens": {
     "0xd9902f39fdab33fc237156f2e5e48d2799fa7fea": {
@@ -337,14 +344,14 @@
       "graduated": "2026-12-18T06:27:17Z",
       "symbol": "WOOF",
       "title": "OllieIACF",
-      "seen": "2026-12-18T06:51:31.751595+00:00",
+      "seen": "2026-12-18T07:01:21.802347+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 3575.0783,
+      "liquidity_usd": 3578.8109,
       "market_cap_usd": 3588.000776
     }
   },
   "graduations": {
-    "at": "2026-12-18T06:51:31.751595+00:00",
+    "at": "2026-12-18T07:01:21.802347+00:00",
     "hours": 24,
     "seen": {
       "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": "2026-12-17T13:35:04.088400+00:00",
@@ -354,7 +361,7 @@
       "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
       "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc"
     ],
-    "scanned_to": 140936772,
+    "scanned_to": 140941613,
     "complete": true
   },
   "issues_to_close": [],
@@ -362,11 +369,6 @@
     "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": "2026-12-17T13:41:46.472466+00:00"
   },
   "gecko_hours": {
-    "2026-12-17 07:00": [
-      6,
-      0,
-      0
-    ],
     "2026-12-17 08:00": [
       7,
       0,
@@ -479,6 +481,11 @@
     ],
     "2026-12-18 06:00": [
       6,
+      0,
+      0
+    ],
+    "2026-12-18 07:00": [
+      1,
       0,
       0
     ]
