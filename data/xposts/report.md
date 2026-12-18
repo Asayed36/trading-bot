@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-18 02:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-18 03:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-284 post(s), 399 matching launch(es).
+285 post(s), 402 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,8 +37,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 46 | 32 | 32 other | 3996: 3996 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 24 | 24 other | 3541: 3541 per-account limit |
-| @justinsuntron | 37 | 9 | 9 other | 1090: 1090 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3571: 3571 per-account limit |
+| @justinsuntron | 38 | 9 | 9 other | 1108: 1108 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 2 | 2 other | – |
@@ -2579,7 +2579,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| 1.7T | grok | +0%, no liq @1.7m | -8%, no liq @6.0m | -16%, no liq @15.8m | – | – | no |
+| 1.7T | grok | +0%, no liq @1.7m | -8%, no liq @6.0m | -16%, no liq @15.8m | -16%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2592,13 +2592,13 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| SUPERDIN | super | +0%, no liq @1.6m | -36%, no liq @6.0m | -36%, no liq @15.8m | – | – | no |
-| SUPERBAL | super | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
+| SUPERDIN | super | +0%, no liq @1.6m | -36%, no liq @6.0m | -36%, no liq @15.8m | -36%, no liq @60.7m | – | no |
+| SUPERBAL | super | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | +0%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 124 s | SUPERDIN | Super Dino | super | price not recorded |  |  |  |  |
-| 414 s | SUPERBAL | Super Balloon | super | price not recorded |  |  |  |  |
+| 124 s | SUPERDIN | Super Dino | super | -98% | -98% | -98% | -98% | +70% (8 s) |
+| 414 s | SUPERBAL | Super Balloon | super | -91% | -91% | -91% | -91% | +0% (4 s) |
 
 ## @a1lon9 2026-12-18 02:00:36 UTC (post 2133744206216843615)
 > Recently, I published how the Callout Rewards algorithm works. Over the past couple of days, we've rolled out some further experimental chan
@@ -2607,7 +2607,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CALLOUT | callout, rewards | +0%, no liq @1.4m | -15%, no liq @5.8m | -15%, no liq @15.6m | – | – | no |
+| CALLOUT | callout, rewards | +0%, no liq @1.4m | -15%, no liq @5.8m | -15%, no liq @15.6m | -15%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2620,9 +2620,20 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| EA | accounts | +0%, no liq @1.5m | – | – | – | – | no |
+| EA | accounts | +0%, no liq @1.5m | -7%, no liq @5.9m | -7%, no liq @15.7m | -7%, no liq @60.7m | – | no |
+| SPACEX GIFT | spacex | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | – | – | no |
+| SPCXmas | shares | +0%, no liq @1.4m | -4%, no liq @5.8m | -4%, no liq @15.6m | – | – | no |
+| SPCXmas | shares | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.5m | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 180 s | EA | Elon Accounts | accounts | price not recorded |  |  |  |  |
+| 289 s | SPACEX GIFT | SpaceX Christmas | spacex | price not recorded |  |  |  |  |
+| 318 s | SPCXmas | space X shares | shares | price not recorded |  |  |  |  |
+| 326 s | SPCXmas | space X shares | shares | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-18 02:50:20 UTC (post 2133756720405221428)
+> 完全同意 https://t.co/EMdWzCIDNu
+
+No matching launch in the next 10 minutes.
 
