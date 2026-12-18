@@ -1,19 +1,20 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-18 19:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-18 20:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-293 post(s), 461 matching launch(es).
+296 post(s), 462 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-6 mention(s) in 4 post(s): 4 identified, 1 no traded pair, 1 not found.
+7 mention(s) in 5 post(s): 5 identified, 1 no traded pair, 1 not found.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | –, 1 missed | – | –, 1 missed | – | –, 1 missed | – |
 | @blknoiz06 | small | 1 | +0.00% / +0.00% (1) | -0.04% / -0.04% | -0.02% / -0.02% (1) | -0.04% / -0.04% | -0.10% / -0.10% (1) | +0.90% / +0.90% |
+| @Pumpfun | small | 1 | +0.29% / +0.29% (1) | +0.03% / +0.03% | +0.40% / +0.40% (1) | -0.24% / -0.24% | – | – |
 | @saylor | large | 1 | +0.03% / +0.03% (1) | +0.03% / +0.03% | -0.18% / -0.18% (1) | -0.18% / -0.18% | +0.15% / +0.15% (1) | +0.15% / +0.15% |
 | @saylor | small | 1 | +0.03% / +0.03% (1) | +0.03% / +0.03% | -0.33% / -0.33% (1) | -0.18% / -0.18% | -0.15% / -0.15% (1) | +0.15% / +0.15% |
 
@@ -21,6 +22,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 19:35 | @Pumpfun | $ANT | ANT (robinhood) | 13 | no | 2.3 min | +0.8% | +0.3% | +0.4% | – | – |
 | 2026-12-14 13:03 | @saylor | $STRC | no traded pair | 1 | – | – | – | – | – | – | – |
 | 2026-12-14 13:03 | @saylor | $MSTR | MSTR (robinhood) | 10 | no | 0.8 min | -0.8% | +0.0% | -0.3% | -0.1% | -2.3% |
 | 2026-12-14 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 0.8 min | -0.2% | +0.0% | -0.2% | +0.1% | -1.8% |
@@ -35,15 +37,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 11 | 0 | – | – |
-| @blknoiz06 | 49 | 32 | 32 other | 4065: 4065 per-account limit |
+| @blknoiz06 | 49 | 32 | 32 other | 4095: 4095 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 24 | 24 other | 4051: 4051 per-account limit |
-| @justinsuntron | 38 | 9 | 9 other | 1588: 1588 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 4081: 4081 per-account limit |
+| @justinsuntron | 38 | 9 | 9 other | 1618: 1618 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 38 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 14 | 2 | 2 other | – |
+| @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
+| @pumpfun | 16 | 2 | 2 other | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4647: 4647 per-account limit |
+| @toly | 48 | 37 | 37 other | 4677: 4677 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2812,4 +2814,27 @@ post_match flags (DexScreener, recording only):
 | 517 s | DUGA | MADE BY CURVEFINANCE | made | price not recorded |  |  |  |  |
 | 518 s | DUGA | MADE BY CURVEFINANCE | made | price not recorded |  |  |  |  |
 | 520 s | DUGA | MADE BY CURVEFINANCE | made | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-18 19:35:51 UTC (post 2134009769220571249)
+> Of the top 25 open perps positions on $ANT via Pumpfun, @Mudo9453 is the only trader who’s long. https://t.co/0rBiKY9I2X
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-18 19:35:53 UTC (post 2134009777592193429)
+> https://t.co/ujWJTQ67jw
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-18 20:22:45 UTC (post 2134021571207713042)
+> spx6900 isn't just going to be the largest crypto asset It's going to be the single largest asset in all markets.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| SPX6900 | spx6900 | +0%, no liq @2.0m | +0%, no liq @5.4m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | SPX6900 | spx6900 | spx6900 | price not recorded |  |  |  |  |
 
