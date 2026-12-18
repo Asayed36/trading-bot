@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-18 15:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-18 16:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-290 post(s), 418 matching launch(es).
+291 post(s), 436 matching launch(es).
 
 ## Ticker mentions
 
@@ -34,16 +34,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 10 | 0 | – | – |
+| @a1lon9 | 11 | 0 | – | – |
 | @blknoiz06 | 48 | 32 | 32 other | 3996: 3996 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 24 | 24 other | 3931: 3931 per-account limit |
-| @justinsuntron | 38 | 9 | 9 other | 1468: 1468 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3961: 3961 per-account limit |
+| @justinsuntron | 38 | 9 | 9 other | 1498: 1498 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 2 | 2 other | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4527: 4527 per-account limit |
+| @toly | 48 | 37 | 37 other | 4557: 4557 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2692,9 +2692,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| MEGA | mega, swarms | +0%, no liq @2.9m | +0%, no liq @5.1m | -0%, no liq @16.0m | – | – | no |
-| HYPERCAP | hyper | +0%, no liq @1.4m | -59%, no liq @5.8m | -59%, no liq @15.6m | – | – | no |
-| MOCHI | hyper | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.5m | – | – | no |
+| MEGA | mega, swarms | +0%, no liq @2.9m | +0%, no liq @5.1m | -0%, no liq @16.0m | -0%, no liq @61.0m | – | no |
+| HYPERCAP | hyper | +0%, no liq @1.4m | -59%, no liq @5.8m | -59%, no liq @15.6m | -59%, no liq @60.5m | – | no |
+| MOCHI | hyper | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.5m | +0%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2706,4 +2706,49 @@ post_match flags (DexScreener, recording only):
 | 300 s | MOCHI | Hyper Mochi | hyper | price not recorded |  |  |  |  |
 | 456 s | WORLDEGG | World Record Egg | world | price not recorded |  |  |  |  |
 | 509 s | MEW | Cat in a Dogs World | world | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-18 15:57:04 UTC (post 2133954709740535821)
+> I just downloaded the pump fun mobile app and I’ve not stopped crying because I genuinely can’t believe this is what my life could have felt
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| calm | calm, regulated | +0%, no liq @1.9m | +1%, no liq @5.2m | +3%, no liq @15.2m | – | – | no |
+| calm | calm, regulated | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.2m | – | – | no |
+| SIR | feel | missed | missed | missed | – | – | no |
+| calm | calm, regulated | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.0m | – | – | no |
+| BIGBRAIN | brain | missed | missed | missed | – | – | no |
+| GALAXY | brain | missed | missed | missed | – | – | no |
+| CAR | calm, regulated | +0%, no liq @1.7m | +0%, no liq @5.0m | -11%, no liq @16.0m | – | – | no |
+| car | calm, regulated | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.9m | – | – | no |
+| calm | calm | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.5m | – | – | no |
+| calm | calm, regulated | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @16.1m | – | – | no |
+| CAR | calm, regulated | +0%, no liq @1.5m | -0%, no liq @5.9m | -0%, no liq @15.8m | – | – | no |
+| CRYING | crying | missed | missed | missed | – | – | no |
+| CAR | calm, regulated | +0%, no liq @1.8m | -64%, no liq @5.1m | -68%, no liq @15.0m | – | – | no |
+| CAR | calm, regulated | missed | missed | missed | – | – | no |
+| CAR | calm, regulated | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.4m | – | – | no |
+| LMB | brain | +0%, no liq @1.4m | -32%, no liq @5.8m | -32%, no liq @15.7m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | Pumpfun | Pumpfun Changed My Life | life | price not recorded |  |  |  |  |
+| 21 s | calm | calm and regulated | calm, regulated | price not recorded |  |  |  |  |
+| 22 s | calm | calm and regulated | calm, regulated | price not recorded |  |  |  |  |
+| 29 s | SIR | Feel Like a Sir | feel | price not recorded |  |  |  |  |
+| 31 s | GALAXY | Galaxy Brain | brain | price not recorded |  |  |  |  |
+| 31 s | calm | calm and regulated | calm, regulated | price not recorded |  |  |  |  |
+| 31 s | BIGBRAIN | Big Brain | brain | price not recorded |  |  |  |  |
+| 33 s | Pumpfun | Pumpfun Changed My Life | life | price not recorded |  |  |  |  |
+| 35 s | CAR | calm and regulated | calm, regulated | price not recorded |  |  |  |  |
+| 41 s | car | calm and regulated | calm, regulated | price not recorded |  |  |  |  |
+| 68 s | calm | calm | calm | price not recorded |  |  |  |  |
+| 163 s | calm | calm and regulated | calm, regulated | price not recorded |  |  |  |  |
+| 311 s | CAR | Calm and regulated | calm, regulated | price not recorded |  |  |  |  |
+| 355 s | CRYING | Crying Cat | crying | price not recorded |  |  |  |  |
+| 492 s | CAR | Calm and Regulated | calm, regulated | price not recorded |  |  |  |  |
+| 496 s | CAR | Calm and Regulated | calm, regulated | price not recorded |  |  |  |  |
+| 532 s | CAR | Calm and Regulated | calm, regulated | price not recorded |  |  |  |  |
+| 584 s | LMB | Lime Moneyy Brain | brain | price not recorded |  |  |  |  |
 
