@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-18 14:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-18 15:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-289 post(s), 410 matching launch(es).
+290 post(s), 418 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,13 +37,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 48 | 32 | 32 other | 3996: 3996 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 24 | 24 other | 3901: 3901 per-account limit |
-| @justinsuntron | 38 | 9 | 9 other | 1438: 1438 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3931: 3931 per-account limit |
+| @justinsuntron | 38 | 9 | 9 other | 1468: 1468 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 2 | 2 other | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4497: 4497 per-account limit |
+| @toly | 48 | 37 | 37 other | 4527: 4527 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2684,4 +2684,26 @@ post_match flags (DexScreener, recording only):
 | 2 s | 1000x | 1,000x | 000x | price not recorded |  |  |  |  |
 | 4 s | 1,000X | 1,000X | 000x | -35% | -36% | -35% | -35% | +0% (1 s) |
 | 43 s | EPIC | EpicCoin | epic | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-18 14:32:04 UTC (post 2133933317359583422)
+> Mega Swarms of 300 IQ AI agents flooding the world will cause Fee Compression across most products and industry, *ESPECIALLY* Digital ones. 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| MEGA | mega, swarms | +0%, no liq @2.9m | +0%, no liq @5.1m | -0%, no liq @16.0m | – | – | no |
+| HYPERCAP | hyper | +0%, no liq @1.4m | -59%, no liq @5.8m | -59%, no liq @15.6m | – | – | no |
+| MOCHI | hyper | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | MEGA | Mega Swarms | mega, swarms | price not recorded |  |  |  |  |
+| 219 s | WORLDEGG | World Record Egg | world | price not recorded |  |  |  |  |
+| 260 s | CHRISTMA | Christmas World | world | price not recorded |  |  |  |  |
+| 271 s | MEW | Cat in a Dogs World | world | price not recorded |  |  |  |  |
+| 294 s | HYPERCAP | Hyper Capybara | hyper | price not recorded |  |  |  |  |
+| 300 s | MOCHI | Hyper Mochi | hyper | price not recorded |  |  |  |  |
+| 456 s | WORLDEGG | World Record Egg | world | price not recorded |  |  |  |  |
+| 509 s | MEW | Cat in a Dogs World | world | price not recorded |  |  |  |  |
 
