@@ -110,34 +110,16 @@
     "0xa7a7c2f7cea8f9bb3b5b85802f0cd844fa9b7586"
   ],
   "running_total_pnl_usd": -341.19861901705434,
-  "watch": {
-    "0x689c63305e22839505fbde6a19d440375062b7052ede6a8b200ef5e01b17a4d9": {
-      "pool": "0x689c63305e22839505fbde6a19d440375062b7052ede6a8b200ef5e01b17a4d9",
-      "dex": "uniswap-pools-trade",
-      "token": "0x93bd53910ea164579d8fb19e2066d415d6432513",
-      "name": "WOOF",
-      "title": "OllieIACF",
-      "created": "2026-12-18T06:27:17Z",
-      "liquidity_usd": 3587.9545,
-      "market_cap_usd": 3588.000776
-    }
-  },
-  "checked": {
-    "0x689c63305e22839505fbde6a19d440375062b7052ede6a8b200ef5e01b17a4d9": {
-      "at": "2026-12-18T12:11:39.196886+00:00",
-      "passed": false,
-      "failed": [
-        "Liquidity"
-      ]
-    }
-  },
+  "watch": {},
+  "checked": {},
   "sources": {
     "geckoterminal": {
-      "calls": 2,
-      "errors": 0,
-      "rate_limited": 0,
+      "calls": 3,
+      "errors": 2,
+      "rate_limited": 2,
+      "error": "api.geckoterminal.com said 'too many requests' (HTTP 429)",
       "ok": true,
-      "at": "2026-12-18T12:21:25.969232+00:00",
+      "at": "2026-12-18T12:31:29.930807+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -161,7 +143,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-18T12:21:25.969232+00:00",
+      "at": "2026-12-18T12:31:29.930807+00:00",
       "used_this_run": true
     }
   },
@@ -344,14 +326,14 @@
       "graduated": "2026-12-18T06:27:17Z",
       "symbol": "WOOF",
       "title": "OllieIACF",
-      "seen": "2026-12-18T12:21:25.969232+00:00",
+      "seen": "2026-12-18T12:31:29.930807+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 3605.8159,
+      "liquidity_usd": 3601.1815,
       "market_cap_usd": 3588.000776
     }
   },
   "graduations": {
-    "at": "2026-12-18T12:21:25.969232+00:00",
+    "at": "2026-12-18T12:31:29.930807+00:00",
     "hours": 24,
     "seen": {
       "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": "2026-12-17T13:35:04.088400+00:00",
@@ -361,7 +343,7 @@
       "0x3ddeea73a656cb789d5cd70f292071b14e9d8579",
       "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc"
     ],
-    "scanned_to": 141116894,
+    "scanned_to": 141122523,
     "complete": true
   },
   "issues_to_close": [],
@@ -485,9 +467,9 @@
       0
     ],
     "2026-12-18 12:00": [
-      3,
-      0,
-      0
+      4,
+      1,
+      1
     ]
   }
 }
