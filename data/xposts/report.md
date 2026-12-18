@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-18 00:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-18 01:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-277 post(s), 388 matching launch(es).
+280 post(s), 394 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,9 +36,9 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 9 | 0 | – | – |
 | @blknoiz06 | 46 | 32 | 32 other | 3996: 3996 per-account limit |
-| @cz_binance | 17 | 0 | – | 2: 2 X error or pause |
+| @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
 | @elonmusk | 45 | 24 | 24 other | 3539: 3539 per-account limit |
-| @justinsuntron | 36 | 9 | 9 other | 1090: 1090 per-account limit |
+| @justinsuntron | 37 | 9 | 9 other | 1090: 1090 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 2 | 2 other | – |
@@ -2532,4 +2532,43 @@ No matching launch in the next 10 minutes.
 > Yes https://t.co/aR9rbpfpTN
 
 No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-18 00:53:55 UTC (post 2133727424198394032)
+> This is false news and classic narrative framing. I don't hold stablcoins/fiat for long term. I converted USD1 I received to other assets a 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| NARRATIVE | narrative | +0%, no liq @1.0m | -64%, no liq @5.5m | -68%, no liq @15.4m | – | – | no |
+| NARRATIVE | narrative | +0%, no liq @1.3m | -0%, no liq @5.8m | -0%, no liq @15.7m | – | – | no |
+| DON | don | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
+| CatAlone | long | +0%, no liq @2.1m | +30%, no liq @5.3m | +40%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 89 s | NARRATIVE | Narrative Coin | narrative | price not recorded |  |  |  |  |
+| 140 s | NARRATIVE | Narrative Coin | narrative | price not recorded |  |  |  |  |
+| 408 s | DON | Dont fall | don | price not recorded |  |  |  |  |
+| 433 s | CatAlone | Long time | long | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-18 00:54:48 UTC (post 2133727648056840367)
+> Don't fall for narratives. They want your crypto.
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 355 s | DON | Dont fall | don, fall | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-18 01:00:40 UTC (post 2133729122702807528)
+> Had a great conversation with @KevinWSHPod about building TRON, the future of crypto, and a few memorable stories along the way, Watch below
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| SLIPPAGE | watch | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 213 s | SLIPPAGE | WATCH YOUR | watch | price not recorded |  |  |  |  |
 
