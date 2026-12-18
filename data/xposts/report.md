@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-18 07:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-18 08:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 287 post(s), 407 matching launch(es).
 
@@ -37,13 +37,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 47 | 32 | 32 other | 3996: 3996 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 24 | 24 other | 3691: 3691 per-account limit |
-| @justinsuntron | 38 | 9 | 9 other | 1228: 1228 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3721: 3721 per-account limit |
+| @justinsuntron | 38 | 9 | 9 other | 1258: 1258 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 2 | 2 other | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4287: 4287 per-account limit |
+| @toly | 48 | 37 | 37 other | 4317: 4317 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2649,11 +2649,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| madness | madness | missed | +0%, no liq @5.3m | – | – | – | no |
-| MADNESS | madness | missed | +0%, no liq @5.3m | – | – | – | no |
-| MADNESS | madness | +0%, no liq @3.0m | -2%, no liq @5.2m | – | – | – | no |
-| MADNESS | madness | +0%, no liq @1.1m | -2%, no liq @5.5m | – | – | – | no |
-| Callout | little | – | – | – | – | – | no |
+| madness | madness | missed | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.0m | – | no |
+| MADNESS | madness | missed | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.0m | – | no |
+| MADNESS | madness | +0%, no liq @3.0m | -2%, no liq @5.2m | -2%, no liq @15.0m | -2%, no liq @61.0m | – | no |
+| MADNESS | madness | +0%, no liq @1.1m | -2%, no liq @5.5m | -2%, no liq @15.4m | -2%, no liq @60.2m | – | no |
+| Callout | little | +0%, no liq @1.4m | +425%, no liq @5.8m | +197%, no liq @15.6m | +32%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
