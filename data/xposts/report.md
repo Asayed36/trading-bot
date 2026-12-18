@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-18 01:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-18 02:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-280 post(s), 394 matching launch(es).
+284 post(s), 399 matching launch(es).
 
 ## Ticker mentions
 
@@ -34,10 +34,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 9 | 0 | – | – |
+| @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 46 | 32 | 32 other | 3996: 3996 per-account limit |
 | @cz_binance | 19 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 45 | 24 | 24 other | 3539: 3539 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3541: 3541 per-account limit |
 | @justinsuntron | 37 | 9 | 9 other | 1090: 1090 per-account limit |
 | @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
@@ -2540,17 +2540,17 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| NARRATIVE | narrative | +0%, no liq @1.0m | -64%, no liq @5.5m | -68%, no liq @15.4m | – | – | no |
-| NARRATIVE | narrative | +0%, no liq @1.3m | -0%, no liq @5.8m | -0%, no liq @15.7m | – | – | no |
-| DON | don | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| CatAlone | long | +0%, no liq @2.1m | +30%, no liq @5.3m | +40%, no liq @15.2m | – | – | no |
+| NARRATIVE | narrative | +0%, no liq @1.0m | -64%, no liq @5.5m | -68%, no liq @15.4m | -68%, no liq @60.2m | – | no |
+| NARRATIVE | narrative | +0%, no liq @1.3m | -0%, no liq @5.8m | -0%, no liq @15.7m | -0%, no liq @60.5m | – | no |
+| DON | don | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | -3%, no liq @60.4m | – | no |
+| CatAlone | long | +0%, no liq @2.1m | +30%, no liq @5.3m | +40%, no liq @15.2m | +40%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 89 s | NARRATIVE | Narrative Coin | narrative | price not recorded |  |  |  |  |
 | 140 s | NARRATIVE | Narrative Coin | narrative | price not recorded |  |  |  |  |
 | 408 s | DON | Dont fall | don | price not recorded |  |  |  |  |
-| 433 s | CatAlone | Long time | long | price not recorded |  |  |  |  |
+| 433 s | CatAlone | Long time | long | -89% | -74% | -83% | -83% | +86% (0 s) |
 
 ## @cz_binance 2026-12-18 00:54:48 UTC (post 2133727648056840367)
 > Don't fall for narratives. They want your crypto.
@@ -2566,9 +2566,63 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| SLIPPAGE | watch | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | – | – | no |
+| SLIPPAGE | watch | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | -6%, no liq @60.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 213 s | SLIPPAGE | WATCH YOUR | watch | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-18 01:57:09 UTC (post 2133743338071212488)
+> Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model. Grok 1.8T, which is loo
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| 1.7T | grok | +0%, no liq @1.7m | -8%, no liq @6.0m | -16%, no liq @15.8m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | 1.7T | Grok 1.7T | grok | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-18 01:58:29 UTC (post 2133743674165182500)
+> Starship Super Heavy on the new launchpad at the Cape in Florida https://t.co/3ZJ0yNaCBx
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| SUPERDIN | super | +0%, no liq @1.6m | -36%, no liq @6.0m | -36%, no liq @15.8m | – | – | no |
+| SUPERBAL | super | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 124 s | SUPERDIN | Super Dino | super | price not recorded |  |  |  |  |
+| 414 s | SUPERBAL | Super Balloon | super | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-18 02:00:36 UTC (post 2133744206216843615)
+> Recently, I published how the Callout Rewards algorithm works. Over the past couple of days, we've rolled out some further experimental chan
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CALLOUT | callout, rewards | +0%, no liq @1.4m | -15%, no liq @5.8m | -15%, no liq @15.6m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 10 s | CALLOUT | Callout Rewards | callout, rewards | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-18 02:22:47 UTC (post 2133749787044540649)
+> SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts https://t.co/kmXTqadRHo
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| EA | accounts | +0%, no liq @1.5m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 180 s | EA | Elon Accounts | accounts | price not recorded |  |  |  |  |
 
