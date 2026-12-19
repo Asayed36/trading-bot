@@ -164,15 +164,23 @@
       "failed": [
         "Liquidity"
       ]
+    },
+    "0xa8b4fc9102f6132d0dbcb9e960b5a5bf0df71c6e6cbc92844edd155a12ce4b85": {
+      "at": "2026-12-19T07:01:33.931537+00:00",
+      "passed": false,
+      "failed": [
+        "Liquidity"
+      ]
     }
   },
   "sources": {
     "geckoterminal": {
       "calls": 2,
-      "errors": 0,
-      "rate_limited": 0,
-      "ok": true,
-      "at": "2026-12-19T06:51:27.917826+00:00",
+      "errors": 2,
+      "rate_limited": 2,
+      "error": "api.geckoterminal.com said 'too many requests' (HTTP 429)",
+      "ok": false,
+      "at": "2026-12-19T07:01:33.931537+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -180,8 +188,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-19T06:41:46.887919+00:00",
-      "used_this_run": false
+      "at": "2026-12-19T07:01:33.931537+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
@@ -196,14 +204,14 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-19T06:51:27.917826+00:00",
+      "at": "2026-12-19T07:01:33.931537+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x19f544dbaa38e45f1bfad9327e8b1abf5499f6737dbf4d894f2bc59a02aa53eb": "FAIL|More buys than sells (1h): 0 buys vs 0 sells",
     "0xd4bb8fc36724fd996f51c3c7dc6d0d7a42f52212bd4f1952bb7a7c2313354ba3": "PASS|",
-    "0xc92d76928adb2c9052cc3b1c8f4ae3feb6195219ece80e01d5fc9fef0d2799cd": "FAIL|Liquidity: $3,906 (need $5,000+ on Pools.trade)"
+    "0xc92d76928adb2c9052cc3b1c8f4ae3feb6195219ece80e01d5fc9fef0d2799cd": "FAIL|Liquidity: $3,906 (need $5,000+ on Pools.trade)",
+    "0xa8b4fc9102f6132d0dbcb9e960b5a5bf0df71c6e6cbc92844edd155a12ce4b85": "FAIL|Liquidity: $3,961 (need $5,000+ on Pools.trade)"
   },
   "launchpad_tokens": {
     "0x8d059b48950dc9f9b7a21648cd390ecd023b7de7": {
@@ -367,7 +375,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-19T06:51:27.917826+00:00",
+    "at": "2026-12-19T07:01:33.931537+00:00",
     "hours": 24,
     "seen": {
       "0xcbb54563ff20ed3be02ebc2d8a5bcb76145fcfe7": "2026-12-19T00:50:14.889200+00:00",
@@ -377,7 +385,7 @@
       "0x6ceda95ef5af9e5b3c8ea082c634b5d0f3f68e46",
       "0xcbb54563ff20ed3be02ebc2d8a5bcb76145fcfe7"
     ],
-    "scanned_to": 141738712,
+    "scanned_to": 141743668,
     "complete": true
   },
   "issues_to_close": [],
@@ -385,11 +393,6 @@
     "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": "2026-12-17T13:41:46.472466+00:00"
   },
   "gecko_hours": {
-    "2026-12-18 07:00": [
-      6,
-      0,
-      0
-    ],
     "2026-12-18 08:00": [
       6,
       0,
@@ -504,6 +507,11 @@
       6,
       0,
       0
+    ],
+    "2026-12-19 07:00": [
+      1,
+      1,
+      1
     ]
   }
 }
