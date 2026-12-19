@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-19 20:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-19 21:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-296 post(s), 483 matching launch(es).
+298 post(s), 483 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,13 +39,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 46 | 30 | 30 other | 3484: 3484 per-account limit |
 | @cz_binance | 20 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 23 | 23 other | 4229: 4229 per-account limit |
-| @justinsuntron | 40 | 14 | 14 other | 2157: 2157 per-account limit |
-| @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
+| @elonmusk | 48 | 23 | 23 other | 4259: 4259 per-account limit |
+| @justinsuntron | 40 | 14 | 14 other | 2187: 2187 per-account limit |
+| @mrbeast | 17 | 0 | – | 143: 143 per-account limit |
+| @muststopmurad | 38 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4657: 4657 per-account limit |
+| @toly | 48 | 38 | 38 other | 4687: 4687 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2858,4 +2858,14 @@ post_match flags (DexScreener, recording only):
 | 96 s | WALLET | Wallet Hypergamy | wallet | price not recorded |  |  |  |  |
 | 127 s | ONE | One app for every trade | every | price not recorded |  |  |  |  |
 | 133 s | ONE | One app for every trade | every | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-19 20:29:34 UTC (post 2134385674522689916)
+> The most important interview I’ve done in all of 2026. https://t.co/pCyLhjAI9C
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-19 21:02:27 UTC (post 2134393949469253958)
+> Look at the reviews for the new season of Beast Games compared to the first two! So grateful for the positive reviews. I love hearing and ap
+
+No matching launch in the next 10 minutes.
 
