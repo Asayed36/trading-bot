@@ -1,28 +1,28 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-19 17:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-19 18:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-292 post(s), 470 matching launch(es).
+294 post(s), 479 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-8 mention(s) in 5 post(s): 4 identified, 1 no traded pair, 1 not found, 2 pending.
+8 mention(s) in 5 post(s): 5 identified, 2 no traded pair, 1 not found.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | –, 1 missed | – | –, 1 missed | – | –, 1 missed | – |
 | @Pumpfun | small | 1 | +0.29% / +0.29% (1) | +0.03% / +0.03% | +0.40% / +0.40% (1) | -0.24% / -0.24% | +1.80% / +1.80% (1) | -0.21% / -0.21% |
 | @saylor | large | 1 | +0.03% / +0.03% (1) | +0.03% / +0.03% | -0.18% / -0.18% (1) | -0.18% / -0.18% | +0.15% / +0.15% (1) | +0.15% / +0.15% |
-| @saylor | small | 1 | +0.03% / +0.03% (1) | +0.03% / +0.03% | -0.33% / -0.33% (1) | -0.18% / -0.18% | -0.15% / -0.15% (1) | +0.15% / +0.15% |
+| @saylor | small | 2 | -0.06% / -0.06% (2) | +0.00% / +0.00% | -0.24% / -0.24% (2) | -0.12% / -0.12% | -0.15% / -0.15% (2) | +0.09% / +0.09% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-19 17:27 | @saylor | $STRC | pending | – | – | – | – | – | – | – | – |
-| 2026-12-19 17:27 | @saylor | $SGOV | pending | – | – | – | – | – | – | – | – |
+| 2026-12-19 17:27 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
+| 2026-12-19 17:27 | @saylor | $SGOV | SGOV (robinhood) | 1 | no | 0.8 min | – | -0.2% | -0.2% | -0.2% | – |
 | 2026-12-18 19:35 | @Pumpfun | $ANT | ANT (robinhood) | 13 | no | 2.3 min | +0.8% | +0.3% | +0.4% | +1.8% | – |
 | 2026-12-14 13:03 | @saylor | $STRC | no traded pair | 1 | – | – | – | – | – | – | – |
 | 2026-12-14 13:03 | @saylor | $MSTR | MSTR (robinhood) | 10 | no | 0.8 min | -0.8% | +0.0% | -0.3% | -0.1% | -2.3% |
@@ -36,16 +36,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 10 | 0 | – | – |
+| @a1lon9 | 11 | 0 | – | – |
 | @blknoiz06 | 46 | 30 | 30 other | 3484: 3484 per-account limit |
 | @cz_binance | 20 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 23 | 23 other | 4139: 4139 per-account limit |
-| @justinsuntron | 40 | 14 | 14 other | 2067: 2067 per-account limit |
+| @elonmusk | 48 | 23 | 23 other | 4169: 4169 per-account limit |
+| @justinsuntron | 40 | 14 | 14 other | 2097: 2097 per-account limit |
 | @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 12 | 0 | – | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4567: 4567 per-account limit |
+| @toly | 48 | 38 | 38 other | 4597: 4597 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2788,7 +2788,46 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Stretch | stretch | – | – | – | – | – | no |
+| Stretch | stretch | +0%, no liq @1.8m | +0%, no liq @5.1m | -0%, no liq @16.0m | – | – | no |
 
-No matching launch in the next 10 minutes.
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 6 s | Stretch | Stretch | stretch | price not recorded |  |  |  |  |
+| 289 s | 18+ | 18 next | next | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-19 17:48:50 UTC (post 2134345222871994635)
+> Pretty insane to watch @Cupseyy and @sernimazaki swap first place 28 times during the $1M Christmas Comp, AND they're both up over $110,000 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CC | christmas, comp | +0%, no liq @2.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
+| myc | christmas | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.4m | – | – | no |
+| myc | christmas | +0%, no liq @1.4m | -60%, no liq @5.8m | -60%, no liq @15.8m | – | – | no |
+| myc | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.3m | – | – | no |
+| Miracle | christmas | +0%, no liq @2.2m | +0%, no liq @5.5m | -0%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | CC | $1M Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
+| 210 s | myc | merry Christmas | christmas | price not recorded |  |  |  |  |
+| 255 s | myc | merry Christmas | christmas | price not recorded |  |  |  |  |
+| 284 s | myc | merry Christmas | christmas | price not recorded |  |  |  |  |
+| 471 s | Miracle | The Christmas Miracle | christmas | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-19 17:53:29 UTC (post 2134346396274663679)
+> Patient Holders will inherit the earth.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PH | holders, patient | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.3m | – | – | no |
+| BE | patient | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | PH | Patient Holders | holders, patient | price not recorded |  |  |  |  |
+| 29 s | BE | just be patient | patient | price not recorded |  |  |  |  |
 
