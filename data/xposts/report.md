@@ -1,14 +1,14 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-19 16:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-19 17:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-291 post(s), 470 matching launch(es).
+292 post(s), 470 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-6 mention(s) in 4 post(s): 4 identified, 1 no traded pair, 1 not found.
+8 mention(s) in 5 post(s): 4 identified, 1 no traded pair, 1 not found, 2 pending.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
@@ -21,6 +21,8 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-19 17:27 | @saylor | $STRC | pending | – | – | – | – | – | – | – | – |
+| 2026-12-19 17:27 | @saylor | $SGOV | pending | – | – | – | – | – | – | – | – |
 | 2026-12-18 19:35 | @Pumpfun | $ANT | ANT (robinhood) | 13 | no | 2.3 min | +0.8% | +0.3% | +0.4% | +1.8% | – |
 | 2026-12-14 13:03 | @saylor | $STRC | no traded pair | 1 | – | – | – | – | – | – | – |
 | 2026-12-14 13:03 | @saylor | $MSTR | MSTR (robinhood) | 10 | no | 0.8 min | -0.8% | +0.0% | -0.3% | -0.1% | -2.3% |
@@ -37,13 +39,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 46 | 30 | 30 other | 3484: 3484 per-account limit |
 | @cz_binance | 20 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 23 | 23 other | 4109: 4109 per-account limit |
-| @justinsuntron | 40 | 14 | 14 other | 2037: 2037 per-account limit |
+| @elonmusk | 48 | 23 | 23 other | 4139: 4139 per-account limit |
+| @justinsuntron | 40 | 14 | 14 other | 2067: 2067 per-account limit |
 | @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 12 | 0 | – | – |
-| @saylor | 9 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4537: 4537 per-account limit |
+| @saylor | 10 | 0 | – | – |
+| @toly | 48 | 38 | 38 other | 4567: 4567 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2778,4 +2780,15 @@ post_match flags (DexScreener, recording only):
 | 366 s | att | attention | attention | price not recorded |  |  |  |  |
 | 395 s | att | attention | attention | price not recorded |  |  |  |  |
 | 569 s | john pork | jonh pork officiel coins | coins | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-19 17:27:27 UTC (post 2134339841882042787)
+> Stretch ($STRC) returned 9% over the past year, including dividends, and outperformed all seven ETFs in this comparison. The next closest wa
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Stretch | stretch | – | – | – | – | – | no |
+
+No matching launch in the next 10 minutes.
 
