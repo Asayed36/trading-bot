@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-19 18:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-19 19:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-294 post(s), 479 matching launch(es).
+296 post(s), 483 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,16 +36,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 11 | 0 | – | – |
+| @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 46 | 30 | 30 other | 3484: 3484 per-account limit |
 | @cz_binance | 20 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 23 | 23 other | 4169: 4169 per-account limit |
-| @justinsuntron | 40 | 14 | 14 other | 2097: 2097 per-account limit |
+| @elonmusk | 48 | 23 | 23 other | 4199: 4199 per-account limit |
+| @justinsuntron | 40 | 14 | 14 other | 2127: 2127 per-account limit |
 | @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 12 | 0 | – | – |
+| @pumpfun | 13 | 0 | – | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4597: 4597 per-account limit |
+| @toly | 48 | 38 | 38 other | 4627: 4627 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2788,7 +2788,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Stretch | stretch | +0%, no liq @1.8m | +0%, no liq @5.1m | -0%, no liq @16.0m | – | – | no |
+| Stretch | stretch | +0%, no liq @1.8m | +0%, no liq @5.1m | -0%, no liq @16.0m | -0%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2802,11 +2802,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CC | christmas, comp | +0%, no liq @2.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
-| myc | christmas | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.4m | – | – | no |
-| myc | christmas | +0%, no liq @1.4m | -60%, no liq @5.8m | -60%, no liq @15.8m | – | – | no |
-| myc | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.3m | – | – | no |
-| Miracle | christmas | +0%, no liq @2.2m | +0%, no liq @5.5m | -0%, no liq @15.4m | – | – | no |
+| CC | christmas, comp | +0%, no liq @2.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | -0%, no liq @60.5m | – | no |
+| myc | christmas | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.4m | +0%, no liq @60.4m | – | no |
+| myc | christmas | +0%, no liq @1.4m | -60%, no liq @5.8m | -60%, no liq @15.8m | -60%, no liq @60.7m | – | no |
+| myc | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.3m | +0%, no liq @60.2m | – | no |
+| Miracle | christmas | +0%, no liq @2.2m | +0%, no liq @5.5m | -0%, no liq @15.4m | -2%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2823,11 +2823,39 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PH | holders, patient | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.3m | – | – | no |
-| BE | patient | missed | missed | missed | – | – | no |
+| PH | holders, patient | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.3m | +0%, no liq @60.3m | – | no |
+| BE | patient | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 4 s | PH | Patient Holders | holders, patient | price not recorded |  |  |  |  |
 | 29 s | BE | just be patient | patient | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-19 18:45:40 UTC (post 2134359526828597412)
+> New: Bulk import up to 1,000 tracked wallets at once &amp; get alerts when they trade. More insights, more edge, more winning. Only on Pumpf
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| 1000 | wallets | missed | +0%, no liq @5.9m | +0%, no liq @15.8m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 1 s | 1000 | 1000 wallets and a dream | wallets | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-19 19:19:23 UTC (post 2134368011679326324)
+> Huge point of friction addressed for terminal traders who needed far more insights on the go without needing to manually label every wallet 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| WALLET | wallet | +0%, no liq @1.3m | -12%, no liq @5.7m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 96 s | WALLET | Wallet Hypergamy | wallet | price not recorded |  |  |  |  |
+| 127 s | ONE | One app for every trade | every | price not recorded |  |  |  |  |
+| 133 s | ONE | One app for every trade | every | price not recorded |  |  |  |  |
 
