@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-19 00:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-19 01:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-281 post(s), 449 matching launch(es).
+283 post(s), 454 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,7 +37,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 46 | 30 | 30 other | 3484: 3484 per-account limit |
 | @cz_binance | 18 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 45 | 23 | 23 other | 3665: 3665 per-account limit |
+| @elonmusk | 47 | 23 | 23 other | 3665: 3665 per-account limit |
 | @justinsuntron | 39 | 14 | 14 other | 1723: 1723 per-account limit |
 | @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
@@ -2650,4 +2650,30 @@ No matching launch in the next 10 minutes.
 > 👀 https://t.co/leWfes8db7
 
 No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-19 01:11:03 UTC (post 2134094124638928985)
+> Tesla self-driving is incredible https://t.co/Cg3m8fNUv6
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-19 01:11:47 UTC (post 2134094308823159053)
+> Creator monetization is getting better https://t.co/zCWiaPyCqw
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CREATORMON | creator, monetization | missed | missed | – | – | – | no |
+| CREATOR | creator | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | – | – | no |
+| GETPAID | getting | +0%, no liq @1.0m | +179%, no liq @5.3m | – | – | – | no |
+| GETPAID | getting | +0%, no liq @1.1m | +23%, no liq @5.4m | – | – | – | no |
+| GETPAID | getting | +0%, no liq @1.5m | +0%, no liq @5.9m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 6 s | CREATORMON | Creator Monetization | creator, monetization | price not recorded |  |  |  |  |
+| 9 s | CREATOR | Creator Coin | creator | price not recorded |  |  |  |  |
+| 436 s | GETPAID | You guys are getting paid? | getting | price not recorded |  |  |  |  |
+| 497 s | GETPAID | You guys are getting paid? | getting | price not recorded |  |  |  |  |
+| 535 s | GETPAID | You guys are getting paid? | getting | price not recorded |  |  |  |  |
 
