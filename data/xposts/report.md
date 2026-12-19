@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-19 05:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-19 06:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-288 post(s), 458 matching launch(es).
+289 post(s), 458 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,13 +37,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 46 | 30 | 30 other | 3484: 3484 per-account limit |
 | @cz_binance | 20 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 23 | 23 other | 3779: 3779 per-account limit |
-| @justinsuntron | 39 | 14 | 14 other | 1723: 1723 per-account limit |
+| @elonmusk | 48 | 23 | 23 other | 3809: 3809 per-account limit |
+| @justinsuntron | 40 | 14 | 14 other | 1737: 1737 per-account limit |
 | @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 12 | 0 | – | – |
 | @saylor | 9 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4207: 4207 per-account limit |
+| @toly | 48 | 38 | 38 other | 4237: 4237 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2707,8 +2707,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| YUPSAID | said | missed | missed | missed | – | – | no |
-| HYSTDB | before | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+| YUPSAID | said | missed | missed | missed | missed | – | no |
+| HYSTDB | before | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | +0%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2722,9 +2722,14 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GOOPER | head | +0%, no liq @1.2m | -24%, no liq @5.6m | -24%, no liq @15.4m | – | – | no |
+| GOOPER | head | +0%, no liq @1.2m | -24%, no liq @5.6m | -24%, no liq @15.4m | -24%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 150 s | GOOPER | GOOP HEAD | head | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-19 05:58:30 UTC (post 2134166464840261821)
+> .@MetaMask on JustLend. https://t.co/3naswj1uUY
+
+No matching launch in the next 10 minutes.
 
