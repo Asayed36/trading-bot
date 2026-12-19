@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-19 15:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-19 16:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 291 post(s), 470 matching launch(es).
 
@@ -37,13 +37,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 46 | 30 | 30 other | 3484: 3484 per-account limit |
 | @cz_binance | 20 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 23 | 23 other | 4079: 4079 per-account limit |
-| @justinsuntron | 40 | 14 | 14 other | 2007: 2007 per-account limit |
+| @elonmusk | 48 | 23 | 23 other | 4109: 4109 per-account limit |
+| @justinsuntron | 40 | 14 | 14 other | 2037: 2037 per-account limit |
 | @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 12 | 0 | – | – |
 | @saylor | 9 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4507: 4507 per-account limit |
+| @toly | 48 | 38 | 38 other | 4537: 4537 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2761,13 +2761,13 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Bull | bull | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
-| bull | bull | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | – | – | no |
-| KimchiBull | bull | missed | missed | missed | – | – | no |
-| att | attention | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | – | – | no |
-| att | attention | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.1m | – | – | no |
-| att | attention | +0%, no liq @1.3m | +117%, no liq @5.7m | -44%, no liq @15.6m | – | – | no |
-| john pork | coins | +0%, no liq @1.7m | -0%, no liq @5.0m | -0%, no liq @15.9m | – | – | no |
+| Bull | bull | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.4m | -0%, no liq @60.5m | – | no |
+| bull | bull | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | +0%, no liq @60.6m | – | no |
+| KimchiBull | bull | missed | missed | missed | missed | – | no |
+| att | attention | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.1m | +0%, no liq @60.0m | – | no |
+| att | attention | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.1m | +0%, no liq @61.1m | – | no |
+| att | attention | +0%, no liq @1.3m | +117%, no liq @5.7m | -44%, no liq @15.6m | -16%, no liq @60.6m | – | no |
+| john pork | coins | +0%, no liq @1.7m | -0%, no liq @5.0m | -0%, no liq @15.9m | -0%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
