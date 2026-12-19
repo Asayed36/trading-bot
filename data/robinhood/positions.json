@@ -134,11 +134,16 @@
   },
   "checked": {
     "0x19f544dbaa38e45f1bfad9327e8b1abf5499f6737dbf4d894f2bc59a02aa53eb": {
-      "at": "2026-12-19T01:21:26.211903+00:00",
+      "at": "2026-12-19T02:21:27.792003+00:00",
       "passed": false,
       "failed": [
         "More buys than sells (1h)"
       ]
+    },
+    "0xd4bb8fc36724fd996f51c3c7dc6d0d7a42f52212bd4f1952bb7a7c2313354ba3": {
+      "at": "2026-12-19T02:21:27.792003+00:00",
+      "passed": true,
+      "failed": []
     }
   },
   "sources": {
@@ -147,7 +152,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-19T02:11:25.860721+00:00",
+      "at": "2026-12-19T02:21:27.792003+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -155,28 +160,30 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-19T01:21:26.211903+00:00",
-      "used_this_run": false
+      "at": "2026-12-19T02:21:27.792003+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-17T17:11:35.804911+00:00",
-      "used_this_run": false
+      "at": "2026-12-19T02:21:27.792003+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
-      "errors": 0,
-      "rate_limited": 0,
+      "calls": 14,
+      "errors": 5,
+      "rate_limited": 1,
+      "error": "Robinhood Chain RPC: {'code': -32000, 'message': 'logs matched by query exceeds limit of 10000'}",
       "ok": true,
-      "at": "2026-12-19T02:11:25.860721+00:00",
+      "at": "2026-12-19T02:21:27.792003+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x19f544dbaa38e45f1bfad9327e8b1abf5499f6737dbf4d894f2bc59a02aa53eb": "FAIL|More buys than sells (1h): 5 buys vs 15 sells"
+    "0x19f544dbaa38e45f1bfad9327e8b1abf5499f6737dbf4d894f2bc59a02aa53eb": "FAIL|More buys than sells (1h): 0 buys vs 1 sells",
+    "0xd4bb8fc36724fd996f51c3c7dc6d0d7a42f52212bd4f1952bb7a7c2313354ba3": "PASS|"
   },
   "launchpad_tokens": {
     "0x985f18675d7c5f979154952025e6e23b46b4294f": {
@@ -294,9 +301,9 @@
       "graduated": "2026-12-18T06:27:17Z",
       "symbol": "WOOF",
       "title": "OllieIACF",
-      "seen": "2026-12-19T02:11:25.860721+00:00",
+      "seen": "2026-12-19T02:21:27.792003+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 3917.801,
+      "liquidity_usd": 3915.4212,
       "market_cap_usd": 3588.000776
     },
     "0xcbb54563ff20ed3be02ebc2d8a5bcb76145fcfe7": {
@@ -321,7 +328,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-19T02:11:25.860721+00:00",
+    "at": "2026-12-19T02:21:27.792003+00:00",
     "hours": 24,
     "seen": {
       "0xcbb54563ff20ed3be02ebc2d8a5bcb76145fcfe7": "2026-12-19T00:50:14.889200+00:00",
@@ -331,7 +338,7 @@
       "0x6ceda95ef5af9e5b3c8ea082c634b5d0f3f68e46",
       "0xcbb54563ff20ed3be02ebc2d8a5bcb76145fcfe7"
     ],
-    "scanned_to": 141591871,
+    "scanned_to": 141597397,
     "complete": true
   },
   "issues_to_close": [],
@@ -455,7 +462,7 @@
       0
     ],
     "2026-12-19 02:00": [
-      2,
+      3,
       0,
       0
     ]
