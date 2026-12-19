@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-19 11:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-19 12:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-289 post(s), 458 matching launch(es).
+290 post(s), 462 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,13 +37,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | – |
 | @blknoiz06 | 46 | 30 | 30 other | 3484: 3484 per-account limit |
 | @cz_binance | 20 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 23 | 23 other | 3959: 3959 per-account limit |
-| @justinsuntron | 40 | 14 | 14 other | 1887: 1887 per-account limit |
+| @elonmusk | 48 | 23 | 23 other | 3989: 3989 per-account limit |
+| @justinsuntron | 40 | 14 | 14 other | 1917: 1917 per-account limit |
 | @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 12 | 0 | – | – |
 | @saylor | 9 | 0 | – | – |
-| @toly | 48 | 38 | 38 other | 4387: 4387 per-account limit |
+| @toly | 48 | 38 | 38 other | 4417: 4417 per-account limit |
 | @vitalikbuterin | 16 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2732,4 +2732,23 @@ post_match flags (DexScreener, recording only):
 > .@MetaMask on JustLend. https://t.co/3naswj1uUY
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-19 12:17:59 UTC (post 2134261962452148273)
+> The key to creating insane amounts of Wealth in Crypto in the age of AI: 1. Build an Asset with extremely High levels of Mutual Trust, Persi
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ZERO | utility, zero | +0%, no liq @2.4m | +0%, no liq @5.6m | – | – | – | no |
+| Utility | utility | +0%, no liq @1.7m | +0%, no liq @6.0m | – | – | – | no |
+| joe | utility | +0%, no liq @1.0m | -38%, no liq @5.4m | – | – | – | no |
+| Utility | utility | +0%, no liq @1.9m | -7%, no liq @5.2m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 20 s | ZERO | Zero Utility | utility, zero | price not recorded |  |  |  |  |
+| 59 s | Utility | Utilitycoin | utility | price not recorded |  |  |  |  |
+| 99 s | joe | no utility just joe | utility | price not recorded |  |  |  |  |
+| 242 s | Utility | UtilityCoin | utility | price not recorded |  |  |  |  |
 
