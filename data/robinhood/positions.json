@@ -171,16 +171,22 @@
       "failed": [
         "Liquidity"
       ]
+    },
+    "0x1b34884bb4a254595ebbb324d584f4ab5f1908344e764d3083ff6584da475868": {
+      "at": "2026-12-19T07:11:25.269993+00:00",
+      "passed": false,
+      "failed": [
+        "Liquidity"
+      ]
     }
   },
   "sources": {
     "geckoterminal": {
       "calls": 2,
-      "errors": 2,
-      "rate_limited": 2,
-      "error": "api.geckoterminal.com said 'too many requests' (HTTP 429)",
-      "ok": false,
-      "at": "2026-12-19T07:01:33.931537+00:00",
+      "errors": 0,
+      "rate_limited": 0,
+      "ok": true,
+      "at": "2026-12-19T07:11:25.269993+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -188,7 +194,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-19T07:01:33.931537+00:00",
+      "at": "2026-12-19T07:11:25.269993+00:00",
       "used_this_run": true
     },
     "goplus": {
@@ -204,14 +210,15 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-19T07:01:33.931537+00:00",
+      "at": "2026-12-19T07:11:25.269993+00:00",
       "used_this_run": true
     }
   },
   "logged": {
     "0xd4bb8fc36724fd996f51c3c7dc6d0d7a42f52212bd4f1952bb7a7c2313354ba3": "PASS|",
     "0xc92d76928adb2c9052cc3b1c8f4ae3feb6195219ece80e01d5fc9fef0d2799cd": "FAIL|Liquidity: $3,906 (need $5,000+ on Pools.trade)",
-    "0xa8b4fc9102f6132d0dbcb9e960b5a5bf0df71c6e6cbc92844edd155a12ce4b85": "FAIL|Liquidity: $3,961 (need $5,000+ on Pools.trade)"
+    "0xa8b4fc9102f6132d0dbcb9e960b5a5bf0df71c6e6cbc92844edd155a12ce4b85": "FAIL|Liquidity: $3,961 (need $5,000+ on Pools.trade)",
+    "0x1b34884bb4a254595ebbb324d584f4ab5f1908344e764d3083ff6584da475868": "FAIL|Liquidity: $4,009 (need $5,000+ on Pools.trade)"
   },
   "launchpad_tokens": {
     "0x8d059b48950dc9f9b7a21648cd390ecd023b7de7": {
@@ -349,9 +356,9 @@
       "graduated": "2026-12-19T04:57:39Z",
       "symbol": "ETHEREUM",
       "title": "Ethereum",
-      "seen": "2026-12-19T06:51:27.917826+00:00",
+      "seen": "2026-12-19T07:11:25.269993+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 3966.2997,
+      "liquidity_usd": 3967.1621,
       "market_cap_usd": 3949.035459
     },
     "0x7adf0424d9e0b95b9fdebf575787a6a80174c32a": {
@@ -359,9 +366,9 @@
       "graduated": "2026-12-19T06:29:22Z",
       "symbol": "LMN",
       "title": "Limen",
-      "seen": "2026-12-19T06:51:27.917826+00:00",
+      "seen": "2026-12-19T07:11:25.269993+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 3953.7345,
+      "liquidity_usd": 3950.955,
       "market_cap_usd": 3944.44836
     },
     "0x8ce924de4d9b1a1c53b1540eef2ff416f52afd0c": {
@@ -369,13 +376,13 @@
       "graduated": "2026-12-19T06:38:38Z",
       "symbol": "CORTEX",
       "title": "Cortex",
-      "seen": "2026-12-19T06:51:27.917826+00:00",
+      "seen": "2026-12-19T07:11:25.269993+00:00",
       "source": "geckoterminal",
-      "market_cap_usd": 4024.574893
+      "market_cap_usd": 3978.448758
     }
   },
   "graduations": {
-    "at": "2026-12-19T07:01:33.931537+00:00",
+    "at": "2026-12-19T07:11:25.269993+00:00",
     "hours": 24,
     "seen": {
       "0xcbb54563ff20ed3be02ebc2d8a5bcb76145fcfe7": "2026-12-19T00:50:14.889200+00:00",
@@ -385,7 +392,7 @@
       "0x6ceda95ef5af9e5b3c8ea082c634b5d0f3f68e46",
       "0xcbb54563ff20ed3be02ebc2d8a5bcb76145fcfe7"
     ],
-    "scanned_to": 141743668,
+    "scanned_to": 141748420,
     "complete": true
   },
   "issues_to_close": [],
@@ -509,7 +516,7 @@
       0
     ],
     "2026-12-19 07:00": [
-      1,
+      2,
       1,
       1
     ]
