@@ -122,14 +122,22 @@
       "market_cap_usd": 30214.6931235138
     }
   },
-  "checked": {},
+  "checked": {
+    "0x19f544dbaa38e45f1bfad9327e8b1abf5499f6737dbf4d894f2bc59a02aa53eb": {
+      "at": "2026-12-19T01:21:26.211903+00:00",
+      "passed": false,
+      "failed": [
+        "More buys than sells (1h)"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-19T01:11:30.413049+00:00",
+      "at": "2026-12-19T01:21:26.211903+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -137,8 +145,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-18T12:11:39.196886+00:00",
-      "used_this_run": false
+      "at": "2026-12-19T01:21:26.211903+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
@@ -153,12 +161,12 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-19T01:11:30.413049+00:00",
+      "at": "2026-12-19T01:21:26.211903+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0x689c63305e22839505fbde6a19d440375062b7052ede6a8b200ef5e01b17a4d9": "FAIL|Liquidity: $3,597 (need $5,000+ on Pools.trade)"
+    "0x19f544dbaa38e45f1bfad9327e8b1abf5499f6737dbf4d894f2bc59a02aa53eb": "FAIL|More buys than sells (1h): 5 buys vs 15 sells"
   },
   "launchpad_tokens": {
     "0xfd7bf1c69112c00d81e63da7031d68be5e54fbb2": {
@@ -286,7 +294,7 @@
       "graduated": "2026-12-18T06:27:17Z",
       "symbol": "WOOF",
       "title": "OllieIACF",
-      "seen": "2026-12-19T01:11:30.413049+00:00",
+      "seen": "2026-12-19T01:21:26.211903+00:00",
       "source": "geckoterminal",
       "liquidity_usd": 3806.5496,
       "market_cap_usd": 3588.000776
@@ -303,7 +311,7 @@
     }
   },
   "graduations": {
-    "at": "2026-12-19T01:11:30.413049+00:00",
+    "at": "2026-12-19T01:21:26.211903+00:00",
     "hours": 24,
     "seen": {
       "0xcbb54563ff20ed3be02ebc2d8a5bcb76145fcfe7": "2026-12-19T00:50:14.889200+00:00"
@@ -311,7 +319,7 @@
     "tokens": [
       "0xcbb54563ff20ed3be02ebc2d8a5bcb76145fcfe7"
     ],
-    "scanned_to": 141557789,
+    "scanned_to": 141563193,
     "complete": true
   },
   "issues_to_close": [],
@@ -435,7 +443,7 @@
       0
     ],
     "2026-12-19 01:00": [
-      2,
+      3,
       0,
       0
     ]
