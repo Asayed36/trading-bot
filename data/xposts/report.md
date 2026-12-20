@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 21:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 22:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-291 post(s), 485 matching launch(es).
+292 post(s), 485 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,13 +39,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 42 | 25 | 25 other | 2867: 2867 per-account limit |
 | @cz_binance | 16 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 4304: 4304 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4334: 4334 per-account limit |
 | @justinsuntron | 41 | 17 | 17 other | 2262: 2262 per-account limit |
-| @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
+| @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 16 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4683: 4683 per-account limit |
+| @toly | 48 | 39 | 39 other | 4713: 4713 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2797,8 +2797,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| WINNERS | winners | +0%, no liq @2.4m | – | – | – | – | no |
-| WINNERS | winners | missed | – | – | – | – | no |
+| WINNERS | winners | +0%, no liq @2.4m | +0%, no liq @5.6m | +0%, no liq @15.4m | +0%, no liq @60.4m | – | no |
+| WINNERS | winners | missed | missed | missed | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2807,6 +2807,11 @@ post_match flags (DexScreener, recording only):
 
 ## @Pumpfun 2026-12-20 21:23:43 UTC (post 2134761689320947891)
 > Learn more: https://t.co/KKUk78yjhl
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-20 22:26:46 UTC (post 2134777555760943527)
+> How many of the most viewed channels this year on YouTube do you recognize? https://t.co/9Yjfqcht3b
 
 No matching launch in the next 10 minutes.
 
