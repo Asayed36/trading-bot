@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 00:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 01:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 273 post(s), 467 matching launch(es).
 
@@ -45,7 +45,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @saylor | 9 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4053: 4053 per-account limit |
+| @toly | 48 | 39 | 39 other | 4083: 4083 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2568,7 +2568,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| starship | starship | missed | missed | missed | – | – | no |
+| starship | starship | missed | missed | missed | +0%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2592,7 +2592,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GROKBOT | grok | missed | missed | missed | – | – | no |
+| GROKBOT | grok | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2609,12 +2609,12 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Ren | awesome, ren | missed | missed | missed | – | – | no |
-| Ren | awesome, ren | missed | missed | missed | – | – | no |
-| Ren | awesome, ren | missed | missed | missed | – | – | no |
-| Ren | awesome, ren | missed | missed | missed | – | – | no |
-| Ren | awesome, ren | missed | missed | missed | – | $1,336 | no |
-| Ren | awesome, ren | missed | missed | missed | – | – | no |
+| Ren | awesome, ren | missed | missed | missed | +0%, no liq @60.6m | – | no |
+| Ren | awesome, ren | missed | missed | missed | +0%, no liq @60.4m | – | no |
+| Ren | awesome, ren | missed | missed | missed | +0%, no liq @61.1m | – | no |
+| Ren | awesome, ren | missed | missed | missed | +0%, no liq @60.8m | – | no |
+| Ren | awesome, ren | missed | missed | missed | +0%, liq $1,271 @60.2m | $1,336 | no |
+| Ren | awesome, ren | missed | missed | missed | +0%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
