@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 20:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 21:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-288 post(s), 483 matching launch(es).
+291 post(s), 485 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,13 +39,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 42 | 25 | 25 other | 2867: 2867 per-account limit |
 | @cz_binance | 16 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 4274: 4274 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4304: 4304 per-account limit |
 | @justinsuntron | 41 | 17 | 17 other | 2262: 2262 per-account limit |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 38 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 14 | 0 | – | – |
+| @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
+| @pumpfun | 16 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4653: 4653 per-account limit |
+| @toly | 48 | 39 | 39 other | 4683: 4683 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2768,10 +2768,10 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| ayo | ayo | +0%, no liq @2.5m | -7%, no liq @5.7m | -7%, no liq @15.6m | – | – | no |
-| AYO | ayo | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
-| ayo? | ayo | +0%, no liq @1.1m | -0%, no liq @5.5m | -2%, no liq @15.3m | – | – | no |
-| ayo? | ayo | +0%, no liq @2.1m | -63%, liq $3,844 @5.3m | -89%, liq $1,582 @15.2m | – | $9,608 | no |
+| ayo | ayo | +0%, no liq @2.5m | -7%, no liq @5.7m | -7%, no liq @15.6m | -7%, no liq @60.4m | – | no |
+| AYO | ayo | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @61.0m | – | no |
+| ayo? | ayo | +0%, no liq @1.1m | -0%, no liq @5.5m | -2%, no liq @15.3m | -8%, no liq @60.1m | – | no |
+| ayo? | ayo | +0%, no liq @2.1m | -63%, liq $3,844 @5.3m | -89%, liq $1,582 @15.2m | -89%, liq $1,571 @61.0m | $9,608 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2782,6 +2782,31 @@ post_match flags (DexScreener, recording only):
 
 ## @blknoiz06 2026-12-20 20:12:29 UTC (post 2134743763058663577)
 > good article https://t.co/dyHMVTablO
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-20 20:46:45 UTC (post 2134752388594663552)
+> SPX6900 will be the first “memecoin” to go above $100 Billion. SPX6900 will be the first “memecoin” to go above $1 Trillion.
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-20 21:23:42 UTC (post 2134761685215002892)
+> 4 DAYS LEFT. TO BECOME 1 of 30 WINNERS. AND SHARE $1,000,000 IN PRIZES. https://t.co/wYN9usiLUp
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| WINNERS | winners | +0%, no liq @2.4m | – | – | – | – | no |
+| WINNERS | winners | missed | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 7 s | WINNERS | 1 of 30 WINNERS | winners | price not recorded |  |  |  |  |
+| 9 s | WINNERS | 1 of 30 WINNERS | winners | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-20 21:23:43 UTC (post 2134761689320947891)
+> Learn more: https://t.co/KKUk78yjhl
 
 No matching launch in the next 10 minutes.
 
