@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 11:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 12:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-275 post(s), 468 matching launch(es).
+278 post(s), 469 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,16 +36,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 11 | 0 | – | – |
+| @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 40 | 25 | 25 other | 2867: 2867 per-account limit |
 | @cz_binance | 16 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 4004: 4004 per-account limit |
-| @justinsuntron | 39 | 17 | 17 other | 2262: 2262 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4034: 4034 per-account limit |
+| @justinsuntron | 41 | 17 | 17 other | 2262: 2262 per-account limit |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @saylor | 9 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4383: 4383 per-account limit |
+| @toly | 48 | 39 | 39 other | 4413: 4413 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2653,4 +2653,27 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 20 s | PROTECT | Protect Users | protect, users | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-20 11:40:56 UTC (post 2134615026506096870)
+> trade tokens on ink (with limit orders!) and 28 other chains on the pumpfun app fastest/most reliable execution and boosted callout rewards 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ink | ink | +0%, no liq @1.6m | -16%, no liq @6.0m | -16%, no liq @15.8m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 1 s | ink | ink | ink | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-20 12:19:09 UTC (post 2134624646037225690)
+> I am hearing that rumors are being spread that my lawsuit against World Liberty Financial is over. That's fake news. Here are the facts. My 
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-20 12:21:06 UTC (post 2134625137974706463)
+> 我听说有人在散布谣言，说我起诉 World Liberty Financial 的官司已经结束了。这是假新闻。事实如下。 我对 World Liberty 的诉讼正在加州州法院继续推进。 12 月 9 日，我在旧金山的加州高等法院起诉了 World Liberty。案名为 Sun
+
+No matching launch in the next 10 minutes.
 
