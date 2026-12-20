@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 13:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 14:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 280 post(s), 473 matching launch(es).
 
@@ -39,13 +39,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 40 | 25 | 25 other | 2867: 2867 per-account limit |
 | @cz_binance | 16 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 4064: 4064 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4094: 4094 per-account limit |
 | @justinsuntron | 41 | 17 | 17 other | 2262: 2262 per-account limit |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4443: 4443 per-account limit |
+| @toly | 48 | 39 | 39 other | 4473: 4473 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2684,7 +2684,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| TTM | tier | +0%, no liq @1.2m | -2%, no liq @5.6m | -2%, no liq @15.5m | – | – | no |
+| TTM | tier | +0%, no liq @1.2m | -2%, no liq @5.6m | -2%, no liq @15.5m | -2%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2697,13 +2697,13 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| NIC | christmas | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
-| NIC | christmas | +0%, no liq @1.8m | -89%, no liq @5.1m | -93%, no liq @16.1m | – | – | no |
-| NIC | christmas | +0%, no liq @1.1m | -80%, no liq @5.5m | -89%, no liq @15.4m | – | – | no |
+| NIC | christmas | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.8m | +0%, no liq @60.6m | – | no |
+| NIC | christmas | +0%, no liq @1.8m | -89%, no liq @5.1m | -93%, no liq @16.1m | -93%, no liq @60.9m | – | no |
+| NIC | christmas | +0%, no liq @1.1m | -80%, no liq @5.5m | -89%, no liq @15.4m | -89%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 231 s | NIC | NIGGA IT’S CHRISTMAS | christmas | price not recorded |  |  |  |  |
 | 349 s | NIC | NIGGA IT’S CHRISTMAS | christmas | price not recorded |  |  |  |  |
-| 520 s | NIC | NIGGA IT’S CHRISTMAS | christmas | price not recorded |  |  |  |  |
+| 520 s | NIC | NIGGA IT’S CHRISTMAS | christmas | -85% | -96% | -98% | -98% | +116% (25 s) |
 
