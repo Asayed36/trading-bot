@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 19:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 20:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-286 post(s), 479 matching launch(es).
+288 post(s), 483 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,15 +37,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 41 | 25 | 25 other | 2867: 2867 per-account limit |
+| @blknoiz06 | 42 | 25 | 25 other | 2867: 2867 per-account limit |
 | @cz_binance | 16 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 4244: 4244 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4274: 4274 per-account limit |
 | @justinsuntron | 41 | 17 | 17 other | 2262: 2262 per-account limit |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 38 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 13 | 0 | – | – |
+| @pumpfun | 14 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4623: 4623 per-account limit |
+| @toly | 48 | 39 | 39 other | 4653: 4653 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2742,11 +2742,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| NEKO | bitcoin | +0%, no liq @1.5m | -16%, no liq @5.8m | -16%, no liq @15.7m | – | – | no |
-| NEKO | bitcoin | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
-| READ | bitcoin | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.9m | – | – | no |
-| READ | bitcoin | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.5m | – | – | no |
-| BTC | bitcoin | +0%, no liq @1.5m | +1%, no liq @5.9m | -0%, no liq @15.8m | – | – | no |
+| NEKO | bitcoin | +0%, no liq @1.5m | -16%, no liq @5.8m | -16%, no liq @15.7m | -16%, no liq @60.8m | – | no |
+| NEKO | bitcoin | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.2m | – | no |
+| READ | bitcoin | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.9m | +0%, no liq @60.9m | – | no |
+| READ | bitcoin | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.5m | +0%, no liq @60.5m | – | no |
+| BTC | bitcoin | +0%, no liq @1.5m | +1%, no liq @5.9m | -0%, no liq @15.8m | -0%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2758,6 +2758,30 @@ post_match flags (DexScreener, recording only):
 
 ## @MustStopMurad 2026-12-20 19:01:25 UTC (post 2134725877233562000)
 > https://t.co/1yTTMf5WhG
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-20 19:50:40 UTC (post 2134738272328818759)
+> ayo? https://t.co/FJxUTpBWgy
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ayo | ayo | +0%, no liq @2.5m | -7%, no liq @5.7m | -7%, no liq @15.6m | – | – | no |
+| AYO | ayo | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| ayo? | ayo | +0%, no liq @1.1m | -0%, no liq @5.5m | -2%, no liq @15.3m | – | – | no |
+| ayo? | ayo | +0%, no liq @2.1m | -63%, liq $3,844 @5.3m | -89%, liq $1,582 @15.2m | – | $9,608 | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | ayo | ayo | ayo | price not recorded |  |  |  |  |
+| 225 s | AYO | AYO | ayo | price not recorded |  |  |  |  |
+| 281 s | ayo? | ayo? | ayo | price not recorded |  |  |  |  |
+| 288 s | ayo? | ayo? | ayo | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-20 20:12:29 UTC (post 2134743763058663577)
+> good article https://t.co/dyHMVTablO
 
 No matching launch in the next 10 minutes.
 
