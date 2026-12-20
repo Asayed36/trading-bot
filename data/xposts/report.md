@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 12:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 13:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-278 post(s), 469 matching launch(es).
+280 post(s), 473 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,13 +39,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 40 | 25 | 25 other | 2867: 2867 per-account limit |
 | @cz_binance | 16 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 4034: 4034 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4064: 4064 per-account limit |
 | @justinsuntron | 41 | 17 | 17 other | 2262: 2262 per-account limit |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
-| @saylor | 9 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4413: 4413 per-account limit |
+| @saylor | 10 | 0 | – | – |
+| @toly | 48 | 39 | 39 other | 4443: 4443 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2661,7 +2661,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| ink | ink | +0%, no liq @1.6m | -16%, no liq @6.0m | -16%, no liq @15.8m | – | – | no |
+| ink | ink | +0%, no liq @1.6m | -16%, no liq @6.0m | -16%, no liq @15.8m | -16%, no liq @60.8m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2676,4 +2676,34 @@ No matching launch in the next 10 minutes.
 > 我听说有人在散布谣言，说我起诉 World Liberty Financial 的官司已经结束了。这是假新闻。事实如下。 我对 World Liberty 的诉讼正在加州州法院继续推进。 12 月 9 日，我在旧金山的加州高等法院起诉了 World Liberty。案名为 Sun
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-20 12:38:36 UTC (post 2134629538231464029)
+> Crypto’s greatest innovation wasn’t a technological one, it was a social one. If you truly understand this, you will realize that Top Tier M
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| TTM | tier | +0%, no liq @1.2m | -2%, no liq @5.6m | -2%, no liq @15.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 181 s | TTM | Top Tier Memecoin | tier | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-20 12:53:51 UTC (post 2134633377563341103)
+> An orange dot for Christmas. https://t.co/mWvotv4OuV
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| NIC | christmas | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
+| NIC | christmas | +0%, no liq @1.8m | -89%, no liq @5.1m | -93%, no liq @16.1m | – | – | no |
+| NIC | christmas | +0%, no liq @1.1m | -80%, no liq @5.5m | -89%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 231 s | NIC | NIGGA IT’S CHRISTMAS | christmas | price not recorded |  |  |  |  |
+| 349 s | NIC | NIGGA IT’S CHRISTMAS | christmas | price not recorded |  |  |  |  |
+| 520 s | NIC | NIGGA IT’S CHRISTMAS | christmas | price not recorded |  |  |  |  |
 
