@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 17:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 18:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-282 post(s), 473 matching launch(es).
+284 post(s), 474 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,15 +37,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | – |
-| @blknoiz06 | 40 | 25 | 25 other | 2867: 2867 per-account limit |
+| @blknoiz06 | 41 | 25 | 25 other | 2867: 2867 per-account limit |
 | @cz_binance | 16 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 4184: 4184 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4214: 4214 per-account limit |
 | @justinsuntron | 41 | 17 | 17 other | 2262: 2262 per-account limit |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4563: 4563 per-account limit |
+| @toly | 48 | 39 | 39 other | 4593: 4593 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2714,6 +2714,24 @@ No matching launch in the next 10 minutes.
 
 ## @saylor 2026-12-20 15:07:56 UTC (post 2134667121783132490)
 > https://t.co/gEzuYX32mD
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-20 17:38:03 UTC (post 2134704898864222222)
+> We are on the precipice of the single biggest Bull Run in Crypto history. I hope you are prepared. Because the whole world will be watching.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| MPIESCGT0IASL | single | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 398 s | MPIESCGT0IASL | Max pain is every single cryptoc | single | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-20 18:13:06 UTC (post 2134713721759162691)
+> best take ive seen on this https://t.co/hAmU9VD3hF
 
 No matching launch in the next 10 minutes.
 
