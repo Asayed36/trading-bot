@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 14:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 15:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-280 post(s), 473 matching launch(es).
+282 post(s), 473 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,13 +39,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | – |
 | @blknoiz06 | 40 | 25 | 25 other | 2867: 2867 per-account limit |
 | @cz_binance | 16 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 4094: 4094 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4124: 4124 per-account limit |
 | @justinsuntron | 41 | 17 | 17 other | 2262: 2262 per-account limit |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 13 | 0 | – | – |
-| @saylor | 10 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4473: 4473 per-account limit |
+| @saylor | 11 | 0 | – | – |
+| @toly | 48 | 39 | 39 other | 4503: 4503 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2706,4 +2706,14 @@ post_match flags (DexScreener, recording only):
 | 231 s | NIC | NIGGA IT’S CHRISTMAS | christmas | price not recorded |  |  |  |  |
 | 349 s | NIC | NIGGA IT’S CHRISTMAS | christmas | price not recorded |  |  |  |  |
 | 520 s | NIC | NIGGA IT’S CHRISTMAS | christmas | -85% | -96% | -98% | -98% | +116% (25 s) |
+
+## @MustStopMurad 2026-12-20 15:02:39 UTC (post 2134665792167772449)
+> AI will benefit the assets that represent the ‘Human Community, Trust and Belonging' more than anything else, and of course these assets wil
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-20 15:07:56 UTC (post 2134667121783132490)
+> https://t.co/gEzuYX32mD
+
+No matching launch in the next 10 minutes.
 
