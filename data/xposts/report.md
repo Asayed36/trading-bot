@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-21 01:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-21 02:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-274 post(s), 479 matching launch(es).
+275 post(s), 488 matching launch(es).
 
 ## Ticker mentions
 
@@ -34,16 +34,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
-| @blknoiz06 | 36 | 22 | 22 other | 2162: 2162 per-account limit |
+| @blknoiz06 | 37 | 22 | 22 other | 2162: 2162 per-account limit |
 | @cz_binance | 15 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 30 | 30 other | 4311: 4311 per-account limit |
+| @elonmusk | 48 | 30 | 30 other | 4341: 4341 per-account limit |
 | @justinsuntron | 39 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4050: 4050 per-account limit |
+| @toly | 49 | 39 | 39 other | 4080: 4080 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2694,15 +2694,15 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GROKBT | grok, transfer | +0%, no liq @1.9m | -89%, no liq @5.2m | -89%, no liq @15.1m | – | – | no |
-| GROKBT | grok, transfer | +0%, no liq @1.5m | -78%, no liq @5.9m | -79%, no liq @15.7m | – | – | no |
-| BOT | bot, grok | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
-| GROKBT | grok, transfer | +0%, no liq @1.4m | -0%, no liq @5.7m | – | – | – | no |
-| TRNSFR | transfer | +0%, no liq @1.6m | -5%, no liq @6.0m | – | – | – | no |
+| GROKBT | grok, transfer | +0%, no liq @1.9m | -89%, no liq @5.2m | -89%, no liq @15.1m | -89%, no liq @61.1m | – | no |
+| GROKBT | grok, transfer | +0%, no liq @1.5m | -78%, no liq @5.9m | -79%, no liq @15.7m | -79%, no liq @60.6m | – | no |
+| BOT | bot, grok | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.2m | +0%, no liq @60.1m | – | no |
+| GROKBT | grok, transfer | +0%, no liq @1.4m | -0%, no liq @5.7m | -1%, no liq @15.6m | +5%, no liq @60.5m | – | no |
+| TRNSFR | transfer | +0%, no liq @1.6m | -5%, no liq @6.0m | -5%, no liq @15.8m | -5%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 29 s | GROKBT | Grok Bot Transfer | grok, transfer | price not recorded |  |  |  |  |
+| 29 s | GROKBT | Grok Bot Transfer | grok, transfer | +120% | -68% | -68% | -68% | +209% (102 s) |
 | 252 s | GROKBT | Grok Bot Transfer | grok, transfer | price not recorded |  |  |  |  |
 | 345 s | BOT | Grok Bot | bot, grok | price not recorded |  |  |  |  |
 | 392 s | GROKBT | Grok Bot Transfer | grok, transfer | price not recorded |  |  |  |  |
@@ -2717,4 +2717,33 @@ No matching launch in the next 10 minutes.
 > 🚂🚂🚂 https://t.co/SQHxKXkOmB
 
 No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-21 02:13:36 UTC (post 2134834639684473016)
+> merry christmas
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| X-Miss$ | christmas | +0%, no liq @1.1m | -3%, no liq @5.5m | – | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.3m | -2%, no liq @5.8m | – | – | – | no |
+| $CCNDL$ | christmas | +0%, no liq @1.4m | -78%, no liq @5.8m | – | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.8m | -65%, no liq @5.0m | – | – | – | no |
+| $CCNDL$ | christmas | +0%, no liq @1.4m | -0%, no liq @5.8m | – | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.9m | -77%, no liq @5.2m | – | – | – | no |
+| $CCNDL$ | christmas | +0%, no liq @1.1m | +0%, no liq @5.4m | – | – | – | no |
+| $CCNDL$ | christmas | +0%, no liq @1.9m | +0%, no liq @5.1m | – | – | – | no |
+| XMA$ | christmas | +0%, no liq @1.6m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 73 s | X-Miss$ | Not your Christmas Money | christmas | price not recorded |  |  |  |  |
+| 126 s | X-Miss$ | Not your Christmas Money | christmas | price not recorded |  |  |  |  |
+| 253 s | $CCNDL$ | Christmas Candle | christmas | price not recorded |  |  |  |  |
+| 299 s | X-Miss$ | Not your Christmas Money | christmas | price not recorded |  |  |  |  |
+| 387 s | $CCNDL$ | Christmas Candle | christmas | price not recorded |  |  |  |  |
+| 487 s | X-Miss$ | Not your Christmas Money | christmas | price not recorded |  |  |  |  |
+| 539 s | $CCNDL$ | Christmas Candle | christmas | price not recorded |  |  |  |  |
+| 556 s | $CCNDL$ | Christmas Candle | christmas | price not recorded |  |  |  |  |
+| 571 s | XMA$ | Christmas Bag | christmas | price not recorded |  |  |  |  |
 
