@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-21 11:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-21 12:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-279 post(s), 488 matching launch(es).
+280 post(s), 489 matching launch(es).
 
 ## Ticker mentions
 
@@ -34,16 +34,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
-| @blknoiz06 | 37 | 22 | 22 other | 2162: 2162 per-account limit |
+| @blknoiz06 | 38 | 22 | 22 other | 2162: 2162 per-account limit |
 | @cz_binance | 15 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 30 | 30 other | 4611: 4611 per-account limit |
+| @elonmusk | 48 | 30 | 30 other | 4641: 4641 per-account limit |
 | @justinsuntron | 42 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4350: 4350 per-account limit |
+| @toly | 49 | 39 | 39 other | 4380: 4380 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2766,4 +2766,11 @@ No matching launch in the next 10 minutes.
 > Complete solutions only. #JustinSunPrize https://t.co/50JWoqL09z
 
 No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-21 11:29:27 UTC (post 2134974524328403172)
+> i think what separates good traders from great ones is how much money they're able to keep over time making money in favorable market condit
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 325 s | $MONEY | Money Coin | money | price not recorded |  |  |  |  |
 
