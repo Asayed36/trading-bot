@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-20 22:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-20 23:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-292 post(s), 485 matching launch(es).
+296 post(s), 497 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,16 +36,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 12 | 0 | – | – |
+| @a1lon9 | 14 | 0 | – | – |
 | @blknoiz06 | 42 | 25 | 25 other | 2867: 2867 per-account limit |
 | @cz_binance | 16 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 27 | 27 other | 4334: 4334 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4364: 4364 per-account limit |
 | @justinsuntron | 41 | 17 | 17 other | 2262: 2262 per-account limit |
 | @mrbeast | 16 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 39 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 16 | 0 | – | – |
+| @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4713: 4713 per-account limit |
+| @toly | 48 | 39 | 39 other | 4743: 4743 per-account limit |
 | @vitalikbuterin | 12 | 0 | – | 17: 16 per-account limit, 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2798,7 +2799,7 @@ post_match flags (DexScreener, recording only):
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
 | WINNERS | winners | +0%, no liq @2.4m | +0%, no liq @5.6m | +0%, no liq @15.4m | +0%, no liq @60.4m | – | no |
-| WINNERS | winners | missed | missed | missed | – | – | no |
+| WINNERS | winners | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2812,6 +2813,46 @@ No matching launch in the next 10 minutes.
 
 ## @MrBeast 2026-12-20 22:26:46 UTC (post 2134777555760943527)
 > How many of the most viewed channels this year on YouTube do you recognize? https://t.co/9Yjfqcht3b
+
+No matching launch in the next 10 minutes.
+
+## @realDonaldTrump 2026-12-20 22:31:01 UTC (post 2134778626931634644)
+> The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sess
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 126 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 126 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 127 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 127 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 127 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 580 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 580 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 580 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 581 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 581 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+| 581 s | CHANCE | Last Chance | last | price not recorded |  |  |  |  |
+
+## @realDonaldTrump 2026-12-20 22:31:02 UTC (post 2134778629884354654)
+> The James T. Woods Act: In December, the House of Representatives and the Senate both passed the James T. Woods Act unanimously. In June 202
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| James | james, woods | +0%, no liq @1.8m | -1%, no liq @5.1m | -1%, no liq @15.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | James | James T. Woods Act | james, woods | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-20 23:13:35 UTC (post 2134789338831761593)
+> A few days ago, I posted about some experimental changes to the Callout Rewards algorithm. Today, we're rolling back those changes and rever
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-20 23:13:35 UTC (post 2134789340530352328)
+> for reference, last week's update post https://t.co/XxS73Flzxk
 
 No matching launch in the next 10 minutes.
 
