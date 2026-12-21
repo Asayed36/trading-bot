@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-21 13:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-21 14:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-283 post(s), 494 matching launch(es).
+285 post(s), 494 matching launch(es).
 
 ## Ticker mentions
 
@@ -13,16 +13,16 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @Pumpfun | small | 1 | +0.29% / +0.29% (1) | +0.03% / +0.03% | +0.40% / +0.40% (1) | -0.24% / -0.24% | +1.80% / +1.80% (1) | -0.21% / -0.21% |
-| @saylor | large | 2 | +0.00% / +0.00% (2) | +0.00% / +0.00% | -0.19% / -0.19% (2) | -0.19% / -0.19% | +0.15% / +0.15% (1) | +0.15% / +0.15% |
-| @saylor | small | 3 | -0.03% / +0.03% (3) | -0.01% / -0.02% | -0.29% / -0.33% (3) | -0.15% / -0.18% | -0.15% / -0.15% (2) | +0.09% / +0.09% |
+| @saylor | large | 2 | +0.00% / +0.00% (2) | +0.00% / +0.00% | -0.19% / -0.19% (2) | -0.19% / -0.19% | +0.24% / +0.24% (2) | +0.24% / +0.24% |
+| @saylor | small | 3 | -0.03% / +0.03% (3) | -0.01% / -0.02% | -0.29% / -0.33% (3) | -0.15% / -0.18% | -0.37% / -0.16% (3) | +0.17% / +0.15% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-21 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
-| 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | – | – |
-| 2026-12-21 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 2.2 min | +0.1% | -0.0% | -0.2% | – | – |
+| 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | – |
+| 2026-12-21 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 2.2 min | +0.1% | -0.0% | -0.2% | +0.3% | – |
 | 2026-12-19 17:27 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-19 17:27 | @saylor | $SGOV | SGOV (robinhood) | 1 | no | 0.8 min | – | -0.2% | -0.2% | -0.2% | -0.2% |
 | 2026-12-18 19:35 | @Pumpfun | $ANT | ANT (robinhood) | 13 | no | 2.3 min | +0.8% | +0.3% | +0.4% | +1.8% | +5.8% |
@@ -38,15 +38,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 38 | 22 | 22 other | 2162: 2162 per-account limit |
-| @cz_binance | 15 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 30 | 30 other | 4671: 4671 per-account limit |
+| @cz_binance | 17 | 0 | – | 2: 2 X error or pause |
+| @elonmusk | 48 | 30 | 30 other | 4701: 4701 per-account limit |
 | @justinsuntron | 42 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 13 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4410: 4410 per-account limit |
+| @toly | 49 | 39 | 39 other | 4440: 4440 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2784,9 +2784,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Patience | patience | missed | missed | missed | – | – | no |
-| Patience | patience | missed | missed | missed | – | – | no |
-| Patience | patience | +0%, no liq @1.9m | +177%, no liq @5.1m | +381%, liq $10,523 @16.0m | – | $16,829 | no |
+| Patience | patience | missed | missed | missed | missed | – | no |
+| Patience | patience | missed | missed | missed | missed | – | no |
+| Patience | patience | +0%, no liq @1.9m | +177%, no liq @5.1m | +381%, liq $10,523 @16.0m | -78%, liq $1,640 @60.3m | $16,829 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2801,8 +2801,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| REPURC | repurchased | +0%, no liq @2.7m | +0%, no liq @6.0m | +0%, no liq @15.2m | – | – | no |
-| MSTR | mstr | missed | missed | missed | – | – | no |
+| REPURC | repurchased | +0%, no liq @2.7m | +0%, no liq @6.0m | +0%, no liq @15.2m | +0%, no liq @60.2m | – | no |
+| MSTR | mstr | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2811,6 +2811,16 @@ post_match flags (DexScreener, recording only):
 
 ## @saylor 2026-12-21 13:03:56 UTC (post 2134998304765399245)
 > Our trades increased Net Reserve by $654M and Net BPS by 174 sats/share before preferred dividends, measured at our average BTC purchase pri
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-21 13:37:54 UTC (post 2135006851750383796)
+> The messages are real. The last one about the "regulatory capture" is also real. https://t.co/WDZTqt1lfM
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-21 14:04:42 UTC (post 2135013597059355062)
+> 👀 https://t.co/cm4ishCXnR
 
 No matching launch in the next 10 minutes.
 
