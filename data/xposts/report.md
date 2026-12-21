@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-21 21:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-21 22:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-289 post(s), 500 matching launch(es).
+294 post(s), 522 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,17 +36,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
+| @a1lon9 | 13 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 38 | 22 | 22 other | 2162: 2162 per-account limit |
 | @cz_binance | 17 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 30 | 30 other | 4911: 4911 per-account limit |
+| @elonmusk | 48 | 30 | 30 other | 4941: 4941 per-account limit |
 | @justinsuntron | 42 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 38 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 14 | 0 | – | – |
+| @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4650: 4650 per-account limit |
+| @toly | 49 | 39 | 39 other | 4680: 4680 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2867,4 +2867,87 @@ post_match flags (DexScreener, recording only):
 > Only visionaries understood BTC in 2011 Only visionaries understand SPX6900 in 2026 credit: @STPC_Pro @Cryptic_Mang https://t.co/IP4rmer6gf
 
 No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-21 21:51:17 UTC (post 2135131015312019883)
+> We're giving away $250,000 to users who place an eligible prediction on Paul Vs Doumbé, happening December 24 Place select predictions on th
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PVD | doumbé, paul | +0%, no liq @1.3m | +70%, no liq @5.6m | +7%, no liq @15.6m | – | – | no |
+| PAUL | paul | +0%, no liq @1.2m | +71%, no liq @5.6m | -29%, no liq @15.6m | – | – | no |
+| JAKE | paul | +0%, no liq @1.2m | -1%, no liq @5.5m | -17%, no liq @15.6m | – | – | no |
+| PAUL | paul | missed | missed | missed | – | – | no |
+| CI | callout | +0%, no liq @2.1m | -4%, no liq @5.3m | -4%, no liq @15.3m | – | – | no |
+| DOUMBE | doumbé | +0%, no liq @2.0m | +0%, no liq @5.2m | -11%, no liq @15.2m | – | – | no |
+| PAUL | paul | missed | missed | missed | – | – | no |
+| Doumbé | doumbé | +0%, no liq @1.5m | +9%, no liq @5.8m | -27%, no liq @15.8m | – | – | no |
+| Doumbé | doumbé | missed | missed | missed | – | – | no |
+| mvp | paul | +0%, no liq @1.1m | +4%, no liq @5.4m | +4%, no liq @15.4m | – | – | no |
+| PAUL | paul | missed | missed | missed | – | – | no |
+| PAUL | paul | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.3m | – | – | no |
+| PAUL | paul | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @16.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 8 s | PVD | Paul Vs Doumbé | doumbé, paul | price not recorded |  |  |  |  |
+| 12 s | PAUL | Team Jake Paul | paul | price not recorded |  |  |  |  |
+| 13 s | JAKE | JAKE PAUL COIN | paul | price not recorded |  |  |  |  |
+| 14 s | PAUL | Team Jake Paul | paul | price not recorded |  |  |  |  |
+| 26 s | CI | Callout Inu | callout | price not recorded |  |  |  |  |
+| 32 s | DOUMBE | TEAM Doumbé | doumbé | price not recorded |  |  |  |  |
+| 48 s | PAUL | Team Jake Paul | paul | price not recorded |  |  |  |  |
+| 61 s | Doumbé | Team Doumbé | doumbé | price not recorded |  |  |  |  |
+| 77 s | Doumbé | Team Doumbé | doumbé | price not recorded |  |  |  |  |
+| 86 s | mvp | jake paul | paul | price not recorded |  |  |  |  |
+| 174 s | PAUL | Team Jake Paul | paul | price not recorded |  |  |  |  |
+| 296 s | PAUL | PAUL | paul | price not recorded |  |  |  |  |
+| 389 s | PAUL | Team Jake Paul | paul | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-21 21:51:38 UTC (post 2135131101291069875)
+> How to become eligible: 1. Download the Pumpfun app 2. Head to the Predict section, then make a prediction on any of the qualifying markets 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GOOPER | head | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.8m | – | – | no |
+| GOOPER | head | +0%, no liq @1.4m | -96%, no liq @5.8m | -96%, no liq @15.9m | – | – | no |
+| GOOPER | head | +0%, no liq @1.0m | +0%, no liq @5.5m | +0%, no liq @15.6m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | CI | Callout Inu | callout | price not recorded |  |  |  |  |
+| 248 s | GOOPER | GOOP HEAD | head | price not recorded |  |  |  |  |
+| 375 s | GOOPER | GOOP HEAD | head | price not recorded |  |  |  |  |
+| 461 s | GOOPER | GOOP HEAD | head | price not recorded |  |  |  |  |
+| 600 s | Pumpfun | official pumpfun | pumpfun | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-21 21:51:40 UTC (post 2135131110170349774)
+> What are Callout Rewards? A Callout is a post attached to a trade or prediction you made on Pumpfun which briefly explains your idea behind 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Pumpfun | pumpfun | +0%, no liq @2.0m | -5%, no liq @5.4m | -5%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | CI | Callout Inu | callout | price not recorded |  |  |  |  |
+| 598 s | Pumpfun | official pumpfun | pumpfun | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-21 21:51:42 UTC (post 2135131118173393180)
+> https://t.co/bvCN2qzBGs
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-21 21:55:48 UTC (post 2135132153654428030)
+> Incentives like this have NEVER been seen on a prediction market before. We’re excited to partner with @Polymarket to bring a MASSIVE $250,0
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 25 s | PAUL | PAUL | paul | price not recorded |  |  |  |  |
+| 118 s | PAUL | Team Jake Paul | paul | price not recorded |  |  |  |  |
 
