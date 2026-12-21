@@ -181,10 +181,11 @@
   "sources": {
     "geckoterminal": {
       "calls": 2,
-      "errors": 0,
-      "rate_limited": 0,
-      "ok": true,
-      "at": "2026-12-21T07:51:23.909645+00:00",
+      "errors": 2,
+      "rate_limited": 2,
+      "error": "api.geckoterminal.com said 'too many requests' (HTTP 429)",
+      "ok": false,
+      "at": "2026-12-21T07:54:36.375049+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -209,7 +210,7 @@
       "rate_limited": 0,
       "ok": true,
       "at": "2026-12-21T07:51:23.909645+00:00",
-      "used_this_run": true
+      "used_this_run": false
     }
   },
   "logged": {
@@ -831,9 +832,9 @@
       0
     ],
     "2026-12-21 07:00": [
-      6,
-      0,
-      0
+      7,
+      1,
+      1
     ]
   }
 }
