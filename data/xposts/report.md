@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-21 07:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-21 08:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-276 post(s), 488 matching launch(es).
+277 post(s), 488 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 37 | 22 | 22 other | 2162: 2162 per-account limit |
 | @cz_binance | 15 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 30 | 30 other | 4491: 4491 per-account limit |
+| @elonmusk | 48 | 30 | 30 other | 4521: 4521 per-account limit |
 | @justinsuntron | 40 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 14 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4230: 4230 per-account limit |
-| @vitalikbuterin | 10 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
+| @toly | 49 | 39 | 39 other | 4260: 4260 per-account limit |
+| @vitalikbuterin | 11 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
 
@@ -2749,6 +2749,11 @@ post_match flags (DexScreener, recording only):
 
 ## @justinsuntron 2026-12-21 06:22:11 UTC (post 2134897197909197059)
 > USDD 的进步每天看得见！终于有一天会走入主流世界！ https://t.co/N4YVVlecdC
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-21 08:03:23 UTC (post 2134922668160045348)
+> Glad to see people continuing to push forward governance mechanism design! I expect this is one of the fields that will become only more imp
 
 No matching launch in the next 10 minutes.
 
