@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-22 03:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-22 04:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 267 post(s), 472 matching launch(es).
 
@@ -36,14 +36,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 33 | 17 | 17 other | 1581: 1581 per-account limit |
 | @cz_binance | 14 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4298: 4298 per-account limit |
+| @elonmusk | 48 | 34 | 34 other | 4328: 4328 per-account limit |
 | @justinsuntron | 40 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 15 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4139: 4139 per-account limit |
+| @toly | 49 | 39 | 39 other | 4169: 4169 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2654,7 +2654,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| STARSHIP | starship | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| STARSHIP | starship | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
