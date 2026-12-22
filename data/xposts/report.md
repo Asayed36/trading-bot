@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-22 20:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-22 21:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-277 post(s), 479 matching launch(es).
+280 post(s), 482 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,14 +36,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 33 | 17 | 17 other | 1581: 1581 per-account limit |
 | @cz_binance | 14 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4808: 4808 per-account limit |
-| @justinsuntron | 44 | 17 | 17 other | 2434: 2433 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4838: 4838 per-account limit |
+| @justinsuntron | 44 | 17 | 17 other | 2464: 2463 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 15 | 0 | – | – |
+| @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
+| @pumpfun | 17 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4649: 4649 per-account limit |
+| @toly | 49 | 39 | 39 other | 4679: 4679 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2742,4 +2742,31 @@ post_match flags (DexScreener, recording only):
 | 402 s | trench | trench life | life | price not recorded |  |  |  |  |
 | 509 s | trench | trench life | life | price not recorded |  |  |  |  |
 | 563 s | trench | trench life | life | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-22 20:57:23 UTC (post 2135479837296931318)
+> I feel like I’m front-running the whole world by buying SPX6900
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-22 21:23:54 UTC (post 2135486512167002342)
+> Callout Rewards are now BOOSTED for tokens on Ink! Take advantage of the EXCLUSIVE 14x Ink boost for a LIMITED TIME! Callout a token and bec
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| 14x | 14x | missed | – | – | – | – | no |
+| INK | ink | missed | – | – | – | – | no |
+| CALLOUT | callout, rewards | +0%, no liq @2.5m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | 14x | 14x | 14x | price not recorded |  |  |  |  |
+| 3 s | INK | Ink | ink | price not recorded |  |  |  |  |
+| 32 s | CALLOUT | Callout Rewards | callout, rewards | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-22 21:23:55 UTC (post 2135486517502148844)
+> Start calling on the Pumpfun app: https://t.co/ytC6jxf3TJ
+
+No matching launch in the next 10 minutes.
 
