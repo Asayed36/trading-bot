@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-22 01:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-22 02:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 264 post(s), 471 matching launch(es).
 
@@ -43,7 +43,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 15 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4079: 4079 per-account limit |
+| @toly | 49 | 39 | 39 other | 4109: 4109 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2635,10 +2635,10 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Modelstan | modelstan | +0%, no liq @1.4m | -1%, no liq @5.8m | -1%, no liq @15.6m | – | – | no |
-| MODELSTAN | modelstan | missed | missed | missed | – | – | no |
-| Modelstan | modelstan | +0%, no liq @2.1m | +12%, no liq @5.4m | -22%, no liq @15.2m | – | – | no |
-| MODELSTAN | modelstan | +0%, no liq @1.2m | -3%, no liq @5.5m | -4%, no liq @15.4m | – | – | no |
+| Modelstan | modelstan | +0%, no liq @1.4m | -1%, no liq @5.8m | -1%, no liq @15.6m | -1%, no liq @60.5m | – | no |
+| MODELSTAN | modelstan | missed | missed | missed | missed | – | no |
+| Modelstan | modelstan | +0%, no liq @2.1m | +12%, no liq @5.4m | -22%, no liq @15.2m | -22%, no liq @60.4m | – | no |
+| MODELSTAN | modelstan | +0%, no liq @1.2m | -3%, no liq @5.5m | -4%, no liq @15.4m | -4%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
