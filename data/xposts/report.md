@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-22 16:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-22 17:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-276 post(s), 475 matching launch(es).
+277 post(s), 479 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,14 +36,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 33 | 17 | 17 other | 1581: 1581 per-account limit |
 | @cz_binance | 14 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4688: 4688 per-account limit |
-| @justinsuntron | 44 | 17 | 17 other | 2314: 2313 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4718: 4718 per-account limit |
+| @justinsuntron | 44 | 17 | 17 other | 2344: 2343 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 36 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 15 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4529: 4529 per-account limit |
+| @toly | 49 | 39 | 39 other | 4559: 4559 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2732,4 +2732,14 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 570 s | ELEPHANT | Happy Elephant | happy | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-22 17:16:42 UTC (post 2135424301452980521)
+> If you are here, reading this, at the end of 2026, a time that usually marks the cycle’s bottom… It means that unlike everyone else who quit
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 310 s | trench | trench life | life | price not recorded |  |  |  |  |
+| 402 s | trench | trench life | life | price not recorded |  |  |  |  |
+| 509 s | trench | trench life | life | price not recorded |  |  |  |  |
+| 563 s | trench | trench life | life | price not recorded |  |  |  |  |
 
