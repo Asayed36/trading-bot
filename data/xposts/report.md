@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-22 02:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-22 03:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-264 post(s), 471 matching launch(es).
+267 post(s), 472 matching launch(es).
 
 ## Ticker mentions
 
@@ -34,16 +34,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
-| @blknoiz06 | 32 | 17 | 17 other | 1581: 1581 per-account limit |
+| @blknoiz06 | 33 | 17 | 17 other | 1581: 1581 per-account limit |
 | @cz_binance | 14 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 47 | 34 | 34 other | 4289: 4289 per-account limit |
-| @justinsuntron | 39 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4298: 4298 per-account limit |
+| @justinsuntron | 40 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 15 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4109: 4109 per-account limit |
+| @toly | 49 | 39 | 39 other | 4139: 4139 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2646,4 +2646,27 @@ post_match flags (DexScreener, recording only):
 | 62 s | MODELSTAN | Modelstan | modelstan | price not recorded |  |  |  |  |
 | 207 s | Modelstan | Modelstan | modelstan | price not recorded |  |  |  |  |
 | 327 s | MODELSTAN | Leonid | modelstan | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-22 03:08:54 UTC (post 2135210947665125883)
+> Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028 https://t.co/eEXWVmUbiL
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| STARSHIP | starship | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 9 s | STARSHIP | Starship | starship | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-22 03:22:54 UTC (post 2135214468145799199)
+> 16.6B transactions on TRON. 🔻 https://t.co/SUzNM6Q7tt
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-22 03:25:54 UTC (post 2135215224139694380)
+> yea https://t.co/ujWKrgwafs
+
+No matching launch in the next 10 minutes.
 
