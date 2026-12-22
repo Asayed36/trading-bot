@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-22 00:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-22 01:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-262 post(s), 467 matching launch(es).
+264 post(s), 471 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,13 +37,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 32 | 17 | 17 other | 1581: 1581 per-account limit |
 | @cz_binance | 14 | 0 | – | 2: 2 X error or pause |
 | @elonmusk | 47 | 34 | 34 other | 4289: 4289 per-account limit |
-| @justinsuntron | 38 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
+| @justinsuntron | 39 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 15 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 48 | 39 | 39 other | 4054: 4054 per-account limit |
+| @toly | 49 | 39 | 39 other | 4079: 4079 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2622,4 +2622,28 @@ No matching launch in the next 10 minutes.
 > 🤯🤯🤯 https://t.co/nr3Mu8nTvX
 
 No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-22 00:29:46 UTC (post 2135170896855990490)
+> Open source everything https://t.co/aBJ3G4huuz
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-22 00:36:30 UTC (post 2135172594932580774)
+> Modelstan https://t.co/oGMtXu2JwD https://t.co/uZomy7pp4o
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Modelstan | modelstan | +0%, no liq @1.4m | -1%, no liq @5.8m | -1%, no liq @15.6m | – | – | no |
+| MODELSTAN | modelstan | missed | missed | missed | – | – | no |
+| Modelstan | modelstan | +0%, no liq @2.1m | +12%, no liq @5.4m | -22%, no liq @15.2m | – | – | no |
+| MODELSTAN | modelstan | +0%, no liq @1.2m | -3%, no liq @5.5m | -4%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 54 s | Modelstan | Modelstan | modelstan | price not recorded |  |  |  |  |
+| 62 s | MODELSTAN | Modelstan | modelstan | price not recorded |  |  |  |  |
+| 207 s | Modelstan | Modelstan | modelstan | price not recorded |  |  |  |  |
+| 327 s | MODELSTAN | Leonid | modelstan | price not recorded |  |  |  |  |
 
