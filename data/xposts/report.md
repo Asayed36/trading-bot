@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-22 14:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-22 15:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-271 post(s), 472 matching launch(es).
+275 post(s), 474 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,15 +36,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 33 | 17 | 17 other | 1581: 1581 per-account limit |
 | @cz_binance | 14 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4628: 4628 per-account limit |
-| @justinsuntron | 43 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4658: 4658 per-account limit |
+| @justinsuntron | 44 | 17 | 17 other | 2284: 2283 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 15 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4469: 4469 per-account limit |
-| @vitalikbuterin | 10 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
+| @toly | 49 | 39 | 39 other | 4499: 4499 per-account limit |
+| @vitalikbuterin | 12 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
 
@@ -2689,4 +2689,40 @@ No matching launch in the next 10 minutes.
 > Put your heart and soul into everything you do. Half assed efforts won’t get you anywhere. Your every action has the potential to change the
 
 No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-22 14:33:28 UTC (post 2135383223748407527)
+> Private account abstraction will be possible in I* (when EIP-8288 comes). https://t.co/4KzEm6ons9 One policy in one location can control all
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| EIP | eip | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 490 s | EIP | EIP | eip | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-22 14:45:00 UTC (post 2135386124264865800)
+> 1,072 problems. #JustinSunPrize https://t.co/LwMDeXnciu
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-22 15:11:52 UTC (post 2135392885277405208)
+> join spx6900 now. flip the stock market https://t.co/yF2rxZhjOG
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-22 15:15:31 UTC (post 2135393806660833338)
+> More benefits of private AA: * Completely hide your account policy, including whether you're a singlesig or a multisig, which signers are ac
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ULTRA | ultra | +0%, no liq @1.5m | +0%, no liq @5.9m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 165 s | ULTRA | ULTRAPAID | ultra | price not recorded |  |  |  |  |
 
