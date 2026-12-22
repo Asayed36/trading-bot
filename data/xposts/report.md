@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-22 12:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-22 13:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 270 post(s), 472 matching launch(es).
 
@@ -21,8 +21,8 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-21 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
-| 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | – |
-| 2026-12-21 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 2.2 min | +0.1% | -0.0% | -0.2% | +0.3% | – |
+| 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | -1.2% |
+| 2026-12-21 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 2.2 min | +0.1% | -0.0% | -0.2% | +0.3% | +0.1% |
 | 2026-12-19 17:27 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-19 17:27 | @saylor | $SGOV | SGOV (robinhood) | 1 | no | 0.8 min | – | -0.2% | -0.2% | -0.2% | -0.2% |
 | 2026-12-18 19:35 | @Pumpfun | $ANT | ANT (robinhood) | 13 | no | 2.3 min | +0.8% | +0.3% | +0.4% | +1.8% | +5.8% |
@@ -36,14 +36,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 33 | 17 | 17 other | 1581: 1581 per-account limit |
 | @cz_binance | 14 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4568: 4568 per-account limit |
+| @elonmusk | 48 | 34 | 34 other | 4598: 4598 per-account limit |
 | @justinsuntron | 43 | 17 | 17 other | 2263: 2262 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 15 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4409: 4409 per-account limit |
+| @toly | 49 | 39 | 39 other | 4439: 4439 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
