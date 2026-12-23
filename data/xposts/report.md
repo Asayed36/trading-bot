@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 11:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 12:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-244 post(s), 448 matching launch(es).
+245 post(s), 454 matching launch(es).
 
 ## Ticker mentions
 
@@ -34,9 +34,9 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 1: 1 X error or pause |
-| @blknoiz06 | 26 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
+| @blknoiz06 | 27 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4670: 4670 per-account limit |
+| @elonmusk | 48 | 34 | 34 other | 4700: 4700 per-account limit |
 | @justinsuntron | 43 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
 | @mrbeast | 10 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
@@ -2477,4 +2477,27 @@ No matching launch in the next 10 minutes.
 > 过年拼手速 https://t.co/D9vo4LL5Uk
 
 No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-23 12:22:24 UTC (post 2135712624826515811)
+> some resources i'd recommend for anyone looking to get better at technical analysis - Technical Analysis of the Financial Markets by John J.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BEETCOIN | beetcoin | +0%, no liq @1.7m | +3%, no liq @5.2m | – | – | – | no |
+| Beetcoin | beetcoin | +0%, no liq @1.6m | +0%, no liq @5.2m | – | – | – | no |
+| BEETCOIN | beetcoin | +0%, no liq @1.0m | -17%, no liq @5.6m | – | – | – | no |
+| BEETCOIN | beetcoin | missed | – | – | – | – | no |
+| BEETCOIN | beetcoin | +0%, no liq @1.7m | +0%, no liq @5.1m | – | – | – | no |
+| BETC | beetcoin | +0%, no liq @1.3m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 21 s | BEETCOIN | Beetcoin | beetcoin | price not recorded |  |  |  |  |
+| 23 s | Beetcoin | Beetcoin | beetcoin | price not recorded |  |  |  |  |
+| 62 s | BEETCOIN | Beetcoin | beetcoin | price not recorded |  |  |  |  |
+| 66 s | BEETCOIN | Beetcoin | beetcoin | price not recorded |  |  |  |  |
+| 92 s | BEETCOIN | Beetcoin | beetcoin | price not recorded |  |  |  |  |
+| 120 s | BETC | BEETCOIN | beetcoin | price not recorded |  |  |  |  |
 
