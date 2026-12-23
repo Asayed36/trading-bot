@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 04:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 05:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-241 post(s), 448 matching launch(es).
+242 post(s), 448 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,8 +36,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 26 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4460: 4460 per-account limit |
-| @justinsuntron | 40 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4490: 4490 per-account limit |
+| @justinsuntron | 41 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
 | @mrbeast | 10 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 15 | 0 | – | – |
@@ -2460,6 +2460,11 @@ No matching launch in the next 10 minutes.
 
 ## @cz_binance 2026-12-23 03:43:42 UTC (post 2135582093514293688)
 > Now this. 🤷 https://t.co/qxxw1Cx1Qo
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-23 05:00:02 UTC (post 2135601299752472735)
+> Excited to see where everyday adoption takes us in 2027. https://t.co/TFXTAmC1Ac
 
 No matching launch in the next 10 minutes.
 
