@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 14:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 15:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-248 post(s), 455 matching launch(es).
+250 post(s), 461 matching launch(es).
 
 ## Ticker mentions
 
@@ -35,9 +35,9 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 1: 1 X error or pause |
-| @blknoiz06 | 27 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
+| @blknoiz06 | 29 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4760: 4760 per-account limit |
+| @elonmusk | 48 | 34 | 34 other | 4790: 4790 per-account limit |
 | @justinsuntron | 43 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
 | @mrbeast | 11 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
@@ -2518,4 +2518,32 @@ No matching launch in the next 10 minutes.
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 109 s | MONEY | Hyper Money | money | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-23 15:12:43 UTC (post 2135755490001125876)
+> four horsemen! https://t.co/IU5AmVHGeY
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-23 15:14:00 UTC (post 2135755810613383275)
+> i really think ppl are underappreciating spcx's position in the market atm
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| SPCX | spcx | +0%, no liq @1.2m | +0%, no liq @5.6m | – | – | – | no |
+| SPCX | spcx | +0%, no liq @2.0m | -81%, no liq @5.2m | – | – | – | no |
+| SPCX | spcx | +0%, no liq @1.6m | +0%, no liq @6.1m | – | – | – | no |
+| SPCX | spcx | missed | – | – | – | – | no |
+| spcx | spcx | +0%, no liq @1.3m | -71%, no liq @5.8m | – | – | – | no |
+| spcx | spcx | +0%, no liq @1.4m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 73 s | SPCX | SPCXCOIN | spcx | price not recorded |  |  |  |  |
+| 95 s | SPCX | SPCXCOIN | spcx | price not recorded |  |  |  |  |
+| 316 s | SPCX | SPCXCOIN | spcx | price not recorded |  |  |  |  |
+| 450 s | SPCX | SPCXCOIN | spcx | price not recorded |  |  |  |  |
+| 466 s | spcx | SPCXCOIN | spcx | price not recorded |  |  |  |  |
+| 526 s | spcx | SPCXCOIN | spcx | price not recorded |  |  |  |  |
 
