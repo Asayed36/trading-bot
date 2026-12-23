@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 15:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 16:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-250 post(s), 461 matching launch(es).
+254 post(s), 466 matching launch(es).
 
 ## Ticker mentions
 
@@ -34,17 +34,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 10 | 0 | – | 1: 1 X error or pause |
+| @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 29 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4790: 4790 per-account limit |
-| @justinsuntron | 43 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4820: 4820 per-account limit |
+| @justinsuntron | 44 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
 | @mrbeast | 11 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 15 | 0 | – | – |
+| @pumpfun | 16 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 10 | 0 | – | – |
-| @toly | 45 | 34 | 34 other | 4112: 4112 per-account limit |
+| @toly | 46 | 34 | 34 other | 4112: 4112 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | 2: 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2531,12 +2531,12 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| SPCX | spcx | +0%, no liq @1.2m | +0%, no liq @5.6m | – | – | – | no |
-| SPCX | spcx | +0%, no liq @2.0m | -81%, no liq @5.2m | – | – | – | no |
-| SPCX | spcx | +0%, no liq @1.6m | +0%, no liq @6.1m | – | – | – | no |
-| SPCX | spcx | missed | – | – | – | – | no |
-| spcx | spcx | +0%, no liq @1.3m | -71%, no liq @5.8m | – | – | – | no |
-| spcx | spcx | +0%, no liq @1.4m | – | – | – | – | no |
+| SPCX | spcx | +0%, no liq @1.2m | +0%, no liq @5.6m | -1%, no liq @15.6m | -1%, no liq @60.7m | – | no |
+| SPCX | spcx | +0%, no liq @2.0m | -81%, no liq @5.2m | -81%, no liq @15.2m | -81%, no liq @60.4m | – | no |
+| SPCX | spcx | +0%, no liq @1.6m | +0%, no liq @6.1m | +0%, no liq @15.9m | +0%, no liq @60.0m | – | no |
+| SPCX | spcx | missed | missed | missed | – | – | no |
+| spcx | spcx | +0%, no liq @1.3m | -71%, no liq @5.8m | -71%, no liq @15.6m | -71%, no liq @60.8m | – | no |
+| spcx | spcx | +0%, no liq @1.4m | -75%, no liq @5.8m | -75%, no liq @15.7m | -75%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2546,4 +2546,44 @@ post_match flags (DexScreener, recording only):
 | 450 s | SPCX | SPCXCOIN | spcx | price not recorded |  |  |  |  |
 | 466 s | spcx | SPCXCOIN | spcx | price not recorded |  |  |  |  |
 | 526 s | spcx | SPCXCOIN | spcx | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-23 15:30:00 UTC (post 2135759838202470474)
+> The numbers tell the story. See you in 2027. https://t.co/LZGBojML3K
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-23 16:24:11 UTC (post 2135773473016602756)
+> 24 hours to go in the $1,000,000 Christmas Comp 🎄🏆 The race for the grand prize of $300K is closer than ever! It currently takes just under 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| COMP | christmas, comp | +0%, no liq @2.7m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 1 s | COMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
+| 170 s | XMASTREE | Christmas Tree | christmas | price not recorded |  |  |  |  |
+| 185 s | CHRISTMAS | Christmas | christmas | price not recorded |  |  |  |  |
+
+## @toly 2026-12-23 16:25:18 UTC (post 2135773756622864623)
+> 👑👑👑 https://t.co/SUM8EPDAS0
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-23 16:25:42 UTC (post 2135773853418680714)
+> over 80,000 users have signed up for the $1M Christmas Comp! but only the top 30 traders will take home prizes ranging from $10K to $300K ex
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| XMASTREE | christmas | +0%, no liq @1.0m | – | – | – | – | no |
+| CHRISTMAS | christmas | – | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 79 s | XMASTREE | Christmas Tree | christmas | price not recorded |  |  |  |  |
+| 94 s | CHRISTMAS | Christmas | christmas | price not recorded |  |  |  |  |
 
