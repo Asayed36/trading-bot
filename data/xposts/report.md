@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 21:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 22:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-265 post(s), 482 matching launch(es).
+266 post(s), 482 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,16 +36,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 32 | 12 | 12 other | 1064: 1063 per-account limit, 1 X error or pause |
+| @blknoiz06 | 32 | 12 | 12 other | 1094: 1093 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4970: 4970 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2673: 2672 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 5000: 5000 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2703: 2702 per-account limit, 1 X error or pause |
 | @mrbeast | 11 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 35 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 46 | 34 | 34 other | 4112: 4112 per-account limit |
+| @toly | 47 | 34 | 34 other | 4112: 4112 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | 2: 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2690,6 +2690,11 @@ post_match flags (DexScreener, recording only):
 
 ## @MustStopMurad 2026-12-23 20:36:17 UTC (post 2135836916419572058)
 > Millions of people will join the SPX6900 community over the coming years. We will look back at these times as us correctly awaiting the inev
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-23 22:15:04 UTC (post 2135861776646541366)
+> Classic https://t.co/V2dQ0vVtWq
 
 No matching launch in the next 10 minutes.
 
