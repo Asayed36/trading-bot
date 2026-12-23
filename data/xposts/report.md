@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 17:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 18:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-258 post(s), 470 matching launch(es).
+262 post(s), 481 matching launch(es).
 
 ## Ticker mentions
 
@@ -12,7 +12,7 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
-| @justinsuntron | small | 1 | +0.00% / +0.00% (1) | -0.01% / -0.01% | +0.00% / +0.00% (1) | +0.20% / +0.20% | – | – |
+| @justinsuntron | small | 1 | +0.00% / +0.00% (1) | -0.01% / -0.01% | +0.00% / +0.00% (1) | +0.20% / +0.20% | +0.00% / +0.00% (1) | +0.12% / +0.12% |
 | @Pumpfun | small | 1 | +0.29% / +0.29% (1) | +0.03% / +0.03% | +0.40% / +0.40% (1) | -0.24% / -0.24% | +1.80% / +1.80% (1) | -0.21% / -0.21% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | -0.20% / -0.20% (1) | -0.20% / -0.20% | +0.33% / +0.33% (1) | +0.33% / +0.33% |
 | @saylor | small | 2 | -0.06% / -0.06% (2) | -0.02% / -0.02% | -0.27% / -0.27% (2) | -0.13% / -0.13% | -0.49% / -0.49% (2) | +0.18% / +0.18% |
@@ -21,7 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 16:58 | @justinsuntron | $TRON | TRON (solana) | 2 | no | 1.4 min | – | +0.0% | +0.0% | – | – |
+| 2026-12-23 16:58 | @justinsuntron | $TRON | TRON (solana) | 2 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-21 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | -1.2% |
 | 2026-12-21 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 2.2 min | +0.1% | -0.0% | -0.2% | +0.3% | +0.1% |
@@ -35,14 +35,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
-| @blknoiz06 | 29 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
+| @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
+| @blknoiz06 | 30 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4850: 4850 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2553: 2552 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4880: 4880 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2583: 2582 per-account limit, 1 X error or pause |
 | @mrbeast | 11 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
-| @pumpfun | 16 | 0 | – | – |
+| @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
 | @toly | 46 | 34 | 34 other | 4112: 4112 per-account limit |
@@ -2600,10 +2600,13 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| DBWW | bulls, delusional | +0%, no liq @1.9m | -69%, no liq @5.2m | – | – | – | no |
-| DBWW | bulls, delusional | +0%, no liq @1.1m | – | – | – | – | no |
-| DBWW | bulls, delusional | +0%, no liq @1.6m | – | – | – | – | no |
-| DBWW | bulls, delusional | +0%, no liq @1.1m | – | – | – | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.9m | -69%, no liq @5.2m | -69%, no liq @15.1m | -69%, no liq @60.0m | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.1m | -58%, no liq @5.5m | -58%, no liq @15.3m | -58%, no liq @60.4m | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.6m | +0%, no liq @5.9m | +0%, no liq @15.8m | +0%, no liq @60.8m | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.1m | -1%, no liq @5.4m | -2%, no liq @15.2m | -2%, no liq @60.3m | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.6m | -1%, no liq @6.0m | -1%, no liq @15.8m | – | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2611,6 +2614,9 @@ post_match flags (DexScreener, recording only):
 | 167 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
 | 274 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
 | 304 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
+| 399 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
+| 545 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
+| 598 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
 
 ## @saylor 2026-12-23 17:23:38 UTC (post 2135788432920117507)
 > Going up, Laura. https://t.co/higu1ONDIp
@@ -2619,6 +2625,48 @@ No matching launch in the next 10 minutes.
 
 ## @saylor 2026-12-23 17:23:38 UTC (post 2135788434447093980)
 > Credit to @AlexesNakamoto for the original video. The Bitcoin legal department insisted on the final line.
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-23 18:18:02 UTC (post 2135802123954577713)
+> Jake Paul vs. Cédric Doumbé Tomorrow. Place a prediction on the fight via the Pumpfun app to be eligible for your share of $250K in Callout 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PAUL | paul | +0%, no liq @2.8m | +0%, no liq @5.0m | – | – | – | no |
+| PAUL | jake, paul | +0%, no liq @2.6m | +0%, no liq @6.0m | – | – | – | no |
+| PAUL | paul | +0%, no liq @1.8m | +0%, no liq @5.1m | – | – | – | no |
+| RUKNKJAKE | jake | +0%, no liq @1.8m | -0%, no liq @5.1m | – | – | – | no |
+| PAUL | paul | +0%, no liq @1.5m | +0%, no liq @5.9m | – | – | – | no |
+| PAUL | paul | +0%, no liq @2.1m | -0%, no liq @5.3m | – | – | – | no |
+| PANDORA | prediction, pumpfun | +0%, no liq @1.5m | – | – | – | – | no |
+| PANDORA | prediction, pumpfun | +0%, no liq @1.7m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 22 s | PAUL | Paul | paul | price not recorded |  |  |  |  |
+| 28 s | PAUL | Team Jake Paul | jake, paul | price not recorded |  |  |  |  |
+| 147 s | PAUL | Paul | paul | price not recorded |  |  |  |  |
+| 150 s | RUKNKJAKE | Ruknk Jake | jake | price not recorded |  |  |  |  |
+| 164 s | PAUL | Paul | paul | price not recorded |  |  |  |  |
+| 199 s | PAUL | Paul | paul | price not recorded |  |  |  |  |
+| 298 s | PANDORA | Pumpfun prediction | prediction, pumpfun | price not recorded |  |  |  |  |
+| 353 s | PANDORA | Pumpfun prediction | prediction, pumpfun | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-23 18:18:03 UTC (post 2135802128014696859)
+> Learn more: https://t.co/l9nMu3LTKL
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-23 18:18:05 UTC (post 2135802136080584765)
+> https://t.co/9hJNdVecan
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-23 18:24:43 UTC (post 2135803807775023415)
+> most consistent biz in crypto https://t.co/OShy94Q6Cq
 
 No matching launch in the next 10 minutes.
 
