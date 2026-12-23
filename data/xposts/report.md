@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 19:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 20:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 264 post(s), 482 matching launch(es).
 
@@ -36,10 +36,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 32 | 12 | 12 other | 1004: 1003 per-account limit, 1 X error or pause |
+| @blknoiz06 | 32 | 12 | 12 other | 1034: 1033 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4910: 4910 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2613: 2612 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4940: 4940 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2643: 2642 per-account limit, 1 X error or pause |
 | @mrbeast | 11 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 19 | 0 | – | – |
@@ -2682,9 +2682,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| ROCKET | wild | +0%, no liq @1.9m | -0%, no liq @5.2m | -0%, no liq @15.1m | – | – | no |
+| ROCKET | wild | +0%, no liq @1.9m | -0%, no liq @5.2m | -0%, no liq @15.1m | -0%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 36 s | ROCKET | Wild Rocket | wild | price not recorded |  |  |  |  |
+| 36 s | ROCKET | Wild Rocket | wild | -97% | -97% | -97% | -97% | +25% (0 s) |
 
