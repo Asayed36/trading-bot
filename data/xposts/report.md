@@ -1,14 +1,14 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 13:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 14:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-246 post(s), 454 matching launch(es).
+248 post(s), 455 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-6 mention(s) in 3 post(s): 4 identified, 2 no traded pair.
+7 mention(s) in 4 post(s): 4 identified, 3 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
@@ -20,6 +20,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 14:19 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-21 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | -1.2% |
 | 2026-12-21 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 2.2 min | +0.1% | -0.0% | -0.2% | +0.3% | +0.1% |
@@ -36,13 +37,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 27 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4730: 4730 per-account limit |
+| @elonmusk | 48 | 34 | 34 other | 4760: 4760 per-account limit |
 | @justinsuntron | 43 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
-| @mrbeast | 10 | 0 | – | 143: 143 per-account limit |
+| @mrbeast | 11 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 15 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
-| @saylor | 9 | 0 | – | – |
+| @saylor | 10 | 0 | – | – |
 | @toly | 45 | 34 | 34 other | 4112: 4112 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | 2: 2 X error or pause |
 
@@ -2488,7 +2489,7 @@ post_match flags (DexScreener, recording only):
 | BEETCOIN | beetcoin | +0%, no liq @1.7m | +3%, no liq @5.2m | -9%, no liq @15.0m | -9%, no liq @60.1m | – | no |
 | Beetcoin | beetcoin | +0%, no liq @1.6m | +0%, no liq @5.2m | -1%, no liq @16.1m | -5%, no liq @60.1m | – | no |
 | BEETCOIN | beetcoin | +0%, no liq @1.0m | -17%, no liq @5.6m | -17%, no liq @15.4m | -17%, no liq @60.5m | – | no |
-| BEETCOIN | beetcoin | missed | missed | missed | – | – | no |
+| BEETCOIN | beetcoin | missed | missed | missed | missed | – | no |
 | BEETCOIN | beetcoin | +0%, no liq @1.7m | +0%, no liq @5.1m | +0%, no liq @16.1m | +0%, no liq @60.0m | – | no |
 | BETC | beetcoin | +0%, no liq @1.3m | +0%, no liq @5.8m | +0%, no liq @15.6m | +0%, no liq @60.6m | – | no |
 
@@ -2505,4 +2506,16 @@ post_match flags (DexScreener, recording only):
 > In Crypto, you are not investing in coins, memes or tech. You are investing in People. Which coin is attracting the most high-integrity, lon
 
 No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-23 13:59:00 UTC (post 2135736936362803329)
+> USAIN BOLT IS ON BEAST GAMES ⚡️ Episode 4 and 5 are out now on Prime Video :D https://t.co/daD7PiZwkK
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-23 14:19:54 UTC (post 2135742196552990724)
+> It was a hard year to own credit. Five of these seven widely traded ETFs lost money, even after counting dividends. Stretch ($STRC) led them
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 109 s | MONEY | Hyper Money | money | price not recorded |  |  |  |  |
 
