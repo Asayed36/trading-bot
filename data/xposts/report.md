@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-22 22:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-22 23:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-280 post(s), 482 matching launch(es).
+281 post(s), 501 matching launch(es).
 
 ## Ticker mentions
 
@@ -33,17 +33,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
+| @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 33 | 17 | 17 other | 1582: 1581 per-account limit, 1 X error or pause |
 | @cz_binance | 14 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4868: 4868 per-account limit |
-| @justinsuntron | 44 | 17 | 17 other | 2494: 2493 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4898: 4898 per-account limit |
+| @justinsuntron | 44 | 17 | 17 other | 2524: 2523 per-account limit, 1 X error or pause |
 | @mrbeast | 15 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 37 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 17 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 49 | 39 | 39 other | 4709: 4709 per-account limit |
+| @toly | 49 | 39 | 39 other | 4739: 4739 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 18: 16 per-account limit, 2 X error or pause |
 
 ## Posts and the launches after them
@@ -2769,4 +2769,53 @@ post_match flags (DexScreener, recording only):
 > Start calling on the Pumpfun app: https://t.co/ytC6jxf3TJ
 
 No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-22 22:54:03 UTC (post 2135509200466014354)
+> We’re updating the “Selective Caller” boost for Callout Rewards. Previously, the boost went to users who made fewer than 10 callouts per wee
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| SELECTIVE | caller, selective | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| CALLOUT | callout, rewards | missed | +0%, no liq @6.1m | +0%, no liq @16.0m | – | – | no |
+| QUALITY | quality | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+| QI | quality | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+| quality | quality | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+| QUALITY | quality | +0%, no liq @1.9m | -2%, no liq @5.3m | -2%, no liq @15.1m | – | – | no |
+| QUALITY | quality | +0%, no liq @1.9m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+| quality | quality | +0%, no liq @1.9m | -0%, no liq @5.2m | -10%, no liq @15.1m | – | – | no |
+| quality | quality | +0%, no liq @1.9m | +0%, no liq @5.2m | -0%, no liq @16.1m | – | – | no |
+| duo | selective | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.0m | – | – | no |
+| quality | quality | +0%, no liq @1.5m | -1%, no liq @5.9m | -1%, no liq @15.7m | – | – | no |
+| quality | quality | +0%, no liq @1.2m | -1%, no liq @5.6m | -1%, no liq @15.4m | – | – | no |
+| QUALITY | quality | missed | missed | missed | – | – | no |
+| SC | caller, selective | +0%, no liq @1.7m | +0%, no liq @6.0m | +0%, no liq @15.9m | – | – | no |
+| SC | caller, selective | missed | missed | missed | – | – | no |
+| Caller | caller, selective | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | – | – | no |
+| CALLER | caller, selective | +0%, no liq @1.5m | +0%, no liq @5.9m | +8%, no liq @15.7m | – | – | no |
+| callout | callout | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+| quality | quality | +0%, liq $14,201 @1.7m | +16%, liq $15,440 @5.0m | -98%, liq $1,258 @15.9m | – | $19,339 | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 33 s | SELECTIVE | the selective caller | caller, selective | price not recorded |  |  |  |  |
+| 109 s | CALLOUT | Callout rewards | callout, rewards | price not recorded |  |  |  |  |
+| 358 s | QI | Quality Inu | quality | price not recorded |  |  |  |  |
+| 358 s | QUALITY | Quality Over Quantity | quality | price not recorded |  |  |  |  |
+| 359 s | quality | quality coin | quality | price not recorded |  |  |  |  |
+| 359 s | QUALITY | Quality Coin | quality | price not recorded |  |  |  |  |
+| 360 s | QUALITY | Quality Coin | quality | price not recorded |  |  |  |  |
+| 361 s | quality | qualitycoin | quality | price not recorded |  |  |  |  |
+| 365 s | quality | qualitycoin | quality | price not recorded |  |  |  |  |
+| 371 s | duo | just one more selective | selective | price not recorded |  |  |  |  |
+| 387 s | quality | qualitycoin | quality | price not recorded |  |  |  |  |
+| 405 s | QUALITY | qualitycoin | quality | price not recorded |  |  |  |  |
+| 405 s | quality | qualitycoin | quality | price not recorded |  |  |  |  |
+| 443 s | SC | Selective Caller | caller, selective | price not recorded |  |  |  |  |
+| 444 s | SC | Selective Caller | caller, selective | price not recorded |  |  |  |  |
+| 453 s | CALLER | The Selective Caller | caller, selective | price not recorded |  |  |  |  |
+| 453 s | Caller | Selective Caller | caller, selective | price not recorded |  |  |  |  |
+| 461 s | callout | callout | callout | price not recorded |  |  |  |  |
+| 506 s | quality | qualitycoin | quality | price not recorded |  |  |  |  |
 
