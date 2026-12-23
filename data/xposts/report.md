@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 01:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 02:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-237 post(s), 447 matching launch(es).
+239 post(s), 448 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,7 +36,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 26 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
 | @cz_binance | 9 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 46 | 34 | 34 other | 4399: 4399 per-account limit |
+| @elonmusk | 48 | 34 | 34 other | 4400: 4400 per-account limit |
 | @justinsuntron | 39 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
 | @mrbeast | 10 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 32 | 0 | – | 1: 1 X error or pause |
@@ -2411,8 +2411,8 @@ post_match flags (DexScreener, recording only):
 | QGU | glow, quantum | +0%, no liq @2.0m | -2%, no liq @5.3m | -2%, no liq @15.2m | -2%, no liq @60.1m | – | no |
 | QGU | glow, quantum | +0%, no liq @1.8m | -78%, no liq @5.1m | -79%, no liq @16.1m | -79%, no liq @61.0m | – | no |
 | PQZ | quantum | +0%, no liq @1.8m | +0%, no liq @5.0m | -2%, no liq @16.0m | -4%, no liq @61.0m | – | no |
-| QGU | glow, quantum | +0%, no liq @1.6m | -2%, no liq @5.9m | -3%, no liq @15.8m | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.8m | -71%, no liq @5.0m | -71%, no liq @16.0m | – | – | no |
+| QGU | glow, quantum | +0%, no liq @1.6m | -2%, no liq @5.9m | -3%, no liq @15.8m | -3%, no liq @60.8m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.8m | -71%, no liq @5.0m | -71%, no liq @16.0m | -71%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2434,4 +2434,22 @@ post_match flags (DexScreener, recording only):
 | 388 s | PQZ | Post Quantum Zebra | quantum | price not recorded |  |  |  |  |
 | 465 s | QGU | Quantum Glow Up | glow, quantum | price not recorded |  |  |  |  |
 | 518 s | QGU | Quantum Glow Up | glow, quantum | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-23 01:34:20 UTC (post 2135549533555662937)
+> 2027 will be super weird https://t.co/kLNZnYLrOG
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| AWY | weird | +0%, no liq @1.9m | +0%, no liq @5.1m | -0%, no liq @15.6m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 121 s | AWY | a weird year | weird | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-23 02:24:08 UTC (post 2135562065960137127)
+> Doesn’t sound like the humans are fully in control https://t.co/XzO3RC9T7f
+
+No matching launch in the next 10 minutes.
 
