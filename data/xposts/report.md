@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 18:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 19:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-262 post(s), 481 matching launch(es).
+264 post(s), 482 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,10 +36,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 30 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
+| @blknoiz06 | 32 | 12 | 12 other | 1004: 1003 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4880: 4880 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2583: 2582 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4910: 4910 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2613: 2612 per-account limit, 1 X error or pause |
 | @mrbeast | 11 | 0 | – | 143: 143 per-account limit |
 | @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 19 | 0 | – | – |
@@ -2604,9 +2604,9 @@ post_match flags (DexScreener, recording only):
 | DBWW | bulls, delusional | +0%, no liq @1.1m | -58%, no liq @5.5m | -58%, no liq @15.3m | -58%, no liq @60.4m | – | no |
 | DBWW | bulls, delusional | +0%, no liq @1.6m | +0%, no liq @5.9m | +0%, no liq @15.8m | +0%, no liq @60.8m | – | no |
 | DBWW | bulls, delusional | +0%, no liq @1.1m | -1%, no liq @5.4m | -2%, no liq @15.2m | -2%, no liq @60.3m | – | no |
-| DBWW | bulls, delusional | +0%, no liq @1.6m | -1%, no liq @6.0m | -1%, no liq @15.8m | – | – | no |
-| DBWW | bulls, delusional | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| DBWW | bulls, delusional | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.6m | -1%, no liq @6.0m | -1%, no liq @15.8m | -1%, no liq @60.9m | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.7m | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.8m | +0%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2635,14 +2635,14 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PAUL | paul | +0%, no liq @2.8m | +0%, no liq @5.0m | – | – | – | no |
-| PAUL | jake, paul | +0%, no liq @2.6m | +0%, no liq @6.0m | – | – | – | no |
-| PAUL | paul | +0%, no liq @1.8m | +0%, no liq @5.1m | – | – | – | no |
-| RUKNKJAKE | jake | +0%, no liq @1.8m | -0%, no liq @5.1m | – | – | – | no |
-| PAUL | paul | +0%, no liq @1.5m | +0%, no liq @5.9m | – | – | – | no |
-| PAUL | paul | +0%, no liq @2.1m | -0%, no liq @5.3m | – | – | – | no |
-| PANDORA | prediction, pumpfun | +0%, no liq @1.5m | – | – | – | – | no |
-| PANDORA | prediction, pumpfun | +0%, no liq @1.7m | – | – | – | – | no |
+| PAUL | paul | +0%, no liq @2.8m | +0%, no liq @5.0m | +0%, no liq @16.0m | +0%, no liq @60.0m | – | no |
+| PAUL | jake, paul | +0%, no liq @2.6m | +0%, no liq @6.0m | +1%, no liq @15.9m | +1%, no liq @61.0m | – | no |
+| PAUL | paul | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.0m | +1%, no liq @60.1m | – | no |
+| RUKNKJAKE | jake | +0%, no liq @1.8m | -0%, no liq @5.1m | -0%, no liq @16.1m | -0%, no liq @60.1m | – | no |
+| PAUL | paul | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.8m | +0%, no liq @61.0m | – | no |
+| PAUL | paul | +0%, no liq @2.1m | -0%, no liq @5.3m | -1%, no liq @15.2m | -1%, no liq @60.4m | – | no |
+| PANDORA | prediction, pumpfun | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.8m | -2%, no liq @60.9m | – | no |
+| PANDORA | prediction, pumpfun | +0%, no liq @1.7m | -2%, no liq @5.0m | -2%, no liq @16.0m | -2%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2669,4 +2669,22 @@ No matching launch in the next 10 minutes.
 > most consistent biz in crypto https://t.co/OShy94Q6Cq
 
 No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-23 19:01:12 UTC (post 2135812989794033752)
+> very good https://t.co/j7aNgu2vsO
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-23 19:11:31 UTC (post 2135815583505760339)
+> very wild that we are living through this in real time https://t.co/bEP0d3Kqxl
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ROCKET | wild | +0%, no liq @1.9m | -0%, no liq @5.2m | -0%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 36 s | ROCKET | Wild Rocket | wild | price not recorded |  |  |  |  |
 
