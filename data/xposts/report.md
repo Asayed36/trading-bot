@@ -1,17 +1,18 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 16:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 17:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-254 post(s), 466 matching launch(es).
+258 post(s), 470 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-7 mention(s) in 4 post(s): 4 identified, 3 no traded pair.
+7 mention(s) in 4 post(s): 5 identified, 2 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
+| @justinsuntron | small | 1 | +0.00% / +0.00% (1) | -0.01% / -0.01% | +0.00% / +0.00% (1) | +0.20% / +0.20% | – | – |
 | @Pumpfun | small | 1 | +0.29% / +0.29% (1) | +0.03% / +0.03% | +0.40% / +0.40% (1) | -0.24% / -0.24% | +1.80% / +1.80% (1) | -0.21% / -0.21% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | -0.20% / -0.20% (1) | -0.20% / -0.20% | +0.33% / +0.33% (1) | +0.33% / +0.33% |
 | @saylor | small | 2 | -0.06% / -0.06% (2) | -0.02% / -0.02% | -0.27% / -0.27% (2) | -0.13% / -0.13% | -0.49% / -0.49% (2) | +0.18% / +0.18% |
@@ -20,7 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 14:19 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
+| 2026-12-23 16:58 | @justinsuntron | $TRON | TRON (solana) | 2 | no | 1.4 min | – | +0.0% | +0.0% | – | – |
 | 2026-12-21 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | -1.2% |
 | 2026-12-21 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 2.2 min | +0.1% | -0.0% | -0.2% | +0.3% | +0.1% |
@@ -37,13 +38,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 29 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 3: 3 X error or pause |
-| @elonmusk | 48 | 34 | 34 other | 4820: 4820 per-account limit |
-| @justinsuntron | 44 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 34 | 34 other | 4850: 4850 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2553: 2552 per-account limit, 1 X error or pause |
 | @mrbeast | 11 | 0 | – | 143: 143 per-account limit |
-| @muststopmurad | 33 | 0 | – | 1: 1 X error or pause |
+| @muststopmurad | 34 | 0 | – | 1: 1 X error or pause |
 | @pumpfun | 16 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
-| @saylor | 10 | 0 | – | – |
+| @saylor | 12 | 0 | – | – |
 | @toly | 46 | 34 | 34 other | 4112: 4112 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | 2: 2 X error or pause |
 
@@ -2534,7 +2535,7 @@ post_match flags (DexScreener, recording only):
 | SPCX | spcx | +0%, no liq @1.2m | +0%, no liq @5.6m | -1%, no liq @15.6m | -1%, no liq @60.7m | – | no |
 | SPCX | spcx | +0%, no liq @2.0m | -81%, no liq @5.2m | -81%, no liq @15.2m | -81%, no liq @60.4m | – | no |
 | SPCX | spcx | +0%, no liq @1.6m | +0%, no liq @6.1m | +0%, no liq @15.9m | +0%, no liq @60.0m | – | no |
-| SPCX | spcx | missed | missed | missed | – | – | no |
+| SPCX | spcx | missed | missed | missed | missed | – | no |
 | spcx | spcx | +0%, no liq @1.3m | -71%, no liq @5.8m | -71%, no liq @15.6m | -71%, no liq @60.8m | – | no |
 | spcx | spcx | +0%, no liq @1.4m | -75%, no liq @5.8m | -75%, no liq @15.7m | -75%, no liq @60.9m | – | no |
 
@@ -2559,7 +2560,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| COMP | christmas, comp | +0%, no liq @2.7m | – | – | – | – | no |
+| COMP | christmas, comp | +0%, no liq @2.7m | +0%, no liq @6.1m | +0%, no liq @15.9m | +0%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2579,11 +2580,45 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| XMASTREE | christmas | +0%, no liq @1.0m | – | – | – | – | no |
-| CHRISTMAS | christmas | – | – | – | – | – | no |
+| XMASTREE | christmas | +0%, no liq @1.0m | +0%, no liq @5.5m | +0%, no liq @15.3m | -58%, no liq @60.4m | – | no |
+| CHRISTMAS | christmas | +0%, no liq @1.9m | +0%, no liq @5.2m | -3%, no liq @15.1m | -3%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 79 s | XMASTREE | Christmas Tree | christmas | price not recorded |  |  |  |  |
 | 94 s | CHRISTMAS | Christmas | christmas | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-23 16:58:44 UTC (post 2135782167720739210)
+> $TRON is finally on TRON blockchain! Few understand. https://t.co/ldcUxy1GiN
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-23 17:21:20 UTC (post 2135787856966848732)
+> Delusional Bulls Will Win in the End.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| DBWW | bulls, delusional | +0%, no liq @1.9m | -69%, no liq @5.2m | – | – | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.1m | – | – | – | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.6m | – | – | – | – | no |
+| DBWW | bulls, delusional | +0%, no liq @1.1m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 55 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
+| 167 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
+| 274 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
+| 304 s | DBWW | Delusional Bulls Will Win | bulls, delusional | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-23 17:23:38 UTC (post 2135788432920117507)
+> Going up, Laura. https://t.co/higu1ONDIp
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-23 17:23:38 UTC (post 2135788434447093980)
+> Credit to @AlexesNakamoto for the original video. The Bitcoin legal department insisted on the final line.
+
+No matching launch in the next 10 minutes.
 
