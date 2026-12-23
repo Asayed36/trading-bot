@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-23 00:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-23 01:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-237 post(s), 446 matching launch(es).
+237 post(s), 447 matching launch(es).
 
 ## Ticker mentions
 
@@ -35,7 +35,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 26 | 12 | 12 other | 996: 995 per-account limit, 1 X error or pause |
-| @cz_binance | 9 | 0 | – | 2: 2 X error or pause |
+| @cz_binance | 9 | 0 | – | 3: 3 X error or pause |
 | @elonmusk | 46 | 34 | 34 other | 4399: 4399 per-account limit |
 | @justinsuntron | 39 | 17 | 17 other | 2539: 2538 per-account limit, 1 X error or pause |
 | @mrbeast | 10 | 0 | – | 143: 143 per-account limit |
@@ -2376,10 +2376,10 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| TowerBFT | towerbft | +0%, no liq @2.0m | +0%, no liq @5.2m | – | – | – | no |
-| TowerBFT | towerbft | +0%, no liq @1.6m | -17%, no liq @5.9m | – | – | – | no |
-| TowerBFT | towerbft | +0%, no liq @1.3m | -0%, no liq @5.7m | – | – | – | no |
-| TowerBFT | towerbft | +0%, no liq @1.7m | +102%, liq $12,395 @6.1m | – | – | $14,556 | no |
+| TowerBFT | towerbft | +0%, no liq @2.0m | +0%, no liq @5.2m | -3%, no liq @15.3m | -9%, no liq @60.2m | – | no |
+| TowerBFT | towerbft | +0%, no liq @1.6m | -17%, no liq @5.9m | -17%, no liq @16.0m | -17%, no liq @61.0m | – | no |
+| TowerBFT | towerbft | +0%, no liq @1.3m | -0%, no liq @5.7m | -0%, no liq @15.7m | -2%, no liq @60.7m | – | no |
+| TowerBFT | towerbft | +0%, no liq @1.7m | +102%, liq $12,395 @6.1m | -94%, liq $1,216 @15.0m | -95%, liq $1,166 @60.0m | $14,556 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2395,23 +2395,24 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| QGU | glow, quantum | +0%, no liq @1.9m | -0%, no liq @5.3m | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.9m | +3%, no liq @5.4m | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.0m | -6%, no liq @5.6m | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.6m | -0%, no liq @5.2m | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.5m | +0%, no liq @5.0m | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.1m | – | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @2.0m | – | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.9m | – | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @2.3m | – | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @2.1m | – | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.9m | – | – | – | – | no |
-| PQZ | quantum | +0%, no liq @1.5m | – | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.2m | – | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @2.0m | – | – | – | – | no |
-| QGU | glow, quantum | +0%, no liq @1.8m | – | – | – | – | no |
-| PQZ | quantum | +0%, no liq @1.8m | – | – | – | – | no |
-| QGU | glow, quantum | – | – | – | – | – | no |
+| QGU | glow, quantum | +0%, no liq @1.9m | -0%, no liq @5.3m | -26%, no liq @15.3m | -26%, no liq @60.2m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.9m | +3%, no liq @5.4m | -20%, no liq @15.2m | -23%, no liq @60.2m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.0m | -6%, no liq @5.6m | -10%, no liq @15.4m | -10%, no liq @60.4m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.6m | -0%, no liq @5.2m | -17%, no liq @16.0m | -18%, no liq @61.0m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.5m | +0%, no liq @5.0m | +0%, no liq @15.9m | -1%, no liq @60.9m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.1m | +0%, no liq @5.7m | +0%, no liq @15.5m | +0%, no liq @60.5m | – | no |
+| QGU | glow, quantum | +0%, no liq @2.0m | -74%, no liq @5.5m | -74%, no liq @15.2m | -74%, no liq @60.2m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.9m | +0%, no liq @5.3m | -0%, no liq @15.1m | -16%, no liq @60.1m | – | no |
+| QGU | glow, quantum | +0%, no liq @2.3m | -80%, no liq @5.6m | -80%, no liq @15.4m | -86%, no liq @60.4m | – | no |
+| QGU | glow, quantum | +0%, no liq @2.1m | +0%, no liq @5.4m | +0%, no liq @15.2m | +0%, no liq @60.2m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.9m | +0%, no liq @5.2m | -1%, no liq @15.0m | -1%, no liq @60.0m | – | no |
+| PQZ | quantum | +0%, no liq @1.5m | -2%, no liq @5.8m | -2%, no liq @15.7m | -2%, no liq @60.6m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.2m | +0%, no liq @5.5m | -0%, no liq @15.4m | -0%, no liq @60.4m | – | no |
+| QGU | glow, quantum | +0%, no liq @2.0m | -2%, no liq @5.3m | -2%, no liq @15.2m | -2%, no liq @60.1m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.8m | -78%, no liq @5.1m | -79%, no liq @16.1m | -79%, no liq @61.0m | – | no |
+| PQZ | quantum | +0%, no liq @1.8m | +0%, no liq @5.0m | -2%, no liq @16.0m | -4%, no liq @61.0m | – | no |
+| QGU | glow, quantum | +0%, no liq @1.6m | -2%, no liq @5.9m | -3%, no liq @15.8m | – | – | no |
+| QGU | glow, quantum | +0%, no liq @1.8m | -71%, no liq @5.0m | -71%, no liq @16.0m | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2432,4 +2433,5 @@ post_match flags (DexScreener, recording only):
 | 383 s | QGU | Quantum Glow Up | glow, quantum | price not recorded |  |  |  |  |
 | 388 s | PQZ | Post Quantum Zebra | quantum | price not recorded |  |  |  |  |
 | 465 s | QGU | Quantum Glow Up | glow, quantum | price not recorded |  |  |  |  |
+| 518 s | QGU | Quantum Glow Up | glow, quantum | price not recorded |  |  |  |  |
 
