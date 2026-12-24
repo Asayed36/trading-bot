@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 20:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 21:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-248 post(s), 471 matching launch(es).
+252 post(s), 496 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,14 +36,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
+| @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 12 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4984: 4984 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2549: 2547 per-account limit, 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 5014: 5014 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2579: 2577 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 32 | 0 | – | – |
-| @pumpfun | 18 | 0 | – | – |
+| @muststopmurad | 33 | 0 | – | – |
+| @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
 | @toly | 44 | 30 | 30 other | 3896: 3896 per-account limit |
@@ -2576,4 +2576,79 @@ No matching launch in the next 10 minutes.
 > $36 buckarooos! https://t.co/P3jR11twu8
 
 No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-24 20:24:00 UTC (post 2136196212592435531)
+> THE WINNERS OF THE $1,000,000 CHRISTMAS COMP ARE IN 🎄🏆 https://t.co/Z6HNdJvFSU
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CHRISTMAS | christmas, comp | missed | +0%, no liq @5.3m | -13%, no liq @15.2m | – | – | no |
+| WINNERS | winners | missed | missed | +0%, no liq @15.2m | – | – | no |
+| WINNERS | winners | missed | missed | missed | – | – | no |
+| COMP | christmas, comp | missed | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| XCOMP | christmas, comp | +0%, no liq @2.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
+| XMASCOMP | christmas, comp | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | – | – | no |
+| PEPEMAS | christmas | +0%, no liq @1.9m | +62%, liq $9,994 @5.2m | +165%, liq $13,084 @15.1m | – | $14,730 | no |
+| christcam | christmas | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
+| Miracle | christmas | +0%, no liq @1.0m | +3%, no liq @5.5m | +3%, no liq @15.3m | – | – | no |
+| PEPEMAS | christmas | +0%, no liq @2.4m | -64%, no liq @5.7m | -64%, no liq @15.5m | – | – | no |
+| PEPEMAS | christmas | +0%, no liq @2.2m | -64%, no liq @5.5m | -64%, no liq @15.4m | – | – | no |
+| PEPEMAS | christmas | +0%, no liq @2.0m | -64%, no liq @5.4m | -64%, no liq @15.2m | – | – | no |
+| PEPEMAS | christmas | +0%, no liq @1.4m | -64%, no liq @5.7m | -64%, no liq @15.6m | – | – | no |
+| XRUN | christmas | +0%, no liq @1.7m | -2%, no liq @6.1m | -2%, no liq @15.9m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | CHRISTMAS | CHRISTMAS COMP | christmas, comp | price not recorded |  |  |  |  |
+| 5 s | WINNERS | WINNERS | winners | price not recorded |  |  |  |  |
+| 5 s | WINNERS | THE WINNERS | winners | price not recorded |  |  |  |  |
+| 5 s | COMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
+| 42 s | XCOMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
+| 59 s | XMASCOMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
+| 80 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
+| 108 s | christcam | red cross christmas campers | christmas | price not recorded |  |  |  |  |
+| 198 s | Miracle | Christmas Miracle | christmas | price not recorded |  |  |  |  |
+| 249 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
+| 258 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
+| 269 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
+| 377 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
+| 422 s | XRUN | Christmas Runner | christmas | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-24 20:24:02 UTC (post 2136196222851428663)
+> Congratulations to the winners! 🥇 @sernimazaki 🥈 @Cupseyy 🥉 @waiter1x 🏅 @Aurelius0121 🏅 @666xgems 🏅 @ilyunow 🏅 Bishop_eth 🏅 @Euris_x 🏅 @Port
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | WINNERS | WINNERS | winners | price not recorded |  |  |  |  |
+| 3 s | WINNERS | THE WINNERS | winners | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-24 20:26:10 UTC (post 2136196758258540749)
+> Just you wait. https://t.co/akd63uiRGw https://t.co/AT2Fw2w2XN
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-24 20:26:15 UTC (post 2136196778026545584)
+> congrats to all 30 winners of the $1M Christmas Comp! my favorite part of the competition is that most of the winners don’t have big CT acco
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CLAV | christmas | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
+| XMASNYAN | christmas | +0%, no liq @1.0m | -7%, no liq @5.4m | -7%, no liq @15.2m | – | – | no |
+| BEAR | bear | +0%, no liq @1.0m | -100%, no liq @5.4m | -100%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 63 s | Miracle | Christmas Miracle | christmas | price not recorded |  |  |  |  |
+| 114 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
+| 123 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
+| 134 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
+| 242 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
+| 287 s | XRUN | Christmas Runner | christmas | price not recorded |  |  |  |  |
+| 517 s | CLAV | christmas clav | christmas | price not recorded |  |  |  |  |
+| 525 s | XMASNYAN | Christmas Nyan Cat | christmas | price not recorded |  |  |  |  |
+| 592 s | BEAR | Based Bear | bear | price not recorded |  |  |  |  |
 
