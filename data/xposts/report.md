@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 18:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 19:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 248 post(s), 471 matching launch(es).
 
@@ -39,8 +39,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 12 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4924: 4924 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2489: 2487 per-account limit, 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4954: 4954 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2519: 2517 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
@@ -2559,7 +2559,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| TOPTIER | tier | missed | missed | missed | – | – | no |
+| TOPTIER | tier | missed | missed | missed | missed | – | no |
 | S | tier | +0%, no liq @1.8m | -2%, no liq @5.0m | -4%, no liq @15.9m | -4%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
