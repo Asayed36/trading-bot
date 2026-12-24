@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 16:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 17:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-245 post(s), 469 matching launch(es).
+246 post(s), 471 matching launch(es).
 
 ## Ticker mentions
 
@@ -22,7 +22,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | +0.0% | – |
-| 2026-12-23 16:58 | @justinsuntron | $TRON | TRON (solana) | 2 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-12-23 16:58 | @justinsuntron | $TRON | TRON (solana) | 2 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-21 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | -1.2% |
 | 2026-12-21 13:03 | @saylor | $BTC | BTC (binance) | 1 | yes | 2.2 min | +0.1% | -0.0% | -0.2% | +0.3% | +0.1% |
@@ -39,10 +39,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 12 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4864: 4864 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2429: 2427 per-account limit, 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4894: 4894 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2459: 2457 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 31 | 0 | – | – |
+| @muststopmurad | 32 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
@@ -2551,4 +2551,19 @@ post_match flags (DexScreener, recording only):
 | 407 s | TREE | Christmas tree | christmas | price not recorded |  |  |  |  |
 | 465 s | DogMas | Christmas Dog | christmas | price not recorded |  |  |  |  |
 | 541 s | CHRIST31 | Christmas Beer Water | christmas | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-24 17:09:52 UTC (post 2136147355959464306)
+> Top-tier Memecoins will outperform Utility coins, Revenue coins and even SoV coins. Just watch.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| TOPTIER | tier | missed | missed | – | – | – | no |
+| S | tier | +0%, no liq @1.8m | -2%, no liq @5.0m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 53 s | TOPTIER | Top-tier Coin | tier | price not recorded |  |  |  |  |
+| 65 s | S | S TIER COIN | tier | price not recorded |  |  |  |  |
 
