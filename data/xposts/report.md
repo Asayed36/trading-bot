@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 17:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 18:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-246 post(s), 471 matching launch(es).
+248 post(s), 471 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,14 +39,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 12 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4894: 4894 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2459: 2457 per-account limit, 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4924: 4924 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2489: 2487 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 32 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 42 | 30 | 30 other | 3896: 3896 per-account limit |
+| @toly | 44 | 30 | 30 other | 3896: 3896 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2559,11 +2559,21 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| TOPTIER | tier | missed | missed | – | – | – | no |
-| S | tier | +0%, no liq @1.8m | -2%, no liq @5.0m | – | – | – | no |
+| TOPTIER | tier | missed | missed | missed | – | – | no |
+| S | tier | +0%, no liq @1.8m | -2%, no liq @5.0m | -4%, no liq @15.9m | -4%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 53 s | TOPTIER | Top-tier Coin | tier | price not recorded |  |  |  |  |
 | 65 s | S | S TIER COIN | tier | price not recorded |  |  |  |  |
+
+## @toly 2026-12-24 17:34:01 UTC (post 2136153435418562829)
+> I have grok connected to this. So you can talk to an AI that is about as smart as me to get the real world experience. https://t.co/1T3jSndR
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-24 18:04:49 UTC (post 2136161186618180081)
+> $36 buckarooos! https://t.co/P3jR11twu8
+
+No matching launch in the next 10 minutes.
 
