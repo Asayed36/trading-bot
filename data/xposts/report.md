@@ -1,18 +1,18 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 06:23 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 07:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-232 post(s), 450 matching launch(es).
+234 post(s), 450 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-7 mention(s) in 4 post(s): 5 identified, 2 no traded pair.
+8 mention(s) in 5 post(s): 6 identified, 2 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
-| @justinsuntron | small | 1 | +0.00% / +0.00% (1) | -0.01% / -0.01% | +0.00% / +0.00% (1) | +0.20% / +0.20% | +0.00% / +0.00% (1) | +0.12% / +0.12% |
+| @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (1) | +0.12% / +0.12% |
 | @Pumpfun | small | 1 | +0.29% / +0.29% (1) | +0.03% / +0.03% | +0.40% / +0.40% (1) | -0.24% / -0.24% | +1.80% / +1.80% (1) | -0.21% / -0.21% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | -0.20% / -0.20% (1) | -0.20% / -0.20% | +0.33% / +0.33% (1) | +0.33% / +0.33% |
 | @saylor | small | 2 | -0.06% / -0.06% (2) | -0.02% / -0.02% | -0.27% / -0.27% (2) | -0.13% / -0.13% | -0.49% / -0.49% (2) | +0.18% / +0.18% |
@@ -21,6 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | – | – |
 | 2026-12-23 16:58 | @justinsuntron | $TRON | TRON (solana) | 2 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-21 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | -1.2% |
@@ -39,7 +40,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 2: 2 X error or pause |
 | @elonmusk | 46 | 32 | 32 other | 4609: 4609 per-account limit |
-| @justinsuntron | 39 | 17 | 17 other | 2264: 2263 per-account limit, 1 X error or pause |
+| @justinsuntron | 41 | 17 | 17 other | 2264: 2263 per-account limit, 1 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 30 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
@@ -2409,6 +2410,16 @@ post_match flags (DexScreener, recording only):
 
 ## @blknoiz06 2026-12-24 03:28:20 UTC (post 2135940611605745758)
 > https://t.co/MvZAPaFpfg
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-24 06:44:14 UTC (post 2135989913019654259)
+> 每天坚持持续买入，从未卖出，坚决 https://t.co/Pj43ABCrHv
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-24 06:45:30 UTC (post 2135990231161884717)
+> $TRON is now on @Poloniex #Xstocks https://t.co/qy61bq2gel
 
 No matching launch in the next 10 minutes.
 
