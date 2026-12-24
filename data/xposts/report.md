@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 12:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 13:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-242 post(s), 459 matching launch(es).
+243 post(s), 464 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,10 +39,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4744: 4744 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2309: 2307 per-account limit, 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4774: 4774 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2339: 2337 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 30 | 0 | – | – |
+| @muststopmurad | 31 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
@@ -2498,4 +2498,25 @@ post_match flags (DexScreener, recording only):
 > 给腾讯大模型一次机会！ https://t.co/s8Y6oJeAzI
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-24 12:54:16 UTC (post 2136083032075305436)
+> Holding the right Crypto assets over the next several years will be the deciding factor between you escaping or being forever stuck in the p
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| RIGHT | right | +0%, no liq @2.0m | -20%, no liq @5.2m | -38%, no liq @15.1m | – | – | no |
+| RIGHT | right | +0%, no liq @1.6m | -3%, no liq @6.0m | -4%, no liq @15.8m | – | – | no |
+| RIGHT | right | +0%, no liq @1.4m | -4%, no liq @5.8m | +18%, no liq @15.6m | – | – | no |
+| RWA | assets | +0%, no liq @2.1m | -20%, no liq @5.4m | -35%, no liq @15.2m | – | – | no |
+| RWA | assets | +0%, no liq @2.0m | +22%, no liq @5.3m | +6%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 51 s | RIGHT | The Right Coin | right | price not recorded |  |  |  |  |
+| 72 s | RIGHT | The Right Coin | right | price not recorded |  |  |  |  |
+| 85 s | RIGHT | The Right Coin | right | price not recorded |  |  |  |  |
+| 307 s | RWA | Real World Assets | assets | price not recorded |  |  |  |  |
+| 313 s | RWA | Real World Assets | assets | price not recorded |  |  |  |  |
 
