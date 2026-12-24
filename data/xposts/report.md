@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 09:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 10:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-238 post(s), 458 matching launch(es).
+240 post(s), 458 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,8 +39,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4654: 4654 per-account limit |
-| @justinsuntron | 42 | 17 | 17 other | 2264: 2263 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4684: 4684 per-account limit |
+| @justinsuntron | 44 | 17 | 17 other | 2265: 2263 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 30 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
@@ -2470,4 +2470,14 @@ post_match flags (DexScreener, recording only):
 | 316 s | DIWATA | Moon Diwata | moon | price not recorded |  |  |  |  |
 | 429 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
 | 462 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-24 09:58:20 UTC (post 2136038759250739228)
+> +1M accounts in a week. https://t.co/hU2wQRzZTD
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-24 10:10:40 UTC (post 2136041864457540042)
+> 火币也即将上线波场链上RWA！🫡 https://t.co/vQp9kl0DlY
+
+No matching launch in the next 10 minutes.
 
