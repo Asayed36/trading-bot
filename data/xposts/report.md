@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 14:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 15:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-244 post(s), 465 matching launch(es).
+245 post(s), 469 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,9 +38,9 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
-| @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4804: 4804 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2369: 2367 per-account limit, 2 X error or pause |
+| @cz_binance | 12 | 0 | – | 2: 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4834: 4834 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2399: 2397 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
@@ -2527,9 +2527,28 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GETPAID | getting | +0%, no liq @1.4m | +0%, no liq @5.9m | +0%, no liq @15.9m | – | – | no |
+| GETPAID | getting | +0%, no liq @1.4m | +0%, no liq @5.9m | +0%, no liq @15.9m | +0%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 349 s | GETPAID | You guys are getting paid? | getting | price not recorded |  |  |  |  |
+
+## @cz_binance 2026-12-24 14:24:06 UTC (post 2136105640640856334)
+> Merry Christmas🌲
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CA | christmas | +0%, no liq @1.1m | +3%, no liq @5.5m | -58%, no liq @15.4m | – | – | no |
+| TREE | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| DogMas | christmas | +0%, no liq @1.1m | +12%, no liq @5.5m | +12%, no liq @15.3m | – | – | no |
+| CHRIST31 | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 330 s | CA | Christmas Asset | christmas | price not recorded |  |  |  |  |
+| 407 s | TREE | Christmas tree | christmas | price not recorded |  |  |  |  |
+| 465 s | DogMas | Christmas Dog | christmas | price not recorded |  |  |  |  |
+| 541 s | CHRIST31 | Christmas Beer Water | christmas | price not recorded |  |  |  |  |
 
