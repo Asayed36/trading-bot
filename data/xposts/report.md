@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 13:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 14:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-243 post(s), 464 matching launch(es).
+244 post(s), 465 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,13 +39,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4774: 4774 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2339: 2337 per-account limit, 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4804: 4804 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2369: 2367 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
-| @saylor | 11 | 0 | – | – |
+| @saylor | 12 | 0 | – | – |
 | @toly | 42 | 30 | 30 other | 3896: 3896 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | 1: 1 X error or pause |
 
@@ -2506,11 +2506,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| RIGHT | right | +0%, no liq @2.0m | -20%, no liq @5.2m | -38%, no liq @15.1m | – | – | no |
-| RIGHT | right | +0%, no liq @1.6m | -3%, no liq @6.0m | -4%, no liq @15.8m | – | – | no |
-| RIGHT | right | +0%, no liq @1.4m | -4%, no liq @5.8m | +18%, no liq @15.6m | – | – | no |
-| RWA | assets | +0%, no liq @2.1m | -20%, no liq @5.4m | -35%, no liq @15.2m | – | – | no |
-| RWA | assets | +0%, no liq @2.0m | +22%, no liq @5.3m | +6%, no liq @15.1m | – | – | no |
+| RIGHT | right | +0%, no liq @2.0m | -20%, no liq @5.2m | -38%, no liq @15.1m | -44%, no liq @60.1m | – | no |
+| RIGHT | right | +0%, no liq @1.6m | -3%, no liq @6.0m | -4%, no liq @15.8m | -4%, no liq @60.9m | – | no |
+| RIGHT | right | +0%, no liq @1.4m | -4%, no liq @5.8m | +18%, no liq @15.6m | -9%, no liq @60.7m | – | no |
+| RWA | assets | +0%, no liq @2.1m | -20%, no liq @5.4m | -35%, no liq @15.2m | -35%, no liq @60.2m | – | no |
+| RWA | assets | +0%, no liq @2.0m | +22%, no liq @5.3m | +6%, no liq @15.1m | +6%, no liq @60.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2519,4 +2519,17 @@ post_match flags (DexScreener, recording only):
 | 85 s | RIGHT | The Right Coin | right | price not recorded |  |  |  |  |
 | 307 s | RWA | Real World Assets | assets | price not recorded |  |  |  |  |
 | 313 s | RWA | Real World Assets | assets | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-24 13:57:53 UTC (post 2136099041830445493)
+> My prediction for 2140: The last bitcoin has been mined. The next block comes anyway. The network remains unscathed, more secure than ever, 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GETPAID | getting | +0%, no liq @1.4m | +0%, no liq @5.9m | +0%, no liq @15.9m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 349 s | GETPAID | You guys are getting paid? | getting | price not recorded |  |  |  |  |
 
