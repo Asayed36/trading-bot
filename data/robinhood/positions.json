@@ -122,14 +122,22 @@
       "market_cap_usd": 3882.325725
     }
   },
-  "checked": {},
+  "checked": {
+    "0xc3f229b8b4277dc5f617fd2a459cb5784393bcb462396b3a0ba21283a7f6d436": {
+      "at": "2026-12-24T06:31:31.208622+00:00",
+      "passed": false,
+      "failed": [
+        "Liquidity"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-24T06:21:34.795930+00:00",
+      "at": "2026-12-24T06:31:31.208622+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -137,8 +145,8 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-24T00:11:46.829800+00:00",
-      "used_this_run": false
+      "at": "2026-12-24T06:31:31.208622+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
@@ -153,13 +161,12 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-24T06:21:34.795930+00:00",
+      "at": "2026-12-24T06:31:31.208622+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "onchain:0x849f7c6c02418c92e28f02b068ddd4989c4e53b9": "PASS|",
-    "onchain:0x7076a0682c002df31d54a7f65139603c50da6ede": "FAIL|Liquidity: $4,931 (need $10,000+ on Pons)"
+    "0xc3f229b8b4277dc5f617fd2a459cb5784393bcb462396b3a0ba21283a7f6d436": "FAIL|Liquidity: $3,865 (need $5,000+ on Pools.trade)"
   },
   "launchpad_tokens": {
     "0xe04f20a3dd88a8501050bb519e7ab5e83bc896bc": {
@@ -659,7 +666,7 @@
       "graduated": "2026-12-22T09:35:27Z",
       "symbol": "RIVAL",
       "title": "RIVALCHAT",
-      "seen": "2026-12-24T06:21:34.795930+00:00",
+      "seen": "2026-12-24T06:31:31.208622+00:00",
       "source": "geckoterminal",
       "market_cap_usd": 3947.142317
     },
@@ -756,14 +763,14 @@
       "graduated": "2026-12-24T05:59:56Z",
       "symbol": "P1",
       "title": "P1",
-      "seen": "2026-12-24T06:21:34.795930+00:00",
+      "seen": "2026-12-24T06:31:31.208622+00:00",
       "source": "geckoterminal",
-      "liquidity_usd": 3862.1442,
+      "liquidity_usd": 3870.0724,
       "market_cap_usd": 3855.768714
     }
   },
   "graduations": {
-    "at": "2026-12-24T06:21:34.795930+00:00",
+    "at": "2026-12-24T06:31:31.208622+00:00",
     "hours": 24,
     "seen": {
       "0x849f7c6c02418c92e28f02b068ddd4989c4e53b9": "2026-12-23T18:43:58.622500+00:00",
@@ -773,7 +780,7 @@
       "0x7076a0682c002df31d54a7f65139603c50da6ede",
       "0x849f7c6c02418c92e28f02b068ddd4989c4e53b9"
     ],
-    "scanned_to": 145448040,
+    "scanned_to": 145453096,
     "complete": true
   },
   "issues_to_close": [],
@@ -899,7 +906,7 @@
       0
     ],
     "2026-12-24 06:00": [
-      3,
+      4,
       0,
       0
     ]
