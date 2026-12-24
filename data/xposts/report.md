@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 21:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 22:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-252 post(s), 496 matching launch(es).
+253 post(s), 498 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,14 +39,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 12 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 5014: 5014 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2579: 2577 per-account limit, 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 5044: 5044 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2609: 2607 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 44 | 30 | 30 other | 3896: 3896 per-account limit |
+| @toly | 45 | 30 | 30 other | 3896: 3896 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2584,20 +2584,20 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CHRISTMAS | christmas, comp | missed | +0%, no liq @5.3m | -13%, no liq @15.2m | – | – | no |
-| WINNERS | winners | missed | missed | +0%, no liq @15.2m | – | – | no |
-| WINNERS | winners | missed | missed | missed | – | – | no |
-| COMP | christmas, comp | missed | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
-| XCOMP | christmas, comp | +0%, no liq @2.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| XMASCOMP | christmas, comp | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | – | – | no |
-| PEPEMAS | christmas | +0%, no liq @1.9m | +62%, liq $9,994 @5.2m | +165%, liq $13,084 @15.1m | – | $14,730 | no |
-| christcam | christmas | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
-| Miracle | christmas | +0%, no liq @1.0m | +3%, no liq @5.5m | +3%, no liq @15.3m | – | – | no |
-| PEPEMAS | christmas | +0%, no liq @2.4m | -64%, no liq @5.7m | -64%, no liq @15.5m | – | – | no |
-| PEPEMAS | christmas | +0%, no liq @2.2m | -64%, no liq @5.5m | -64%, no liq @15.4m | – | – | no |
-| PEPEMAS | christmas | +0%, no liq @2.0m | -64%, no liq @5.4m | -64%, no liq @15.2m | – | – | no |
-| PEPEMAS | christmas | +0%, no liq @1.4m | -64%, no liq @5.7m | -64%, no liq @15.6m | – | – | no |
-| XRUN | christmas | +0%, no liq @1.7m | -2%, no liq @6.1m | -2%, no liq @15.9m | – | – | no |
+| CHRISTMAS | christmas, comp | missed | +0%, no liq @5.3m | -13%, no liq @15.2m | -13%, no liq @60.3m | – | no |
+| WINNERS | winners | missed | missed | +0%, no liq @15.2m | +0%, no liq @60.3m | – | no |
+| WINNERS | winners | missed | missed | missed | missed | – | no |
+| COMP | christmas, comp | missed | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.3m | – | no |
+| XCOMP | christmas, comp | +0%, no liq @2.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.8m | – | no |
+| XMASCOMP | christmas, comp | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | +0%, no liq @60.5m | – | no |
+| PEPEMAS | christmas | +0%, no liq @1.9m | +62%, liq $9,994 @5.2m | +165%, liq $13,084 @15.1m | -94%, liq $1,148 @60.1m | $14,730 | no |
+| christcam | christmas | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.8m | – | no |
+| Miracle | christmas | +0%, no liq @1.0m | +3%, no liq @5.5m | +3%, no liq @15.3m | +3%, no liq @60.4m | – | no |
+| PEPEMAS | christmas | +0%, no liq @2.4m | -64%, no liq @5.7m | -64%, no liq @15.5m | -64%, no liq @60.6m | – | no |
+| PEPEMAS | christmas | +0%, no liq @2.2m | -64%, no liq @5.5m | -64%, no liq @15.4m | -64%, no liq @60.5m | – | no |
+| PEPEMAS | christmas | +0%, no liq @2.0m | -64%, no liq @5.4m | -64%, no liq @15.2m | -64%, no liq @60.3m | – | no |
+| PEPEMAS | christmas | +0%, no liq @1.4m | -64%, no liq @5.7m | -64%, no liq @15.6m | -64%, no liq @60.6m | – | no |
+| XRUN | christmas | +0%, no liq @1.7m | -2%, no liq @6.1m | -2%, no liq @15.9m | -2%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2609,7 +2609,7 @@ post_match flags (DexScreener, recording only):
 | 59 s | XMASCOMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
 | 80 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
 | 108 s | christcam | red cross christmas campers | christmas | price not recorded |  |  |  |  |
-| 198 s | Miracle | Christmas Miracle | christmas | price not recorded |  |  |  |  |
+| 198 s | Miracle | Christmas Miracle | christmas | +26% | +26% | +26% | +26% | +26% (27 s) |
 | 249 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
 | 258 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
 | 269 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
@@ -2636,13 +2636,13 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CLAV | christmas | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
-| XMASNYAN | christmas | +0%, no liq @1.0m | -7%, no liq @5.4m | -7%, no liq @15.2m | – | – | no |
-| BEAR | bear | +0%, no liq @1.0m | -100%, no liq @5.4m | -100%, no liq @15.2m | – | – | no |
+| CLAV | christmas | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | +0%, no liq @60.4m | – | no |
+| XMASNYAN | christmas | +0%, no liq @1.0m | -7%, no liq @5.4m | -7%, no liq @15.2m | -7%, no liq @60.3m | – | no |
+| BEAR | bear | +0%, no liq @1.0m | -100%, no liq @5.4m | -100%, no liq @15.2m | -100%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 63 s | Miracle | Christmas Miracle | christmas | price not recorded |  |  |  |  |
+| 63 s | Miracle | Christmas Miracle | christmas | +26% | +26% | +26% | +26% | +26% (27 s) |
 | 114 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
 | 123 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
 | 134 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
@@ -2651,4 +2651,19 @@ post_match flags (DexScreener, recording only):
 | 517 s | CLAV | christmas clav | christmas | price not recorded |  |  |  |  |
 | 525 s | XMASNYAN | Christmas Nyan Cat | christmas | price not recorded |  |  |  |  |
 | 592 s | BEAR | Based Bear | bear | price not recorded |  |  |  |  |
+
+## @toly 2026-12-24 21:23:35 UTC (post 2136211209674522901)
+> $100 bucks! It’s gonna cover percolator claude tokens at this rate https://t.co/P3jR11twu8
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PERCOLATOR | percolator | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.1m | – | – | no |
+| Claude AI | claude | +0%, no liq @1.2m | -60%, no liq @5.5m | -61%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | PERCOLATOR | percolator | percolator | price not recorded |  |  |  |  |
+| 173 s | Claude AI | Claude / Official | claude | price not recorded |  |  |  |  |
 
