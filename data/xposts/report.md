@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 07:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 08:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-234 post(s), 450 matching launch(es).
+238 post(s), 458 matching launch(es).
 
 ## Ticker mentions
 
@@ -12,7 +12,7 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
-| @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (1) | +0.12% / +0.12% |
+| @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.08% / +0.08% |
 | @Pumpfun | small | 1 | +0.29% / +0.29% (1) | +0.03% / +0.03% | +0.40% / +0.40% (1) | -0.24% / -0.24% | +1.80% / +1.80% (1) | -0.21% / -0.21% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | -0.20% / -0.20% (1) | -0.20% / -0.20% | +0.33% / +0.33% (1) | +0.33% / +0.33% |
 | @saylor | small | 2 | -0.06% / -0.06% (2) | -0.02% / -0.02% | -0.27% / -0.27% (2) | -0.13% / -0.13% | -0.49% / -0.49% (2) | +0.18% / +0.18% |
@@ -21,7 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | – | – |
+| 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-23 16:58 | @justinsuntron | $TRON | TRON (solana) | 2 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | – |
 | 2026-12-21 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | -1.2% |
@@ -39,15 +39,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 46 | 32 | 32 other | 4609: 4609 per-account limit |
-| @justinsuntron | 41 | 17 | 17 other | 2264: 2263 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4624: 4624 per-account limit |
+| @justinsuntron | 42 | 17 | 17 other | 2264: 2263 per-account limit, 1 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 30 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
 | @toly | 42 | 30 | 30 other | 3896: 3896 per-account limit |
-| @vitalikbuterin | 7 | 0 | – | 1: 1 X error or pause |
+| @vitalikbuterin | 8 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
 
@@ -2422,4 +2422,52 @@ No matching launch in the next 10 minutes.
 > $TRON is now on @Poloniex #Xstocks https://t.co/qy61bq2gel
 
 No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-24 07:34:40 UTC (post 2136002606157955165)
+> I’d be disappointed if solar didn’t begin volume production within 12 months https://t.co/JyoMZoTJrB
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-24 07:48:44 UTC (post 2136006143042564480)
+> TRON重磅登录P网交易所！ https://t.co/PmHrflPI6r
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-24 07:50:38 UTC (post 2136006621939810703)
+> Give Grok @Bot your hardest jobs https://t.co/Qmwqzyr8Hx
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GROKBOT | grok, hardest, jobs | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 53 s | GROKBOT | Grok Bot Hardest Jobs | grok, hardest, jobs | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-24 08:03:54 UTC (post 2136009962375778433)
+> Remember 2013 when we considered ZKPs moon math?
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| $MFRG | moon | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
+| $MOONCAT | moon | +0%, no liq @1.7m | +0%, no liq @6.1m | – | – | – | no |
+| $MOONCAT | moon | +0%, no liq @1.1m | +0%, no liq @5.4m | – | – | – | no |
+| $MOONCAT | moon | +0%, no liq @2.0m | +0%, no liq @5.3m | – | – | – | no |
+| DIWATA | moon | +0%, no liq @1.9m | +0%, no liq @5.1m | – | – | – | no |
+| $MOONCAT | moon | +0%, no liq @1.1m | +0%, no liq @5.5m | – | – | – | no |
+| $MOONCAT | moon | +0%, no liq @1.6m | -86%, no liq @6.0m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 182 s | $MFRG | 🐸 Moon Frog | moon | price not recorded |  |  |  |  |
+| 259 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
+| 298 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
+| 306 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
+| 316 s | DIWATA | Moon Diwata | moon | price not recorded |  |  |  |  |
+| 429 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
+| 462 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
 
