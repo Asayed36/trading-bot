@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 08:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 09:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 238 post(s), 458 matching launch(es).
 
@@ -39,7 +39,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4624: 4624 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4654: 4654 per-account limit |
 | @justinsuntron | 42 | 17 | 17 other | 2264: 2263 per-account limit, 1 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 30 | 0 | – | – |
@@ -2440,7 +2440,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GROKBOT | grok, hardest, jobs | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| GROKBOT | grok, hardest, jobs | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2453,13 +2453,13 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| $MFRG | moon | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
-| $MOONCAT | moon | +0%, no liq @1.7m | +0%, no liq @6.1m | – | – | – | no |
-| $MOONCAT | moon | +0%, no liq @1.1m | +0%, no liq @5.4m | – | – | – | no |
-| $MOONCAT | moon | +0%, no liq @2.0m | +0%, no liq @5.3m | – | – | – | no |
-| DIWATA | moon | +0%, no liq @1.9m | +0%, no liq @5.1m | – | – | – | no |
-| $MOONCAT | moon | +0%, no liq @1.1m | +0%, no liq @5.5m | – | – | – | no |
-| $MOONCAT | moon | +0%, no liq @1.6m | -86%, no liq @6.0m | – | – | – | no |
+| $MFRG | moon | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | +0%, no liq @60.9m | – | no |
+| $MOONCAT | moon | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.9m | +0%, no liq @60.7m | – | no |
+| $MOONCAT | moon | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.3m | +0%, no liq @60.0m | – | no |
+| $MOONCAT | moon | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @61.0m | – | no |
+| DIWATA | moon | +0%, no liq @1.9m | +0%, no liq @5.1m | +0%, no liq @16.7m | +0%, no liq @60.8m | – | no |
+| $MOONCAT | moon | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.9m | +0%, no liq @60.0m | – | no |
+| $MOONCAT | moon | +0%, no liq @1.6m | -86%, no liq @6.0m | -86%, no liq @15.3m | -86%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
