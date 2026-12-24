@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 02:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 03:28 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-229 post(s), 448 matching launch(es).
+231 post(s), 450 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,14 +38,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 10 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 27 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 45 | 32 | 32 other | 4609: 4609 per-account limit |
+| @elonmusk | 46 | 32 | 32 other | 4609: 4609 per-account limit |
 | @justinsuntron | 39 | 17 | 17 other | 2264: 2263 per-account limit, 1 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 30 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 41 | 30 | 30 other | 3896: 3896 per-account limit |
+| @toly | 42 | 30 | 30 other | 3896: 3896 per-account limit |
 | @vitalikbuterin | 7 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2386,4 +2386,24 @@ No matching launch in the next 10 minutes.
 > Classic https://t.co/V2dQ0vVtWq
 
 No matching launch in the next 10 minutes.
+
+## @toly 2026-12-24 02:41:35 UTC (post 2135928848390967439)
+> Gell-Mann amnesia but for agents. AI really good at really complex things that you kind of understand, and really bad at things that are sim
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-24 03:01:06 UTC (post 2135933759795122352)
+> Grok @Bot rocks https://t.co/sk0u0O4XKQ
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GROK | grok | +0%, no liq @1.4m | -17%, no liq @6.0m | -17%, no liq @15.8m | – | – | no |
+| gbr | grok, rocks | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 78 s | GROK | GROK BOT | grok | price not recorded |  |  |  |  |
+| 215 s | gbr | Grok Bot Rocks | grok, rocks | price not recorded |  |  |  |  |
 
