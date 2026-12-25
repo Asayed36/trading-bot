@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 16:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 248 post(s), 520 matching launch(es).
 
@@ -38,16 +38,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 28 | 7 | 7 other | 515: 514 per-account limit, 1 X error or pause |
+| @blknoiz06 | 28 | 7 | 7 other | 545: 544 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4861: 4861 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4891: 4891 per-account limit |
 | @justinsuntron | 41 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 29 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 46 | 25 | 25 other | 3501: 3501 per-account limit |
+| @toly | 46 | 25 | 25 other | 3531: 3531 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2651,19 +2651,19 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| X-Miss$ | christmas | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | – | – | no |
-| X-Miss$ | christmas | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
-| TRUMPXMAS | christmas, merry | +0%, no liq @1.6m | +0%, no liq @6.0m | -65%, no liq @15.9m | – | – | no |
-| X-Miss$ | christmas | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | – | – | no |
-| X-Miss$ | christmas | +0%, no liq @1.2m | -37%, no liq @5.6m | -37%, no liq @15.5m | – | – | no |
-| X-Miss$ | christmas | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
-| X-Miss$ | christmas | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.9m | – | – | no |
-| X-Miss$ | christmas | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | – | – | no |
-| X-Miss$ | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
-| X-Miss$ | christmas | +0%, no liq @1.5m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
-| TRUMPXMAS | christmas, merry | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.4m | – | – | no |
-| TRUMPXMAS | christmas, merry | +0%, no liq @1.1m | -34%, no liq @5.5m | -35%, no liq @15.7m | – | – | no |
-| X-Miss$ | christmas | +0%, no liq @1.6m | -43%, no liq @5.9m | -43%, no liq @15.1m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | +0%, no liq @60.6m | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @15.9m | +0%, no liq @60.0m | – | no |
+| TRUMPXMAS | christmas, merry | +0%, no liq @1.6m | +0%, no liq @6.0m | -65%, no liq @15.9m | -66%, no liq @61.0m | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | +0%, no liq @60.7m | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.2m | -37%, no liq @5.6m | -37%, no liq @15.5m | -37%, no liq @60.6m | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | +0%, no liq @60.3m | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.9m | +0%, no liq @60.0m | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | +0%, no liq @60.9m | – | no |
+| X-Miss$ | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.4m | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.5m | +0%, no liq @6.0m | +0%, no liq @15.8m | +0%, no liq @61.0m | – | no |
+| TRUMPXMAS | christmas, merry | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.4m | -0%, no liq @60.1m | – | no |
+| TRUMPXMAS | christmas, merry | +0%, no liq @1.1m | -34%, no liq @5.5m | -35%, no liq @15.7m | -34%, no liq @60.5m | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.6m | -43%, no liq @5.9m | -43%, no liq @15.1m | -43%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
