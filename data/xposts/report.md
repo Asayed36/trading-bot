@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 04:03 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 05:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-227 post(s), 478 matching launch(es).
+229 post(s), 480 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,14 +40,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 22 | 7 | 7 other | 348: 347 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4515: 4515 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4545: 4545 per-account limit |
 | @justinsuntron | 40 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 28 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 40 | 25 | 25 other | 3362: 3362 per-account limit |
+| @toly | 42 | 25 | 25 other | 3362: 3362 per-account limit |
 | @vitalikbuterin | 7 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2437,4 +2437,24 @@ post_match flags (DexScreener, recording only):
 | 148 s | BMBT | Bloated Miller Butt Token | butt | -56% | -56% | -56% | -56% | +7% (1 s) |
 | 217 s | $BUTTPUNCH | Elon Butt Punch | butt | price not recorded |  |  |  |  |
 | 258 s | BUTTPUNCH | Butt Punch | butt | price not recorded |  |  |  |  |
+
+## @toly 2026-12-25 04:16:57 UTC (post 2136315233199386850)
+> 🚜🚜🚜 https://t.co/J9Fg8njHOm
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-25 04:36:58 UTC (post 2136320270340325524)
+> I probably got the closest to ai psychosis today. I’ve been trying to get a model to solve lean proofs faster by using a classic prolog styl
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| APOPHENOTH | psychosis | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
+| ai | psychosis | +0%, no liq @1.9m | +0%, no liq @5.1m | -0%, no liq @16.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 13 s | APOPHENOTH | AI Psychosis | psychosis | price not recorded |  |  |  |  |
+| 16 s | ai | ai psychosis | psychosis | price not recorded |  |  |  |  |
 
