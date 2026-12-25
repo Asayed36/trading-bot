@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-246 post(s), 493 matching launch(es).
+247 post(s), 507 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,16 +38,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 28 | 7 | 7 other | 455: 454 per-account limit, 1 X error or pause |
+| @blknoiz06 | 28 | 7 | 7 other | 485: 484 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4801: 4801 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4831: 4831 per-account limit |
 | @justinsuntron | 41 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 29 | 0 | – | – |
-| @pumpfun | 18 | 0 | – | – |
+| @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 46 | 25 | 25 other | 3441: 3441 per-account limit |
+| @toly | 46 | 25 | 25 other | 3471: 3471 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2599,9 +2599,48 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| IQRAM | bull | missed | missed | missed | – | – | no |
+| IQRAM | bull | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 364 s | IQRAM | THE HELPING BULL | bull | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-25 14:15:42 UTC (post 2136465913423831178)
+> Merry Christmas 🎄 https://t.co/hE9ENNsfck
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CHRISTMAS | christmas, merry | +0%, no liq @1.6m | -1%, no liq @6.0m | -1%, no liq @15.8m | – | – | no |
+| MERRY | christmas, merry | +0%, no liq @1.6m | -0%, no liq @6.0m | -0%, no liq @15.8m | – | – | no |
+| CHRISTMAS | christmas, merry | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.8m | – | – | no |
+| MERRY | christmas, merry | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+| XMASSOL | christmas | +0%, no liq @1.4m | +4%, no liq @5.8m | -64%, no liq @15.6m | – | – | no |
+| PUMPXMAS | christmas | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
+| Christmas | christmas, merry | +0%, no liq @2.1m | -1%, no liq @5.4m | -1%, no liq @15.2m | – | – | no |
+| pumpmas | merry | +0%, no liq @1.9m | +10%, no liq @5.2m | +26%, no liq @15.0m | – | – | no |
+| MC | christmas, merry | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.0m | – | – | no |
+| Christmas | christmas, merry | +0%, no liq @1.2m | -75%, no liq @5.6m | -75%, no liq @15.4m | – | – | no |
+| CHRISTMAS | christmas | missed | missed | – | – | – | no |
+| CCAT | christmas | +0%, no liq @1.1m | -5%, no liq @5.5m | – | – | – | no |
+| pumpmas | merry | +0%, no liq @2.0m | -4%, no liq @5.3m | – | – | – | no |
+| XMASDEER | christmas | +0%, no liq @1.6m | +0%, no liq @6.0m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | CHRISTMAS | Merry Christmas | christmas, merry | price not recorded |  |  |  |  |
+| 3 s | MERRY | Merry Christmas | christmas, merry | price not recorded |  |  |  |  |
+| 5 s | CHRISTMAS | Merry Christmas | christmas, merry | price not recorded |  |  |  |  |
+| 13 s | MERRY | Merry Christmas | christmas, merry | price not recorded |  |  |  |  |
+| 14 s | XMASSOL | Solana Christmas | christmas | price not recorded |  |  |  |  |
+| 35 s | PUMPXMAS | Pump Christmas | christmas | price not recorded |  |  |  |  |
+| 38 s | Christmas | Merry Christmas | christmas, merry | price not recorded |  |  |  |  |
+| 48 s | pumpmas | Merry pumpmas | merry | price not recorded |  |  |  |  |
+| 55 s | MC | MERRY CHRISTMAS | christmas, merry | price not recorded |  |  |  |  |
+| 154 s | Christmas | Merry Christmas | christmas, merry | price not recorded |  |  |  |  |
+| 247 s | CHRISTMAS | Christmas | christmas | price not recorded |  |  |  |  |
+| 423 s | CCAT | Christmas Cat | christmas | price not recorded |  |  |  |  |
+| 435 s | pumpmas | Merry pumpmas | merry | price not recorded |  |  |  |  |
+| 460 s | XMASDEER | Christmas Deer | christmas | price not recorded |  |  |  |  |
 
