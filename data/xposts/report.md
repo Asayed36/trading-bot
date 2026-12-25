@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 05:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 06:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-229 post(s), 480 matching launch(es).
+233 post(s), 483 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,15 +40,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 22 | 7 | 7 other | 348: 347 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4545: 4545 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4575: 4575 per-account limit |
 | @justinsuntron | 40 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 28 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 42 | 25 | 25 other | 3362: 3362 per-account limit |
-| @vitalikbuterin | 7 | 0 | – | 1: 1 X error or pause |
+| @toly | 44 | 25 | 25 other | 3362: 3362 per-account limit |
+| @vitalikbuterin | 9 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
 
@@ -2450,11 +2450,49 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| APOPHENOTH | psychosis | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
-| ai | psychosis | +0%, no liq @1.9m | +0%, no liq @5.1m | -0%, no liq @16.1m | – | – | no |
+| APOPHENOTH | psychosis | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | +0%, no liq @60.0m | – | no |
+| ai | psychosis | +0%, no liq @1.9m | +0%, no liq @5.1m | -0%, no liq @16.1m | -0%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 13 s | APOPHENOTH | AI Psychosis | psychosis | price not recorded |  |  |  |  |
 | 16 s | ai | ai psychosis | psychosis | price not recorded |  |  |  |  |
+
+## @toly 2026-12-25 05:18:23 UTC (post 2136330696113480108)
+> Bounty 17 is up! All admin keys and upgrade keys are burned. The smartest model in the world is gaslighting me that no user txs can claim it
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| 17 | bounty | +0%, no liq @2.2m | -5%, no liq @5.5m | -6%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 15 s | 17 | Bounty 17 | bounty | price not recorded |  |  |  |  |
+
+## @toly 2026-12-25 05:21:36 UTC (post 2136331504280379535)
+> Tiny audit list too. https://t.co/KtjqzvV910
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GIRAFFEV | tiny | +0%, no liq @1.7m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
+| DEVIL | tiny | +0%, no liq @1.1m | -96%, no liq @5.4m | -96%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 508 s | GIRAFFEV | Tiny GiraffeV | tiny | price not recorded |  |  |  |  |
+| 544 s | DEVIL | Tiny Devil | tiny | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-25 05:26:29 UTC (post 2136332735526719558)
+> Some quick amateur multilingual AI literary criticism (medium confidence in all this): The chinese poem is nice and makes sense - although i
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-25 05:28:34 UTC (post 2136333259953053988)
+> Some quick amateur multilingual AI literary criticism (medium confidence in all this): The Chinese poem is nice and makes sense - although i
+
+No matching launch in the next 10 minutes.
 
