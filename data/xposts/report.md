@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-247 post(s), 507 matching launch(es).
+248 post(s), 520 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,16 +38,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 28 | 7 | 7 other | 485: 484 per-account limit, 1 X error or pause |
+| @blknoiz06 | 28 | 7 | 7 other | 515: 514 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4831: 4831 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4861: 4861 per-account limit |
 | @justinsuntron | 41 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 29 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
-| @saylor | 11 | 0 | – | – |
-| @toly | 46 | 25 | 25 other | 3471: 3471 per-account limit |
+| @saylor | 12 | 0 | – | – |
+| @toly | 46 | 25 | 25 other | 3501: 3501 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2612,20 +2612,20 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CHRISTMAS | christmas, merry | +0%, no liq @1.6m | -1%, no liq @6.0m | -1%, no liq @15.8m | – | – | no |
-| MERRY | christmas, merry | +0%, no liq @1.6m | -0%, no liq @6.0m | -0%, no liq @15.8m | – | – | no |
-| CHRISTMAS | christmas, merry | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.8m | – | – | no |
-| MERRY | christmas, merry | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
-| XMASSOL | christmas | +0%, no liq @1.4m | +4%, no liq @5.8m | -64%, no liq @15.6m | – | – | no |
-| PUMPXMAS | christmas | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.2m | – | – | no |
-| Christmas | christmas, merry | +0%, no liq @2.1m | -1%, no liq @5.4m | -1%, no liq @15.2m | – | – | no |
-| pumpmas | merry | +0%, no liq @1.9m | +10%, no liq @5.2m | +26%, no liq @15.0m | – | – | no |
-| MC | christmas, merry | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.0m | – | – | no |
-| Christmas | christmas, merry | +0%, no liq @1.2m | -75%, no liq @5.6m | -75%, no liq @15.4m | – | – | no |
-| CHRISTMAS | christmas | missed | missed | – | – | – | no |
-| CCAT | christmas | +0%, no liq @1.1m | -5%, no liq @5.5m | – | – | – | no |
-| pumpmas | merry | +0%, no liq @2.0m | -4%, no liq @5.3m | – | – | – | no |
-| XMASDEER | christmas | +0%, no liq @1.6m | +0%, no liq @6.0m | – | – | – | no |
+| CHRISTMAS | christmas, merry | +0%, no liq @1.6m | -1%, no liq @6.0m | -1%, no liq @15.8m | -2%, no liq @60.9m | – | no |
+| MERRY | christmas, merry | +0%, no liq @1.6m | -0%, no liq @6.0m | -0%, no liq @15.8m | -0%, no liq @60.9m | – | no |
+| CHRISTMAS | christmas, merry | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.8m | +0%, no liq @60.9m | – | no |
+| MERRY | christmas, merry | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | +0%, no liq @60.7m | – | no |
+| XMASSOL | christmas | +0%, no liq @1.4m | +4%, no liq @5.8m | -64%, no liq @15.6m | -64%, no liq @60.7m | – | no |
+| PUMPXMAS | christmas | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.2m | +0%, no liq @60.4m | – | no |
+| Christmas | christmas, merry | +0%, no liq @2.1m | -1%, no liq @5.4m | -1%, no liq @15.2m | -1%, no liq @60.3m | – | no |
+| pumpmas | merry | +0%, no liq @1.9m | +10%, no liq @5.2m | +26%, no liq @15.0m | -50%, no liq @60.1m | – | no |
+| MC | christmas, merry | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.0m | +0%, no liq @60.0m | – | no |
+| Christmas | christmas, merry | +0%, no liq @1.2m | -75%, no liq @5.6m | -75%, no liq @15.4m | -75%, no liq @60.5m | – | no |
+| CHRISTMAS | christmas | missed | missed | missed | missed | – | no |
+| CCAT | christmas | +0%, no liq @1.1m | -5%, no liq @5.5m | -5%, no liq @15.5m | -5%, no liq @60.5m | – | no |
+| pumpmas | merry | +0%, no liq @2.0m | -4%, no liq @5.3m | -4%, no liq @15.3m | -4%, no liq @60.2m | – | no |
+| XMASDEER | christmas | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @16.0m | +0%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2643,4 +2643,41 @@ post_match flags (DexScreener, recording only):
 | 423 s | CCAT | Christmas Cat | christmas | price not recorded |  |  |  |  |
 | 435 s | pumpmas | Merry pumpmas | merry | price not recorded |  |  |  |  |
 | 460 s | XMASDEER | Christmas Deer | christmas | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-25 15:02:03 UTC (post 2136477581700640889)
+> Merry Christmas. Wishing you a peaceful day with the people you love. https://t.co/WZZsVVD6IB
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| X-Miss$ | christmas | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
+| TRUMPXMAS | christmas, merry | +0%, no liq @1.6m | +0%, no liq @6.0m | -65%, no liq @15.9m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.2m | -37%, no liq @5.6m | -37%, no liq @15.5m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.9m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.5m | +0%, no liq @5.9m | +0%, no liq @15.7m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.5m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
+| TRUMPXMAS | christmas, merry | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.4m | – | – | no |
+| TRUMPXMAS | christmas, merry | +0%, no liq @1.1m | -34%, no liq @5.5m | -35%, no liq @15.7m | – | – | no |
+| X-Miss$ | christmas | +0%, no liq @1.6m | -43%, no liq @5.9m | -43%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 15 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
+| 48 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
+| 53 s | TRUMPXMAS | Trump&Merry Christmas | christmas, merry | price not recorded |  |  |  |  |
+| 72 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
+| 144 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
+| 232 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
+| 379 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
+| 391 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
+| 423 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
+| 452 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
+| 504 s | TRUMPXMAS | Trump&Merry Christmas | christmas, merry | price not recorded |  |  |  |  |
+| 546 s | TRUMPXMAS | Trump&Merry Christmas | christmas, merry | price not recorded |  |  |  |  |
+| 585 s | X-Miss$ | Christmas Money | christmas | price not recorded |  |  |  |  |
 
