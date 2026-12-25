@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 08:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 09:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-238 post(s), 485 matching launch(es).
+240 post(s), 485 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,10 +38,10 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 25 | 7 | 7 other | 348: 347 per-account limit, 1 X error or pause |
+| @blknoiz06 | 26 | 7 | 7 other | 348: 347 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4651: 4651 per-account limit |
-| @justinsuntron | 40 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4681: 4681 per-account limit |
+| @justinsuntron | 41 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 28 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
@@ -2528,6 +2528,16 @@ No matching launch in the next 10 minutes.
 
 ## @blknoiz06 2026-12-25 07:37:34 UTC (post 2136365721584341299)
 > https://t.co/eUnUgHoqnK
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-25 09:15:11 UTC (post 2136390289598374174)
+> 稳步前进 https://t.co/o7TPZkVrnb
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-25 09:26:58 UTC (post 2136393252391829644)
+> https://t.co/KEn9ZTeJO7
 
 No matching launch in the next 10 minutes.
 
