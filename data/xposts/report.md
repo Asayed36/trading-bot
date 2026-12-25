@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 20:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 21:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-249 post(s), 520 matching launch(es).
+250 post(s), 520 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,16 +38,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 28 | 7 | 7 other | 665: 664 per-account limit, 1 X error or pause |
+| @blknoiz06 | 28 | 7 | 7 other | 695: 694 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 5011: 5011 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 5041: 5041 per-account limit |
 | @justinsuntron | 41 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 30 | 0 | – | – |
+| @muststopmurad | 31 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 46 | 25 | 25 other | 3651: 3651 per-account limit |
+| @toly | 46 | 25 | 25 other | 3681: 3681 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2683,6 +2683,11 @@ post_match flags (DexScreener, recording only):
 
 ## @MustStopMurad 2026-12-25 17:35:31 UTC (post 2136516201433932006)
 > This is the part of the Crypto cycle where you get by far the best buying opportunities.
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-25 20:53:41 UTC (post 2136566071981461964)
+> If you approach spx6900 with your brain, you will see that it's by far the strongest memecoin in the world. If you approach spx6900 with you
 
 No matching launch in the next 10 minutes.
 
