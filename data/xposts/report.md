@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 12:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-245 post(s), 492 matching launch(es).
+246 post(s), 493 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,16 +38,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 28 | 7 | 7 other | 425: 424 per-account limit, 1 X error or pause |
+| @blknoiz06 | 28 | 7 | 7 other | 455: 454 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4771: 4771 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4801: 4801 per-account limit |
 | @justinsuntron | 41 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 28 | 0 | – | – |
+| @muststopmurad | 29 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 46 | 25 | 25 other | 3411: 3411 per-account limit |
+| @toly | 46 | 25 | 25 other | 3441: 3441 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2575,10 +2575,10 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| 14X | 14x | missed | missed | missed | – | – | no |
-| XMAS | christmas | +0%, no liq @1.5m | -46%, no liq @5.9m | -94%, no liq @15.7m | – | – | no |
-| $LOAD | still | +0%, no liq @1.2m | +0%, no liq @5.6m | – | – | – | no |
-| Elon | christmas, merry | +0%, no liq @1.7m | +53%, no liq @6.0m | – | – | – | no |
+| 14X | 14x | missed | missed | missed | missed | – | no |
+| XMAS | christmas | +0%, no liq @1.5m | -46%, no liq @5.9m | -94%, no liq @15.7m | -99%, no liq @60.4m | – | no |
+| $LOAD | still | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.4m | +0%, no liq @60.1m | – | no |
+| Elon | christmas, merry | +0%, no liq @1.7m | +53%, no liq @6.0m | +53%, no liq @15.9m | +53%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2591,4 +2591,17 @@ post_match flags (DexScreener, recording only):
 > shout out to @Adam_Tehc for maintaining this dashboard! https://t.co/htWWwutFnK
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-25 12:45:53 UTC (post 2136443312710246652)
+> The conviction that you build right now will be the difference between doing a 3x and a 1000x in the coming Bull Run.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| IQRAM | bull | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 364 s | IQRAM | THE HELPING BULL | bull | price not recorded |  |  |  |  |
 
