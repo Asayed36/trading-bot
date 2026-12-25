@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 21:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 22:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-250 post(s), 520 matching launch(es).
+254 post(s), 525 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,17 +37,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 28 | 7 | 7 other | 695: 694 per-account limit, 1 X error or pause |
+| @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
+| @blknoiz06 | 28 | 7 | 7 other | 725: 724 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 5041: 5041 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 5071: 5071 per-account limit |
 | @justinsuntron | 41 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | – |
-| @pumpfun | 19 | 0 | – | – |
+| @pumpfun | 21 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
-| @saylor | 12 | 0 | – | – |
-| @toly | 46 | 25 | 25 other | 3681: 3681 per-account limit |
+| @saylor | 13 | 0 | – | – |
+| @toly | 46 | 25 | 25 other | 3711: 3711 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2688,6 +2688,54 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-25 20:53:41 UTC (post 2136566071981461964)
 > If you approach spx6900 with your brain, you will see that it's by far the strongest memecoin in the world. If you approach spx6900 with you
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-25 21:39:52 UTC (post 2136577695211303376)
+> I’ll hold Bitcoin with you, Claudia. 🧡 https://t.co/DduT1g5mKW
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CLAUDIA | claudia | +0%, no liq @2.4m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 20 s | CLAUDIA | Claudia | claudia | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-25 22:00:17 UTC (post 2136582829723042072)
+> The top traders of the Jake Paul vs. Cédric Doumbé fight are in 🥊 If you posted a callout on the fight yesterday, check your app to see if y
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| JAKEPAUL | jake, paul | +0%, no liq @1.8m | -0%, no liq @5.2m | -0%, no liq @16.1m | – | – | no |
+| PAUL | jake, paul | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | JAKEPAUL | Jake Paul | jake, paul | price not recorded |  |  |  |  |
+| 198 s | PAUL | Team Jake Paul | jake, paul | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-25 22:01:52 UTC (post 2136583229154918569)
+> yesterday, 18% of all volume on this prediction market on Polymarket came via the pumpfun app a MASSIVE milestone, especially since we only 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Thesis | market | +0%, no liq @1.7m | -31%, no liq @6.1m | -31%, no liq @15.9m | – | – | no |
+| DIVVY | markets | +0%, no liq @1.8m | -72%, no liq @5.1m | -76%, no liq @16.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 115 s | Thesis | Thesis Market | market | price not recorded |  |  |  |  |
+| 371 s | DIVVY | Divvy Markets | markets | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-25 22:03:31 UTC (post 2136583647327060020)
+> Learn more about the initiative: https://t.co/obrDCbVqKk
 
 No matching launch in the next 10 minutes.
 
