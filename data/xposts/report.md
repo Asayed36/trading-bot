@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 00:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 01:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 227 post(s), 478 matching launch(es).
 
@@ -40,7 +40,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 22 | 7 | 7 other | 348: 347 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4405: 4405 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4435: 4435 per-account limit |
 | @justinsuntron | 40 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 28 | 0 | – | – |
@@ -2406,20 +2406,20 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| POE2 | poe2 | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
-| BUTT | butt | +0%, no liq @2.1m | -4%, no liq @5.4m | -4%, no liq @15.3m | – | – | no |
-| BUTT | butt | +0%, no liq @1.9m | -8%, no liq @5.2m | -15%, no liq @15.1m | – | – | no |
-| BUTT | butt | missed | missed | missed | – | – | no |
-| Buttcoin | butt | +0%, no liq @1.9m | -4%, no liq @5.2m | -4%, no liq @15.0m | – | – | no |
-| BMBT | butt | +0%, no liq @1.9m | +0%, no liq @5.1m | -0%, no liq @16.1m | – | – | no |
-| BMBT | butt | +0%, no liq @1.6m | -0%, no liq @6.0m | -0%, no liq @15.8m | – | – | no |
-| BMBT | butt | +0%, no liq @1.3m | -55%, no liq @5.7m | -55%, no liq @15.5m | – | – | no |
-| punching | punching | +0%, no liq @2.1m | -2%, no liq @5.3m | -16%, no liq @15.2m | – | – | no |
-| BUTTPUNCH | butt | +0%, no liq @2.1m | -81%, no liq @5.3m | -81%, no liq @15.2m | – | – | no |
-| POE2 | poe2 | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
-| BMBT | butt | +0%, no liq @1.9m | -0%, no liq @5.2m | -0%, no liq @15.0m | – | – | no |
-| $BUTTPUNCH | butt | +0%, no liq @1.9m | +0%, no liq @5.2m | -0%, no liq @16.1m | – | – | no |
-| BUTTPUNCH | butt | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
+| POE2 | poe2 | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.3m | +0%, no liq @60.2m | – | no |
+| BUTT | butt | +0%, no liq @2.1m | -4%, no liq @5.4m | -4%, no liq @15.3m | -4%, no liq @60.2m | – | no |
+| BUTT | butt | +0%, no liq @1.9m | -8%, no liq @5.2m | -15%, no liq @15.1m | -15%, no liq @61.1m | – | no |
+| BUTT | butt | missed | missed | missed | missed | – | no |
+| Buttcoin | butt | +0%, no liq @1.9m | -4%, no liq @5.2m | -4%, no liq @15.0m | -4%, no liq @61.1m | – | no |
+| BMBT | butt | +0%, no liq @1.9m | +0%, no liq @5.1m | -0%, no liq @16.1m | -0%, no liq @61.0m | – | no |
+| BMBT | butt | +0%, no liq @1.6m | -0%, no liq @6.0m | -0%, no liq @15.8m | +1%, no liq @60.8m | – | no |
+| BMBT | butt | +0%, no liq @1.3m | -55%, no liq @5.7m | -55%, no liq @15.5m | -55%, no liq @60.5m | – | no |
+| punching | punching | +0%, no liq @2.1m | -2%, no liq @5.3m | -16%, no liq @15.2m | -16%, no liq @60.2m | – | no |
+| BUTTPUNCH | butt | +0%, no liq @2.1m | -81%, no liq @5.3m | -81%, no liq @15.2m | -81%, no liq @60.2m | – | no |
+| POE2 | poe2 | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | +0%, no liq @60.1m | – | no |
+| BMBT | butt | +0%, no liq @1.9m | -0%, no liq @5.2m | -0%, no liq @15.0m | -0%, no liq @60.0m | – | no |
+| $BUTTPUNCH | butt | +0%, no liq @1.9m | +0%, no liq @5.2m | -0%, no liq @16.1m | +0%, no liq @60.0m | – | no |
+| BUTTPUNCH | butt | +0%, no liq @1.2m | +0%, no liq @5.6m | +0%, no liq @15.4m | +0%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2428,13 +2428,13 @@ post_match flags (DexScreener, recording only):
 | 15 s | BUTT | Buttcoin | butt | price not recorded |  |  |  |  |
 | 16 s | BUTT | Buttcoin | butt | price not recorded |  |  |  |  |
 | 84 s | Buttcoin | Bloated Miller Butt Token | butt | price not recorded |  |  |  |  |
-| 86 s | BMBT | Bloated Miller Butt Token | butt | price not recorded |  |  |  |  |
-| 100 s | BMBT | Bloated Miller Butt Token | butt | price not recorded |  |  |  |  |
-| 118 s | BMBT | Bloated Miller Butt Token | butt | price not recorded |  |  |  |  |
-| 139 s | punching | punching | punching | price not recorded |  |  |  |  |
-| 139 s | BUTTPUNCH | Butt Punch | butt | price not recorded |  |  |  |  |
+| 86 s | BMBT | Bloated Miller Butt Token | butt | -59% | -59% | -59% | -59% | +0% (3 s) |
+| 100 s | BMBT | Bloated Miller Butt Token | butt | -56% | -56% | -56% | -55% | +5% (1 s) |
+| 118 s | BMBT | Bloated Miller Butt Token | butt | -55% | -55% | -55% | -55% | +3% (12 s) |
+| 139 s | punching | punching | punching | +0% | -2% | -16% | -16% | +0% (129 s) |
+| 139 s | BUTTPUNCH | Butt Punch | butt | -84% | -92% | -92% | -92% | +77% (10 s) |
 | 142 s | POE2 | PoE2 | poe2 | price not recorded |  |  |  |  |
-| 148 s | BMBT | Bloated Miller Butt Token | butt | price not recorded |  |  |  |  |
+| 148 s | BMBT | Bloated Miller Butt Token | butt | -56% | -56% | -56% | -56% | +7% (1 s) |
 | 217 s | $BUTTPUNCH | Elon Butt Punch | butt | price not recorded |  |  |  |  |
 | 258 s | BUTTPUNCH | Butt Punch | butt | price not recorded |  |  |  |  |
 
