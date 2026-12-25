@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 07:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-234 post(s), 485 matching launch(es).
+237 post(s), 485 matching launch(es).
 
 ## Ticker mentions
 
@@ -22,7 +22,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-24 22:05 | @justinsuntron | $TRON | no traded pair | 5 | – | – | – | – | – | – | – |
-| 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | +0.0% | – |
+| 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-23 16:58 | @justinsuntron | $TRON | TRON (solana) | 2 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-21 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-21 13:03 | @saylor | $MSTR | MSTR (robinhood) | 9 | no | 2.2 min | -0.2% | +0.0% | -0.4% | -0.8% | -1.2% |
@@ -38,9 +38,9 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 22 | 7 | 7 other | 348: 347 per-account limit, 1 X error or pause |
+| @blknoiz06 | 24 | 7 | 7 other | 348: 347 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4591: 4591 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4621: 4621 per-account limit |
 | @justinsuntron | 40 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 28 | 0 | – | – |
@@ -48,7 +48,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
 | @toly | 45 | 25 | 25 other | 3362: 3362 per-account limit |
-| @vitalikbuterin | 9 | 0 | – | 1: 1 X error or pause |
+| @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
 
@@ -2503,11 +2503,26 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| WHALE | neon | +0%, no liq @1.1m | -86%, no liq @5.5m | – | – | – | no |
-| TIGER | neon | +0%, no liq @2.0m | – | – | – | – | no |
+| WHALE | neon | +0%, no liq @1.1m | -86%, no liq @5.5m | -87%, no liq @15.2m | -87%, no liq @61.0m | – | no |
+| TIGER | neon | +0%, no liq @2.0m | +1%, no liq @5.1m | +0%, no liq @16.0m | +0%, no liq @60.8m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 157 s | WHALE | Neon Whale | neon | price not recorded |  |  |  |  |
 | 367 s | TIGER | Neon Tiger | neon | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-25 06:56:58 UTC (post 2136355502506508365)
+> SVG of how the long-forgotten "Obfuscation Using Tensor Products" proposal from Gentry, Jutla and Kane (2018) works (assumes you already kno
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-25 07:09:17 UTC (post 2136358603363606698)
+> https://t.co/0gmwR8E9Tc
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-25 07:24:33 UTC (post 2136362445065097683)
+> https://t.co/0SgNtWjCXe
+
+No matching launch in the next 10 minutes.
 
