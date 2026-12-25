@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 06:04 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-233 post(s), 483 matching launch(es).
+234 post(s), 485 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,14 +40,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 22 | 7 | 7 other | 348: 347 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4575: 4575 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4591: 4591 per-account limit |
 | @justinsuntron | 40 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 28 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 11 | 0 | – | – |
-| @toly | 44 | 25 | 25 other | 3362: 3362 per-account limit |
+| @toly | 45 | 25 | 25 other | 3362: 3362 per-account limit |
 | @vitalikbuterin | 9 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2465,7 +2465,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| 17 | bounty | +0%, no liq @2.2m | -5%, no liq @5.5m | -6%, no liq @15.3m | – | – | no |
+| 17 | bounty | +0%, no liq @2.2m | -5%, no liq @5.5m | -6%, no liq @15.3m | -5%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2478,8 +2478,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GIRAFFEV | tiny | +0%, no liq @1.7m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
-| DEVIL | tiny | +0%, no liq @1.1m | -96%, no liq @5.4m | -96%, no liq @15.2m | – | – | no |
+| GIRAFFEV | tiny | +0%, no liq @1.7m | +0%, no liq @6.0m | +0%, no liq @15.8m | +0%, no liq @60.4m | – | no |
+| DEVIL | tiny | +0%, no liq @1.1m | -96%, no liq @5.4m | -96%, no liq @15.2m | -96%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2495,4 +2495,19 @@ No matching launch in the next 10 minutes.
 > Some quick amateur multilingual AI literary criticism (medium confidence in all this): The Chinese poem is nice and makes sense - although i
 
 No matching launch in the next 10 minutes.
+
+## @toly 2026-12-25 06:25:39 UTC (post 2136347623783354483)
+> Opus 5.6 crushes neon. It’s not even close
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| WHALE | neon | +0%, no liq @1.1m | -86%, no liq @5.5m | – | – | – | no |
+| TIGER | neon | +0%, no liq @2.0m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 157 s | WHALE | Neon Whale | neon | price not recorded |  |  |  |  |
+| 367 s | TIGER | Neon Tiger | neon | price not recorded |  |  |  |  |
 
