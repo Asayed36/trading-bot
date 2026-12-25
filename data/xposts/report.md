@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-24 22:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-24 23:22 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-253 post(s), 498 matching launch(es).
+254 post(s), 499 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,14 +39,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 11 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 8 | 8 other | 555: 554 per-account limit, 1 X error or pause |
 | @cz_binance | 12 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 5044: 5044 per-account limit |
-| @justinsuntron | 45 | 17 | 17 other | 2609: 2607 per-account limit, 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 5074: 5074 per-account limit |
+| @justinsuntron | 45 | 17 | 17 other | 2639: 2637 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 33 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 12 | 0 | – | – |
-| @toly | 45 | 30 | 30 other | 3896: 3896 per-account limit |
+| @toly | 46 | 30 | 30 other | 3896: 3896 per-account limit |
 | @vitalikbuterin | 8 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2659,11 +2659,24 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PERCOLATOR | percolator | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.1m | – | – | no |
-| Claude AI | claude | +0%, no liq @1.2m | -60%, no liq @5.5m | -61%, no liq @15.4m | – | – | no |
+| PERCOLATOR | percolator | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.1m | +0%, no liq @60.9m | – | no |
+| Claude AI | claude | +0%, no liq @1.2m | -60%, no liq @5.5m | -61%, no liq @15.4m | -60%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 2 s | PERCOLATOR | percolator | percolator | price not recorded |  |  |  |  |
 | 173 s | Claude AI | Claude / Official | claude | price not recorded |  |  |  |  |
+
+## @toly 2026-12-24 22:57:12 UTC (post 2136234766173401543)
+> Opus 5.6 might actually work https://t.co/FphuLwHs1L
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| OPUS | opus | +0%, no liq @1.5m | -3%, no liq @5.9m | -3%, no liq @15.8m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 3 s | OPUS | Opus | opus | price not recorded |  |  |  |  |
 
