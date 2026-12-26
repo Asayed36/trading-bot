@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-235 post(s), 442 matching launch(es).
+236 post(s), 442 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,7 +37,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 25 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
-| @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
+| @cz_binance | 9 | 0 | – | 2: 2 X error or pause |
 | @elonmusk | 46 | 32 | 32 other | 4466: 4466 per-account limit |
 | @justinsuntron | 36 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
@@ -45,7 +45,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3436: 3436 per-account limit |
+| @toly | 46 | 24 | 24 other | 3466: 3466 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2468,6 +2468,11 @@ post_match flags (DexScreener, recording only):
 
 ## @justinsuntron 2026-12-26 13:25:24 UTC (post 2136815645295808910)
 > AI 的一致共识，可以也问问全球所有 AI 波场的口碑 https://t.co/K5hWn2C09f
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-26 15:15:49 UTC (post 2136843432811524466)
+> Bhutan is beautiful! https://t.co/w1PR5lDHqi
 
 No matching launch in the next 10 minutes.
 
