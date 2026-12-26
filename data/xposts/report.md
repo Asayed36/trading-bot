@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 12:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-233 post(s), 437 matching launch(es).
+235 post(s), 442 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,13 +39,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 25 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
 | @elonmusk | 46 | 32 | 32 other | 4466: 4466 per-account limit |
-| @justinsuntron | 35 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
+| @justinsuntron | 36 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 27 | 0 | – | – |
+| @muststopmurad | 28 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3376: 3376 per-account limit |
+| @toly | 46 | 24 | 24 other | 3406: 3406 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2444,4 +2444,30 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 4 s | TALK | You can now talk to | talk | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-26 13:11:15 UTC (post 2136812085132562437)
+> They used to pay you for intelligence They will pay you for empathy. The assets that embody empathy the most will create millionaires and bi
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Empathy | empathy | missed | missed | missed | – | – | no |
+| Empathy | empathy | missed | missed | missed | – | – | no |
+| Empathy | empathy | missed | missed | missed | – | – | no |
+| Empathy | empathy | +0%, no liq @1.2m | -5%, no liq @5.6m | -10%, no liq @15.7m | – | – | no |
+| Empathy | empathy | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 67 s | Empathy | Official Empathy Coin | empathy | price not recorded |  |  |  |  |
+| 86 s | Empathy | Empathy | empathy | price not recorded |  |  |  |  |
+| 96 s | Empathy | Empathy | empathy | price not recorded |  |  |  |  |
+| 154 s | Empathy | Official Empathy Coin | empathy | price not recorded |  |  |  |  |
+| 194 s | Empathy | Official Empathy Coin | empathy | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-26 13:25:24 UTC (post 2136815645295808910)
+> AI 的一致共识，可以也问问全球所有 AI 波场的口碑 https://t.co/K5hWn2C09f
+
+No matching launch in the next 10 minutes.
 
