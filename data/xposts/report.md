@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-25 22:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-25 23:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 254 post(s), 525 matching launch(es).
 
@@ -38,16 +38,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 28 | 7 | 7 other | 725: 724 per-account limit, 1 X error or pause |
+| @blknoiz06 | 28 | 7 | 7 other | 755: 754 per-account limit, 1 X error or pause |
 | @cz_binance | 11 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 5071: 5071 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 5101: 5101 per-account limit |
 | @justinsuntron | 41 | 14 | 14 other | 2051: 2049 per-account limit, 2 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 31 | 0 | – | – |
 | @pumpfun | 21 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 13 | 0 | – | – |
-| @toly | 46 | 25 | 25 other | 3711: 3711 per-account limit |
+| @toly | 46 | 25 | 25 other | 3741: 3741 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2698,7 +2698,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CLAUDIA | claudia | +0%, no liq @2.4m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
+| CLAUDIA | claudia | +0%, no liq @2.4m | +0%, no liq @5.6m | +0%, no liq @15.4m | -0%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2711,12 +2711,12 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| JAKEPAUL | jake, paul | +0%, no liq @1.8m | -0%, no liq @5.2m | -0%, no liq @16.1m | – | – | no |
-| PAUL | jake, paul | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | – | – | no |
+| JAKEPAUL | jake, paul | +0%, no liq @1.8m | -0%, no liq @5.2m | -0%, no liq @16.1m | -0%, no liq @60.9m | – | no |
+| PAUL | jake, paul | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.1m | +0%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 5 s | JAKEPAUL | Jake Paul | jake, paul | price not recorded |  |  |  |  |
+| 5 s | JAKEPAUL | Jake Paul | jake, paul | -1% | -1% | -1% | -1% | +23% (1 s) |
 | 198 s | PAUL | Team Jake Paul | jake, paul | price not recorded |  |  |  |  |
 
 ## @a1lon9 2026-12-25 22:01:52 UTC (post 2136583229154918569)
@@ -2726,13 +2726,13 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Thesis | market | +0%, no liq @1.7m | -31%, no liq @6.1m | -31%, no liq @15.9m | – | – | no |
-| DIVVY | markets | +0%, no liq @1.8m | -72%, no liq @5.1m | -76%, no liq @16.0m | – | – | no |
+| Thesis | market | +0%, no liq @1.7m | -31%, no liq @6.1m | -31%, no liq @15.9m | -31%, no liq @60.7m | – | no |
+| DIVVY | markets | +0%, no liq @1.8m | -72%, no liq @5.1m | -76%, no liq @16.0m | -76%, no liq @60.8m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 115 s | Thesis | Thesis Market | market | price not recorded |  |  |  |  |
-| 371 s | DIVVY | Divvy Markets | markets | price not recorded |  |  |  |  |
+| 115 s | Thesis | Thesis Market | market | +27% | -12% | -12% | -12% | +31% (49 s) |
+| 371 s | DIVVY | Divvy Markets | markets | -69% | -77% | -77% | -77% | +21% (8 s) |
 
 ## @Pumpfun 2026-12-25 22:03:31 UTC (post 2136583647327060020)
 > Learn more about the initiative: https://t.co/obrDCbVqKk
