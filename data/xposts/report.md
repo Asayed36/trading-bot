@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 08:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 09:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-232 post(s), 436 matching launch(es).
+233 post(s), 437 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,14 +38,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 25 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 45 | 32 | 32 other | 4466: 4466 per-account limit |
+| @elonmusk | 46 | 32 | 32 other | 4466: 4466 per-account limit |
 | @justinsuntron | 35 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 27 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3256: 3256 per-account limit |
+| @toly | 46 | 24 | 24 other | 3286: 3286 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2431,4 +2431,17 @@ No matching launch in the next 10 minutes.
 > correct https://t.co/OLhObmEZN2
 
 No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-26 09:21:14 UTC (post 2136754199035625669)
+> You can now talk to your Tesla as if you had a professional chauffeur https://t.co/7XveutMNvG
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| TALK | talk | +0%, no liq @1.6m | +0%, no liq @6.0m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | TALK | You can now talk to | talk | price not recorded |  |  |  |  |
 
