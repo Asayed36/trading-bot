@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 00:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 01:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-224 post(s), 426 matching launch(es).
+226 post(s), 426 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,7 +36,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 22 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
+| @blknoiz06 | 24 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
 | @elonmusk | 45 | 32 | 32 other | 4466: 4466 per-account limit |
 | @justinsuntron | 35 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
@@ -2339,8 +2339,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| SPACEX | spacex | missed | missed | +0%, no liq @15.7m | – | – | no |
-| SPACEX | spacex | missed | missed | +0%, no liq @15.1m | – | – | no |
+| SPACEX | spacex | missed | missed | +0%, no liq @15.7m | +0%, no liq @60.6m | – | no |
+| SPACEX | spacex | missed | missed | +0%, no liq @15.1m | -1%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2354,10 +2354,10 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GROK | grok | missed | missed | – | – | – | no |
-| GROKEMP | grok, super | +0%, no liq @1.4m | +0%, no liq @5.7m | – | – | – | no |
-| Grok-man | grok | +0%, no liq @2.2m | +0%, no liq @5.5m | – | – | – | no |
-| $SUPERINU | super | +0%, no liq @1.9m | -9%, no liq @5.2m | – | – | – | no |
+| GROK | grok | missed | missed | missed | +0%, no liq @60.6m | – | no |
+| GROKEMP | grok, super | +0%, no liq @1.4m | +0%, no liq @5.7m | +0%, no liq @15.6m | +0%, no liq @60.4m | – | no |
+| Grok-man | grok | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | +0%, no liq @60.1m | – | no |
+| $SUPERINU | super | +0%, no liq @1.9m | -9%, no liq @5.2m | -9%, no liq @15.1m | -9%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2365,4 +2365,14 @@ post_match flags (DexScreener, recording only):
 | 14 s | GROKEMP | Grok Super Employee | grok, super | price not recorded |  |  |  |  |
 | 224 s | Grok-man | Grok-man | grok | price not recorded |  |  |  |  |
 | 242 s | $SUPERINU | Super Inu | super | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-26 00:44:24 UTC (post 2136624131688784317)
+> wow bills
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-26 01:21:57 UTC (post 2136633582567198842)
+> first to hit 10T
+
+No matching launch in the next 10 minutes.
 
