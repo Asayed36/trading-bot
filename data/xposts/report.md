@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 235 post(s), 442 matching launch(es).
 
@@ -45,7 +45,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3406: 3406 per-account limit |
+| @toly | 46 | 24 | 24 other | 3436: 3436 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2452,19 +2452,19 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Empathy | empathy | missed | missed | missed | – | – | no |
-| Empathy | empathy | missed | missed | missed | – | – | no |
-| Empathy | empathy | missed | missed | missed | – | – | no |
-| Empathy | empathy | +0%, no liq @1.2m | -5%, no liq @5.6m | -10%, no liq @15.7m | – | – | no |
-| Empathy | empathy | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.0m | – | – | no |
+| Empathy | empathy | missed | missed | missed | missed | – | no |
+| Empathy | empathy | missed | missed | missed | missed | – | no |
+| Empathy | empathy | missed | missed | missed | missed | – | no |
+| Empathy | empathy | +0%, no liq @1.2m | -5%, no liq @5.6m | -10%, no liq @15.7m | -10%, no liq @61.0m | – | no |
+| Empathy | empathy | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.0m | +0%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 67 s | Empathy | Official Empathy Coin | empathy | price not recorded |  |  |  |  |
 | 86 s | Empathy | Empathy | empathy | price not recorded |  |  |  |  |
 | 96 s | Empathy | Empathy | empathy | price not recorded |  |  |  |  |
-| 154 s | Empathy | Official Empathy Coin | empathy | price not recorded |  |  |  |  |
-| 194 s | Empathy | Official Empathy Coin | empathy | price not recorded |  |  |  |  |
+| 154 s | Empathy | Official Empathy Coin | empathy | -36% | -38% | -38% | -38% | +12% (13 s) |
+| 194 s | Empathy | Official Empathy Coin | empathy | -44% | -44% | -44% | -44% | +12% (18 s) |
 
 ## @justinsuntron 2026-12-26 13:25:24 UTC (post 2136815645295808910)
 > AI 的一致共识，可以也问问全球所有 AI 波场的口碑 https://t.co/K5hWn2C09f
