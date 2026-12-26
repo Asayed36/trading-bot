@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 20:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-243 post(s), 453 matching launch(es).
+249 post(s), 456 matching launch(es).
 
 ## Ticker mentions
 
@@ -35,17 +35,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 25 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
+| @a1lon9 | 15 | 0 | – | 2: 2 X error or pause |
+| @blknoiz06 | 28 | 4 | 4 other | 580: 579 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4537: 4537 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4567: 4567 per-account limit |
 | @justinsuntron | 36 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 29 | 0 | – | – |
-| @pumpfun | 19 | 0 | – | – |
+| @muststopmurad | 30 | 0 | – | – |
+| @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3586: 3586 per-account limit |
+| @toly | 46 | 24 | 24 other | 3616: 3616 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2549,11 +2549,59 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| STONES | keep, stones, throwing | missed | missed | missed | – | – | no |
+| STONES | keep, stones, throwing | missed | missed | missed | missed | – | no |
 | STONES | keep, stones, throwing | +0%, no liq @1.4m | +124%, liq $12,130 @5.8m | +123%, liq $12,327 @15.7m | -93%, liq $1,299 @60.8m | $17,805 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 5 s | STONES | Keep throwing stones | keep, stones, throwing | price not recorded |  |  |  |  |
 | 25 s | STONES | Keep throwing stones | keep, stones, throwing | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-26 19:46:30 UTC (post 2136911553085473218)
+> one of the most important developments that crypto uniquely solves for retail traders everyone was priced out of anthropic price discovery i
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| NY | years | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @16.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 360 s | NY | NEW YEARS | years | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-26 19:47:00 UTC (post 2136911676439928949)
+> what's your favorite science fiction novel
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-26 19:52:33 UTC (post 2136913075420934637)
+> BOOSTED: @XLayerOfficial Callout Rewards are now boosted by $250,000 EVERY DAY X Layer callouts on the #1 social trading app share an additi
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-26 19:55:39 UTC (post 2136913853426344398)
+> The second biggest CEX worldwide has a chain that's heating up... In true Pumpfun spirit, we're ADDING another $250k PER DAY on top of the c
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CEX | cex | +0%, no liq @1.6m | -0%, no liq @5.9m | -0%, no liq @15.8m | – | – | no |
+| CALLOUT | callout, start | missed | +0%, no liq @5.5m | +0%, no liq @15.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 21 s | CEX | Cat Exchange | cex | price not recorded |  |  |  |  |
+| 440 s | CALLOUT | Just Start Calling | callout, start | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-26 19:57:58 UTC (post 2136914438955716754)
+> its definitely one of them https://t.co/qwDoD4NslL
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-26 20:25:53 UTC (post 2136921462682632343)
+> ROAD TO $69 TRILLION Join our Spaces Tomorrow Sunday (Dec 27) 2pm EST / 7pm UTC Set your reminder below👇 https://t.co/JpdmAy7DtA
+
+No matching launch in the next 10 minutes.
 
