@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 16:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 17:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-238 post(s), 448 matching launch(es).
+241 post(s), 451 matching launch(es).
 
 ## Ticker mentions
 
@@ -38,14 +38,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 25 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
 | @cz_binance | 9 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 46 | 32 | 32 other | 4466: 4466 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4477: 4477 per-account limit |
 | @justinsuntron | 36 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
-| @muststopmurad | 28 | 0 | – | – |
+| @muststopmurad | 29 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3496: 3496 per-account limit |
+| @toly | 46 | 24 | 24 other | 3526: 3526 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2483,15 +2483,15 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| YEAR | generational | +0%, no liq @1.5m | -16%, no liq @5.9m | -16%, no liq @15.9m | – | – | no |
-| YEAR | generational | +0%, no liq @1.1m | -82%, no liq @5.5m | -82%, no liq @15.6m | – | – | no |
-| Poments | pumpfun | +0%, no liq @1.8m | -70%, no liq @5.1m | -70%, no liq @15.1m | – | – | no |
+| YEAR | generational | +0%, no liq @1.5m | -16%, no liq @5.9m | -16%, no liq @15.9m | -16%, no liq @61.0m | – | no |
+| YEAR | generational | +0%, no liq @1.1m | -82%, no liq @5.5m | -82%, no liq @15.6m | -82%, no liq @60.7m | – | no |
+| Poments | pumpfun | +0%, no liq @1.8m | -70%, no liq @5.1m | -70%, no liq @15.1m | -70%, no liq @60.2m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 4 s | YEAR | Generational Year | generational | price not recorded |  |  |  |  |
-| 93 s | YEAR | Generational Year | generational | price not recorded |  |  |  |  |
-| 521 s | Poments | Pumpfun Moments 2026 | pumpfun | price not recorded |  |  |  |  |
+| 93 s | YEAR | Generational Year | generational | +205% | -60% | -60% | -60% | +288% (78 s) |
+| 521 s | Poments | Pumpfun Moments 2026 | pumpfun | +15% | -67% | -67% | -67% | +26% (39 s) |
 
 ## @a1lon9 2026-12-26 16:03:02 UTC (post 2136855315685560802)
 > shoutout again @Adam_Tehc https://t.co/emoH02ykmk
@@ -2500,13 +2500,40 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| TEHC | tehc | +0%, no liq @1.8m | +0%, no liq @5.1m | -0%, no liq @15.1m | – | – | no |
-| TEHC | tehc | +0%, no liq @1.3m | -22%, no liq @5.7m | -25%, no liq @15.7m | – | – | no |
-| TEHC | tehc | +0%, no liq @1.4m | -30%, no liq @5.8m | -30%, no liq @15.8m | – | – | no |
+| TEHC | tehc | +0%, no liq @1.8m | +0%, no liq @5.1m | -0%, no liq @15.1m | -0%, no liq @60.2m | – | no |
+| TEHC | tehc | +0%, no liq @1.3m | -22%, no liq @5.7m | -25%, no liq @15.7m | -25%, no liq @60.8m | – | no |
+| TEHC | tehc | +0%, no liq @1.4m | -30%, no liq @5.8m | -30%, no liq @15.8m | -30%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 52 s | TEHC | tehcscreener | tehc | price not recorded |  |  |  |  |
-| 149 s | TEHC | Tehcscreener | tehc | price not recorded |  |  |  |  |
-| 211 s | TEHC | tehcscreener | tehc | price not recorded |  |  |  |  |
+| 52 s | TEHC | tehcscreener | tehc | -15% | -17% | -17% | -17% | +10% (10 s) |
+| 149 s | TEHC | Tehcscreener | tehc | -29% | -32% | -34% | -34% | +0% (2 s) |
+| 211 s | TEHC | tehcscreener | tehc | -7% | -36% | -36% | -36% | +6% (10 s) |
+
+## @MustStopMurad 2026-12-26 16:53:05 UTC (post 2136867912027971614)
+> If you are in Crypto and you know where to look… you are better positioned for the future than anyone else on the planet.
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-26 17:06:39 UTC (post 2136871325927125203)
+> Use your Grok @Bot like a team of employees with specific roles https://t.co/iQQsZj4yVM
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GROKTEAM | grok | +0%, no liq @2.1m | -3%, no liq @5.5m | -3%, no liq @15.3m | – | – | no |
+| GROKHT | grok | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.3m | – | – | no |
+| GROKHT | grok | +0%, no liq @1.7m | +1265%, liq $10,228 @5.0m | -34%, liq $1,432 @16.1m | – | $10,971 | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 188 s | GROKTEAM | Grok Team | grok, team | price not recorded |  |  |  |  |
+| 394 s | GROKHT | Grok Bot | grok | price not recorded |  |  |  |  |
+| 412 s | GROKHT | Grok Bot | grok | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-26 17:10:45 UTC (post 2136872354425024760)
+> Try the latest Tesla self-driving software! https://t.co/JlLr2GI76P
+
+No matching launch in the next 10 minutes.
 
