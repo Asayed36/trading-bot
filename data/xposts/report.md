@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 07:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 08:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-231 post(s), 436 matching launch(es).
+232 post(s), 436 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,7 +36,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 24 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
+| @blknoiz06 | 25 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
 | @elonmusk | 45 | 32 | 32 other | 4466: 4466 per-account limit |
 | @justinsuntron | 35 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
@@ -45,7 +45,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3226: 3226 per-account limit |
+| @toly | 46 | 24 | 24 other | 3256: 3256 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2424,6 +2424,11 @@ No matching launch in the next 10 minutes.
 
 ## @MrBeast 2026-12-26 06:17:13 UTC (post 2136707889267867938)
 > If you’re curious how much $ a billion viewed video makes you on YouTube. https://t.co/1IrCEO5NM4
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-26 07:49:45 UTC (post 2136731175419056593)
+> correct https://t.co/OLhObmEZN2
 
 No matching launch in the next 10 minutes.
 
