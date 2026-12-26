@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 03:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 04:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-227 post(s), 436 matching launch(es).
+228 post(s), 436 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,7 +45,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 44 | 24 | 24 other | 3142: 3142 per-account limit |
+| @toly | 45 | 24 | 24 other | 3142: 3142 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2391,7 +2391,7 @@ post_match flags (DexScreener, recording only):
 | HARD | hard | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | +0%, no liq @60.4m | – | no |
 | HARD | hard | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | +0%, no liq @60.3m | – | no |
 | HARD | hard | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.5m | +0%, no liq @60.3m | – | no |
-| HARD | hard | missed | missed | missed | – | – | no |
+| HARD | hard | missed | missed | missed | missed | – | no |
 | HARD | hard | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.8m | -4%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
@@ -2406,4 +2406,9 @@ post_match flags (DexScreener, recording only):
 | 50 s | HARD | Hard Coin | hard | price not recorded |  |  |  |  |
 | 238 s | HARD | Hard Coin | hard | price not recorded |  |  |  |  |
 | 557 s | HARD | Hard Coin | hard | price not recorded |  |  |  |  |
+
+## @toly 2026-12-26 03:45:45 UTC (post 2136669769374015913)
+> 🍖🍖🍖 https://t.co/nBLG8ZwgR8
+
+No matching launch in the next 10 minutes.
 
