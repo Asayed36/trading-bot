@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 16:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-236 post(s), 442 matching launch(es).
+238 post(s), 448 matching launch(es).
 
 ## Ticker mentions
 
@@ -35,7 +35,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 12 | 0 | – | 2: 2 X error or pause |
+| @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 25 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
 | @cz_binance | 9 | 0 | – | 2: 2 X error or pause |
 | @elonmusk | 46 | 32 | 32 other | 4466: 4466 per-account limit |
@@ -45,7 +45,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3466: 3466 per-account limit |
+| @toly | 46 | 24 | 24 other | 3496: 3496 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2475,4 +2475,38 @@ No matching launch in the next 10 minutes.
 > Bhutan is beautiful! https://t.co/w1PR5lDHqi
 
 No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-26 16:03:01 UTC (post 2136855311344447808)
+> Pumpfun's trading surfaces just hit 40% volume market share across ALL chains I can officially say that contributing to &amp; being rewarded
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| YEAR | generational | +0%, no liq @1.5m | -16%, no liq @5.9m | -16%, no liq @15.9m | – | – | no |
+| YEAR | generational | +0%, no liq @1.1m | -82%, no liq @5.5m | -82%, no liq @15.6m | – | – | no |
+| Poments | pumpfun | +0%, no liq @1.8m | -70%, no liq @5.1m | -70%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | YEAR | Generational Year | generational | price not recorded |  |  |  |  |
+| 93 s | YEAR | Generational Year | generational | price not recorded |  |  |  |  |
+| 521 s | Poments | Pumpfun Moments 2026 | pumpfun | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-26 16:03:02 UTC (post 2136855315685560802)
+> shoutout again @Adam_Tehc https://t.co/emoH02ykmk
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| TEHC | tehc | +0%, no liq @1.8m | +0%, no liq @5.1m | -0%, no liq @15.1m | – | – | no |
+| TEHC | tehc | +0%, no liq @1.3m | -22%, no liq @5.7m | -25%, no liq @15.7m | – | – | no |
+| TEHC | tehc | +0%, no liq @1.4m | -30%, no liq @5.8m | -30%, no liq @15.8m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 52 s | TEHC | tehcscreener | tehc | price not recorded |  |  |  |  |
+| 149 s | TEHC | Tehcscreener | tehc | price not recorded |  |  |  |  |
+| 211 s | TEHC | tehcscreener | tehc | price not recorded |  |  |  |  |
 
