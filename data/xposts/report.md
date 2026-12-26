@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 02:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 03:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 227 post(s), 436 matching launch(es).
 
@@ -2383,16 +2383,16 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| HARD | hard | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
-| Hard | hard | missed | missed | – | – | – | no |
-| HARD | hard | +0%, no liq @1.9m | -2%, no liq @5.2m | -4%, no liq @15.1m | – | – | no |
-| HARD | hard | +0%, no liq @1.9m | -0%, no liq @5.2m | -13%, no liq @15.0m | – | – | no |
-| HARD | hard | +0%, no liq @1.4m | -13%, no liq @5.8m | – | – | – | no |
-| HARD | hard | +0%, no liq @1.4m | +0%, no liq @5.8m | – | – | – | no |
-| HARD | hard | +0%, no liq @1.3m | +0%, no liq @5.7m | – | – | – | no |
-| HARD | hard | +0%, no liq @1.3m | +0%, no liq @5.7m | – | – | – | no |
-| HARD | hard | missed | missed | – | – | – | no |
-| HARD | hard | +0%, no liq @1.6m | +0%, no liq @6.0m | – | – | – | no |
+| HARD | hard | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | +0%, no liq @61.0m | – | no |
+| Hard | hard | missed | missed | missed | missed | – | no |
+| HARD | hard | +0%, no liq @1.9m | -2%, no liq @5.2m | -4%, no liq @15.1m | -9%, no liq @60.9m | – | no |
+| HARD | hard | +0%, no liq @1.9m | -0%, no liq @5.2m | -13%, no liq @15.0m | -14%, no liq @60.9m | – | no |
+| HARD | hard | +0%, no liq @1.4m | -13%, no liq @5.8m | +4%, no liq @15.7m | +5%, no liq @60.4m | – | no |
+| HARD | hard | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.6m | +0%, no liq @60.4m | – | no |
+| HARD | hard | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.6m | +0%, no liq @60.3m | – | no |
+| HARD | hard | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.5m | +0%, no liq @60.3m | – | no |
+| HARD | hard | missed | missed | missed | – | – | no |
+| HARD | hard | +0%, no liq @1.6m | +0%, no liq @6.0m | +0%, no liq @15.8m | -4%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
