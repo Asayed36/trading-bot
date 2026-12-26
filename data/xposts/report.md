@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 05:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-229 post(s), 436 matching launch(es).
+231 post(s), 436 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,12 +40,12 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
 | @elonmusk | 45 | 32 | 32 other | 4466: 4466 per-account limit |
 | @justinsuntron | 35 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
-| @mrbeast | 3 | 0 | – | – |
+| @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 27 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3166: 3166 per-account limit |
+| @toly | 46 | 24 | 24 other | 3196: 3196 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2414,6 +2414,16 @@ No matching launch in the next 10 minutes.
 
 ## @toly 2026-12-26 04:44:10 UTC (post 2136684473425211888)
 > 1) lol wut https://t.co/MNyYGWDV4u
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-26 06:09:49 UTC (post 2136706028171641333)
+> I used to make videos wondering if anyone would ever watch so the fact that a video hit 1 Billion views is crazy https://t.co/n5qBmu2kZx
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-26 06:17:13 UTC (post 2136707889267867938)
+> If you’re curious how much $ a billion viewed video makes you on YouTube. https://t.co/1IrCEO5NM4
 
 No matching launch in the next 10 minutes.
 
