@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 243 post(s), 453 matching launch(es).
 
@@ -38,14 +38,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 25 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
 | @cz_binance | 10 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4507: 4507 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4537: 4537 per-account limit |
 | @justinsuntron | 36 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 29 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3556: 3556 per-account limit |
+| @toly | 46 | 24 | 24 other | 3586: 3586 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2549,8 +2549,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| STONES | keep, stones, throwing | – | – | – | – | – | no |
-| STONES | keep, stones, throwing | +0%, no liq @1.4m | – | – | – | $10,397 | no |
+| STONES | keep, stones, throwing | missed | missed | missed | – | – | no |
+| STONES | keep, stones, throwing | +0%, no liq @1.4m | +124%, liq $12,130 @5.8m | +123%, liq $12,327 @15.7m | -93%, liq $1,299 @60.8m | $17,805 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
