@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-26 17:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-26 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-241 post(s), 451 matching launch(es).
+243 post(s), 453 matching launch(es).
 
 ## Ticker mentions
 
@@ -37,15 +37,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 25 | 4 | 4 other | 563: 562 per-account limit, 1 X error or pause |
-| @cz_binance | 9 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4477: 4477 per-account limit |
+| @cz_binance | 10 | 0 | – | 2: 2 X error or pause |
+| @elonmusk | 48 | 32 | 32 other | 4507: 4507 per-account limit |
 | @justinsuntron | 36 | 10 | 10 other | 1418: 1416 per-account limit, 2 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 29 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
-| @saylor | 14 | 0 | – | – |
-| @toly | 46 | 24 | 24 other | 3526: 3526 per-account limit |
+| @saylor | 15 | 0 | – | – |
+| @toly | 46 | 24 | 24 other | 3556: 3556 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2522,18 +2522,38 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GROKTEAM | grok | +0%, no liq @2.1m | -3%, no liq @5.5m | -3%, no liq @15.3m | – | – | no |
-| GROKHT | grok | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.3m | – | – | no |
-| GROKHT | grok | +0%, no liq @1.7m | +1265%, liq $10,228 @5.0m | -34%, liq $1,432 @16.1m | – | $10,971 | no |
+| GROKTEAM | grok | +0%, no liq @2.1m | -3%, no liq @5.5m | -3%, no liq @15.3m | -3%, no liq @60.0m | – | no |
+| GROKHT | grok | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.3m | +0%, no liq @61.0m | – | no |
+| GROKHT | grok | +0%, no liq @1.7m | +1265%, liq $10,228 @5.0m | -34%, liq $1,432 @16.1m | -38%, liq $1,362 @60.7m | $10,971 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 188 s | GROKTEAM | Grok Team | grok, team | price not recorded |  |  |  |  |
-| 394 s | GROKHT | Grok Bot | grok | price not recorded |  |  |  |  |
-| 412 s | GROKHT | Grok Bot | grok | price not recorded |  |  |  |  |
+| 394 s | GROKHT | Grok Bot | grok | -69% | -69% | -69% | -69% | +0% (3 s) |
+| 412 s | GROKHT | Grok Bot | grok | +129% | +483% | +483% | +483% | +483% (242 s) |
 
 ## @elonmusk 2026-12-26 17:10:45 UTC (post 2136872354425024760)
 > Try the latest Tesla self-driving software! https://t.co/JlLr2GI76P
 
 No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-26 18:29:14 UTC (post 2136892108736966989)
+> 👀 https://t.co/LrlPs06hY0
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-26 18:31:08 UTC (post 2136892585323155887)
+> Keep throwing stones. We’ll keep stacking. https://t.co/Gh6aJ519XP
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| STONES | keep, stones, throwing | – | – | – | – | – | no |
+| STONES | keep, stones, throwing | +0%, no liq @1.4m | – | – | – | $10,397 | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | STONES | Keep throwing stones | keep, stones, throwing | price not recorded |  |  |  |  |
+| 25 s | STONES | Keep throwing stones | keep, stones, throwing | price not recorded |  |  |  |  |
 
