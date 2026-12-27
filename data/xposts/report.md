@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-27 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-27 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-238 post(s), 402 matching launch(es).
+239 post(s), 405 matching launch(es).
 
 ## Ticker mentions
 
@@ -34,16 +34,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 28 | 2 | 2 other | 682: 681 per-account limit, 1 X error or pause |
+| @blknoiz06 | 28 | 2 | 2 other | 683: 681 per-account limit, 2 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4306: 4306 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4336: 4336 per-account limit |
 | @justinsuntron | 31 | 5 | 5 other | 879: 877 per-account limit, 2 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 26 | 0 | – | – |
-| @pumpfun | 19 | 0 | – | – |
+| @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 46 | 23 | 23 other | 3339: 3339 per-account limit |
+| @toly | 46 | 23 | 23 other | 3369: 3369 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2406,4 +2406,20 @@ post_match flags (DexScreener, recording only):
 > I’d like to phone a friend. https://t.co/wETjZskvny
 
 No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-27 15:07:59 UTC (post 2137203847240229123)
+> X Layer chain makes up 66% of crosschain volume on Pumpfun during the $250,000 daily Callout Rewards campaign Every day, $250,000 is added o
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| X-LAYER | layer | missed | +0%, no liq @5.4m | +0%, no liq @15.3m | – | – | no |
+| LAYERCHAIN | chain, layer | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 78 s | X-LAYER | X-Layer | layer | price not recorded |  |  |  |  |
+| 135 s | LAYERCHAIN | Layer Chain | chain, layer | price not recorded |  |  |  |  |
+| 560 s | OPINIONEVE | Opinion Every | every | price not recorded |  |  |  |  |
 
