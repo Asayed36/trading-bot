@@ -114,11 +114,12 @@
   "checked": {},
   "sources": {
     "geckoterminal": {
-      "calls": 2,
-      "errors": 0,
-      "rate_limited": 0,
+      "calls": 3,
+      "errors": 2,
+      "rate_limited": 2,
+      "error": "api.geckoterminal.com said 'too many requests' (HTTP 429)",
       "ok": true,
-      "at": "2026-12-27T09:22:15.745705+00:00",
+      "at": "2026-12-27T09:31:37.840536+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -142,7 +143,7 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-27T09:22:15.745705+00:00",
+      "at": "2026-12-27T09:31:37.840536+00:00",
       "used_this_run": true
     }
   },
@@ -150,16 +151,6 @@
     "0x9fb985c9991d80c1c4ab1661322951da4160712551991461bf4940b4954b3d48": "FAIL|Liquidity: $8,192 (need $10,000+ on Pons)"
   },
   "launchpad_tokens": {
-    "0x9aad793936f6e5e200fa792b375193a6b0b9f391": {
-      "dex": "uniswap-pools-trade",
-      "graduated": "2026-12-20T03:27:30Z",
-      "symbol": "IMPAKT",
-      "title": "IMPAKT",
-      "seen": "2026-12-21T03:41:20.407009+00:00",
-      "source": "geckoterminal",
-      "liquidity_usd": 3848.3107,
-      "market_cap_usd": 3929.15025
-    },
     "0xfa04007484dc1706d1fde04159cff388ce1e7fcf": {
       "dex": "uniswap-pools-trade",
       "graduated": "2026-12-20T03:44:20Z",
@@ -602,11 +593,11 @@
     }
   },
   "graduations": {
-    "at": "2026-12-27T09:22:15.745705+00:00",
+    "at": "2026-12-27T09:31:37.840536+00:00",
     "hours": 24,
     "seen": {},
     "tokens": [],
-    "scanned_to": 147589720,
+    "scanned_to": 147594325,
     "complete": true
   },
   "issues_to_close": [],
@@ -732,9 +723,9 @@
       0
     ],
     "2026-12-27 09:00": [
-      3,
-      0,
-      0
+      4,
+      1,
+      1
     ]
   }
 }
