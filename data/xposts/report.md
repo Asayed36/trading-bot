@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-27 16:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-27 17:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-239 post(s), 405 matching launch(es).
+241 post(s), 408 matching launch(es).
 
 ## Ticker mentions
 
@@ -33,17 +33,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
+| @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 28 | 2 | 2 other | 683: 681 per-account limit, 2 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4366: 4366 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4396: 4396 per-account limit |
 | @justinsuntron | 31 | 5 | 5 other | 879: 877 per-account limit, 2 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 26 | 0 | – | – |
+| @muststopmurad | 27 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 46 | 23 | 23 other | 3399: 3399 per-account limit |
+| @toly | 46 | 23 | 23 other | 3429: 3429 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2422,4 +2422,26 @@ post_match flags (DexScreener, recording only):
 | 78 s | X-LAYER | X-Layer | layer | price not recorded |  |  |  |  |
 | 135 s | LAYERCHAIN | Layer Chain | chain, layer | +0% | +0% | +0% | +0% | +0% (0 s) |
 | 560 s | OPINIONEVE | Opinion Every | every | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-27 16:39:55 UTC (post 2137226985948754157)
+> Has it occurred to you that we're going infinitely higher in 2027 and there's nothing bears can do to stop it?
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| HIGHER | higher, infinitely | +0%, no liq @2.4m | +5%, no liq @5.6m | -10%, no liq @15.4m | – | – | no |
+| IF | higher | missed | missed | missed | – | – | no |
+| ∞ | higher, infinitely | +0%, no liq @1.8m | -2%, no liq @5.0m | -2%, no liq @15.9m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 9 s | HIGHER | infinitely higher | higher, infinitely | price not recorded |  |  |  |  |
+| 30 s | IF | Inufinitely higher | higher | price not recorded |  |  |  |  |
+| 43 s | ∞ | Infinitely Higher | higher, infinitely | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-27 17:14:55 UTC (post 2137235793014100008)
+> We have already won. It's all just unfolding now.
+
+No matching launch in the next 10 minutes.
 
