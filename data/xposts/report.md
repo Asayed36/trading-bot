@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-27 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-27 07:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-234 post(s), 399 matching launch(es).
+236 post(s), 400 matching launch(es).
 
 ## Ticker mentions
 
@@ -34,16 +34,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 26 | 2 | 2 other | 682: 681 per-account limit, 1 X error or pause |
+| @blknoiz06 | 28 | 2 | 2 other | 682: 681 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4066: 4066 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4096: 4096 per-account limit |
 | @justinsuntron | 31 | 5 | 5 other | 879: 877 per-account limit, 2 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 46 | 23 | 23 other | 3099: 3099 per-account limit |
+| @toly | 46 | 23 | 23 other | 3129: 3129 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2366,6 +2366,24 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-27 06:32:24 UTC (post 2137074097058353515)
 > One exact proof version. #JustinSunPrize https://t.co/3sXH6RD5Tv
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-27 07:17:24 UTC (post 2137085423579205979)
+> niggas said claude code is like the big bang for robots
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| bigbang | bang | missed | missed | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 105 s | bigbang | the big bang | bang | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-27 07:19:58 UTC (post 2137086066838364647)
+> thanks https://t.co/sWjVp760eK
 
 No matching launch in the next 10 minutes.
 
