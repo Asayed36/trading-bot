@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-27 00:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-27 01:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-226 post(s), 396 matching launch(es).
+229 post(s), 397 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,8 +43,8 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 19 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 14 | 0 | – | – |
-| @toly | 44 | 23 | 23 other | 3048: 3048 per-account limit |
-| @vitalikbuterin | 9 | 0 | – | 1: 1 X error or pause |
+| @toly | 45 | 23 | 23 other | 3048: 3048 per-account limit |
+| @vitalikbuterin | 11 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
 
@@ -2304,4 +2304,27 @@ No matching launch in the next 10 minutes.
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 363 s | LMAO | LMAO | lmao | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-27 00:59:19 UTC (post 2136990274928996468)
+> This only applies to some of the listed examples (also to many people inside Iran and Russia), but I think many people don't appreciate the 
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-27 01:14:15 UTC (post 2136994033079832916)
+> This only applies to some of the listed examples (also to many people inside Iran and Russia), but I think many people don't appreciate the 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ALON | right | +0%, no liq @2.1m | +0%, no liq @5.6m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 511 s | ALON | YOO ALON IS LIVE RIGHT NOW !! | right | price not recorded |  |  |  |  |
+
+## @toly 2026-12-27 01:19:22 UTC (post 2136995321330974779)
+> Ask your super intelligence agents if it’s safe. You could have Claude verify that there are no upgrade keys, no admin keys, exit formally p
+
+No matching launch in the next 10 minutes.
 
