@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-27 03:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-27 04:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-230 post(s), 398 matching launch(es).
+232 post(s), 399 matching launch(es).
 
 ## Ticker mentions
 
@@ -36,7 +36,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 13 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 26 | 2 | 2 other | 682: 681 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 46 | 32 | 32 other | 4000: 4000 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4006: 4006 per-account limit |
 | @justinsuntron | 30 | 5 | 5 other | 879: 877 per-account limit, 2 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
@@ -2340,4 +2340,22 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 48 s | 2 | 2 shares and a dream | shares | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-27 04:16:13 UTC (post 2137039826394497513)
+> Yeah! https://t.co/s486VUNQ4k
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-27 04:21:44 UTC (post 2137041213614137374)
+> 27 more Starlink satellites added to the constellation https://t.co/Gahyc1MHPM
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| STARLINK | starlink | +0%, no liq @1.2m | +0%, no liq @5.5m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 27 s | STARLINK | Starlink | starlink | price not recorded |  |  |  |  |
 
