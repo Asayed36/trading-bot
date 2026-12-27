@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-27 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-27 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-243 post(s), 409 matching launch(es).
+245 post(s), 409 matching launch(es).
 
 ## Ticker mentions
 
@@ -12,7 +12,7 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
-| @blknoiz06 | small | 1 | +0.00% / +0.00% (1) | -0.11% / -0.11% | -0.00% / -0.00% (1) | +0.11% / +0.11% | – | – |
+| @blknoiz06 | small | 1 | +0.00% / +0.00% (1) | -0.11% / -0.11% | -0.00% / -0.00% (1) | +0.11% / +0.11% | +0.00% / +0.00% (1) | -0.08% / -0.08% |
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.08% / +0.08% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | -0.20% / -0.20% (1) | -0.20% / -0.20% | +0.33% / +0.33% (1) | +0.33% / +0.33% |
 | @saylor | small | 1 | +0.03% / +0.03% (1) | -0.02% / -0.02% | -0.39% / -0.39% (1) | -0.20% / -0.20% | -0.82% / -0.82% (1) | +0.33% / +0.33% |
@@ -21,7 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-27 18:03 | @blknoiz06 | $ANT | ANT (solana) | 8 | no | 0.2 min | +0.0% | +0.0% | -0.0% | – | – |
+| 2026-12-27 18:03 | @blknoiz06 | $ANT | ANT (solana) | 8 | no | 0.2 min | +0.0% | +0.0% | -0.0% | +0.0% | – |
 | 2026-12-24 22:05 | @justinsuntron | $TRON | no traded pair | 5 | – | – | – | – | – | – | – |
 | 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 | 2026-12-23 16:58 | @justinsuntron | $TRON | TRON (solana) | 2 | no | 1.4 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
@@ -38,14 +38,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
 | @blknoiz06 | 30 | 2 | 2 other | 683: 681 per-account limit, 2 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4426: 4426 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4456: 4456 per-account limit |
 | @justinsuntron | 31 | 5 | 5 other | 879: 877 per-account limit, 2 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 27 | 0 | – | – |
+| @muststopmurad | 28 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
-| @saylor | 15 | 0 | – | – |
-| @toly | 46 | 23 | 23 other | 3459: 3459 per-account limit |
+| @saylor | 16 | 0 | – | – |
+| @toly | 46 | 23 | 23 other | 3489: 3489 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2454,7 +2454,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| HARD | hard | +0%, no liq @1.6m | -15%, no liq @5.5m | -26%, no liq @15.3m | – | – | no |
+| HARD | hard | +0%, no liq @1.6m | -15%, no liq @5.5m | -26%, no liq @15.3m | +255%, liq $13,151 @60.0m | $16,524 | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2462,6 +2462,16 @@ post_match flags (DexScreener, recording only):
 
 ## @blknoiz06 2026-12-27 18:03:49 UTC (post 2137248096711221485)
 > pretty confident in these four as best long exposure across equities &amp; crypto $ANT best pure play lab exposure &amp; currently leading r
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-27 18:42:08 UTC (post 2137257739235831810)
+> AI may take your job. It can't take your Bitcoin. https://t.co/Q0h8B2CT12
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-27 19:01:46 UTC (post 2137262682734485755)
+> https://t.co/iw4THBR7oW
 
 No matching launch in the next 10 minutes.
 
