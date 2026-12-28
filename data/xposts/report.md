@@ -1,14 +1,14 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-28 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-28 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-241 post(s), 389 matching launch(es).
+243 post(s), 389 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-10 mention(s) in 7 post(s): 7 identified, 3 no traded pair.
+11 mention(s) in 8 post(s): 7 identified, 4 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
@@ -22,6 +22,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-28 14:41 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
 | 2026-12-28 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-28 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.3% | +0.0% | +0.0% | +0.5% | – |
 | 2026-12-28 04:54 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 1.5 min | -0.4% | -0.1% | -0.1% | +0.0% | – |
@@ -42,13 +43,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 31 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4226: 4226 per-account limit |
-| @justinsuntron | 32 | 2 | 2 other | 1055: 1054 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4256: 4256 per-account limit |
+| @justinsuntron | 32 | 2 | 2 other | 1085: 1084 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
-| @pumpfun | 18 | 0 | – | – |
-| @saylor | 15 | 0 | – | – |
-| @toly | 46 | 22 | 22 other | 3233: 3233 per-account limit |
+| @pumpfun | 19 | 0 | – | – |
+| @saylor | 16 | 0 | – | – |
+| @toly | 46 | 22 | 22 other | 3263: 3263 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2416,6 +2417,16 @@ No matching launch in the next 10 minutes.
 
 ## @a1lon9 2026-12-28 13:05:35 UTC (post 2137535432791609561)
 > check out our stats: https://t.co/afPrNRjnxm
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-28 14:41:00 UTC (post 2137559447589281829)
+> Over the past year, $STRC beat 129 of 130 U.S.-listed bank preferreds. It returned 11.5%, including dividends. The typical bank preferred lo
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-28 14:54:33 UTC (post 2137562855847383049)
+> A record-setting Hyperliquid frontend. https://t.co/dJedT3F7iy
 
 No matching launch in the next 10 minutes.
 
