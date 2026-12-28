@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-28 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-28 07:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-231 post(s), 389 matching launch(es).
+234 post(s), 389 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,13 +40,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 31 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 3986: 3986 per-account limit |
-| @justinsuntron | 28 | 2 | 2 other | 878: 877 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4016: 4016 per-account limit |
+| @justinsuntron | 31 | 2 | 2 other | 878: 877 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 13 | 0 | – | – |
-| @toly | 46 | 22 | 22 other | 2993: 2993 per-account limit |
+| @toly | 46 | 22 | 22 other | 3023: 3023 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2364,6 +2364,21 @@ post_match flags (DexScreener, recording only):
 
 ## @justinsuntron 2026-12-28 06:00:00 UTC (post 2137428331955949937)
 > Tokenized RWAs and DeFi lending. https://t.co/w6qaLnOTXz
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-28 06:39:00 UTC (post 2137438146858299881)
+> 波场不就是吗 https://t.co/YDVIWF3Mth
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-28 06:50:57 UTC (post 2137441152370606427)
+> 说波场全家桶不行，就一个 TRX 的，JST 来了！ https://t.co/aWdxtPLAZg
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-28 06:55:06 UTC (post 2137442197025050982)
+> 女人的觉醒广义上就是放弃尊严，拜金诈骗捞钱，所以我建议暂时不要觉醒。觉醒这套理论，孙学黄毛薄肌靠谱多了，而且没有一个是昧着良心害人的 https://t.co/ehYEvid1Jk
 
 No matching launch in the next 10 minutes.
 
