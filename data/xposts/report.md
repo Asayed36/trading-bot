@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-27 22:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-27 23:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-247 post(s), 410 matching launch(es).
+249 post(s), 414 matching launch(es).
 
 ## Ticker mentions
 
@@ -35,17 +35,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 14 | 0 | – | 2: 2 X error or pause |
-| @blknoiz06 | 31 | 2 | 2 other | 732: 730 per-account limit, 2 X error or pause |
+| @a1lon9 | 15 | 0 | – | 2: 2 X error or pause |
+| @blknoiz06 | 31 | 2 | 2 other | 762: 760 per-account limit, 2 X error or pause |
 | @cz_binance | 8 | 0 | – | 2: 2 X error or pause |
-| @elonmusk | 48 | 32 | 32 other | 4546: 4546 per-account limit |
+| @elonmusk | 48 | 32 | 32 other | 4576: 4576 per-account limit |
 | @justinsuntron | 31 | 5 | 5 other | 879: 877 per-account limit, 2 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 29 | 0 | – | – |
-| @pumpfun | 20 | 0 | – | – |
+| @pumpfun | 21 | 0 | – | – |
 | @realdonaldtrump | 2 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 46 | 23 | 23 other | 3579: 3579 per-account limit |
+| @toly | 46 | 23 | 23 other | 3609: 3609 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | 1: 1 X error or pause |
 
 ## Posts and the launches after them
@@ -2492,4 +2492,33 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 443 s | PK | Pimeloble Kraken | kraken | -96% | -99% | -99% | -99% | +63% (22 s) |
+
+## @Pumpfun 2026-12-27 23:12:43 UTC (post 2137325836474994695)
+> The first daily $250,000 Callout Rewards bonus pot has been distributed to X Layer callers! Tomorrow, another $250,000 will be added on top 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| LAYER | layer | +0%, no liq @2.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
+| X | layer | missed | missed | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 6 s | LAYER | Layer | layer | price not recorded |  |  |  |  |
+| 420 s | X | X Layer | layer | price not recorded |  |  |  |  |
+
+## @a1lon9 2026-12-27 23:19:38 UTC (post 2137327576507150544)
+> The opportunity to earn on X Layer callouts is IMMENSE. Once again, Pumpfun has proven it is one of very few venues which helps traders spec
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| IMMENSE | immense | +0%, no liq @1.9m | +0%, no liq @5.2m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | IMMENSE | IMMENSE | immense | price not recorded |  |  |  |  |
+| 5 s | X | X Layer | layer | price not recorded |  |  |  |  |
 
