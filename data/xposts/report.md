@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-28 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-28 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 241 post(s), 389 matching launch(es).
 
@@ -16,14 +16,14 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 | @blknoiz06 | small | 1 | +0.00% / +0.00% (1) | -0.11% / -0.11% | -0.00% / -0.00% (1) | +0.11% / +0.11% | +0.00% / +0.00% (1) | -0.08% / -0.08% |
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.08% / +0.08% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | -0.20% / -0.20% (1) | -0.20% / -0.20% | +0.33% / +0.33% (1) | +0.33% / +0.33% |
-| @saylor | small | 2 | +0.02% / +0.02% (2) | +0.02% / +0.02% | -0.17% / -0.17% (2) | -0.11% / -0.11% | -0.82% / -0.82% (1) | +0.33% / +0.33% |
+| @saylor | small | 2 | +0.02% / +0.02% (2) | +0.02% / +0.02% | -0.17% / -0.17% (2) | -0.11% / -0.11% | -0.17% / -0.17% (2) | +0.45% / +0.45% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-28 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
-| 2026-12-28 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.3% | +0.0% | +0.0% | – | – |
+| 2026-12-28 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.3% | +0.0% | +0.0% | +0.5% | – |
 | 2026-12-28 04:54 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 1.5 min | -0.4% | -0.1% | -0.1% | +0.0% | – |
 | 2026-12-27 18:03 | @blknoiz06 | $ANT | ANT (solana) | 8 | no | 0.2 min | +0.0% | +0.0% | -0.0% | +0.0% | – |
 | 2026-12-24 22:05 | @justinsuntron | $TRON | no traded pair | 5 | – | – | – | – | – | – | – |
@@ -42,13 +42,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 31 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4196: 4196 per-account limit |
-| @justinsuntron | 32 | 2 | 2 other | 1025: 1024 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4226: 4226 per-account limit |
+| @justinsuntron | 32 | 2 | 2 other | 1055: 1054 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 46 | 22 | 22 other | 3203: 3203 per-account limit |
+| @toly | 46 | 22 | 22 other | 3233: 3233 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
