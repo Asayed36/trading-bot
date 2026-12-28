@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-28 08:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-28 09:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-234 post(s), 389 matching launch(es).
+235 post(s), 389 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,13 +40,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 31 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4046: 4046 per-account limit |
-| @justinsuntron | 31 | 2 | 2 other | 878: 877 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4076: 4076 per-account limit |
+| @justinsuntron | 32 | 2 | 2 other | 905: 904 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 13 | 0 | – | – |
-| @toly | 46 | 22 | 22 other | 3053: 3053 per-account limit |
+| @toly | 46 | 22 | 22 other | 3083: 3083 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2379,6 +2379,11 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-28 06:55:06 UTC (post 2137442197025050982)
 > 女人的觉醒广义上就是放弃尊严，拜金诈骗捞钱，所以我建议暂时不要觉醒。觉醒这套理论，孙学黄毛薄肌靠谱多了，而且没有一个是昧着良心害人的 https://t.co/ehYEvid1Jk
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-28 08:39:01 UTC (post 2137468351006093470)
+> 追求金钱本身并没有错，但是要看追求金钱的方式与手段。 孙学指出世界上绝大多数男人创造金钱的手段，都是靠个人奋斗、认知升级来为整个世界创造价值。创造的价值水平有高有低，他们都是在为这个世界创造价值。 https://t.co/YoXMBCA6jK
 
 No matching launch in the next 10 minutes.
 
