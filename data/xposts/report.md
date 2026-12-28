@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-28 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-28 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 247 post(s), 389 matching launch(es).
 
@@ -8,7 +8,7 @@ Measurement only (screener/xposts_report.py), written 2026-12-28 18:34 UTC, the 
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-12 mention(s) in 9 post(s): 7 identified, 4 no traded pair, 1 pending.
+12 mention(s) in 9 post(s): 7 identified, 5 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 18:32 | @saylor | $STRC | pending | – | – | – | – | – | – | – | – |
+| 2026-12-28 18:32 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-28 14:41 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
 | 2026-12-28 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-28 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.3% | +0.0% | +0.0% | +0.5% | – |
@@ -44,13 +44,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4346: 4346 per-account limit |
-| @justinsuntron | 32 | 2 | 2 other | 1175: 1174 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4376: 4376 per-account limit |
+| @justinsuntron | 32 | 2 | 2 other | 1205: 1204 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 26 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @saylor | 17 | 0 | – | – |
-| @toly | 46 | 22 | 22 other | 3353: 3353 per-account limit |
+| @toly | 46 | 22 | 22 other | 3383: 3383 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them

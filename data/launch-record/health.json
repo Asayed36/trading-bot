@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-28T19:03:36Z",
- "feed_up": true,
+ "updated": "2026-12-28T20:05:09Z",
+ "feed_up": false,
  "endpoint": "api.mainnet-beta.solana.com",
- "last_message": "2026-12-28T19:03:25Z",
- "feed_silent_seconds": 11,
+ "last_message": "2026-12-28T20:04:53Z",
+ "feed_silent_seconds": 16,
  "last_row": "2026-12-28T13:37:34Z",
  "last_row_ts": 1798465054.660104,
- "since_last_row_seconds": 19562,
+ "since_last_row_seconds": 23255,
  "launches_seen_last_hour": 0,
  "in_flight": 0,
  "rows_written_today": 2452,
  "rows_skipped_by_cap_today": 4031,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 3651,
- "gap_seconds_today": 4537,
+ "feed_disconnects_today": 3876,
+ "gap_seconds_today": 4820,
  "started": "2026-12-27T18:30:46Z",
  "dropped_at_last_restart": 1486,
  "days": {
@@ -194,8 +194,8 @@
   },
   "2026-12-28": {
    "launches_seen": 14509,
-   "feed_disconnects": 3651,
-   "gap_seconds": 4537,
+   "feed_disconnects": 3876,
+   "gap_seconds": 4819,
    "finished": 14509,
    "watched_60": 14509,
    "buyers_qualified": 6307,
@@ -218,12 +218,6 @@
   }
  },
  "feed_counts": {
-  "2026-12-27T19": {
-   "messages": 1268163,
-   "trades": 136486,
-   "undecoded": 10659,
-   "creations": 1376
-  },
   "2026-12-27T20": {
    "messages": 1307599,
    "trades": 117789,
@@ -329,27 +323,16 @@
  },
  "endpoints": {
   "api.mainnet-beta.solana.com": {
-   "attempts": 4738,
-   "successes": 4738,
-   "failures": 4738,
+   "attempts": 4726,
+   "successes": 4726,
+   "failures": 4726,
    "top_failure": "closed without a close frame (code 1006); we sent code 1002 (invalid status code)",
-   "top_failure_count": 3355,
-   "avg_connected_seconds": 17.0,
-   "ended_connections": 4738
+   "top_failure_count": 3119,
+   "avg_connected_seconds": 17.1,
+   "ended_connections": 4726
   }
  },
  "endpoint_hours": {
-  "2026-12-27T17": {
-   "api.mainnet-beta.solana.com": {
-    "attempts": 243,
-    "successes": 243,
-    "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 243
-    },
-    "ended": 243,
-    "connected_seconds": 3278.7746510505676
-   }
-  },
   "2026-12-27T18": {
    "api.mainnet-beta.solana.com": {
     "attempts": 247,
@@ -637,13 +620,24 @@
   },
   "2026-12-28T19": {
    "api.mainnet-beta.solana.com": {
-    "attempts": 13,
-    "successes": 13,
+    "attempts": 219,
+    "successes": 219,
     "failures": {
-     "ConnectionError: no message for 15 s": 13
+     "ConnectionError: no message for 15 s": 219
     },
-    "ended": 13,
-    "connected_seconds": 197.6362464427948
+    "ended": 219,
+    "connected_seconds": 3310.162642478943
+   }
+  },
+  "2026-12-28T20": {
+   "api.mainnet-beta.solana.com": {
+    "attempts": 18,
+    "successes": 18,
+    "failures": {
+     "ConnectionError: no message for 15 s": 19
+    },
+    "ended": 19,
+    "connected_seconds": 290.313809633255
    }
   }
  }
