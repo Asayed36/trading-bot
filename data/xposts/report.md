@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-28 05:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-28 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-230 post(s), 389 matching launch(es).
+231 post(s), 389 matching launch(es).
 
 ## Ticker mentions
 
@@ -12,7 +12,7 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
-| @blknoiz06 | large | 1 | -0.08% / -0.08% (1) | -0.08% / -0.08% | -0.08% / -0.08% (1) | -0.08% / -0.08% | – | – |
+| @blknoiz06 | large | 1 | -0.08% / -0.08% (1) | -0.08% / -0.08% | -0.08% / -0.08% (1) | -0.08% / -0.08% | +0.01% / +0.01% (1) | +0.01% / +0.01% |
 | @blknoiz06 | small | 1 | +0.00% / +0.00% (1) | -0.11% / -0.11% | -0.00% / -0.00% (1) | +0.11% / +0.11% | +0.00% / +0.00% (1) | -0.08% / -0.08% |
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.08% / +0.08% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | -0.20% / -0.20% (1) | -0.20% / -0.20% | +0.33% / +0.33% (1) | +0.33% / +0.33% |
@@ -22,7 +22,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 04:54 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 1.5 min | -0.4% | -0.1% | -0.1% | – | – |
+| 2026-12-28 04:54 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 1.5 min | -0.4% | -0.1% | -0.1% | +0.0% | – |
 | 2026-12-27 18:03 | @blknoiz06 | $ANT | ANT (solana) | 8 | no | 0.2 min | +0.0% | +0.0% | -0.0% | +0.0% | – |
 | 2026-12-24 22:05 | @justinsuntron | $TRON | no traded pair | 5 | – | – | – | – | – | – | – |
 | 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
@@ -40,13 +40,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 31 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 3956: 3956 per-account limit |
-| @justinsuntron | 27 | 2 | 2 other | 878: 877 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 3986: 3986 per-account limit |
+| @justinsuntron | 28 | 2 | 2 other | 878: 877 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 13 | 0 | – | – |
-| @toly | 46 | 22 | 22 other | 2963: 2963 per-account limit |
+| @toly | 46 | 22 | 22 other | 2993: 2993 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2356,9 +2356,14 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| PARROT | super | +0%, no liq @1.9m | +0%, no liq @5.1m | – | – | – | no |
+| PARROT | super | +0%, no liq @1.9m | +0%, no liq @5.1m | +0%, no liq @16.1m | +0%, no liq @60.8m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 463 s | PARROT | Super Parrot | super | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-28 06:00:00 UTC (post 2137428331955949937)
+> Tokenized RWAs and DeFi lending. https://t.co/w6qaLnOTXz
+
+No matching launch in the next 10 minutes.
 
