@@ -1,17 +1,18 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-28 04:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-28 05:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-228 post(s), 388 matching launch(es).
+230 post(s), 389 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-7 mention(s) in 5 post(s): 5 identified, 2 no traded pair.
+8 mention(s) in 6 post(s): 6 identified, 2 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
+| @blknoiz06 | large | 1 | -0.08% / -0.08% (1) | -0.08% / -0.08% | -0.08% / -0.08% (1) | -0.08% / -0.08% | – | – |
 | @blknoiz06 | small | 1 | +0.00% / +0.00% (1) | -0.11% / -0.11% | -0.00% / -0.00% (1) | +0.11% / +0.11% | +0.00% / +0.00% (1) | -0.08% / -0.08% |
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.08% / +0.08% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | -0.20% / -0.20% (1) | -0.20% / -0.20% | +0.33% / +0.33% (1) | +0.33% / +0.33% |
@@ -21,6 +22,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-28 04:54 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 1.5 min | -0.4% | -0.1% | -0.1% | – | – |
 | 2026-12-27 18:03 | @blknoiz06 | $ANT | ANT (solana) | 8 | no | 0.2 min | +0.0% | +0.0% | -0.0% | +0.0% | – |
 | 2026-12-24 22:05 | @justinsuntron | $TRON | no traded pair | 5 | – | – | – | – | – | – | – |
 | 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
@@ -36,15 +38,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
-| @blknoiz06 | 30 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
+| @blknoiz06 | 31 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 47 | 31 | 31 other | 3946: 3946 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 3956: 3956 per-account limit |
 | @justinsuntron | 27 | 2 | 2 other | 878: 877 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 13 | 0 | – | – |
-| @toly | 46 | 22 | 22 other | 2933: 2933 per-account limit |
+| @toly | 46 | 22 | 22 other | 2963: 2963 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2306,8 +2308,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| LI | lean | +0%, no liq @2.5m | +0%, no liq @5.7m | +0%, no liq @15.6m | – | – | no |
-| LEAN | lean, percolator | +0%, no liq @1.9m | -16%, no liq @5.2m | -14%, no liq @15.1m | – | – | no |
+| LI | lean | +0%, no liq @2.5m | +0%, no liq @5.7m | +0%, no liq @15.6m | +0%, no liq @60.5m | – | no |
+| LEAN | lean, percolator | +0%, no liq @1.9m | -16%, no liq @5.2m | -14%, no liq @15.1m | -18%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2326,12 +2328,12 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GROK | grok | missed | missed | missed | – | – | no |
-| Grok | grok | +0%, no liq @1.2m | +0%, no liq @5.7m | +0%, no liq @15.5m | – | – | no |
-| grok | grok | missed | missed | missed | – | – | no |
-| Grok | grok | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.3m | – | – | no |
-| grok | grok | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.0m | – | – | no |
-| Grok | grok | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @16.0m | – | – | no |
+| GROK | grok | missed | missed | missed | missed | – | no |
+| Grok | grok | +0%, no liq @1.2m | +0%, no liq @5.7m | +0%, no liq @15.5m | +0%, no liq @60.4m | – | no |
+| grok | grok | missed | missed | missed | missed | – | no |
+| Grok | grok | +0%, no liq @1.0m | +0%, no liq @5.4m | +0%, no liq @15.3m | +0%, no liq @60.1m | – | no |
+| grok | grok | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @15.0m | +0%, no liq @60.9m | – | no |
+| Grok | grok | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @16.0m | +0%, no liq @60.8m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2339,6 +2341,24 @@ post_match flags (DexScreener, recording only):
 | 30 s | Grok | Grok Coin | grok | price not recorded |  |  |  |  |
 | 345 s | grok | grokcoin | grok | price not recorded |  |  |  |  |
 | 503 s | Grok | Grok Coin | grok | price not recorded |  |  |  |  |
-| 521 s | grok | grokcoin | grok | price not recorded |  |  |  |  |
+| 521 s | grok | grokcoin | grok | -88% | -88% | -88% | -88% | +0% (3 s) |
 | 596 s | Grok | Grok | grok | price not recorded |  |  |  |  |
+
+## @blknoiz06 2026-12-28 04:54:42 UTC (post 2137411898727411832)
+> $BTC looks like failed breakout @ range highs to me, might push up to 50-51k one more time early this week but believe we retest low 40ks ag
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-28 05:13:35 UTC (post 2137416651914317937)
+> Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot https://t.co/7OLZdx0D1n
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PARROT | super | +0%, no liq @1.9m | +0%, no liq @5.1m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 463 s | PARROT | Super Parrot | super | price not recorded |  |  |  |  |
 
