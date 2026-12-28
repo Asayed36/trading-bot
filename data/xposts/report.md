@@ -1,14 +1,14 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-28 12:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-28 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-236 post(s), 389 matching launch(es).
+241 post(s), 389 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-8 mention(s) in 6 post(s): 6 identified, 2 no traded pair.
+10 mention(s) in 7 post(s): 7 identified, 3 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
@@ -16,12 +16,14 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 | @blknoiz06 | small | 1 | +0.00% / +0.00% (1) | -0.11% / -0.11% | -0.00% / -0.00% (1) | +0.11% / +0.11% | +0.00% / +0.00% (1) | -0.08% / -0.08% |
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.08% / +0.08% |
 | @saylor | large | 1 | -0.02% / -0.02% (1) | -0.02% / -0.02% | -0.20% / -0.20% (1) | -0.20% / -0.20% | +0.33% / +0.33% (1) | +0.33% / +0.33% |
-| @saylor | small | 1 | +0.03% / +0.03% (1) | -0.02% / -0.02% | -0.39% / -0.39% (1) | -0.20% / -0.20% | -0.82% / -0.82% (1) | +0.33% / +0.33% |
+| @saylor | small | 2 | +0.02% / +0.02% (2) | +0.02% / +0.02% | -0.17% / -0.17% (2) | -0.11% / -0.11% | -0.82% / -0.82% (1) | +0.33% / +0.33% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-28 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
+| 2026-12-28 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.3% | +0.0% | +0.0% | – | – |
 | 2026-12-28 04:54 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 1.5 min | -0.4% | -0.1% | -0.1% | +0.0% | – |
 | 2026-12-27 18:03 | @blknoiz06 | $ANT | ANT (solana) | 8 | no | 0.2 min | +0.0% | +0.0% | -0.0% | +0.0% | – |
 | 2026-12-24 22:05 | @justinsuntron | $TRON | no traded pair | 5 | – | – | – | – | – | – | – |
@@ -37,16 +39,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 12 | 0 | – | 1: 1 X error or pause |
+| @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 31 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4166: 4166 per-account limit |
-| @justinsuntron | 32 | 2 | 2 other | 995: 994 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4196: 4196 per-account limit |
+| @justinsuntron | 32 | 2 | 2 other | 1025: 1024 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 24 | 0 | – | – |
+| @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
-| @saylor | 13 | 0 | – | – |
-| @toly | 46 | 22 | 22 other | 3173: 3173 per-account limit |
+| @saylor | 15 | 0 | – | – |
+| @toly | 46 | 22 | 22 other | 3203: 3203 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2389,6 +2391,31 @@ No matching launch in the next 10 minutes.
 
 ## @cz_binance 2026-12-28 11:43:13 UTC (post 2137514705300447650)
 > 😱 https://t.co/JkkxRK889Z
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-28 12:37:34 UTC (post 2137528384167231761)
+> I am so excited about our future. Euphoric even.
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-28 13:03:17 UTC (post 2137534855655063875)
+> Strategy has repurchased $243M of $STRC. As of 12/27/26, we hold 855,000 BTC and $4.8B of USD Assets. $MSTR https://t.co/VXJJQo4g7W
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-28 13:03:18 UTC (post 2137534857907748959)
+> Our trades increased Net Reserve by $305M and Net BPS by 77 sats/share before preferred dividends, measured at the BTC trading-hours VWAP of
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-28 13:05:34 UTC (post 2137535427678449738)
+> perps via Pumpfun have crossed $5B volume in 93 days, making Pumpfun the fastest Hyperliquid frontend to EVER reach this milestone. this doe
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-28 13:05:35 UTC (post 2137535432791609561)
+> check out our stats: https://t.co/afPrNRjnxm
 
 No matching launch in the next 10 minutes.
 
