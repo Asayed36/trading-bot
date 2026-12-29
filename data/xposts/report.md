@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 03:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 04:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-231 post(s), 338 matching launch(es).
+232 post(s), 338 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,13 +41,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 13 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 30 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 6 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 3920: 3920 per-account limit |
-| @justinsuntron | 31 | 4 | 4 other | 1337: 1336 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 3950: 3950 per-account limit |
+| @justinsuntron | 32 | 4 | 4 other | 1337: 1336 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 17 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 2866: 2866 per-account limit |
+| @toly | 45 | 22 | 22 other | 2896: 2896 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2213,6 +2213,11 @@ No matching launch in the next 10 minutes.
 
 ## @toly 2026-12-29 02:40:53 UTC (post 2137740609188499876)
 > Is your dem rep a dumbass checklist https://t.co/ux5Gbpreqf
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-29 04:16:49 UTC (post 2137764751212179788)
+> 200K new accounts a day on TRON. 🔻 https://t.co/bj48aaRwZP
 
 No matching launch in the next 10 minutes.
 
