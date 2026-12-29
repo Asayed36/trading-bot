@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 12:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 237 post(s), 340 matching launch(es).
 
@@ -26,7 +26,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | 2026-12-28 18:32 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-28 14:41 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
 | 2026-12-28 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
-| 2026-12-28 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.3% | +0.0% | +0.0% | +0.5% | – |
+| 2026-12-28 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.3% | +0.0% | +0.0% | +0.5% | +0.2% |
 | 2026-12-28 04:54 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 1.5 min | -0.4% | -0.1% | -0.1% | +0.0% | +1.8% |
 | 2026-12-27 18:03 | @blknoiz06 | $ANT | ANT (solana) | 8 | no | 0.2 min | +0.0% | +0.0% | -0.0% | +0.0% | -1.7% |
 | 2026-12-24 22:05 | @justinsuntron | $TRON | no traded pair | 5 | – | – | – | – | – | – | – |
@@ -42,13 +42,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 13 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 6 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4190: 4190 per-account limit |
-| @justinsuntron | 35 | 4 | 4 other | 1391: 1390 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4220: 4220 per-account limit |
+| @justinsuntron | 35 | 4 | 4 other | 1421: 1420 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 17 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3136: 3136 per-account limit |
+| @toly | 45 | 22 | 22 other | 3166: 3166 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
