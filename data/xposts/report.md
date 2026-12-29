@@ -1,19 +1,19 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 07:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-234 post(s), 338 matching launch(es).
+236 post(s), 338 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-10 mention(s) in 9 post(s): 5 identified, 5 no traded pair.
+11 mention(s) in 10 post(s): 6 identified, 5 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | -0.08% / -0.08% (1) | -0.08% / -0.08% | -0.08% / -0.08% (1) | -0.08% / -0.08% | +0.01% / +0.01% (1) | +0.01% / +0.01% |
-| @blknoiz06 | small | 1 | +0.00% / +0.00% (1) | -0.11% / -0.11% | -0.00% / -0.00% (1) | +0.11% / +0.11% | +0.00% / +0.00% (1) | -0.08% / -0.08% |
+| @blknoiz06 | small | 2 | -0.03% / -0.03% (2) | -0.05% / -0.05% | -0.04% / -0.04% (2) | +0.09% / +0.09% | +0.00% / +0.00% (1) | -0.08% / -0.08% |
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.08% / +0.08% |
 | @saylor | small | 1 | +0.00% / +0.00% (1) | +0.06% / +0.06% | +0.05% / +0.05% (1) | -0.01% / -0.01% | +0.48% / +0.48% (1) | +0.57% / +0.57% |
 
@@ -21,6 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-29 07:11 | @blknoiz06 | $PUMP | PUMP (solana) | 10 | no | 2.3 min | -0.6% | -0.1% | -0.1% | – | – |
 | 2026-12-28 23:07 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-28 18:32 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-28 14:41 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
@@ -39,15 +40,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | 1: 1 X error or pause |
-| @blknoiz06 | 30 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
+| @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 6 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4010: 4010 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 4040: 4040 per-account limit |
 | @justinsuntron | 34 | 4 | 4 other | 1337: 1336 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 17 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 2956: 2956 per-account limit |
+| @toly | 45 | 22 | 22 other | 2986: 2986 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2228,6 +2229,16 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-29 05:52:38 UTC (post 2137788867923292511)
 > USDD PSM is fully lived on @Uniswap https://t.co/KuRv6EuAQE
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-29 06:42:16 UTC (post 2137801358237749404)
+> https://t.co/R5XZpABao4
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-29 07:11:52 UTC (post 2137808806403084415)
+> back on Dec 3, i highlighted $0.002-$0.0025 as a key support zone for $PUMP, which has since recovered to around $0.0035 heading into 2027, 
 
 No matching launch in the next 10 minutes.
 
