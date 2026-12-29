@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 10:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 11:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-236 post(s), 338 matching launch(es).
+237 post(s), 340 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,13 +42,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 13 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 6 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4130: 4130 per-account limit |
-| @justinsuntron | 34 | 4 | 4 other | 1337: 1336 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4160: 4160 per-account limit |
+| @justinsuntron | 35 | 4 | 4 other | 1361: 1360 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 17 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3076: 3076 per-account limit |
+| @toly | 45 | 22 | 22 other | 3106: 3106 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2241,4 +2241,19 @@ No matching launch in the next 10 minutes.
 > back on Dec 3, i highlighted $0.002-$0.0025 as a key support zone for $PUMP, which has since recovered to around $0.0035 heading into 2027, 
 
 No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-29 10:44:04 UTC (post 2137862207279161833)
+> abc conjecture. Still open. #JustinSunPrize https://t.co/vo7WU4uluI
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| AYEAYE | open | +0%, no liq @1.9m | +0%, no liq @6.0m | +0%, no liq @15.3m | – | – | no |
+| AYEAYE | open | +0%, no liq @2.7m | +0%, no liq @5.8m | +0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 294 s | AYEAYE | Open Aye-Aye | open | price not recorded |  |  |  |  |
+| 306 s | AYEAYE | Open Aye-Aye | open | price not recorded |  |  |  |  |
 
