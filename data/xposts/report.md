@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 17:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-244 post(s), 359 matching launch(es).
+244 post(s), 366 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,13 +42,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4340: 4340 per-account limit |
-| @justinsuntron | 35 | 4 | 4 other | 1541: 1540 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4370: 4370 per-account limit |
+| @justinsuntron | 35 | 4 | 4 other | 1571: 1570 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3286: 3286 per-account limit |
+| @toly | 45 | 22 | 22 other | 3316: 3316 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2284,11 +2284,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BEATS | beats | missed | missed | missed | – | – | no |
-| BEATS | beats | missed | missed | missed | – | – | no |
-| BEATS | beats | missed | missed | missed | – | – | no |
-| EYE | eye | missed | missed | missed | – | – | no |
-| BEATS | beats | missed | missed | missed | – | – | no |
+| BEATS | beats | missed | missed | missed | missed | – | no |
+| BEATS | beats | missed | missed | missed | missed | – | no |
+| BEATS | beats | missed | missed | missed | missed | – | no |
+| EYE | eye | missed | missed | missed | missed | – | no |
+| BEATS | beats | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2297,7 +2297,7 @@ post_match flags (DexScreener, recording only):
 | 233 s | BEATS | Sharp Cactus | beats | price not recorded |  |  |  |  |
 | 266 s | EYE | Globe Eye News | eye | price not recorded |  |  |  |  |
 | 295 s | BEATS | Sharp Cactus | beats | price not recorded |  |  |  |  |
-| 434 s | 2027 | Life Change | life | price not recorded |  |  |  |  |
+| 434 s | 2027 | Life Change | life | +0% | +0% | +0% | +0% | +0% (0 s) |
 
 ## @Pumpfun 2026-12-29 16:36:57 UTC (post 2137951015463006461)
 > Pumpfun 🤝 Live activities https://t.co/KpWAuNiXkl
@@ -2317,10 +2317,33 @@ post_match flags (DexScreener, recording only):
 ## @MustStopMurad 2026-12-29 17:32:30 UTC (post 2137964991818911785)
 > We will see a "memecoin" go above $1 Trillion Market Cap this decade. It's already happening. IYKYK
 
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| 100m | market | missed | missed | missed | – | – | no |
+| 1T | trillion | missed | missed | missed | – | – | no |
+| 1M | market | missed | missed | missed | – | – | no |
+| 1T | trillion | missed | missed | missed | – | – | no |
+| 1T | trillion | missed | missed | missed | – | – | no |
+| cap | cap | missed | missed | missed | – | – | no |
+| 1B | market | missed | missed | missed | – | – | no |
+| 1B | market | +0%, liq $210 @2.5m | -92%, liq $98 @5.7m | -97%, liq $33 @15.2m | – | $336 | no |
+| 1T | trillion | missed | missed | missed | – | – | no |
+| 1T | trillion | missed | missed | missed | – | – | no |
+| 27m | market | missed | missed | missed | – | – | no |
+
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 9 s | 100m | 100m Market Cap before 2027 | market | price not recorded |  |  |  |  |
 | 42 s | 1T | 1 Trillion  mcap before 2030 | trillion | price not recorded |  |  |  |  |
 | 63 s | 1M | 1M Market cap before 2027 | market | price not recorded |  |  |  |  |
 | 89 s | 1T | 1 Trillion  mcap before 2027 | trillion | price not recorded |  |  |  |  |
+| 105 s | 1T | 1 Trillion  mcap before 2027 | trillion | price not recorded |  |  |  |  |
+| 214 s | cap | dog wif cap | cap | price not recorded |  |  |  |  |
+| 238 s | 1B | 1B Market Cap Before 2027 | market | price not recorded |  |  |  |  |
+| 254 s | 1B | 1B Market Cap Before 2027 | market | price not recorded |  |  |  |  |
+| 263 s | 1T | 1 Trillion mcap before 2027 | trillion | price not recorded |  |  |  |  |
+| 272 s | 1T | 1 Trillion mcap before 2027 | trillion | price not recorded |  |  |  |  |
+| 294 s | 27m | 27m Market Cap before 2027 | market | price not recorded |  |  |  |  |
 
