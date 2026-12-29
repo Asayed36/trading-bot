@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-28T23:05:29Z",
+ "updated": "2026-12-29T00:04:03Z",
  "feed_up": true,
  "endpoint": "api.mainnet-beta.solana.com",
- "last_message": "2026-12-28T23:05:25Z",
- "feed_silent_seconds": 4,
+ "last_message": "2026-12-29T00:03:59Z",
+ "feed_silent_seconds": 5,
  "last_row": "2026-12-28T13:37:34Z",
  "last_row_ts": 1798465054.660104,
- "since_last_row_seconds": 34075,
+ "since_last_row_seconds": 37589,
  "launches_seen_last_hour": 0,
  "in_flight": 0,
- "rows_written_today": 2452,
- "rows_skipped_by_cap_today": 4031,
+ "rows_written_today": 0,
+ "rows_skipped_by_cap_today": 0,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 4533,
- "gap_seconds_today": 5603,
+ "feed_disconnects_today": 15,
+ "gap_seconds_today": 19,
  "started": "2026-12-27T18:30:46Z",
  "dropped_at_last_restart": 1486,
  "days": {
@@ -194,8 +194,8 @@
   },
   "2026-12-28": {
    "launches_seen": 14509,
-   "feed_disconnects": 4533,
-   "gap_seconds": 5603,
+   "feed_disconnects": 4732,
+   "gap_seconds": 5840,
    "finished": 14509,
    "watched_60": 14509,
    "buyers_qualified": 6307,
@@ -215,15 +215,13 @@
    "watched_60_ge_50": 247,
    "sample": 285,
    "skipped_by_cap": 4031
+  },
+  "2026-12-29": {
+   "feed_disconnects": 15,
+   "gap_seconds": 19
   }
  },
  "feed_counts": {
-  "2026-12-27T23": {
-   "messages": 1117217,
-   "trades": 162573,
-   "undecoded": 12414,
-   "creations": 1538
-  },
   "2026-12-28T00": {
    "messages": 1043472,
    "trades": 142457,
@@ -305,27 +303,16 @@
  },
  "endpoints": {
   "api.mainnet-beta.solana.com": {
-   "attempts": 4696,
-   "successes": 4696,
-   "failures": 4696,
-   "top_failure": "closed without a close frame (code 1006); we sent code 1002 (invalid status code)",
-   "top_failure_count": 2432,
-   "avg_connected_seconds": 17.2,
-   "ended_connections": 4696
+   "attempts": 4747,
+   "successes": 4747,
+   "failures": 4747,
+   "top_failure": "ConnectionError: no message for 15 s",
+   "top_failure_count": 2475,
+   "avg_connected_seconds": 17.0,
+   "ended_connections": 4747
   }
  },
  "endpoint_hours": {
-  "2026-12-27T21": {
-   "api.mainnet-beta.solana.com": {
-    "attempts": 237,
-    "successes": 237,
-    "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 237
-    },
-    "ended": 237,
-    "connected_seconds": 3294.6543023586273
-   }
-  },
   "2026-12-27T22": {
    "api.mainnet-beta.solana.com": {
     "attempts": 167,
@@ -608,13 +595,24 @@
   },
   "2026-12-28T23": {
    "api.mainnet-beta.solana.com": {
-    "attempts": 20,
-    "successes": 20,
+    "attempts": 219,
+    "successes": 219,
     "failures": {
-     "ConnectionError: no message for 15 s": 20
+     "ConnectionError: no message for 15 s": 219
     },
-    "ended": 20,
-    "connected_seconds": 303.6865699291229
+    "ended": 219,
+    "connected_seconds": 3316.466871738434
+   }
+  },
+  "2026-12-29T00": {
+   "api.mainnet-beta.solana.com": {
+    "attempts": 15,
+    "successes": 15,
+    "failures": {
+     "ConnectionError: no message for 15 s": 15
+    },
+    "ended": 15,
+    "connected_seconds": 228.78806495666504
    }
   }
  }

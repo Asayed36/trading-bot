@@ -1,14 +1,14 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-28 22:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-28 23:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-248 post(s), 389 matching launch(es).
+250 post(s), 389 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-12 mention(s) in 9 post(s): 7 identified, 5 no traded pair.
+13 mention(s) in 10 post(s): 7 identified, 6 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
@@ -22,6 +22,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-28 23:07 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-28 18:32 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-28 14:41 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
 | 2026-12-28 13:03 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
@@ -44,13 +45,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4466: 4466 per-account limit |
-| @justinsuntron | 32 | 2 | 2 other | 1295: 1294 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4496: 4496 per-account limit |
+| @justinsuntron | 32 | 2 | 2 other | 1325: 1324 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 27 | 0 | – | – |
-| @pumpfun | 20 | 0 | – | – |
-| @saylor | 17 | 0 | – | – |
-| @toly | 46 | 22 | 22 other | 3473: 3473 per-account limit |
+| @pumpfun | 21 | 0 | – | – |
+| @saylor | 18 | 0 | – | – |
+| @toly | 46 | 22 | 22 other | 3503: 3503 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2453,6 +2454,16 @@ No matching launch in the next 10 minutes.
 
 ## @MustStopMurad 2026-12-28 20:50:54 UTC (post 2137652532700967234)
 > Patiently holding spx6900 is all that you have to do.
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-28 22:43:10 UTC (post 2137680785876631597)
+> X LAYER: Today’s $250,000 bonus Callout Rewards pot has been paid out. Today’s top earners received massive rewards relative to non-X Layer 
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-28 23:07:41 UTC (post 2137686956645700033)
+> Credit is supposed to pay you for the risk you take. Over the past year, none of these seven credit ETFs beat simply holding T-bills, and fi
 
 No matching launch in the next 10 minutes.
 
