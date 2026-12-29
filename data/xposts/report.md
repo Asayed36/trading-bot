@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-244 post(s), 366 matching launch(es).
+246 post(s), 366 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,16 +39,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
+| @a1lon9 | 15 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4370: 4370 per-account limit |
-| @justinsuntron | 35 | 4 | 4 other | 1571: 1570 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4400: 4400 per-account limit |
+| @justinsuntron | 35 | 4 | 4 other | 1601: 1600 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
-| @pumpfun | 18 | 0 | – | – |
+| @pumpfun | 19 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3316: 3316 per-account limit |
+| @toly | 45 | 22 | 22 other | 3346: 3346 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2321,17 +2321,17 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| 100m | market | missed | missed | missed | – | – | no |
-| 1T | trillion | missed | missed | missed | – | – | no |
-| 1M | market | missed | missed | missed | – | – | no |
-| 1T | trillion | missed | missed | missed | – | – | no |
-| 1T | trillion | missed | missed | missed | – | – | no |
-| cap | cap | missed | missed | missed | – | – | no |
-| 1B | market | missed | missed | missed | – | – | no |
-| 1B | market | +0%, liq $210 @2.5m | -92%, liq $98 @5.7m | -97%, liq $33 @15.2m | – | $336 | no |
-| 1T | trillion | missed | missed | missed | – | – | no |
-| 1T | trillion | missed | missed | missed | – | – | no |
-| 27m | market | missed | missed | missed | – | – | no |
+| 100m | market | missed | missed | missed | missed | – | no |
+| 1T | trillion | missed | missed | missed | missed | – | no |
+| 1M | market | missed | missed | missed | missed | – | no |
+| 1T | trillion | missed | missed | missed | missed | – | no |
+| 1T | trillion | missed | missed | missed | missed | – | no |
+| cap | cap | missed | missed | missed | missed | – | no |
+| 1B | market | missed | missed | missed | missed | – | no |
+| 1B | market | +0%, liq $210 @2.5m | -92%, liq $98 @5.7m | -97%, liq $33 @15.2m | -97%, liq $32 @60.8m | $336 | no |
+| 1T | trillion | missed | missed | missed | missed | – | no |
+| 1T | trillion | missed | missed | missed | missed | – | no |
+| 27m | market | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2346,4 +2346,14 @@ post_match flags (DexScreener, recording only):
 | 263 s | 1T | 1 Trillion mcap before 2027 | trillion | price not recorded |  |  |  |  |
 | 272 s | 1T | 1 Trillion mcap before 2027 | trillion | price not recorded |  |  |  |  |
 | 294 s | 27m | 27m Market Cap before 2027 | market | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-29 19:21:04 UTC (post 2137992313939095923)
+> DAY 3: Callers keep cooking on X Layer Earn your share of $250,000 in Callout Rewards every day by calling trades on X Layer! https://t.co/S
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-29 19:21:59 UTC (post 2137992544529105198)
+> Over a half a million users have joined Pumpfun through someone's referral in under 4 months. I'm not saying that all of those are active, b
+
+No matching launch in the next 10 minutes.
 
