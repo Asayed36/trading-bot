@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 20:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-246 post(s), 366 matching launch(es).
+247 post(s), 366 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,13 +42,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4400: 4400 per-account limit |
-| @justinsuntron | 35 | 4 | 4 other | 1601: 1600 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4430: 4430 per-account limit |
+| @justinsuntron | 35 | 4 | 4 other | 1631: 1630 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 25 | 0 | – | – |
+| @muststopmurad | 26 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3346: 3346 per-account limit |
+| @toly | 45 | 22 | 22 other | 3376: 3376 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2354,6 +2354,11 @@ No matching launch in the next 10 minutes.
 
 ## @a1lon9 2026-12-29 19:21:59 UTC (post 2137992544529105198)
 > Over a half a million users have joined Pumpfun through someone's referral in under 4 months. I'm not saying that all of those are active, b
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-29 20:15:57 UTC (post 2138006125756993614)
+> When SPX6900 is at 10B, people will be like “yeah, a 10x to 100B from here is probable.” When SPX6900 is at 100B, people will be like “yeah,
 
 No matching launch in the next 10 minutes.
 
