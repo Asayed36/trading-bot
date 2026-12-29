@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-237 post(s), 340 matching launch(es).
+241 post(s), 340 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 13 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
-| @cz_binance | 6 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4220: 4220 per-account limit |
-| @justinsuntron | 35 | 4 | 4 other | 1421: 1420 per-account limit, 1 X error or pause |
+| @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4250: 4250 per-account limit |
+| @justinsuntron | 35 | 4 | 4 other | 1451: 1450 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 23 | 0 | – | – |
+| @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 17 | 0 | – | – |
-| @saylor | 15 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3166: 3166 per-account limit |
-| @vitalikbuterin | 10 | 0 | – | – |
+| @saylor | 16 | 0 | – | – |
+| @toly | 45 | 22 | 22 other | 3196: 3196 per-account limit |
+| @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
 
@@ -2256,4 +2256,24 @@ post_match flags (DexScreener, recording only):
 |---|---|---|---|---|---|---|---|---|
 | 294 s | AYEAYE | Open Aye-Aye | open | price not recorded |  |  |  |  |
 | 306 s | AYEAYE | Open Aye-Aye | open | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-29 13:44:38 UTC (post 2137907649433718884)
+> AI will cause the relational economy (Human, Community, Trust) to grow massively. It's one of the very few things AI cannot automate (things
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-29 13:51:59 UTC (post 2137909498056466525)
+> Everybody Wants a Bitcoin 🟠 https://t.co/XWIyqXycOn
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-29 14:05:58 UTC (post 2137913017744703832)
+> One of the more personal interviews. https://t.co/7y8pZj0Umm
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-29 14:09:36 UTC (post 2137913930223878155)
+> While we've been busy with AI and the cybersecurity apocalypse, good to remember that lots of really important biomedical research that will
+
+No matching launch in the next 10 minutes.
 
