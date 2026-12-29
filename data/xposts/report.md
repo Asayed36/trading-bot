@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 07:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 08:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 236 post(s), 338 matching launch(es).
 
@@ -13,7 +13,7 @@ Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EV
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 1 | -0.08% / -0.08% (1) | -0.08% / -0.08% | -0.08% / -0.08% (1) | -0.08% / -0.08% | +0.01% / +0.01% (1) | +0.01% / +0.01% |
-| @blknoiz06 | small | 2 | -0.03% / -0.03% (2) | -0.05% / -0.05% | -0.04% / -0.04% (2) | +0.09% / +0.09% | +0.00% / +0.00% (1) | -0.08% / -0.08% |
+| @blknoiz06 | small | 2 | -0.03% / -0.03% (2) | -0.05% / -0.05% | -0.04% / -0.04% (2) | +0.09% / +0.09% | -0.62% / -0.62% (2) | -0.55% / -0.55% |
 | @justinsuntron | small | 2 | +0.00% / +0.00% (2) | -0.16% / -0.16% | +0.00% / +0.00% (2) | -0.06% / -0.06% | +0.00% / +0.00% (2) | +0.08% / +0.08% |
 | @saylor | small | 1 | +0.00% / +0.00% (1) | +0.06% / +0.06% | +0.05% / +0.05% (1) | -0.01% / -0.01% | +0.48% / +0.48% (1) | +0.57% / +0.57% |
 
@@ -21,7 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-29 07:11 | @blknoiz06 | $PUMP | PUMP (solana) | 10 | no | 2.3 min | -0.6% | -0.1% | -0.1% | – | – |
+| 2026-12-29 07:11 | @blknoiz06 | $PUMP | PUMP (solana) | 10 | no | 2.3 min | -0.6% | -0.1% | -0.1% | -1.2% | – |
 | 2026-12-28 23:07 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-28 18:32 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-28 14:41 | @saylor | $STRC | no traded pair | 3 | – | – | – | – | – | – | – |
@@ -42,13 +42,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 13 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 6 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4040: 4040 per-account limit |
+| @elonmusk | 48 | 31 | 31 other | 4070: 4070 per-account limit |
 | @justinsuntron | 34 | 4 | 4 other | 1337: 1336 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 17 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 2986: 2986 per-account limit |
+| @toly | 45 | 22 | 22 other | 3016: 3016 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
