@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 16:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-241 post(s), 340 matching launch(es).
+242 post(s), 341 matching launch(es).
 
 ## Ticker mentions
 
@@ -39,16 +39,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 13 | 0 | – | 1: 1 X error or pause |
+| @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4280: 4280 per-account limit |
-| @justinsuntron | 35 | 4 | 4 other | 1481: 1480 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4310: 4310 per-account limit |
+| @justinsuntron | 35 | 4 | 4 other | 1511: 1510 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 17 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3226: 3226 per-account limit |
+| @toly | 45 | 22 | 22 other | 3256: 3256 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2276,4 +2276,17 @@ No matching launch in the next 10 minutes.
 > While we've been busy with AI and the cybersecurity apocalypse, good to remember that lots of really important biomedical research that will
 
 No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-29 16:30:44 UTC (post 2137949451079885148)
+> One of the biggest quality of life updates we've shipped to the Pumpfun App Nothing beats keeping an eye on your positions while you're busy
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BEATS | beats | – | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 115 s | BEATS | Sharp Cactus | beats | price not recorded |  |  |  |  |
 
