@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 05:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-232 post(s), 338 matching launch(es).
+234 post(s), 338 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,13 +41,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 13 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 30 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 6 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 3980: 3980 per-account limit |
-| @justinsuntron | 32 | 4 | 4 other | 1337: 1336 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4010: 4010 per-account limit |
+| @justinsuntron | 34 | 4 | 4 other | 1337: 1336 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 17 | 0 | – | – |
 | @saylor | 15 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 2926: 2926 per-account limit |
+| @toly | 45 | 22 | 22 other | 2956: 2956 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2218,6 +2218,16 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-29 04:16:49 UTC (post 2137764751212179788)
 > 200K new accounts a day on TRON. 🔻 https://t.co/bj48aaRwZP
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-29 05:49:33 UTC (post 2137788089527636032)
+> 挺写实的 https://t.co/EMkPBmkoaP
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-29 05:52:38 UTC (post 2137788867923292511)
+> USDD PSM is fully lived on @Uniswap https://t.co/KuRv6EuAQE
 
 No matching launch in the next 10 minutes.
 
