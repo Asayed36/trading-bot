@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 16:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 17:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-242 post(s), 341 matching launch(es).
+244 post(s), 359 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,13 +42,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
 | @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4310: 4310 per-account limit |
-| @justinsuntron | 35 | 4 | 4 other | 1511: 1510 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4340: 4340 per-account limit |
+| @justinsuntron | 35 | 4 | 4 other | 1541: 1540 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 24 | 0 | – | – |
-| @pumpfun | 17 | 0 | – | – |
+| @muststopmurad | 25 | 0 | – | – |
+| @pumpfun | 18 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3256: 3256 per-account limit |
+| @toly | 45 | 22 | 22 other | 3286: 3286 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2284,9 +2284,43 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BEATS | beats | – | – | – | – | – | no |
+| BEATS | beats | missed | missed | missed | – | – | no |
+| BEATS | beats | missed | missed | missed | – | – | no |
+| BEATS | beats | missed | missed | missed | – | – | no |
+| EYE | eye | missed | missed | missed | – | – | no |
+| BEATS | beats | missed | missed | missed | – | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 115 s | BEATS | Sharp Cactus | beats | price not recorded |  |  |  |  |
+| 181 s | BEATS | Sharp Cactus | beats | price not recorded |  |  |  |  |
+| 233 s | BEATS | Sharp Cactus | beats | price not recorded |  |  |  |  |
+| 266 s | EYE | Globe Eye News | eye | price not recorded |  |  |  |  |
+| 295 s | BEATS | Sharp Cactus | beats | price not recorded |  |  |  |  |
+| 434 s | 2027 | Life Change | life | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-29 16:36:57 UTC (post 2137951015463006461)
+> Pumpfun 🤝 Live activities https://t.co/KpWAuNiXkl
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 10 s | LiveCoin | Im So HORNY On LIVE RN | live | price not recorded |  |  |  |  |
+| 36 s | 2028 | live until 2028 | live | price not recorded |  |  |  |  |
+| 53 s | Forever | Forever Live | live | price not recorded |  |  |  |  |
+| 339 s | 2028 | live until 2028 | live | price not recorded |  |  |  |  |
+| 381 s | LIVECOIN | GETTING FU**ED ON LIVE!!! | live | price not recorded |  |  |  |  |
+| 382 s | LIVECOIN | HEYY im live RN LETS CHAT!! | live | price not recorded |  |  |  |  |
+| 382 s | LIVECOIN | SEXY SLUT STRIPPING ON LIVE | live | price not recorded |  |  |  |  |
+| 383 s | LIVECOIN | Hii Im Live Right Now JOIN!! | live | price not recorded |  |  |  |  |
+| 523 s | 2030 | live until 2030 | live | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-29 17:32:30 UTC (post 2137964991818911785)
+> We will see a "memecoin" go above $1 Trillion Market Cap this decade. It's already happening. IYKYK
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 9 s | 100m | 100m Market Cap before 2027 | market | price not recorded |  |  |  |  |
+| 42 s | 1T | 1 Trillion  mcap before 2030 | trillion | price not recorded |  |  |  |  |
+| 63 s | 1M | 1M Market cap before 2027 | market | price not recorded |  |  |  |  |
+| 89 s | 1T | 1 Trillion  mcap before 2027 | trillion | price not recorded |  |  |  |  |
 
