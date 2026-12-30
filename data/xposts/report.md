@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 00:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 01:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-234 post(s), 327 matching launch(es).
+235 post(s), 329 matching launch(es).
 
 ## Ticker mentions
 
@@ -48,7 +48,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @muststopmurad | 22 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 44 | 22 | 22 other | 2778: 2778 per-account limit |
+| @toly | 45 | 22 | 22 other | 2791: 2791 per-account limit |
 | @vitalikbuterin | 7 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2182,7 +2182,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| SLOP | slop | missed | missed | missed | – | – | no |
+| SLOP | slop | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2195,15 +2195,30 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| MOON | moon | +0%, no liq @1.1m | -8%, no liq @5.4m | -8%, no liq @15.1m | – | – | no |
-| MOON | moon | +0%, no liq @2.0m | -1%, no liq @5.2m | -1%, no liq @16.0m | – | – | no |
-| MOON | moon | +0%, no liq @1.7m | +0%, no liq @6.0m | +0%, no liq @15.8m | – | – | no |
-| MI | moon | +0%, no liq @1.7m | -15%, no liq @6.0m | -22%, no liq @15.8m | – | – | no |
+| MOON | moon | +0%, no liq @1.1m | -8%, no liq @5.4m | -8%, no liq @15.1m | -8%, no liq @60.8m | – | no |
+| MOON | moon | +0%, no liq @2.0m | -1%, no liq @5.2m | -1%, no liq @16.0m | -1%, no liq @60.6m | – | no |
+| MOON | moon | +0%, no liq @1.7m | +0%, no liq @6.0m | +0%, no liq @15.8m | +0%, no liq @60.4m | – | no |
+| MI | moon | +0%, no liq @1.7m | -15%, no liq @6.0m | -22%, no liq @15.8m | -22%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 434 s | MOON | MoonCoin | moon | price not recorded |  |  |  |  |
-| 444 s | MOON | MoonCoin | moon | price not recorded |  |  |  |  |
-| 459 s | MOON | MoonCoin | moon | price not recorded |  |  |  |  |
+| 444 s | MOON | MoonCoin | moon | -30% | -31% | -31% | -31% | +0% (2 s) |
+| 459 s | MOON | MoonCoin | moon | +2% | -4% | -4% | -4% | +39% (0 s) |
 | 524 s | MI | Moon Inu | moon | price not recorded |  |  |  |  |
+
+## @toly 2026-12-30 01:07:33 UTC (post 2138079509480095846)
+> Last remaining math problem left https://t.co/tqlDcOa1c8 https://t.co/5hGgf9LHw7
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| nmp | problem | +0%, no liq @1.0m | -100%, no liq @5.4m | -100%, no liq @15.2m | – | – | no |
+| LASTMATH | math, problem | +0%, no liq @2.0m | -0%, no liq @5.2m | -0%, no liq @15.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | nmp | NOTZ MY PROBLEM | problem | price not recorded |  |  |  |  |
+| 209 s | LASTMATH | The Last Math Problem | last, math, problem | price not recorded |  |  |  |  |
 
