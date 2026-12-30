@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-246 post(s), 339 matching launch(es).
+249 post(s), 342 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,13 +44,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 35 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 45 | 28 | 28 other | 3908: 3908 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1518: 1517 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 28 | 28 other | 3916: 3916 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1548: 1547 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3151: 3151 per-account limit |
+| @toly | 45 | 22 | 22 other | 3181: 3181 per-account limit |
 | @vitalikbuterin | 7 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2289,14 +2289,14 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| TOP-TIER | memecoin, tier | +0%, no liq @1.4m | +0%, no liq @5.7m | +0%, no liq @15.5m | – | – | no |
-| TOP-TIER | memecoin, tier | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
-| Decel | making | +0%, no liq @1.8m | +0%, no liq @5.0m | -0%, no liq @15.9m | – | – | no |
-| Decel | making | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
-| Decel | making | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
-| Decel | making | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.4m | – | – | no |
-| Decel | making | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
-| Decel | making | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
+| TOP-TIER | memecoin, tier | +0%, no liq @1.4m | +0%, no liq @5.7m | +0%, no liq @15.5m | +0%, no liq @61.0m | – | no |
+| TOP-TIER | memecoin, tier | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.1m | +0%, no liq @60.6m | – | no |
+| Decel | making | +0%, no liq @1.8m | +0%, no liq @5.0m | -0%, no liq @15.9m | -0%, no liq @60.4m | – | no |
+| Decel | making | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | +0%, no liq @60.4m | – | no |
+| Decel | making | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | +0%, no liq @60.4m | – | no |
+| Decel | making | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.4m | +0%, no liq @61.0m | – | no |
+| Decel | making | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | +0%, no liq @61.0m | – | no |
+| Decel | making | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | +0%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2309,4 +2309,37 @@ post_match flags (DexScreener, recording only):
 | 195 s | Decel | making fun of pauseai retards | making | price not recorded |  |  |  |  |
 | 196 s | Decel | making fun of pauseai retards | making | price not recorded |  |  |  |  |
 | 196 s | Decel | making fun of pauseai retards | making | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-30 14:11:00 UTC (post 2138276671379890615)
+> Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. People still own the outcome of 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Cybercab | cybercab | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 294 s | Cybercab | Cybercab | cybercab | price not recorded |  |  |  |  |
+
+## @elonmusk 2026-12-30 14:16:18 UTC (post 2138278006237835643)
+> Physics is simply discovering the compression/decompression formulas for the Universe https://t.co/jS0SJnwPnd
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-30 14:17:38 UTC (post 2138278341236985977)
+> Solid state transformers are the future https://t.co/Mr2jYezavJ
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| SST | solid, state, transformers | +0%, no liq @2.6m | -4%, no liq @5.9m | – | – | – | no |
+| SST | solid, state, transformers | +0%, no liq @1.9m | +0%, no liq @5.2m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 88 s | SST | Solid State Transformers | solid, state, transformers | price not recorded |  |  |  |  |
+| 587 s | SST | Solid State Transformers | solid, state, transformers | price not recorded |  |  |  |  |
 
