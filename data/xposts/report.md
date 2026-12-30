@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 21:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 22:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 265 post(s), 355 matching launch(es).
 
@@ -45,14 +45,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 16 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 35 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 28 | 28 other | 4126: 4126 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1758: 1757 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 28 | 28 other | 4156: 4156 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1788: 1787 per-account limit, 1 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 21 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3391: 3391 per-account limit |
-| @vitalikbuterin | 13 | 0 | – | 161: 161 per-account limit |
+| @toly | 45 | 22 | 22 other | 3421: 3421 per-account limit |
+| @vitalikbuterin | 13 | 0 | – | 191: 191 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2461,19 +2461,19 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| CALLOUT | callout, rewards | +0%, no liq @2.9m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
-| DONOTBUY | test | missed | missed | missed | – | – | no |
-| TNWT | times | +0%, no liq @1.5m | -19%, no liq @5.8m | -31%, no liq @15.7m | – | – | no |
-| TEST | test | missed | missed | missed | – | – | no |
-| SHRFFGL | count | +0%, no liq @1.7m | -99%, no liq @5.0m | -99%, no liq @15.9m | – | – | no |
+| CALLOUT | callout, rewards | +0%, no liq @2.9m | +0%, no liq @5.0m | +0%, no liq @15.9m | -0%, no liq @60.4m | – | no |
+| DONOTBUY | test | missed | missed | missed | missed | – | no |
+| TNWT | times | +0%, no liq @1.5m | -19%, no liq @5.8m | -31%, no liq @15.7m | -31%, no liq @60.1m | – | no |
+| TEST | test | missed | missed | missed | missed | – | no |
+| SHRFFGL | count | +0%, no liq @1.7m | -99%, no liq @5.0m | -99%, no liq @15.9m | -99%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 18 s | CALLOUT | Callout Rewards | callout, rewards | price not recorded |  |  |  |  |
 | 48 s | DONOTBUY | Technical test - do not buy | test | price not recorded |  |  |  |  |
-| 230 s | TNWT | The New Woke Times | times | price not recorded |  |  |  |  |
+| 230 s | TNWT | The New Woke Times | times | -11% | -33% | -33% | -33% | +0% (0 s) |
 | 410 s | TEST | Test Coin | test | price not recorded |  |  |  |  |
-| 475 s | SHRFFGL | Sheriff GLIMUBLE Gnome COUNT | count | price not recorded |  |  |  |  |
+| 475 s | SHRFFGL | Sheriff GLIMUBLE Gnome COUNT | count | -69% | -100% | -100% | -100% | +38% (0 s) |
 
 ## @saylor 2026-12-30 21:15:25 UTC (post 2138383479155069167)
 > Over the last 30 trading days, Bitcoin fell 24% while Stretch ($STRC) rose 0.5%, before dividends. STRC closed December 30 at $99.21, its hi
