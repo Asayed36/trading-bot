@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 16:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-249 post(s), 342 matching launch(es).
+258 post(s), 347 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,17 +41,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
+| @a1lon9 | 15 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 35 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 28 | 28 other | 3946: 3946 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1578: 1577 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 28 | 28 other | 3976: 3976 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1608: 1607 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
-| @pumpfun | 19 | 0 | – | – |
-| @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3211: 3211 per-account limit |
-| @vitalikbuterin | 7 | 0 | – | – |
+| @pumpfun | 20 | 0 | – | – |
+| @saylor | 17 | 0 | – | – |
+| @toly | 45 | 22 | 22 other | 3241: 3241 per-account limit |
+| @vitalikbuterin | 13 | 0 | – | 11: 11 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2342,4 +2342,71 @@ post_match flags (DexScreener, recording only):
 |---|---|---|---|---|---|---|---|---|
 | 88 s | SST | Solid State Transformers | solid, state, transformers | -5% | -10% | -10% | -10% | +0% (0 s) |
 | 587 s | SST | Solid State Transformers | solid, state, transformers | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-30 15:34:55 UTC (post 2138297789599936755)
+> I hope AI gives us warp drives, time machines, teleporters, and quantum computers. I’m not holding my breath.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| PIXELQUA | quantum | +0%, no liq @1.3m | -99%, no liq @5.7m | -99%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 21 s | PIXELQUA | Pixel Quantum | quantum | price not recorded |  |  |  |  |
+
+## @VitalikButerin 2026-12-30 15:59:52 UTC (post 2138304067311227154)
+> Now, in the previous image you might have noticed something: the default account is a much more flexible beast than it lets on. * If you wan
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-30 15:59:52 UTC (post 2138304069957779495)
+> Next, here's what things look like if you want to go full custom. Notice here that you can have a multisig that combines different signature
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-30 15:59:53 UTC (post 2138304072730157096)
+> Finally, let's look at one thorny edge case: permit2 and similar offchain message signing machinery Many contracts today have a path that al
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-30 15:59:54 UTC (post 2138304075527819440)
+> What does all of this buy us? * A high level of continuity for existing users * A high level of generality, for both authentication and exec
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-30 15:59:54 UTC (post 2138304078568693807)
+> Special thanks to @decentrek @nero_eth @lightclients @ox_shaman @kassandraETH and many others who have been working hard on this.
+
+No matching launch in the next 10 minutes.
+
+## @VitalikButerin 2026-12-30 16:10:52 UTC (post 2138306835966754872)
+> Alpha EVM implementations of verifiers for major signature algorithms from @ncsgy, usable within EIP-8141: https://t.co/P1XtHkgpc7 Verificat
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-30 16:20:54 UTC (post 2138309360551928272)
+> Get ready to learn Chinese buddy. Just kidding. Enjoy callout translations! https://t.co/Bq2b6FfwOJ
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| 犬 | chinese | +0%, no liq @1.4m | -78%, no liq @5.7m | – | – | – | no |
+| Hebrew | buddy, learn, ready | +0%, no liq @2.1m | +0%, no liq @5.4m | – | – | – | no |
+| HEBREW | learn | +0%, no liq @2.4m | -96%, no liq @5.6m | – | – | – | no |
+| Translate | callout | +0%, no liq @1.0m | -6%, no liq @5.3m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 52 s | 犬 | Chinese Inu | chinese | price not recorded |  |  |  |  |
+| 135 s | Hebrew | Get Ready To Learn Hebrew Buddy | buddy, learn, ready | price not recorded |  |  |  |  |
+| 253 s | HEBREW | Time to learn Hebrew | learn | price not recorded |  |  |  |  |
+| 465 s | Translate | Translate Callout | callout | price not recorded |  |  |  |  |
+
+## @Pumpfun 2026-12-30 16:28:44 UTC (post 2138311333586346361)
+> China 🤝 Pumpfun Tap into global attention &amp; liquidity with auto-translations on the Pumpfun app. https://t.co/bCOCu3yKiD
+
+No matching launch in the next 10 minutes.
 
