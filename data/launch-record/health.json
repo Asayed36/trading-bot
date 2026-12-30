@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-30T17:05:29Z",
- "feed_up": false,
+ "updated": "2026-12-30T18:04:29Z",
+ "feed_up": true,
  "endpoint": "api.mainnet-beta.solana.com",
- "last_message": "2026-12-30T17:05:24Z",
- "feed_silent_seconds": 5,
+ "last_message": "2026-12-30T18:04:29Z",
+ "feed_silent_seconds": 0,
  "last_row": "2026-12-30T16:43:48Z",
  "last_row_ts": 1798649028.1744463,
- "since_last_row_seconds": 1302,
- "launches_seen_last_hour": 1561,
- "in_flight": 1561,
+ "since_last_row_seconds": 4841,
+ "launches_seen_last_hour": 1129,
+ "in_flight": 1129,
  "rows_written_today": 2985,
  "rows_skipped_by_cap_today": 3669,
  "max_rows_per_day": 4000,
- "feed_disconnects_today": 3477,
- "gap_seconds_today": 4621,
- "started": "2026-12-30T10:55:19Z",
- "dropped_at_last_restart": 2243,
+ "feed_disconnects_today": 3869,
+ "gap_seconds_today": 5055,
+ "started": "2026-12-30T17:05:46Z",
+ "dropped_at_last_restart": 1561,
  "days": {
   "2026-12-23": {
    "feed_disconnects": 2056,
@@ -191,9 +191,9 @@
    "skipped_by_cap": 4647
   },
   "2026-12-30": {
-   "launches_seen": 20645,
-   "feed_disconnects": 3477,
-   "gap_seconds": 4621,
+   "launches_seen": 21774,
+   "feed_disconnects": 3869,
+   "gap_seconds": 5055,
    "finished": 16839,
    "watched_60": 16839,
    "buyers_qualified": 6428,
@@ -213,16 +213,10 @@
    "watched_60_ge_50": 239,
    "sample": 318,
    "skipped_by_cap": 3669,
-   "dropped_at_restart": 2243
+   "dropped_at_restart": 3804
   }
  },
  "feed_counts": {
-  "2026-12-29T17": {
-   "messages": 1508167,
-   "trades": 98351,
-   "undecoded": 44341,
-   "creations": 1098
-  },
   "2026-12-29T18": {
    "messages": 1470382,
    "trades": 100848,
@@ -362,21 +356,27 @@
    "creations": 1204
   },
   "2026-12-30T17": {
-   "messages": 161533,
-   "undecoded": 2959,
-   "trades": 10833,
-   "creations": 73
+   "messages": 1698821,
+   "undecoded": 38898,
+   "trades": 117617,
+   "creations": 1111
+  },
+  "2026-12-30T18": {
+   "messages": 154840,
+   "trades": 8693,
+   "creations": 91,
+   "undecoded": 2645
   }
  },
  "endpoints": {
   "api.mainnet-beta.solana.com": {
-   "attempts": 5815,
-   "successes": 5814,
-   "failures": 5815,
+   "attempts": 5809,
+   "successes": 5808,
+   "failures": 5808,
    "top_failure": "closed without a close frame (code 1006); we sent code 1002 (invalid status code)",
-   "top_failure_count": 5797,
+   "top_failure_count": 5790,
    "avg_connected_seconds": 11.0,
-   "ended_connections": 5815
+   "ended_connections": 5808
   },
   "solana-rpc.publicnode.com": {
    "attempts": 74,
@@ -389,28 +389,6 @@
   }
  },
  "endpoint_hours": {
-  "2026-12-29T14": {
-   "api.mainnet-beta.solana.com": {
-    "attempts": 279,
-    "successes": 279,
-    "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 279
-    },
-    "ended": 279,
-    "connected_seconds": 3261.2257795333862
-   }
-  },
-  "2026-12-29T15": {
-   "api.mainnet-beta.solana.com": {
-    "attempts": 314,
-    "successes": 314,
-    "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 314
-    },
-    "ended": 314,
-    "connected_seconds": 3203.2180728912354
-   }
-  },
   "2026-12-29T16": {
    "api.mainnet-beta.solana.com": {
     "attempts": 358,
@@ -721,13 +699,24 @@
   },
   "2026-12-30T17": {
    "api.mainnet-beta.solana.com": {
-    "attempts": 34,
-    "successes": 34,
+    "attempts": 392,
+    "successes": 392,
     "failures": {
-     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 34
+     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 391
+    },
+    "ended": 392,
+    "connected_seconds": 3100.9872765541077
+   }
+  },
+  "2026-12-30T18": {
+   "api.mainnet-beta.solana.com": {
+    "attempts": 35,
+    "successes": 35,
+    "failures": {
+     "closed without a close frame (code 1006); we sent code 1002 (invalid status code)": 35
     },
     "ended": 35,
-    "connected_seconds": 274.61388874053955
+    "connected_seconds": 224.4188094139099
    }
   }
  }
