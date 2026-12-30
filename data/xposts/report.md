@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 12:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-245 post(s), 330 matching launch(es).
+246 post(s), 339 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,12 +45,12 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 35 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
 | @elonmusk | 45 | 28 | 28 other | 3908: 3908 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1488: 1487 per-account limit, 1 X error or pause |
+| @justinsuntron | 35 | 5 | 5 other | 1518: 1517 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
-| @muststopmurad | 22 | 0 | – | – |
+| @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3121: 3121 per-account limit |
+| @toly | 45 | 22 | 22 other | 3151: 3151 per-account limit |
 | @vitalikbuterin | 7 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2281,4 +2281,32 @@ No matching launch in the next 10 minutes.
 > Kimi K3.2 Flash on @BAI_AGI. https://t.co/HcETxJgZNT
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2026-12-30 12:53:46 UTC (post 2138257233842495863)
+> The smartest people in Crypto are currently realizing that in the future, Top-tier Memecoin communities will become some of the biggest Asse
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| TOP-TIER | memecoin, tier | +0%, no liq @1.4m | +0%, no liq @5.7m | +0%, no liq @15.5m | – | – | no |
+| TOP-TIER | memecoin, tier | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.1m | – | – | no |
+| Decel | making | +0%, no liq @1.8m | +0%, no liq @5.0m | -0%, no liq @15.9m | – | – | no |
+| Decel | making | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
+| Decel | making | +0%, no liq @1.8m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
+| Decel | making | +0%, no liq @1.3m | +0%, no liq @5.7m | +0%, no liq @15.4m | – | – | no |
+| Decel | making | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
+| Decel | making | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.4m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 62 s | TOP-TIER | Top-tier Memecoin | memecoin, tier | price not recorded |  |  |  |  |
+| 86 s | TOP-TIER | Top-tier Memecoin | memecoin, tier | price not recorded |  |  |  |  |
+| 168 s | Decel | making fun of pauseai retards | making | price not recorded |  |  |  |  |
+| 168 s | Decel | making fun of pauseai retards | making | price not recorded |  |  |  |  |
+| 168 s | Decel | making fun of pauseai retards | making | price not recorded |  |  |  |  |
+| 172 s | AURAWORL | Aura World | world | price not recorded |  |  |  |  |
+| 195 s | Decel | making fun of pauseai retards | making | price not recorded |  |  |  |  |
+| 196 s | Decel | making fun of pauseai retards | making | price not recorded |  |  |  |  |
+| 196 s | Decel | making fun of pauseai retards | making | price not recorded |  |  |  |  |
 
