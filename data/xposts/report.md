@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 05:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-238 post(s), 330 matching launch(es).
+241 post(s), 330 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,7 +40,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
-| @blknoiz06 | 31 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
+| @blknoiz06 | 34 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
 | @elonmusk | 45 | 28 | 28 other | 3908: 3908 per-account limit |
 | @justinsuntron | 32 | 5 | 5 other | 1457: 1456 per-account limit, 1 X error or pause |
@@ -48,7 +48,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @muststopmurad | 22 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 2911: 2911 per-account limit |
+| @toly | 45 | 22 | 22 other | 2941: 2941 per-account limit |
 | @vitalikbuterin | 7 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2242,6 +2242,21 @@ post_match flags (DexScreener, recording only):
 
 ## @justinsuntron 2026-12-30 05:06:00 UTC (post 2138139517064564824)
 > TRONt on @HTX_Global for tokenized U.S. stocks. https://t.co/pxmV9fwUgH
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-30 06:16:17 UTC (post 2138157204222120149)
+> gut says onchain heats up again soon
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-30 06:21:33 UTC (post 2138158532490862855)
+> zcash trading like this and timeline mostly sidelined, believe they've castrated us enough the past few months, bad news no longer suppressi
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-30 06:31:27 UTC (post 2138161023102152765)
+> this is like saying peja stojakovic cant shoot just because you never watched him hoop https://t.co/K6hNuCTYad
 
 No matching launch in the next 10 minutes.
 
