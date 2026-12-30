@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 04:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 05:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-237 post(s), 330 matching launch(es).
+238 post(s), 330 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,12 +43,12 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 31 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
 | @elonmusk | 45 | 28 | 28 other | 3908: 3908 per-account limit |
-| @justinsuntron | 31 | 5 | 5 other | 1457: 1456 per-account limit, 1 X error or pause |
+| @justinsuntron | 32 | 5 | 5 other | 1457: 1456 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 22 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 2881: 2881 per-account limit |
+| @toly | 45 | 22 | 22 other | 2911: 2911 per-account limit |
 | @vitalikbuterin | 7 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2234,9 +2234,14 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| TRX | tron | +0%, no liq @1.1m | -11%, no liq @5.5m | -11%, no liq @15.4m | – | – | no |
+| TRX | tron | +0%, no liq @1.1m | -11%, no liq @5.5m | -11%, no liq @15.4m | -11%, no liq @60.3m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 343 s | TRX | TRON | tron | price not recorded |  |  |  |  |
+
+## @justinsuntron 2026-12-30 05:06:00 UTC (post 2138139517064564824)
+> TRONt on @HTX_Global for tokenized U.S. stocks. https://t.co/pxmV9fwUgH
+
+No matching launch in the next 10 minutes.
 
