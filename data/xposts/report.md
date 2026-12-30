@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 17:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-259 post(s), 349 matching launch(es).
+260 post(s), 349 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,14 +44,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 35 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 28 | 28 other | 4006: 4006 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1638: 1637 per-account limit, 1 X error or pause |
-| @mrbeast | 3 | 0 | – | – |
+| @elonmusk | 48 | 28 | 28 other | 4036: 4036 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1668: 1667 per-account limit, 1 X error or pause |
+| @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @saylor | 17 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3271: 3271 per-account limit |
-| @vitalikbuterin | 13 | 0 | – | 41: 41 per-account limit |
+| @toly | 45 | 22 | 22 other | 3301: 3301 per-account limit |
+| @vitalikbuterin | 13 | 0 | – | 71: 71 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2412,8 +2412,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| att | attention | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.3m | – | – | no |
-| att | attention | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @16.1m | – | – | no |
+| att | attention | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.3m | +0%, no liq @60.2m | – | no |
+| att | attention | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @16.1m | +0%, no liq @61.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2422,6 +2422,11 @@ post_match flags (DexScreener, recording only):
 
 ## @MustStopMurad 2026-12-30 17:23:44 UTC (post 2138325172876955761)
 > What we will experience this Crypto cycle will be one of the biggest highlights of the 21st century.
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-30 18:16:59 UTC (post 2138338576874279012)
+> What do you guys think is the most important thing you need to win Beast Games? A) Money to bribe other players B) A strong alliance C) Luck
 
 No matching launch in the next 10 minutes.
 
