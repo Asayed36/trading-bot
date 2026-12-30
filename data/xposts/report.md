@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-260 post(s), 349 matching launch(es).
+262 post(s), 349 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,14 +44,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 35 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 28 | 28 other | 4036: 4036 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1668: 1667 per-account limit, 1 X error or pause |
-| @mrbeast | 4 | 0 | – | – |
+| @elonmusk | 48 | 28 | 28 other | 4066: 4066 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1698: 1697 per-account limit, 1 X error or pause |
+| @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
-| @pumpfun | 20 | 0 | – | – |
+| @pumpfun | 21 | 0 | – | – |
 | @saylor | 17 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3301: 3301 per-account limit |
-| @vitalikbuterin | 13 | 0 | – | 71: 71 per-account limit |
+| @toly | 45 | 22 | 22 other | 3331: 3331 per-account limit |
+| @vitalikbuterin | 13 | 0 | – | 101: 101 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2427,6 +2427,16 @@ No matching launch in the next 10 minutes.
 
 ## @MrBeast 2026-12-30 18:16:59 UTC (post 2138338576874279012)
 > What do you guys think is the most important thing you need to win Beast Games? A) Money to bribe other players B) A strong alliance C) Luck
+
+No matching launch in the next 10 minutes.
+
+## @MrBeast 2026-12-30 19:11:01 UTC (post 2138352174803677503)
+> The challenges in episodes 6 and 7 were so intense I can’t wait for you all to see how it all plays out :D https://t.co/svUKjjwAh4
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-30 19:17:20 UTC (post 2138353764247695414)
+> X Layer: You can now trade @Ignixbot launchpad tokens on the Pumpfun app before they graduate! https://t.co/JpFgOkHumY
 
 No matching launch in the next 10 minutes.
 
