@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-29 22:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-29 23:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-248 post(s), 366 matching launch(es).
+249 post(s), 366 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,14 +41,14 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 32 | 3 | 3 other | 774: 772 per-account limit, 2 X error or pause |
-| @cz_binance | 7 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 31 | 31 other | 4490: 4490 per-account limit |
-| @justinsuntron | 35 | 4 | 4 other | 1691: 1690 per-account limit, 1 X error or pause |
+| @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
+| @elonmusk | 48 | 31 | 31 other | 4520: 4520 per-account limit |
+| @justinsuntron | 35 | 4 | 4 other | 1721: 1720 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 26 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3436: 3436 per-account limit |
+| @toly | 45 | 22 | 22 other | 3466: 3466 per-account limit |
 | @vitalikbuterin | 11 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2364,6 +2364,11 @@ No matching launch in the next 10 minutes.
 
 ## @Pumpfun 2026-12-29 21:01:37 UTC (post 2138017619936743481)
 > X Layer: The Pumpfun app now supports pre-bond tokens launched on @vectdotfun! https://t.co/kZ20YWK8DC
+
+No matching launch in the next 10 minutes.
+
+## @cz_binance 2026-12-29 23:23:31 UTC (post 2138053329708281902)
+> 👀 https://t.co/LVNCULJOvt
 
 No matching launch in the next 10 minutes.
 
