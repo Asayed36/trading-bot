@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 10:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 11:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-243 post(s), 330 matching launch(es).
+245 post(s), 330 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,12 +45,12 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 35 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
 | @elonmusk | 45 | 28 | 28 other | 3908: 3908 per-account limit |
-| @justinsuntron | 33 | 5 | 5 other | 1457: 1456 per-account limit, 1 X error or pause |
+| @justinsuntron | 35 | 5 | 5 other | 1458: 1457 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 22 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3061: 3061 per-account limit |
+| @toly | 45 | 22 | 22 other | 3091: 3091 per-account limit |
 | @vitalikbuterin | 7 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2269,6 +2269,16 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2026-12-30 10:15:00 UTC (post 2138217280278524041)
 > The Prize does not claim ownership of awarded mathematical work. #JustinSunPrize https://t.co/f8K751NF1e
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-30 10:52:03 UTC (post 2138226602639278244)
+> 2027 年会有更多进步 https://t.co/zr8jD7sqcN
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-30 11:30:00 UTC (post 2138236156324274388)
+> Kimi K3.2 Flash on @BAI_AGI. https://t.co/HcETxJgZNT
 
 No matching launch in the next 10 minutes.
 
