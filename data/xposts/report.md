@@ -1,14 +1,14 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 20:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 21:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-263 post(s), 350 matching launch(es).
+265 post(s), 355 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-13 mention(s) in 11 post(s): 8 identified, 5 no traded pair.
+14 mention(s) in 12 post(s): 8 identified, 6 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
@@ -21,6 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-30 21:15 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-30 06:43 | @blknoiz06 | $ZEC | ZEC (bsc) | 22 | no | 0.5 min | -0.3% | +0.1% | +0.0% | +1.3% | – |
 | 2026-12-30 06:43 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 0.5 min | -0.1% | +0.2% | +0.1% | +0.1% | – |
 | 2026-12-29 07:11 | @blknoiz06 | $PUMP | PUMP (solana) | 10 | no | 2.3 min | -0.6% | -0.1% | -0.1% | -1.2% | -1.4% |
@@ -41,17 +42,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 15 | 0 | – | 1: 1 X error or pause |
+| @a1lon9 | 16 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 35 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 28 | 28 other | 4096: 4096 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1728: 1727 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 28 | 28 other | 4126: 4126 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1758: 1757 per-account limit, 1 X error or pause |
 | @mrbeast | 5 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 21 | 0 | – | – |
-| @saylor | 17 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3361: 3361 per-account limit |
-| @vitalikbuterin | 13 | 0 | – | 131: 131 per-account limit |
+| @saylor | 18 | 0 | – | – |
+| @toly | 45 | 22 | 22 other | 3391: 3391 per-account limit |
+| @vitalikbuterin | 13 | 0 | – | 161: 161 per-account limit |
 
 ## Posts and the launches after them
 
@@ -2447,9 +2448,35 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| MEME | school | +0%, no liq @1.0m | -52%, no liq @5.3m | – | – | – | no |
+| MEME | school | +0%, no liq @1.0m | -52%, no liq @5.3m | -52%, no liq @15.1m | -52%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 187 s | MEME | Memecoin School Project | school | price not recorded |  |  |  |  |
+| 187 s | MEME | Memecoin School Project | school | +11% | +11% | +11% | +11% | +15% (3 s) |
+
+## @a1lon9 2026-12-30 20:43:52 UTC (post 2138375540948230261)
+> I've lost count of how many times people have made an anon account to test if Callout Rewards work The result is (unsurprisingly) the same e
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| CALLOUT | callout, rewards | +0%, no liq @2.9m | +0%, no liq @5.0m | +0%, no liq @15.9m | – | – | no |
+| DONOTBUY | test | missed | missed | missed | – | – | no |
+| TNWT | times | +0%, no liq @1.5m | -19%, no liq @5.8m | -31%, no liq @15.7m | – | – | no |
+| TEST | test | missed | missed | missed | – | – | no |
+| SHRFFGL | count | +0%, no liq @1.7m | -99%, no liq @5.0m | -99%, no liq @15.9m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 18 s | CALLOUT | Callout Rewards | callout, rewards | price not recorded |  |  |  |  |
+| 48 s | DONOTBUY | Technical test - do not buy | test | price not recorded |  |  |  |  |
+| 230 s | TNWT | The New Woke Times | times | price not recorded |  |  |  |  |
+| 410 s | TEST | Test Coin | test | price not recorded |  |  |  |  |
+| 475 s | SHRFFGL | Sheriff GLIMUBLE Gnome COUNT | count | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-30 21:15:25 UTC (post 2138383479155069167)
+> Over the last 30 trading days, Bitcoin fell 24% while Stretch ($STRC) rose 0.5%, before dividends. STRC closed December 30 at $99.21, its hi
+
+No matching launch in the next 10 minutes.
 
