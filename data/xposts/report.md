@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-30 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-30 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 249 post(s), 342 matching launch(es).
 
@@ -44,13 +44,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 14 | 0 | – | 1: 1 X error or pause |
 | @blknoiz06 | 35 | 3 | 3 other | 773: 772 per-account limit, 1 X error or pause |
 | @cz_binance | 8 | 0 | – | 1: 1 X error or pause |
-| @elonmusk | 48 | 28 | 28 other | 3916: 3916 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1548: 1547 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 28 | 28 other | 3946: 3946 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1578: 1577 per-account limit, 1 X error or pause |
 | @mrbeast | 3 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 45 | 22 | 22 other | 3181: 3181 per-account limit |
+| @toly | 45 | 22 | 22 other | 3211: 3211 per-account limit |
 | @vitalikbuterin | 7 | 0 | – | – |
 
 ## Posts and the launches after them
@@ -2317,7 +2317,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Cybercab | cybercab | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | – | – | no |
+| Cybercab | cybercab | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.6m | +0%, no liq @60.0m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2335,11 +2335,11 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| SST | solid, state, transformers | +0%, no liq @2.6m | -4%, no liq @5.9m | – | – | – | no |
-| SST | solid, state, transformers | +0%, no liq @1.9m | +0%, no liq @5.2m | – | – | – | no |
+| SST | solid, state, transformers | +0%, no liq @2.6m | -4%, no liq @5.9m | -6%, no liq @15.7m | -6%, no liq @60.1m | – | no |
+| SST | solid, state, transformers | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @16.0m | +0%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 88 s | SST | Solid State Transformers | solid, state, transformers | price not recorded |  |  |  |  |
+| 88 s | SST | Solid State Transformers | solid, state, transformers | -5% | -10% | -10% | -10% | +0% (0 s) |
 | 587 s | SST | Solid State Transformers | solid, state, transformers | price not recorded |  |  |  |  |
 
