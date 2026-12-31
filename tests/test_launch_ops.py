@@ -68,8 +68,8 @@ class PushScriptTests(unittest.TestCase):
         os.makedirs(os.path.join(dev, "deploy"))
         os.makedirs(os.path.join(dev, "data", "launch"))
         shutil.copy(SCRIPT, os.path.join(dev, "deploy", "push_results.sh"))
-        shutil.copy(os.path.join(HERE, "deploy", "push_status.py"),
-                    os.path.join(dev, "deploy", "push_status.py"))
+        for name in ("push_status.py", "tidy_repo.sh"):
+            shutil.copy(os.path.join(HERE, "deploy", name), os.path.join(dev, "deploy", name))
         self.write("dev/code.py", "v1\n")
         self.write("dev/old.py", "old\n")
         self.write("dev/data/launch/journal.csv", "row1\n")
@@ -238,6 +238,133 @@ exit 0
         status = self.published()
         self.assertEqual((status["result"], status["blocked_since"], status["reason"]),
                          ("pushed", None, None))
+
+    # ---- the daily tidy-up (deploy/tidy_repo.sh), after a good push ----
+
+    def loose(self):
+        return int(self.server("count-objects").stdout.split()[0])
+
+    def objects(self):
+        return set(self.server("cat-file", "--batch-all-objects",
+                               "--batch-check=%(objectname)").stdout.split())
+
+    def status(self):
+        return json.loads(self.read("server/data/server-push-status.json"))
+
+    def fake_git(self, repack):
+        """A git in PATH that runs the shell line `repack` instead of "git ... repack"."""
+        os.makedirs(self.path("bin"), exist_ok=True)
+        self.write("bin/git", f"""#!/bin/sh
+for a in "$@"; do [ "$a" = repack ] && {{ {repack}; }}; done
+exec {shutil.which("git")} "$@"
+""")
+        os.chmod(self.path("bin/git"), 0o755)
+        self.env["PATH"] = self.path("bin") + os.pathsep + os.environ["PATH"]
+
+    def test_a_good_push_packs_the_repository_once_a_day_and_loses_nothing(self):
+        # an object nothing points to (like the commit of a refused push) must stay too
+        self.write("server/orphan", "only in git\n")
+        orphan = self.server("hash-object", "-w", "orphan").stdout.strip()
+        self.write("server/data/launch/journal.csv", "row2\n", "a")
+        before = self.objects()
+        result = self.push()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("Tidied the repository", result.stdout)
+        self.assertEqual(self.loose(), 0)
+        self.assertLessEqual(before | {orphan}, self.objects())
+        self.server("fsck", "--strict")
+        self.assertEqual(self.read("server/data/launch/journal.csv"), "row1\nrow2\n")
+        self.dev("pull", "-q", "origin", "main")
+        self.assertEqual(self.read("dev/data/launch/journal.csv"), "row1\nrow2\n")
+        self.assertEqual((self.status()["tidy"]["result"], self.status()["tidy"]["failing_since"]),
+                         ("ok", None))
+
+        # An hour later: pushed, not tidied again. Its status carries the tidy-up and the disk.
+        self.write("server/data/launch/journal.csv", "row3\n", "a")
+        result = self.push()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertNotIn("Tidied", result.stdout)
+        self.assertGreater(self.loose(), 0)
+        published = self.published()
+        self.assertEqual(published["tidy"]["result"], "ok")
+        self.assertGreater(published["disk"]["git_bytes"], 0)
+
+        # A day later: again.
+        stamp = self.path("server/.git/server-tidy.stamp")
+        os.utime(stamp, (os.path.getmtime(stamp) - 86400,) * 2)
+        self.write("server/data/launch/journal.csv", "row4\n", "a")
+        self.assertIn("Tidied", self.push().stdout)
+        self.assertEqual(self.loose(), 0)
+
+    def test_a_failing_or_hanging_tidy_up_never_fails_the_push(self):
+        for repack, timeout, said in (("exit 7", "40m", "failed: git exit code 7"),
+                                      ("exec sleep 60", "1s", "stopped: too slow")):
+            with self.subTest(repack):
+                self.fake_git(repack)
+                self.env["TIDY_TIMEOUT"] = timeout
+                stamp = self.path("server/.git/server-tidy.stamp")
+                if os.path.exists(stamp):
+                    os.remove(stamp)
+                self.write("server/data/launch/journal.csv", said + "\n", "a")
+                result = self.push()
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("WARNING: tidy-up", result.stderr)
+                self.assertIn(said, self.git("--git-dir", self.path("origin.git"), "show",
+                                             "main:data/launch/journal.csv").stdout)
+                self.assertEqual(self.published()["result"], "pushed")
+                tidy = self.status()["tidy"]
+                self.assertIn(said, tidy["result"])
+                self.assertIsNotNone(tidy["failing_since"])
+
+    def test_without_the_tidy_script_the_push_still_works(self):
+        os.remove(self.path("server/deploy/tidy_repo.sh"))
+        self.write("server/data/launch/journal.csv", "row2\n", "a")
+        self.assertEqual(self.push().returncode, 0)
+
+    def test_no_tidy_up_after_a_refused_push_with_little_space_or_beside_a_gc(self):
+        self.refuse_lookalikes()
+        self.write("server/data/launch/journal.csv", f"{self.LOOKALIKE}\n", "a")
+        self.assertEqual(self.push().returncode, 1)
+        self.assertGreater(self.loose(), 0)
+        os.remove(self.path("origin.git/hooks/pre-receive"))
+
+        self.write("server/.git/gc.pid", f"{os.getpid()} here")     # a gc that is alive
+        result = self.push()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("a git gc is already running", result.stdout)
+        os.remove(self.path("server/.git/gc.pid"))
+
+        self.env["TIDY_MIN_FREE_KB"] = str(10 ** 15)
+        self.write("server/data/launch/journal.csv", "row3\n", "a")
+        result = self.push()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.status()["tidy"]["result"], "skipped: too little free disk space")
+        self.assertGreater(self.loose(), 0)
+        # neither used up the day
+        self.assertFalse(os.path.exists(self.path("server/.git/server-tidy.stamp")))
+
+    def test_the_push_starts_no_background_gc(self):
+        """git's own gc detaches and systemd kills it when the oneshot service's script ends."""
+        self.server("config", "gc.auto", "1")
+        # (origin.git plays GitHub here: its own gc is not the server's)
+        self.git("--git-dir", self.path("origin.git"), "config", "receive.autogc", "false")
+        self.env["GIT_TRACE"] = self.path("trace")
+        self.write("server/data/launch/journal.csv", "row2\n", "a")
+        self.assertEqual(self.push().returncode, 0)
+        trace = self.read("trace")
+        self.assertIn("built-in: git fetch", trace)
+        self.assertNotIn("git gc", trace)
+        self.assertNotIn("git maintenance", trace)
+
+    def test_the_tidy_up_is_gentle_and_never_prunes(self):
+        with open(os.path.join(HERE, "deploy", "tidy_repo.sh")) as fh:
+            script = "\n".join(x for x in fh.read().splitlines() if not x.startswith("#"))
+        for words in ("pack.threads=1", "pack.windowMemory=32m", "nice -n 19", "ionice -c3",
+                      "timeout -k 60", "repack -d -q --geometric=2"):
+            self.assertIn(words, script)
+        for word in ("prune", "git gc", "reflog", "push -", "reset", "rm -rf", " data/launch"):
+            self.assertNotIn(word, script.replace("a git gc is already", "").replace(
+                "while a git gc started", ""))
 
     def test_clears_a_stuck_cherry_pick(self):
         self.write("server/data/launch/journal.csv", "row2\n", "a")

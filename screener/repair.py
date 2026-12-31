@@ -40,7 +40,8 @@ TASK_FILE, RESULT_FILE = ".repair/task.md", ".repair/result.md"
 PROTECTED = ("data/", ".github/")
 
 # Problems only you can fix, by where they come from or what they say.
-SERVER_CHECKS = ("launch:", "main (1 min)", "momentum", "news (listings)")
+SERVER_CHECKS = ("launch:", "main (1 min)", "momentum", "news (listings)", "server push",
+                 "server disk")
 SETTINGS_WORDS = ("secret", "no github token", "credit limit reached", "paused until",
                   "daily limit reached")
 

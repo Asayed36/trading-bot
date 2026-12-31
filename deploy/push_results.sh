@@ -25,8 +25,17 @@
 # reason still reach GitHub; the scheduled run copies them into data/health.json and the
 # daily comparison's health table says "server push blocked since ...". A refusal by a GitHub
 # rule is not retried (it would only be refused again).
+#
+# After a successful push, at most once a day, deploy/tidy_repo.sh packs the repository. Git's own
+# automatic gc is off here: it detaches, and systemd kills it when this script ends.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+
+# No automatic gc for any git command below (added to any settings already in the environment).
+n=${GIT_CONFIG_COUNT:-0}
+export "GIT_CONFIG_KEY_$n=gc.auto" "GIT_CONFIG_VALUE_$n=0"
+export "GIT_CONFIG_KEY_$((n + 1))=maintenance.auto" "GIT_CONFIG_VALUE_$((n + 1))=false"
+export GIT_CONFIG_COUNT=$((n + 2))
 
 STATUS=data/server-push-status.json
 STATUS_BRANCH=server-push-status
@@ -52,13 +61,16 @@ publish_status() {
   rm -f "$idx"
 }
 
-# Record RESULT (pushed, nothing new, blocked, failed), publish it, and exit with CODE.
+# Record RESULT (pushed, nothing new, blocked, failed), publish it, tidy the repository after a
+# good push (the results are already on GitHub by then; its outcome is published with the next
+# push), and exit with CODE whatever the tidy-up did.
 finish() {
   local code=$1 result=$2
   python3 deploy/push_status.py "$STATUS" "$result" "$ERR" \
     || echo "WARNING: could not record the push status" >&2
   publish_status
   rm -f "$ERR"
+  if [ "$result" = pushed ]; then bash deploy/tidy_repo.sh || true; fi
   exit "$code"
 }
 

@@ -1383,6 +1383,9 @@ max_failed_runs_24h = 0
 # ...or the launch bot hasn't pushed results from your server for this long
 # (it pushes about once an hour).
 launch_stale_hours = 3
+# ...or the server's disk is this full (% used, like "df" shows; urgent from the second).
+disk_warn_pct = 80
+disk_urgent_pct = 90
 # The workflow file of the scheduled paper trading run.
 workflow = "screener.yml"
 
