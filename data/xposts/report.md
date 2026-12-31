@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-31 17:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-31 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-258 post(s), 329 matching launch(es).
+260 post(s), 335 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,13 +45,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | – |
 | @blknoiz06 | 29 | 3 | 3 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 9 | 0 | – | – |
-| @elonmusk | 48 | 29 | 29 other | 4048: 4048 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1942: 1941 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 29 | 29 other | 4078: 4078 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1972: 1971 per-account limit, 1 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 24 | 0 | – | – |
+| @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
-| @saylor | 17 | 0 | – | – |
-| @toly | 47 | 27 | 27 other | 3908: 3908 per-account limit |
+| @saylor | 18 | 0 | – | – |
+| @toly | 47 | 27 | 27 other | 3938: 3938 per-account limit |
 | @vitalikbuterin | 14 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2352,13 +2352,39 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| gawt | funny | +0%, no liq @2.4m | +0%, no liq @5.5m | -0%, no liq @15.1m | – | – | no |
-| funny | funny | +0%, no liq @2.2m | +0%, no liq @5.3m | +0%, no liq @15.9m | – | – | no |
-| CHEERSEVER | everyone | missed | missed | missed | – | – | no |
+| gawt | funny | +0%, no liq @2.4m | +0%, no liq @5.5m | -0%, no liq @15.1m | -0%, no liq @60.2m | – | no |
+| funny | funny | +0%, no liq @2.2m | +0%, no liq @5.3m | +0%, no liq @15.9m | +0%, no liq @61.0m | – | no |
+| CHEERSEVER | everyone | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 5 s | gawt | check video, its so funny | funny | price not recorded |  |  |  |  |
 | 17 s | funny | funny coin | funny | price not recorded |  |  |  |  |
 | 253 s | CHEERSEVER | Cheers Everyone | everyone | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2026-12-31 18:02:47 UTC (post 2138697391209578525)
+> 2027 will be the most important year of your life. Buy and Hold.
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BAH | hold | missed | missed | missed | – | – | no |
+| BAH | hold | +0%, no liq @1.8m | -1%, no liq @6.0m | -1%, no liq @15.4m | – | – | no |
+| BAH | hold | +0%, no liq @2.6m | +0%, no liq @5.7m | -0%, no liq @15.2m | – | – | no |
+| BAH | hold | +0%, no liq @1.8m | -0%, no liq @5.9m | -0%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 9 s | BAH | Buy And Hold | hold | price not recorded |  |  |  |  |
+| 91 s | BAH | Buy And Hold | hold | price not recorded |  |  |  |  |
+| 266 s | trench | trench life | life | price not recorded |  |  |  |  |
+| 294 s | BAH | Buy And Hold | hold | price not recorded |  |  |  |  |
+| 346 s | BAH | Buy And Hold | hold | price not recorded |  |  |  |  |
+| 584 s | trench | trench life | life | price not recorded |  |  |  |  |
+
+## @saylor 2026-12-31 18:20:47 UTC (post 2138701919799701858)
+> I buy Bitcoin on every floor. https://t.co/SZpx07IGku
+
+No matching launch in the next 10 minutes.
 
