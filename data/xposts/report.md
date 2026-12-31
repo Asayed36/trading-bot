@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-31 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-31 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-260 post(s), 335 matching launch(es).
+262 post(s), 335 matching launch(es).
 
 ## Ticker mentions
 
@@ -42,16 +42,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 29 | 3 | 3 other | 630: 629 per-account limit, 1 X error or pause |
+| @a1lon9 | 16 | 0 | – | – |
+| @blknoiz06 | 30 | 3 | 3 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 9 | 0 | – | – |
-| @elonmusk | 48 | 29 | 29 other | 4078: 4078 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1972: 1971 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 29 | 29 other | 4108: 4108 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 2002: 2001 per-account limit, 1 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 47 | 27 | 27 other | 3938: 3938 per-account limit |
+| @toly | 47 | 27 | 27 other | 3968: 3968 per-account limit |
 | @vitalikbuterin | 14 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2369,22 +2369,32 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BAH | hold | missed | missed | missed | – | – | no |
-| BAH | hold | +0%, no liq @1.8m | -1%, no liq @6.0m | -1%, no liq @15.4m | – | – | no |
-| BAH | hold | +0%, no liq @2.6m | +0%, no liq @5.7m | -0%, no liq @15.2m | – | – | no |
-| BAH | hold | +0%, no liq @1.8m | -0%, no liq @5.9m | -0%, no liq @15.3m | – | – | no |
+| BAH | hold | missed | missed | missed | missed | – | no |
+| BAH | hold | +0%, no liq @1.8m | -1%, no liq @6.0m | -1%, no liq @15.4m | -2%, no liq @60.6m | – | no |
+| BAH | hold | +0%, no liq @2.6m | +0%, no liq @5.7m | -0%, no liq @15.2m | -1%, no liq @60.5m | – | no |
+| BAH | hold | +0%, no liq @1.8m | -0%, no liq @5.9m | -0%, no liq @15.3m | -1%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 9 s | BAH | Buy And Hold | hold | price not recorded |  |  |  |  |
 | 91 s | BAH | Buy And Hold | hold | price not recorded |  |  |  |  |
-| 266 s | trench | trench life | life | price not recorded |  |  |  |  |
-| 294 s | BAH | Buy And Hold | hold | price not recorded |  |  |  |  |
+| 266 s | trench | trench life | life | -35% | -35% | -35% | -35% | +23% (19 s) |
+| 294 s | BAH | Buy And Hold | hold | -59% | -59% | -59% | -59% | +0% (1 s) |
 | 346 s | BAH | Buy And Hold | hold | price not recorded |  |  |  |  |
 | 584 s | trench | trench life | life | price not recorded |  |  |  |  |
 
 ## @saylor 2026-12-31 18:20:47 UTC (post 2138701919799701858)
 > I buy Bitcoin on every floor. https://t.co/SZpx07IGku
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2026-12-31 18:45:46 UTC (post 2138708207497290022)
+> A year ago, Pumpfun was a launchpad trying to build a mobile app &amp; Terminal. Now, we're ending 2026 as one of the biggest venues to trad
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-31 19:09:35 UTC (post 2138714202806395359)
+> happy new year https://t.co/03eBskiHQz
 
 No matching launch in the next 10 minutes.
 
