@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-31 16:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-31 17:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-257 post(s), 326 matching launch(es).
+258 post(s), 329 matching launch(es).
 
 ## Ticker mentions
 
@@ -45,13 +45,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | – |
 | @blknoiz06 | 29 | 3 | 3 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 9 | 0 | – | – |
-| @elonmusk | 48 | 29 | 29 other | 4018: 4018 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1912: 1911 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 29 | 29 other | 4048: 4048 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1942: 1941 per-account limit, 1 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
-| @pumpfun | 19 | 0 | – | – |
+| @pumpfun | 20 | 0 | – | – |
 | @saylor | 17 | 0 | – | – |
-| @toly | 47 | 27 | 27 other | 3878: 3878 per-account limit |
+| @toly | 47 | 27 | 27 other | 3908: 3908 per-account limit |
 | @vitalikbuterin | 14 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2344,4 +2344,21 @@ No matching launch in the next 10 minutes.
 > What if every day were payday? $STRC https://t.co/5npUAkhWx6
 
 No matching launch in the next 10 minutes.
+
+## @Pumpfun 2026-12-31 16:45:55 UTC (post 2138678045624143884)
+> To everyone who bought a coin because the picture was funny: This year, you earned $700M on Pumpfun through launchpad &amp; app rewards. You
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| gawt | funny | +0%, no liq @2.4m | +0%, no liq @5.5m | -0%, no liq @15.1m | – | – | no |
+| funny | funny | +0%, no liq @2.2m | +0%, no liq @5.3m | +0%, no liq @15.9m | – | – | no |
+| CHEERSEVER | everyone | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 5 s | gawt | check video, its so funny | funny | price not recorded |  |  |  |  |
+| 17 s | funny | funny coin | funny | price not recorded |  |  |  |  |
+| 253 s | CHEERSEVER | Cheers Everyone | everyone | price not recorded |  |  |  |  |
 
