@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-31 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-31 20:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-262 post(s), 335 matching launch(es).
+263 post(s), 335 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,15 +43,15 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 16 | 0 | – | – |
-| @blknoiz06 | 30 | 3 | 3 other | 630: 629 per-account limit, 1 X error or pause |
+| @blknoiz06 | 31 | 3 | 3 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 9 | 0 | – | – |
-| @elonmusk | 48 | 29 | 29 other | 4108: 4108 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 2002: 2001 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 29 | 29 other | 4138: 4138 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 2032: 2031 per-account limit, 1 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 47 | 27 | 27 other | 3968: 3968 per-account limit |
+| @toly | 47 | 27 | 27 other | 3998: 3998 per-account limit |
 | @vitalikbuterin | 14 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2395,6 +2395,11 @@ No matching launch in the next 10 minutes.
 
 ## @blknoiz06 2026-12-31 19:09:35 UTC (post 2138714202806395359)
 > happy new year https://t.co/03eBskiHQz
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2026-12-31 20:11:00 UTC (post 2138729656484331877)
+> ok, they've ran all stops to upside and trapped a lot of people, if they're going to nuke this it shouldnt go higher than today's high https
 
 No matching launch in the next 10 minutes.
 
