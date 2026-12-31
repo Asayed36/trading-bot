@@ -113,6 +113,38 @@ class RecordTests(unittest.TestCase):
         self.assertNotEqual(bad.returncode, 0)
 
 
+    def test_the_disk_is_measured_with_every_push_and_the_tidy_up_kept(self):
+        git = os.path.join(self.tmp.name, ".git", "objects")
+        os.makedirs(git)
+        with open(os.path.join(git, "x"), "wb") as fh:
+            fh.write(os.urandom(300_000))
+        s = ps.record_tidy(self.path, "started", now=NOW - timedelta(days=1))
+        self.assertEqual(s["tidy"]["failing_since"], "2026-12-13T12:00:00Z")
+        s = ps.record(self.path, "pushed", now=NOW)
+        d = s["disk"]
+        self.assertGreaterEqual(d["git_bytes"], 300_000)
+        self.assertLess(d["git_bytes"], 400_000)
+        self.assertTrue(0 < d["used_pct"] <= 100 and 0 < d["free_bytes"] < d["total_bytes"])
+        self.assertEqual(d["measured_at"], "2026-12-14T12:00:00Z")
+        self.assertEqual(s["tidy"]["result"], "started")            # a push keeps it
+        ps.record_tidy(self.path, "failed: git exit code 1", now=NOW)
+        with open(self.path) as fh:
+            tidy = json.load(fh)["tidy"]
+        self.assertEqual(tidy["failing_since"], "2026-12-13T12:00:00Z")    # still the first
+        tidy = ps.record_tidy(self.path, "ok", now=NOW)["tidy"]
+        self.assertEqual((tidy["failing_since"], tidy["last_ok"]), (None, "2026-12-14T12:00:00Z"))
+
+    def test_a_disk_that_cannot_be_measured_never_loses_the_push_status(self):
+        with mock.patch.object(ps, "disk", side_effect=OSError("no")):
+            self.assertEqual(ps.record(self.path, "pushed", now=NOW)["result"], "pushed")
+
+    def test_used_percent_is_what_df_shows(self):
+        # 100 blocks, 20 free of which 5 only for root: 80 used, 15 usable -> 84.2 -> 85%
+        v = os.statvfs_result((4096, 4096, 100, 20, 15, 0, 0, 0, 0, 255))
+        with mock.patch.object(ps.os, "statvfs", lambda root: v):
+            self.assertEqual(ps.disk(self.tmp.name, "t")["used_pct"], 85)
+
+
 class HealthTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -161,6 +193,64 @@ class HealthTests(unittest.TestCase):
         ((_, status, detail, _),) = self.rows
         self.assertEqual(status, health.WARN)
         self.assertIn("no status from the server since 2026-12-14 07:00 UTC", detail)
+
+    GB = 1024 ** 3
+
+    def disk_row(self, used, tidy=None):
+        self.rows.clear()
+        self.status(disk={"total_bytes": 25 * self.GB, "free_bytes": 3.5 * self.GB,
+                          "used_pct": used, "git_bytes": 10.58 * self.GB,
+                          "measured_at": "2026-12-14T11:02:00Z"}, tidy=tidy)
+        health.add_server_disk(self.add, self.d, CFG, NOW)
+        ((name, status, detail, problem),) = self.rows
+        self.assertEqual(name, "server disk")
+        return status, detail, problem
+
+    def test_disk_warns_at_80_and_is_urgent_at_90(self):
+        ok = {"last_ok": "2026-12-14T03:00:00Z", "failing_since": None, "result": "ok"}
+        status, detail, problem = self.disk_row(79, ok)
+        self.assertEqual((status, problem), (health.OK, None))
+        self.assertIn("79% used, 3.5 GB free of 25.0 GB; .git 10.6 GB; measured 2026-12-14 11:02 "
+                      "UTC", detail)
+        self.assertIn(".git last tidied 2026-12-14 03:00 UTC", detail)
+        for used in (80, 89):
+            status, detail, problem = self.disk_row(used, ok)
+            self.assertEqual(status, health.WARN)
+            self.assertNotIn("URGENT", detail + problem)
+        for used in (90, 100):
+            status, detail, problem = self.disk_row(used, ok)
+            self.assertEqual(status, health.WARN)
+            self.assertTrue(detail.startswith("URGENT: ") and problem.startswith("URGENT: "))
+
+    def test_a_tidy_up_that_stopped_working_warns_after_three_days(self):
+        failing = {"result": "failed: git exit code 128", "failing_since": "2026-12-13T03:00:00Z"}
+        self.assertEqual(self.disk_row(40, failing)[0], health.OK)
+        status, detail, problem = self.disk_row(40, dict(failing,
+                                                         failing_since="2026-12-10T03:00:00Z"))
+        self.assertEqual(status, health.WARN)
+        self.assertIn("has not worked since 2026-12-10 (failed: git exit code 128)", problem)
+
+    def test_disk_not_measured_yet_or_unreadable(self):
+        self.status()
+        health.add_server_disk(self.add, self.d, CFG, NOW)
+        self.assertEqual(self.rows[0][1], health.INFO)
+        self.status(disk={"used_pct": 85})                         # incomplete: a row, no crash
+        text = "\n".join(health.health_lines(self.d, CFG, NOW))
+        self.assertIn("| server disk | ⚠️ unreadable status", text)
+
+    def test_the_disk_reaches_health_json_and_the_table(self):
+        self.disk_row(85)
+        with open(os.path.join(self.d, "health.json")) as fh:
+            saved = json.load(fh)["server_push"]["disk"]
+        self.assertEqual((saved["used_pct"], saved["free_bytes"]), (85, 3.5 * self.GB))
+        text = "\n".join(health.health_lines(self.d, CFG, NOW))
+        self.assertIn("| server disk | ⚠️ 85% used", text)
+        self.assertIn("> - the server's disk is 85% full (3.5 GB free)", text)
+
+    def test_the_repair_leaves_server_problems_to_you(self):
+        from screener import repair
+        for check in ("server push", "server disk"):
+            self.assertEqual(repair.kind({"check": check, "detail": "x"})[0], "server")
 
     def test_in_the_health_table_and_kept_by_record_health(self):
         self.status(result="blocked", blocked_since="2026-12-12T03:02:00Z", reason="GH013")

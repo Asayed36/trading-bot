@@ -280,6 +280,11 @@ Within an hour or two you should see commits called **"Launch paper results
   still pushes the others and ends with exit code 3, so
   `systemctl status launch-push` shows it as failed. Check the
   push log with `journalctl -u launch-push -n 20`.
+- **Disk space:** after a good push, at most once a day, `deploy/tidy_repo.sh`
+  packs the `.git` folder (it only packs, it deletes no data and changes no
+  history). Git's own background tidy-up can't do this here: systemd stops
+  it when the hourly push ends. The daily comparison's "server disk" row
+  shows the free space, warns from 80% used and says URGENT from 90%.
 - **Restarts:** the bot counts each start as `bot started` in
   `data/launch/stats.json`. A launch that was being followed when the bot
   stopped keeps the positions it had, but the speeds it hadn't reached yet

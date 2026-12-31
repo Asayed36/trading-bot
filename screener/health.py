@@ -193,6 +193,52 @@ def add_server_push(add, folder, cfg, now):
     add(name, OK, f"last attempt {_at(updated, now)}: {status.get('result', '?')}; {ok_text}")
 
 
+TIDY_FAILING_DAYS = 3
+
+
+def add_server_disk(add, folder, cfg, now):
+    """One row: the server's disk, from the same status (data/health.json "server_push": "disk"
+    and "tidy"). A warning from [health] disk_warn_pct used, urgent from disk_urgent_pct; also a
+    warning when the daily tidy-up of .git (deploy/tidy_repo.sh) has not worked for days."""
+    name = "server disk"
+    status = (_load(os.path.join(folder, "health.json")) or {}).get("server_push") or {}
+    disk, tidy = status.get("disk") or {}, status.get("tidy") or {}
+    used = disk.get("used_pct")
+    if used is None:
+        add(name, INFO, "not measured yet (it comes with the hourly push after this change "
+            "reaches the server)")
+        return
+
+    def gb(n):
+        return f"{n / 1024 ** 3:.1f} GB"
+    h = cfg.get("health", {})
+    warn, urgent = h.get("disk_warn_pct", 80), h.get("disk_urgent_pct", 90)
+    detail = f"{used}% used, {gb(disk['free_bytes'])} free of {gb(disk['total_bytes'])}"
+    if disk.get("git_bytes") is not None:
+        detail += f"; .git {gb(disk['git_bytes'])}"
+    detail += f"; measured {_at(_utc(disk['measured_at']), now)}"
+    failing = _utc(tidy.get("failing_since"))
+    tidy_ok = _utc(tidy.get("last_ok"))
+    if failing:
+        detail += (f"; daily tidy-up of .git not finished since {_at(failing, now)} "
+                   f"({tidy.get('result', '?')})")
+    elif tidy_ok:
+        detail += f"; .git last tidied {_at(tidy_ok, now)}"
+    else:
+        detail += "; .git not tidied by the script yet"
+    problem = None
+    if used >= urgent:
+        problem = (f"URGENT: the server's disk is {used}% full ({gb(disk['free_bytes'])} free): "
+                   "when it is full, the bots can't save anything")
+        detail = "URGENT: " + detail
+    elif used >= warn:
+        problem = f"the server's disk is {used}% full ({gb(disk['free_bytes'])} free)"
+    elif failing and now - failing > timedelta(days=TIDY_FAILING_DAYS):
+        problem = (f"the server's daily tidy-up of .git has not worked since "
+                   f"{failing:%Y-%m-%d} ({tidy.get('result', '?')}): the disk will fill up")
+    add(name, WARN if problem else OK, detail.replace("|", "/"), problem)
+
+
 # ---------------------------------------------------------------------
 # The report
 # ---------------------------------------------------------------------
@@ -981,6 +1027,10 @@ def health_lines(folder, cfg, now, github=None, found=None):
     # 6b. The server's hourly push itself (it pushes every server strategy's results).
     if cfg.get("launch", {}).get("enabled"):
         add_server_push(add, folder, cfg, now)
+        try:
+            add_server_disk(add, folder, cfg, now)
+        except (AttributeError, KeyError, TypeError, ValueError) as exc:
+            add("server disk", WARN, f"unreadable status from the server: {exc!r}"[:160])
 
     # 7. The main (1 min) strategy on your server, and its paper versions.
     if cfg.get("main_1min", {}).get("enabled"):

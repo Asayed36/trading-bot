@@ -1,6 +1,7 @@
 """The server push's status, for the daily comparison's health table (deploy/push_results.sh).
 
     python3 deploy/push_status.py STATUS_FILE RESULT [GIT_ERROR_FILE]
+    python3 deploy/push_status.py --tidy STATUS_FILE OUTCOME     (deploy/tidy_repo.sh)
 
 RESULT is "pushed", "nothing new", "blocked" (GitHub refused the push: push protection or another
 repository rule) or "failed" (any other failure, e.g. the network). It updates STATUS_FILE
@@ -13,6 +14,10 @@ repository rule) or "failed" (any other failure, e.g. the network). It updates S
     reason         why the last failed attempt failed: the meaningful lines of git's answer,
                    with every long code-like string (a token address, a secret, an id) cut out,
                    so the status file itself can never look like a secret
+    disk           the server's disk now: total_bytes, free_bytes, used_pct (like df: rounded
+                   up), git_bytes (what .git takes on the disk), measured_at
+    tidy           the daily tidy-up of .git: last_attempt, last_ok, result ("ok", "started",
+                   "failed: ..."), failing_since (null while it works)
 
 push_results.sh then publishes the file alone on the branch "server-push-status" (a commit on
 top of the main already on GitHub), which a refused data push cannot stop; the scheduled run
@@ -21,6 +26,7 @@ library only; it never prints or keeps anything but the status.
 """
 
 import json
+import math
 import os
 import re
 import sys
@@ -66,27 +72,83 @@ def refused(text):
     return bool(REFUSED.search(text or ""))
 
 
-def record(path, result, error_text="", now=None):
-    if result not in RESULTS:
-        raise ValueError(f"result must be one of {', '.join(RESULTS)}")
-    now = (now or datetime.now(timezone.utc)).strftime("%Y-%m-%dT%H:%M:%SZ")
+def _size(folder):
+    """Bytes the folder takes on the disk (not following links; files that vanish are skipped)."""
+    total, todo = 0, [folder]
+    while todo:
+        try:
+            with os.scandir(todo.pop()) as entries:
+                for e in entries:
+                    try:
+                        total += e.stat(follow_symlinks=False).st_blocks * 512
+                        if e.is_dir(follow_symlinks=False):
+                            todo.append(e.path)
+                    except OSError:
+                        continue
+        except OSError:
+            continue
+    return total
+
+
+def disk(root, now):
+    """The disk that holds the checkout `root`, and the size of its .git (None: no .git)."""
+    s = os.statvfs(root)
+    used, free = (s.f_blocks - s.f_bfree) * s.f_frsize, s.f_bavail * s.f_frsize
+    git = os.path.join(root, ".git")
+    return {"total_bytes": s.f_blocks * s.f_frsize, "free_bytes": free,
+            "used_pct": math.ceil(100 * used / (used + free)) if used + free else None,
+            "git_bytes": _size(git) if os.path.isdir(git) else None, "measured_at": now}
+
+
+def _read(path):
     try:
         with open(path) as fh:
             status = json.load(fh)
-        if not isinstance(status, dict):
-            status = {}
+        return status if isinstance(status, dict) else {}
     except (OSError, ValueError):
-        status = {}
+        return {}
+
+
+def _write(path, status):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path + ".tmp", "w") as fh:
+        json.dump(status, fh, indent=1, sort_keys=True)
+    os.replace(path + ".tmp", path)
+
+
+def _time(now):
+    return (now or datetime.now(timezone.utc)).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def record_tidy(path, outcome, now=None):
+    """What the daily tidy-up did (published with the next push)."""
+    now, status = _time(now), _read(path)
+    tidy = status.get("tidy") if isinstance(status.get("tidy"), dict) else {}
+    tidy.update(last_attempt=now, result=outcome[:80])
+    if outcome == "ok":
+        tidy.update(last_ok=now, failing_since=None)
+    else:                                  # "started" counts until "ok": it may be killed
+        tidy["failing_since"] = tidy.get("failing_since") or now
+    status["tidy"] = tidy
+    _write(path, status)
+    return status
+
+
+def record(path, result, error_text="", now=None):
+    if result not in RESULTS:
+        raise ValueError(f"result must be one of {', '.join(RESULTS)}")
+    now, status = _time(now), _read(path)
     status.update(updated=now, result=result)
     if result in ("pushed", "nothing new"):
         status.update(last_ok=now, blocked_since=None, reason=None)
     else:
         status["blocked_since"] = status.get("blocked_since") or now
         status["reason"] = scrub(error_text)
-    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    with open(path + ".tmp", "w") as fh:
-        json.dump(status, fh, indent=1, sort_keys=True)
-    os.replace(path + ".tmp", path)
+    try:                                   # STATUS_FILE is <checkout>/data/<name>
+        status["disk"] = disk(os.path.dirname(os.path.dirname(os.path.abspath(path))), now)
+    except Exception:                      # never lose the push status for this
+        pass
+    _write(path, status)
     return status
 
 
@@ -95,6 +157,9 @@ def main(argv=None):
     if argv[:1] == ["--refused"] and len(argv) == 2:
         with open(argv[1], errors="replace") as fh:
             return 0 if refused(fh.read()) else 1
+    if argv[:1] == ["--tidy"] and len(argv) == 3:
+        record_tidy(argv[1], argv[2])
+        return 0
     if len(argv) not in (2, 3):
         print(__doc__.splitlines()[2].strip(), file=sys.stderr)
         return 2
