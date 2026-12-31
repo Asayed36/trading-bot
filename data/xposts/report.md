@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-31 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2026-12-31 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-256 post(s), 326 matching launch(es).
+257 post(s), 326 matching launch(es).
 
 ## Ticker mentions
 
@@ -21,7 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31 14:18 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
+| 2026-12-31 15:07 | @saylor | $STRC | no traded pair | 4 | – | – | – | – | – | – | – |
 | 2026-12-30 21:15 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-30 06:43 | @blknoiz06 | $ZEC | ZEC (bsc) | 22 | no | 0.5 min | -0.3% | +0.1% | +0.0% | +1.3% | +12.2% |
 | 2026-12-30 06:43 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 0.5 min | -0.1% | +0.2% | +0.1% | +0.1% | +5.3% |
@@ -45,13 +45,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | – |
 | @blknoiz06 | 29 | 3 | 3 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 9 | 0 | – | – |
-| @elonmusk | 48 | 29 | 29 other | 3958: 3958 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 1852: 1851 per-account limit, 1 X error or pause |
+| @elonmusk | 48 | 29 | 29 other | 3988: 3988 per-account limit |
+| @justinsuntron | 35 | 5 | 5 other | 1882: 1881 per-account limit, 1 X error or pause |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 19 | 0 | – | – |
-| @saylor | 16 | 0 | – | – |
-| @toly | 47 | 27 | 27 other | 3818: 3818 per-account limit |
+| @saylor | 17 | 0 | – | – |
+| @toly | 47 | 27 | 27 other | 3848: 3848 per-account limit |
 | @vitalikbuterin | 14 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2337,6 +2337,11 @@ No matching launch in the next 10 minutes.
 
 ## @saylor 2026-12-31 14:18:47 UTC (post 2138641016454320431)
 > What if every day were payday? $STRC https://t.co/mTZzf0ETW3
+
+No matching launch in the next 10 minutes.
+
+## @saylor 2026-12-31 15:07:25 UTC (post 2138653257073336432)
+> What if every day were payday? $STRC https://t.co/5npUAkhWx6
 
 No matching launch in the next 10 minutes.
 
