@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 04:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 05:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-247 post(s), 284 matching launch(es).
+248 post(s), 284 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,7 +44,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
 | @elonmusk | 46 | 27 | 27 other | 3757: 3757 per-account limit |
-| @justinsuntron | 33 | 8 | 8 other | 1741: 1741 per-account limit |
+| @justinsuntron | 34 | 8 | 8 other | 1741: 1741 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
@@ -2160,6 +2160,11 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2027-01-01 02:16:54 UTC (post 2138821738624672177)
 > The movement of stablecoins tells a powerful story about TRON’s role in global finance. Looking forward to bringing even greater visibility 
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2027-01-01 05:25:59 UTC (post 2138869321522979130)
+> one small step for tron https://t.co/jkTVRlaLQ1
 
 No matching launch in the next 10 minutes.
 
