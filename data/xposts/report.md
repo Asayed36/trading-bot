@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 17:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-254 post(s), 307 matching launch(es).
+261 post(s), 317 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,16 +40,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 15 | 0 | – | – |
+| @a1lon9 | 17 | 0 | – | – |
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 48 | 27 | 27 other | 3829: 3829 per-account limit |
-| @justinsuntron | 35 | 8 | 8 other | 2012: 2012 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3859: 3859 per-account limit |
+| @justinsuntron | 35 | 8 | 8 other | 2042: 2042 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
-| @pumpfun | 18 | 0 | – | – |
+| @pumpfun | 23 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 32 | 32 other | 4459: 4459 per-account limit |
+| @toly | 48 | 32 | 32 other | 4489: 4489 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2260,4 +2260,80 @@ post_match flags (DexScreener, recording only):
 | 467 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
 | 471 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
 | 508 s | VALUE | Digital Value | value | -63% | -63% | -63% | -63% | +0% (2 s) |
+
+## @Pumpfun 2027-01-01 17:39:17 UTC (post 2139053863860883688)
+> NFL Sunday Party. Get a share of $250,000 in rewards for your predictions. Place a prediction on any of this Sunday’s 12 football games via 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| FI | football | +0%, no liq @1.6m | -1%, no liq @6.0m | -17%, no liq @15.6m | – | – | no |
+| FI | football | missed | missed | missed | – | – | no |
+| FI | football | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.5m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 16 s | FI | Football Inu | football | price not recorded |  |  |  |  |
+| 21 s | FI | Football Inu | football | price not recorded |  |  |  |  |
+| 23 s | FI | Football Inu | football | price not recorded |  |  |  |  |
+
+## @Pumpfun 2027-01-01 17:39:18 UTC (post 2139053869011501511)
+> How the $250,000 works &amp; how to earn a share: - It’s one pot, paid out from January 4 - All 12 games played on Sunday, January 3 count -
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GETPAID | paid | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
+| DOGV | based | +0%, no liq @1.1m | -36%, no liq @5.4m | -36%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 442 s | GETPAID | You guys are getting paid? | paid | price not recorded |  |  |  |  |
+| 563 s | DOGV | Based DogV | based | price not recorded |  |  |  |  |
+
+## @Pumpfun 2027-01-01 17:39:19 UTC (post 2139053872685658579)
+> How to join: 1. Download the Pumpfun app: https://t.co/ytC6jxf3TJ 2. Head to the Predict section and pick any football game being played on 
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GOOPER | head | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.3m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 14 s | FI | Football Inu | football | price not recorded |  |  |  |  |
+| 19 s | FI | Football Inu | football | price not recorded |  |  |  |  |
+| 21 s | FI | Football Inu | football | price not recorded |  |  |  |  |
+| 161 s | GOOPER | GOOP HEAD | head | price not recorded |  |  |  |  |
+
+## @Pumpfun 2027-01-01 17:39:20 UTC (post 2139053876598939898)
+> What are Callout Rewards? A callout is a post attached to a trade or prediction you made on Pumpfun, explaining the idea behind it. When peo
+
+No matching launch in the next 10 minutes.
+
+## @Pumpfun 2027-01-01 17:39:23 UTC (post 2139053888905085205)
+> https://t.co/PPtWiz0wgl
+
+No matching launch in the next 10 minutes.
+
+## @a1lon9 2027-01-01 17:57:06 UTC (post 2139058346972094704)
+> Watching this weekend's NFL games? Head to the Predict section in the Pumpfun app, place a prediction &amp; post a callout explaining your s
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| NFL | nfl | missed | missed | missed | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 4 s | NFL | NFL | nfl | price not recorded |  |  |  |  |
+
+## @a1lon9 2027-01-01 17:57:07 UTC (post 2139058349895524626)
+> Not a recommendation or financial advice. You can lose your full position. Callout Rewards subject to eligibility. Not offered in the US or 
+
+No matching launch in the next 10 minutes.
 
