@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 18:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 261 post(s), 317 matching launch(es).
 
@@ -43,13 +43,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 17 | 0 | – | – |
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 48 | 27 | 27 other | 3859: 3859 per-account limit |
-| @justinsuntron | 35 | 8 | 8 other | 2042: 2042 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3889: 3889 per-account limit |
+| @justinsuntron | 35 | 8 | 8 other | 2072: 2072 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 23 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 32 | 32 other | 4489: 4489 per-account limit |
+| @toly | 48 | 32 | 32 other | 4519: 4519 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2268,9 +2268,9 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| FI | football | +0%, no liq @1.6m | -1%, no liq @6.0m | -17%, no liq @15.6m | – | – | no |
-| FI | football | missed | missed | missed | – | – | no |
-| FI | football | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.5m | – | – | no |
+| FI | football | +0%, no liq @1.6m | -1%, no liq @6.0m | -17%, no liq @15.6m | -17%, no liq @61.0m | – | no |
+| FI | football | missed | missed | missed | missed | – | no |
+| FI | football | +0%, no liq @1.5m | +0%, no liq @5.8m | +0%, no liq @15.5m | +0%, no liq @60.9m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2285,8 +2285,8 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GETPAID | paid | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @15.0m | – | – | no |
-| DOGV | based | +0%, no liq @1.1m | -36%, no liq @5.4m | -36%, no liq @15.3m | – | – | no |
+| GETPAID | paid | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @15.0m | +0%, no liq @60.3m | – | no |
+| DOGV | based | +0%, no liq @1.1m | -36%, no liq @5.4m | -36%, no liq @15.3m | -36%, no liq @60.4m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2300,7 +2300,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| GOOPER | head | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.3m | – | – | no |
+| GOOPER | head | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.3m | +0%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2326,7 +2326,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| NFL | nfl | missed | missed | missed | – | – | no |
+| NFL | nfl | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
