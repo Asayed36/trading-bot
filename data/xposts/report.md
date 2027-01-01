@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 19:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 20:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-261 post(s), 317 matching launch(es).
+263 post(s), 322 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,16 +40,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 17 | 0 | – | – |
+| @a1lon9 | 18 | 0 | – | – |
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 48 | 27 | 27 other | 3889: 3889 per-account limit |
-| @justinsuntron | 35 | 8 | 8 other | 2072: 2072 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3919: 3919 per-account limit |
+| @justinsuntron | 35 | 8 | 8 other | 2102: 2102 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 25 | 0 | – | – |
+| @muststopmurad | 26 | 0 | – | – |
 | @pumpfun | 23 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 32 | 32 other | 4519: 4519 per-account limit |
+| @toly | 48 | 32 | 32 other | 4549: 4549 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2336,4 +2336,36 @@ post_match flags (DexScreener, recording only):
 > Not a recommendation or financial advice. You can lose your full position. Callout Rewards subject to eligibility. Not offered in the US or 
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2027-01-01 20:06:52 UTC (post 2139091005085491592)
+> Congratulations. You’ve made it through the hardest year of the Crypto cycle. Unlike most people who quit, you actually deserve what comes n
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BETTER | better, exponentially | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 14 s | BETTER | exponentially better | better, exponentially | price not recorded |  |  |  |  |
+
+## @a1lon9 2027-01-01 20:20:49 UTC (post 2139094515742830957)
+> Who’s the best account you’ve found on the Pumpfun app so far? It’s time to show some love to the up &amp; coming top traders of 2027
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Hemmy | account | +0%, no liq @2.0m | +0%, no liq @5.2m | – | – | – | no |
+| Hemmy | account | +0%, no liq @1.3m | -3%, no liq @5.6m | – | – | – | no |
+| Hemmy | account | +0%, no liq @1.9m | +0%, no liq @5.1m | – | – | – | no |
+| poop | account | +0%, no liq @1.3m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 37 s | Hemmy | OG with account? | account | price not recorded |  |  |  |  |
+| 335 s | Hemmy | OG went 500k with account? | account | price not recorded |  |  |  |  |
+| 362 s | Hemmy | OG went 500k with account? | account | price not recorded |  |  |  |  |
+| 593 s | poop | fake account | account | price not recorded |  |  |  |  |
 
