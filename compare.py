@@ -18,9 +18,10 @@ from datetime import timedelta
 from run import HERE, load_config
 from screener.compare import (MARKER, PASS_MARKER, actual_intervals, checklist,
                               helius_lines, liquid_filter_lines, report, schedule_lines,
-                              trend_section, viral_lines)
+                              trend_section, viral_lines, paper_pnl_by_token)
 from screener.github_issues import GitHubError, GitHubIssues
 from screener.health import RUN_EVENTS, health_lines
+from screener.swap_quotes import comparison_line as quote_comparison
 from screener.xmentions import comparison_line as mention_comparison
 from screener.paper_trader import now_utc
 
@@ -158,6 +159,14 @@ def main():
                   os.path.join(folder, v["folder"]), {k: v[k] for k in keys if k in v})
                  for v in cfg["liquid"].get("versions", [])
                  if v.get("enabled", True) and any(k in v for k in keys)], day)
+            sq = cfg.get("swap_quotes") or {}
+            for v in cfg["liquid"].get("versions", []):
+                if sq.get("enabled") and v["name"] == sq.get("version"):
+                    path = os.path.join(folder, v["folder"])
+                    extra += quote_comparison(
+                        path, v["name"],
+                        cfg["liquid"]["buy_slippage_pct"] + cfg["liquid"]["round_trip_cost_pct"],
+                        paper_pnl_by_token(path), cfg["paper_trading"]["buy_amount_usd"])
     if cfg.get("news", {}).get("enabled"):
         strategies.append(("news", os.path.join(folder, "news"),
                            cfg["news"]["paper_trading"]["round_trip_cost_pct"]))

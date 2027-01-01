@@ -338,6 +338,15 @@ def viral_lines(folder, day, stopped_versions=()):
     return note + lines
 
 
+def paper_pnl_by_token(folder):
+    """{token address: its paper sells' P&L together}."""
+    out = {}
+    for r in _read(folder)[0]:
+        if r["action"] != "BUY":
+            out[r["token_address"]] = out.get(r["token_address"], 0) + float(r["pnl_usd"] or 0)
+    return out
+
+
 def closed_trades(folder):
     """Each closed trade (a buy and its sells, after costs), oldest first:
     [{"symbol", "bought", "pnl"}]. A position still open isn't counted."""

@@ -347,7 +347,9 @@ class MinuteLogTests(unittest.TestCase):
                    "launch_bot.py", "screener/health.py", "screener/token_record.py",
                    "screener/paper_trader.py",
                    # the ticker mentions read BTC from the log (recording only: tests/test_xmentions.py)
-                   "screener/xmentions.py"}
+                   "screener/xmentions.py",
+                   # SOL's price for the swap quotes' $10 (recording only: test_swap_quotes.py)
+                   "main_1min.py"}
         # (sol_usd alone is the launch strategy's own SOL price, unrelated)
         words = (r"btc_price_usd\|eth_price_usd\|sol_price_usd\|market_prices\|MarketPriceLog"
                  r"\|data/market\|MARKET_FOLDER\|prices-")

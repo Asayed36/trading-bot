@@ -359,6 +359,24 @@ stop_loss_pct = 25
 max_hold_minutes = 30
 
 # ---------------------------------------------------------------------
+# SWAP QUOTES (screener/swap_quotes.py): what l3's paper trades would really cost. RECORDING ONLY:
+# no wallet, no key, no order; it changes no version, fill or result, and is not a strategy idea.
+# For each paper buy and sell of `version`, a Jupiter quote at the decision and one delay_seconds
+# later, into that version's quotes.csv. About 10 requests a day (74 on the busiest day so far;
+# Jupiter allows 30 a minute without a key).
+# ---------------------------------------------------------------------
+[swap_quotes]
+enabled = true
+version = "l3"
+delay_seconds = 5
+timeout_seconds = 4
+max_requests_per_minute = 24
+# ESTIMATED Solana fees per transaction, kept apart from the quotes. Base fee: one signature.
+# Priority fee: an assumption (about $0.03 at $60 a SOL), not a measured number.
+base_fee_sol = 0.000005
+priority_fee_sol = 0.0005
+
+# ---------------------------------------------------------------------
 # EARLY STRATEGY: a second paper strategy that runs alongside the one above
 # (its own positions and journal in data/early/). It looks for tokens under
 # 6 hours old and buys them on a pullback after their first spike.
