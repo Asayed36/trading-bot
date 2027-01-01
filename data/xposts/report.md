@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 05:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-248 post(s), 284 matching launch(es).
+249 post(s), 284 matching launch(es).
 
 ## Ticker mentions
 
@@ -49,7 +49,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 47 | 32 | 32 other | 4100: 4100 per-account limit |
+| @toly | 48 | 32 | 32 other | 4129: 4129 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2165,6 +2165,11 @@ No matching launch in the next 10 minutes.
 
 ## @justinsuntron 2027-01-01 05:25:59 UTC (post 2138869321522979130)
 > one small step for tron https://t.co/jkTVRlaLQ1
+
+No matching launch in the next 10 minutes.
+
+## @toly 2027-01-01 05:34:20 UTC (post 2138871426124026042)
+> So it only transports matter ey https://t.co/DTvXVm2gXo
 
 No matching launch in the next 10 minutes.
 
