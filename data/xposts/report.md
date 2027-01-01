@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-252 post(s), 294 matching launch(es).
+254 post(s), 307 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,13 +43,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | – |
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 47 | 27 | 27 other | 3757: 3757 per-account limit |
-| @justinsuntron | 35 | 8 | 8 other | 1922: 1922 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3769: 3769 per-account limit |
+| @justinsuntron | 35 | 8 | 8 other | 1952: 1952 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 24 | 0 | – | – |
+| @muststopmurad | 25 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 32 | 32 other | 4369: 4369 per-account limit |
+| @toly | 48 | 32 | 32 other | 4399: 4399 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2212,4 +2212,52 @@ No matching launch in the next 10 minutes.
 > Ask yourself, which Memecoin community would you trust the most to persist forever? That community will outperform absolutely everything thi
 
 No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2027-01-01 15:01:01 UTC (post 2139014034741756122)
+> It's so obvious that ASI will make top-tier Meme Coins bigger than all Tech Coins
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| ASI | asi | +0%, no liq @1.8m | +531%, liq $13,605 @6.0m | -84%, liq $1,304 @15.7m | – | $13,605 | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 122 s | ASI | Artificial Super Inu | asi | price not recorded |  |  |  |  |
+
+## @elonmusk 2027-01-01 15:09:06 UTC (post 2139016067909571067)
+> Value for money https://t.co/KUZ1XZFU8Z
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Value | value | +0%, no liq @1.9m | +0%, no liq @5.1m | -14%, no liq @15.8m | – | – | no |
+| VALUE | value | +0%, no liq @1.4m | -0%, no liq @5.8m | -0%, no liq @15.4m | – | – | no |
+| Value | value | +0%, no liq @1.1m | -66%, no liq @5.4m | -66%, no liq @15.1m | – | – | no |
+| VALUE | value | +0%, no liq @2.0m | -0%, no liq @5.3m | -0%, no liq @16.0m | – | – | no |
+| VALUE | value | +0%, no liq @1.4m | +0%, no liq @5.7m | +0%, no liq @15.3m | – | – | no |
+| VALUE | value | +0%, no liq @1.6m | +0%, no liq @5.8m | +0%, no liq @15.5m | – | – | no |
+| VALUE | value | +0%, no liq @1.5m | -0%, no liq @5.7m | -0%, no liq @15.4m | – | – | no |
+| VALUE | value | +0%, no liq @2.3m | +0%, no liq @5.5m | +0%, no liq @15.2m | – | – | no |
+| VALUE | value | +0%, no liq @2.2m | +0%, no liq @5.4m | +0%, no liq @15.1m | – | – | no |
+| VALUE | value | +0%, no liq @1.9m | +0%, no liq @5.1m | +0%, no liq @15.8m | – | – | no |
+| VALUE | value | +0%, no liq @1.8m | -0%, no liq @5.0m | -0%, no liq @15.8m | – | – | no |
+| VALUE | value | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.2m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 16 s | Value | Valuecoin | value | price not recorded |  |  |  |  |
+| 41 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
+| 61 s | Value | VALUE | value | price not recorded |  |  |  |  |
+| 264 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
+| 304 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
+| 357 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
+| 363 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
+| 441 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
+| 450 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
+| 467 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
+| 471 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
+| 508 s | VALUE | Digital Value | value | price not recorded |  |  |  |  |
 
