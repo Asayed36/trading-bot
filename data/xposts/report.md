@@ -1,6 +1,6 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 20:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 21:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
 263 post(s), 322 matching launch(es).
 
@@ -21,7 +21,7 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | Posted (UTC) | Account | Mention | Coin | Candidates | Large | First check after | 1 h change at first check | 5m | 15m | 60m | 24h |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-31 21:27 | @saylor | $STRC | no traded pair | 5 | – | – | – | – | – | – | – |
-| 2026-12-31 20:59 | @blknoiz06 | $SPCX | SPCX (solana) | 13 | no | 0.6 min | +0.7% | -0.2% | -0.2% | -0.2% | – |
+| 2026-12-31 20:59 | @blknoiz06 | $SPCX | SPCX (solana) | 13 | no | 0.6 min | +0.7% | -0.2% | -0.2% | -0.2% | +0.9% |
 | 2026-12-30 21:15 | @saylor | $STRC | no traded pair | 2 | – | – | – | – | – | – | – |
 | 2026-12-30 06:43 | @blknoiz06 | $ZEC | ZEC (bsc) | 22 | no | 0.5 min | -0.3% | +0.1% | +0.0% | +1.3% | +12.2% |
 | 2026-12-30 06:43 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 0.5 min | -0.1% | +0.2% | +0.1% | +0.1% | +5.3% |
@@ -43,13 +43,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 18 | 0 | – | – |
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 48 | 27 | 27 other | 3919: 3919 per-account limit |
-| @justinsuntron | 35 | 8 | 8 other | 2102: 2102 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 3949: 3949 per-account limit |
+| @justinsuntron | 35 | 8 | 8 other | 2132: 2132 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 26 | 0 | – | – |
 | @pumpfun | 23 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 32 | 32 other | 4549: 4549 per-account limit |
+| @toly | 48 | 32 | 32 other | 4579: 4579 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2344,7 +2344,7 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BETTER | better, exponentially | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.2m | – | – | no |
+| BETTER | better, exponentially | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.2m | +0%, no liq @60.5m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2357,15 +2357,15 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Hemmy | account | +0%, no liq @2.0m | +0%, no liq @5.2m | – | – | – | no |
-| Hemmy | account | +0%, no liq @1.3m | -3%, no liq @5.6m | – | – | – | no |
-| Hemmy | account | +0%, no liq @1.9m | +0%, no liq @5.1m | – | – | – | no |
-| poop | account | +0%, no liq @1.3m | – | – | – | – | no |
+| Hemmy | account | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @15.9m | +0%, no liq @60.2m | – | no |
+| Hemmy | account | +0%, no liq @1.3m | -3%, no liq @5.6m | -3%, no liq @15.3m | -3%, no liq @60.7m | – | no |
+| Hemmy | account | +0%, no liq @1.9m | +0%, no liq @5.1m | +0%, no liq @15.9m | +0%, no liq @60.2m | – | no |
+| poop | account | +0%, no liq @1.3m | +0%, no liq @5.6m | +0%, no liq @15.3m | +0%, no liq @60.7m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 37 s | Hemmy | OG with account? | account | price not recorded |  |  |  |  |
-| 335 s | Hemmy | OG went 500k with account? | account | price not recorded |  |  |  |  |
+| 37 s | Hemmy | OG with account? | account | +0% | +0% | +0% | +0% | +5% (0 s) |
+| 335 s | Hemmy | OG went 500k with account? | account | -23% | -23% | -23% | -23% | +5% (0 s) |
 | 362 s | Hemmy | OG went 500k with account? | account | price not recorded |  |  |  |  |
 | 593 s | poop | fake account | account | price not recorded |  |  |  |  |
 
