@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 12:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-251 post(s), 294 matching launch(es).
+252 post(s), 294 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,12 +44,12 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
 | @elonmusk | 47 | 27 | 27 other | 3757: 3757 per-account limit |
-| @justinsuntron | 35 | 8 | 8 other | 1862: 1862 per-account limit |
+| @justinsuntron | 35 | 8 | 8 other | 1892: 1892 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 23 | 0 | – | – |
+| @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 32 | 32 other | 4309: 4309 per-account limit |
+| @toly | 48 | 32 | 32 other | 4339: 4339 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2205,6 +2205,11 @@ post_match flags (DexScreener, recording only):
 
 ## @justinsuntron 2027-01-01 08:30:43 UTC (post 2138915810945216809)
 > Post-quantum security roadmap from @HTX_Global. https://t.co/UaVmuld0a3
+
+No matching launch in the next 10 minutes.
+
+## @MustStopMurad 2027-01-01 13:01:00 UTC (post 2138983833462878455)
+> Ask yourself, which Memecoin community would you trust the most to persist forever? That community will outperform absolutely everything thi
 
 No matching launch in the next 10 minutes.
 
