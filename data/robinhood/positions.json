@@ -122,14 +122,22 @@
       "market_cap_usd": 33454.26351
     }
   },
-  "checked": {},
+  "checked": {
+    "0x268662ec5b898b0f30facb3d05ab183429c69a6bf26921d5b78bc54e1f54b54c": {
+      "at": "2027-01-01T22:22:17.215735+00:00",
+      "passed": false,
+      "failed": [
+        "Holders"
+      ]
+    }
+  },
   "sources": {
     "geckoterminal": {
       "calls": 2,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2027-01-01T22:11:38.962402+00:00",
+      "at": "2027-01-01T22:22:17.215735+00:00",
       "used_this_run": true
     },
     "dexscreener": {
@@ -137,28 +145,28 @@
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-29T02:00:08.926813+00:00",
-      "used_this_run": false
+      "at": "2027-01-01T22:22:17.215735+00:00",
+      "used_this_run": true
     },
     "goplus": {
       "calls": 1,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2026-12-28T15:41:34.487317+00:00",
-      "used_this_run": false
+      "at": "2027-01-01T22:22:17.215735+00:00",
+      "used_this_run": true
     },
     "rpc": {
-      "calls": 4,
+      "calls": 16,
       "errors": 0,
       "rate_limited": 0,
       "ok": true,
-      "at": "2027-01-01T22:11:38.962402+00:00",
+      "at": "2027-01-01T22:22:17.215735+00:00",
       "used_this_run": true
     }
   },
   "logged": {
-    "0xfca9d2bdca4d84341830b7d4ca7f6fb899ef23248ef8343f10dba188624caa96": "FAIL|Liquidity: $3,435 (need $10,000+ on Pons)"
+    "0x268662ec5b898b0f30facb3d05ab183429c69a6bf26921d5b78bc54e1f54b54c": "FAIL|Holders: unknown: couldn't read the token's whole history within 40 RPC calls"
   },
   "launchpad_tokens": {
     "0xa1d07be84428d97fe4ba1b1827f6916368f340de": {
@@ -212,7 +220,7 @@
     }
   },
   "graduations": {
-    "at": "2027-01-01T22:11:38.962402+00:00",
+    "at": "2027-01-01T22:22:17.215735+00:00",
     "hours": 24,
     "seen": {
       "0x211e89b908c1bbf46f1d340f5361a78900999797": "2027-01-01T21:47:02.977600+00:00"
@@ -220,7 +228,7 @@
     "tokens": [
       "0x211e89b908c1bbf46f1d340f5361a78900999797"
     ],
-    "scanned_to": 151386619,
+    "scanned_to": 151391985,
     "complete": true
   },
   "issues_to_close": [],
@@ -346,7 +354,7 @@
       0
     ],
     "2027-01-01 22:00": [
-      2,
+      3,
       0,
       0
     ]
