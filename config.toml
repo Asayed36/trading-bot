@@ -369,12 +369,16 @@ max_hold_minutes = 30
 enabled = true
 version = "l3"
 delay_seconds = 5
+# When both quotes of a sell find no route, it is asked again this long after the decision.
+retry_delays_seconds = [60, 300]
 timeout_seconds = 4
 max_requests_per_minute = 24
 # ESTIMATED Solana fees per transaction, kept apart from the quotes. Base fee: one signature.
 # Priority fee: an assumption (about $0.03 at $60 a SOL), not a measured number.
 base_fee_sol = 0.000005
 priority_fee_sol = 0.0005
+# The same cost shown once more for a busy network (the daily comparison only; also assumed).
+busy_priority_fee_sol = 0.002
 
 # ---------------------------------------------------------------------
 # EARLY STRATEGY: a second paper strategy that runs alongside the one above

@@ -127,8 +127,8 @@ class RecordTests(Base):
     def test_no_route_is_told_from_errors(self):
         self.go([sq.buy_trade(position())], answer(5_000_000), answer(5_000_000))
         cases = [(NO_ROUTE, "no route", "No routes found"),
-                 (Resp({"error": "Failed to get quotes"}, 400), "no route", "Failed to get quotes"),
                  (Resp({"error": "Too many"}, 429), "error", "rate limited (429)"),
+                 (Resp({"error": "Failed to get quotes"}, 400), "no route", "Failed to get quotes"),
                  (requests.Timeout("slow"), "error", "timeout"),
                  (requests.ConnectionError("x"), "error", "no answer: ConnectionError"),
                  (Resp(None, 502), "error", "HTTP 502"),
@@ -139,6 +139,81 @@ class RecordTests(Base):
             rows = self.go(self.sell((1.0, 2.0, "time exit")), cases[i][0], cases[i + 1][0])
             self.assertEqual([(r["status"], r["error"]) for r in rows[-2:]],
                              [c[1:] for c in cases[i:i + 2]])
+
+    def test_no_route_twice_is_asked_again_after_1_and_5_minutes(self):
+        self.go([sq.buy_trade(position())], answer(5_000_000), answer(4_900_000))
+        self.calls.clear()
+        rows = self.go(self.sell((1.0, 2.0, "stop loss")), NO_ROUTE, NO_ROUTE, NO_ROUTE,
+                       answer(90_000_000))[2:]
+        self.assertEqual([(r["delay_seconds"], r["actual_delay_seconds"], r["status"])
+                          for r in rows],
+                         [("0", "0.00", "no route"), ("5", "5.00", "no route"),
+                          ("60", "60.00", "no route"), ("300", "300.00", "ok")])
+        self.assertEqual(self.calls[-1][1]["params"]["amount"], "5000000")   # the buy's amount
+        self.assertEqual(rows[-1]["usd_amount"], "4.5000")
+        self.assertEqual(len({r["decided_utc"] for r in rows}), 1)
+
+    def test_nothing_else_is_asked_again(self):
+        self.go([sq.buy_trade(position())], NO_ROUTE, NO_ROUTE)      # a buy: no later quotes
+        self.go([sq.buy_trade(position("T2"))], answer(10), answer(10))
+        for pair in ((NO_ROUTE, answer(5)), (answer(5), NO_ROUTE), (NO_ROUTE, requests.Timeout()),
+                     (requests.Timeout(), requests.Timeout())):
+            self.go(self.sell((1.0, 2.0, "x"), token="T2"), *pair)      # exactly two each
+
+    # ---- a restart while it waits ----
+
+    def stopped_after(self, *answers):
+        """A sell whose bot stopped after these answers (its next wait never ends)."""
+        self.go([sq.buy_trade(position())], answer(1000), answer(1000))
+
+        class Stopped(BaseException):
+            pass
+
+        def sleep(seconds):
+            if len(self.answers) == 0:
+                raise Stopped()
+            self.t += seconds
+        self.q.sleep, self.answers = sleep, list(answers)
+        with self.assertRaises(Stopped):
+            self.q._quote(self.sell((1.0, 2.0, "stop loss"))[0], self.q.clock(), self.t)
+        again = sq.QuoteRecorder(self.d, C, lambda: SOL_USD, get=self.get)
+        again.recover()
+        again.recover()                                       # twice marks it once
+        return sq.read_rows(self.d)[2:]
+
+    def test_a_restart_while_waiting_is_unknown(self):
+        for answers, missing in (([NO_ROUTE], "5"), ([NO_ROUTE] * 2, "60"), ([NO_ROUTE] * 3, "300")):
+            with self.subTest(missing):
+                if os.path.exists(os.path.join(self.d, sq.FILE)):
+                    os.remove(os.path.join(self.d, sq.FILE))
+                rows = self.stopped_after(*answers)
+                self.assertEqual(len(rows), len(answers) + 1)
+                self.assertEqual((rows[-1]["status"], rows[-1]["delay_seconds"]),
+                                 ("unknown", missing))
+                self.assertIn("restarted while waiting", rows[-1]["error"])
+                self.assertEqual((rows[-1]["in_amount"], rows[-1]["usd_amount"]), ("", ""))
+                s = sq.summary(self.d)
+                self.assertEqual((len(s["unknown"]), s["sold_late"], s["never_sold"], s["all"]),
+                                 (1, [], [], {}))
+
+    def test_a_restart_after_a_late_sale_or_a_finished_sell_marks_nothing(self):
+        rows = self.stopped_after(NO_ROUTE, NO_ROUTE, answer(1_000_000))      # sold at 1 minute
+        self.assertEqual([r["status"] for r in rows], ["no route", "no route", "ok"])
+        self.assertEqual(len(sq.summary(self.d)["sold_late"]), 1)
+
+    def test_the_bot_marks_them_when_it_starts(self):
+        folder = os.path.join(self.d, "main-1min", "liquid", "l3")
+        self.stopped_after(NO_ROUTE, NO_ROUTE)
+        os.makedirs(folder)
+        with open(os.path.join(self.d, sq.FILE)) as fh:
+            lines = fh.read().splitlines(keepends=True)
+        with open(os.path.join(folder, sq.FILE), "w") as fh:
+            fh.write("".join(lines[:-1]))                      # as the stopped bot left it
+        m1.make_quotes(REAL, self.d)
+        self.assertEqual(sq.read_rows(folder)[-1]["status"], "unknown")
+        with mock.patch.object(sq, "read_rows", side_effect=RuntimeError("broken")), \
+                self.assertLogs("main_1min", "ERROR"):
+            self.assertEqual(m1.make_quotes(REAL, self.d)[0], "l3")          # never stops it
 
     def test_without_a_buy_quote_or_a_sol_price_nothing_is_asked(self):
         rows = self.go(self.sell((1.0, 2.0, "time exit")))
@@ -242,7 +317,7 @@ class NeverInTheWayTests(unittest.TestCase):
 
 class ComparisonTests(Base):
     def line(self, pnl=None):
-        return sq.comparison_line(self.d, "l3", 4.5, pnl or {})[0]
+        return sq.comparison_line(self.d, "l3", 4.5, pnl or {}, C)[0]
 
     def trade(self, token, buy, sells, *answers):
         self.go([sq.buy_trade(position(token))], *buy)
@@ -255,10 +330,13 @@ class ComparisonTests(Base):
         text = self.line({"Tok1": 0.55, "Other": 99})
         self.assertIn("1 trade(s) with complete quotes; average round-trip cost 5.0% quoted", text)
         # + 2 transactions of 0.000505 SOL at $50: $0.0505 of $11
-        self.assertIn("5.5% with estimated network and priority fees, against 4.5% assumed", text)
+        # busy: 2 x 0.002005 SOL = $0.2005
+        self.assertIn("5.5% with network fees (0.0005 SOL priority fee per transaction), 6.8% in "
+                      "a busy case (0.002 SOL), against 4.5% assumed", text)
         self.assertIn("quoted 5 s later +5.0 points (1 trade(s))", text)
-        self.assertIn("$+0.45 quoted, $+0.40 with the fees, $+0.55 on paper", text)
-        self.assertIn("could not be sold (no route): 0; 0 quote(s) failed. Under 30", text)
+        self.assertIn("$+0.45 quoted, $+0.40 with network fees, $+0.55 on paper", text)
+        self.assertIn("no route at first: sold late 0, never sold within 5 min 0, unknown 0; "
+                      "0 quote(s) failed. Under 30", text)
 
     def test_a_partial_sell_counts_only_when_the_whole_position_is_quoted(self):
         self.trade("Tok2", [answer(1000), answer(1000)], [(0.5, 3.0, "take profit")],
@@ -270,16 +348,58 @@ class ComparisonTests(Base):
                       self.line())
         self.assertIn("$+2.50 quoted", self.line())
 
-    def test_a_token_is_unsellable_only_when_both_quotes_find_no_route(self):
-        two = [answer(1000), answer(1000)]
-        self.trade("TokBAD", two, [(1.0, 2.0, "stop loss")], NO_ROUTE, NO_ROUTE)
-        self.trade("TokNOW", two, [(1.0, 2.0, "stop loss")], NO_ROUTE, answer(190_000_000))
-        self.trade("TokERR", two, [(1.0, 2.0, "stop loss")], requests.Timeout(), requests.Timeout())
-        text = self.line()
-        self.assertIn("could not be sold (no route): 1 (BAD), not in the result above: up to $10 "
-                      "more would be lost", text)
-        self.assertIn("0 trade(s) with complete quotes", text)
+    def test_late_and_never_sold_count_in_a_result_of_their_own(self):
+        two, end = [answer(1000), answer(1000)], [(1.0, 2.0, "stop loss")]
+        self.trade("TokGOOD", two, end, answer(190_000_000), answer(190_000_000))    # -$0.50
+        self.trade("TokLATE", two, end, NO_ROUTE, NO_ROUTE, answer(120_000_000),
+                   answer(100_000_000))                             # its first route: -$4.00
+        self.trade("TokBACK", two, end, NO_ROUTE, answer(180_000_000))        # after 5 s: -$1.00
+        self.trade("TokBAD", two, end, *[NO_ROUTE] * 4)                       # -$10.00
+        self.trade("TokERR", two, end, requests.Timeout(), requests.Timeout())
+        text = self.line({"TokGOOD": -.45, "TokLATE": -.45, "TokBACK": -.45, "TokBAD": -.45,
+                          "TokERR": -.45})
+        self.assertIn("1 trade(s) with complete quotes", text)
+        # fees: $0.02525 a transaction; the token never sold paid only for its buy
+        self.assertIn("result on those trades: $-0.50 quoted, $-0.55 with network fees, "
+                      "$-0.45 on paper", text)
+        self.assertIn("result including late and never-sold tokens (4 trade(s), a late sale at its "
+                      "late quote, never sold as a full loss): $-15.50 quoted, $-15.68 with "
+                      "network fees, $-1.80 on paper", text)
+        self.assertIn("sold late 2 (ATE, ACK), never sold within 5 min 1 (BAD), unknown 0", text)
         self.assertIn("2 quote(s) failed", text)
+
+    def test_only_the_unsold_share_is_a_loss(self):
+        self.trade("TokHALF", [answer(1000), answer(1000)], [(0.5, 3.0, "take profit")],
+                   answer(140_000_000), answer(140_000_000))                          # +$7
+        self.go(self.sell((0.5, 2.5, "trailing stop"), token="TokHALF"), *[NO_ROUTE] * 4)
+        text = self.line()
+        self.assertIn("0 trade(s) with complete quotes; result including late and never-sold "
+                      "tokens (1 trade(s)", text)
+        self.assertIn("full loss): $-3.00 quoted", text)
+
+    def test_an_error_while_asking_again_is_unknown_not_a_loss(self):
+        self.trade("TokUNK", [answer(1000), answer(1000)], [(1.0, 2.0, "stop loss")],
+                   NO_ROUTE, NO_ROUTE, NO_ROUTE, requests.Timeout())
+        text = self.line()
+        self.assertIn("sold late 0, never sold within 5 min 0, unknown 1 (UNK) (a restart or an "
+                      "error while asking again; in neither result)", text)
+        self.assertNotIn("result including", text)
+
+    def test_rows_written_by_the_first_version_still_count(self):
+        """quotes.csv as #672 wrote it: the same columns, two rows a decision, no later quotes."""
+        with open(os.path.join(HERE, "tests", "quotes_2027_01_01.csv")) as fh:
+            old = fh.read()
+        self.assertEqual(old.splitlines()[0].split(","), sq.COLUMNS)
+        with open(os.path.join(self.d, sq.FILE), "w") as fh:
+            fh.write(old)
+        s = sq.summary(self.d, 0.002)
+        self.assertEqual((list(s["complete"]), s["unknown"]), (["OldGOOD"], [("OldBAD", "BAD")]))
+        self.q.recover()
+        rows = sq.read_rows(self.d)
+        self.assertEqual((len(rows), rows[-1]["token_address"], rows[-1]["status"]),
+                         (9, "OldBAD", "unknown"))
+        with open(os.path.join(self.d, sq.FILE)) as fh:
+            self.assertTrue(fh.read().startswith(old))              # the old rows untouched
 
     def test_a_sale_for_almost_nothing_is_listed_apart(self):
         self.trade("TokDRY", [answer(1000), answer(1000)], [(1.0, 2.0, "time exit")],
