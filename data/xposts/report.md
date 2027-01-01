@@ -1,20 +1,19 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2026-12-31 23:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 00:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-266 post(s), 340 matching launch(es).
+245 post(s), 284 matching launch(es).
 
 ## Ticker mentions
 
 Recording only (screener/xmentions.py), the last 7 days. Cashtags, Solana and EVM addresses in the saved posts (at most 5 a post), each looked up once on DexScreener (only a pair that is traded; "no traded pair" when none is), $BTC, $ETH and $SOL from the Binance minute log. Changes are from the price at the first check (not the post's own time); BTC is over the same real times, from the once-a-minute price log. "large": BTC, ETH, SOL, BNB, XRP, DOGE or above $5 billion. A handful of mentions says nothing yet; a mention is not a cause.
 
-15 mention(s) in 13 post(s): 8 identified, 7 no traded pair.
+13 mention(s) in 11 post(s): 7 identified, 6 no traded pair.
 
 | Account | Coins | Mentions | 5m coin avg / median (n) | 5m BTC avg / median | 15m coin avg / median (n) | 15m BTC avg / median | 60m coin avg / median (n) | 60m BTC avg / median |
 |---|---|---|---|---|---|---|---|---|
 | @blknoiz06 | large | 2 | +0.04% / +0.04% (2) | +0.04% / +0.04% | +0.02% / +0.02% (2) | +0.02% / +0.02% | +0.07% / +0.07% (2) | +0.07% / +0.07% |
 | @blknoiz06 | small | 4 | -0.04% / -0.03% (4) | +0.01% / +0.00% | -0.06% / -0.04% (4) | +0.07% / +0.09% | -0.03% / -0.07% (4) | -0.17% / +0.03% |
-| @justinsuntron | small | 1 | +0.00% / +0.00% (1) | -0.31% / -0.31% | +0.00% / +0.00% (1) | -0.33% / -0.33% | +0.00% / +0.00% (1) | +0.04% / +0.04% |
 | @saylor | small | 1 | +0.00% / +0.00% (1) | +0.06% / +0.06% | +0.05% / +0.05% (1) | -0.01% / -0.01% | +0.48% / +0.48% (1) | +0.57% / +0.57% |
 
 Latest mentions (newest first; candidates = different tokens with that symbol in DexScreener's search answer, so more than 1 means the ticker is ambiguous):
@@ -34,8 +33,6 @@ Latest mentions (newest first; candidates = different tokens with that symbol in
 | 2026-12-28 13:03 | @saylor | $MSTR | MSTR (robinhood) | 12 | no | 0.8 min | +0.3% | +0.0% | +0.0% | +0.5% | +0.2% |
 | 2026-12-28 04:54 | @blknoiz06 | $BTC | BTC (binance) | 1 | yes | 1.5 min | -0.4% | -0.1% | -0.1% | +0.0% | +1.8% |
 | 2026-12-27 18:03 | @blknoiz06 | $ANT | ANT (solana) | 8 | no | 0.2 min | +0.0% | +0.0% | -0.0% | +0.0% | -1.7% |
-| 2026-12-24 22:05 | @justinsuntron | $TRON | no traded pair | 5 | – | – | – | – | – | – | – |
-| 2026-12-24 06:45 | @justinsuntron | $TRON | TRON (solana) | 3 | no | 0.7 min | – | +0.0% | +0.0% | +0.0% | +0.0% |
 
 ## Posts seen late
 
@@ -43,373 +40,19 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 16 | 0 | – | – |
-| @blknoiz06 | 32 | 3 | 3 other | 630: 629 per-account limit, 1 X error or pause |
-| @cz_binance | 9 | 0 | – | – |
-| @elonmusk | 48 | 29 | 29 other | 4228: 4228 per-account limit |
-| @justinsuntron | 35 | 5 | 5 other | 2122: 2121 per-account limit, 1 X error or pause |
+| @a1lon9 | 15 | 0 | – | – |
+| @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
+| @cz_binance | 7 | 0 | – | – |
+| @elonmusk | 45 | 27 | 27 other | 3757: 3757 per-account limit |
+| @justinsuntron | 32 | 8 | 8 other | 1741: 1741 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 26 | 0 | – | – |
-| @pumpfun | 20 | 0 | – | – |
-| @saylor | 19 | 0 | – | – |
-| @toly | 47 | 27 | 27 other | 4088: 4088 per-account limit |
-| @vitalikbuterin | 14 | 0 | – | 233: 233 per-account limit |
+| @muststopmurad | 23 | 0 | – | – |
+| @pumpfun | 18 | 0 | – | – |
+| @saylor | 18 | 0 | – | – |
+| @toly | 47 | 32 | 32 other | 4100: 4100 per-account limit |
+| @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
-
-## @toly 2026-12-24 02:41:35 UTC (post 2135928848390967439)
-> Gell-Mann amnesia but for agents. AI really good at really complex things that you kind of understand, and really bad at things that are sim
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-12-24 03:01:06 UTC (post 2135933759795122352)
-> Grok @Bot rocks https://t.co/sk0u0O4XKQ
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| GROK | grok | +0%, no liq @1.4m | -17%, no liq @6.0m | -17%, no liq @15.8m | -17%, no liq @60.5m | – | no |
-| gbr | grok, rocks | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.4m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 78 s | GROK | GROK BOT | grok | price not recorded |  |  |  |  |
-| 215 s | gbr | Grok Bot Rocks | grok, rocks | price not recorded |  |  |  |  |
-
-## @blknoiz06 2026-12-24 03:28:20 UTC (post 2135940611605745758)
-> https://t.co/MvZAPaFpfg
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-12-24 06:44:14 UTC (post 2135989913019654259)
-> 每天坚持持续买入，从未卖出，坚决 https://t.co/Pj43ABCrHv
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-12-24 06:45:30 UTC (post 2135990231161884717)
-> $TRON is now on @Poloniex #Xstocks https://t.co/qy61bq2gel
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-12-24 07:34:40 UTC (post 2136002606157955165)
-> I’d be disappointed if solar didn’t begin volume production within 12 months https://t.co/JyoMZoTJrB
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-12-24 07:48:44 UTC (post 2136006143042564480)
-> TRON重磅登录P网交易所！ https://t.co/PmHrflPI6r
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-12-24 07:50:38 UTC (post 2136006621939810703)
-> Give Grok @Bot your hardest jobs https://t.co/Qmwqzyr8Hx
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| GROKBOT | grok, hardest, jobs | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.5m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 53 s | GROKBOT | Grok Bot Hardest Jobs | grok, hardest, jobs | price not recorded |  |  |  |  |
-
-## @VitalikButerin 2026-12-24 08:03:54 UTC (post 2136009962375778433)
-> Remember 2013 when we considered ZKPs moon math?
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| $MFRG | moon | +0%, no liq @1.9m | +0%, no liq @5.2m | +0%, no liq @15.0m | +0%, no liq @60.9m | – | no |
-| $MOONCAT | moon | +0%, no liq @1.7m | +0%, no liq @6.1m | +0%, no liq @15.9m | +0%, no liq @60.7m | – | no |
-| $MOONCAT | moon | +0%, no liq @1.1m | +0%, no liq @5.4m | +0%, no liq @15.3m | +0%, no liq @60.0m | – | no |
-| $MOONCAT | moon | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @61.0m | – | no |
-| DIWATA | moon | +0%, no liq @1.9m | +0%, no liq @5.1m | +0%, no liq @16.7m | +0%, no liq @60.8m | – | no |
-| $MOONCAT | moon | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.9m | +0%, no liq @60.0m | – | no |
-| $MOONCAT | moon | +0%, no liq @1.6m | -86%, no liq @6.0m | -86%, no liq @15.3m | -86%, no liq @60.6m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 182 s | $MFRG | 🐸 Moon Frog | moon | price not recorded |  |  |  |  |
-| 259 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
-| 298 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
-| 306 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
-| 316 s | DIWATA | Moon Diwata | moon | price not recorded |  |  |  |  |
-| 429 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
-| 462 s | $MOONCAT | MOON CAT | moon | price not recorded |  |  |  |  |
-
-## @justinsuntron 2026-12-24 09:58:20 UTC (post 2136038759250739228)
-> +1M accounts in a week. https://t.co/hU2wQRzZTD
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-12-24 10:10:40 UTC (post 2136041864457540042)
-> 火币也即将上线波场链上RWA！🫡 https://t.co/vQp9kl0DlY
-
-No matching launch in the next 10 minutes.
-
-## @cz_binance 2026-12-24 10:49:58 UTC (post 2136051751610646696)
-> Bitcoin https://t.co/eBb7MBHP9H
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| BITCOIN | bitcoin | missed | missed | missed | missed | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 426 s | BITCOIN | Bitcoin | bitcoin | price not recorded |  |  |  |  |
-
-## @justinsuntron 2026-12-24 10:52:46 UTC (post 2136052457310691806)
-> 给腾讯大模型一次机会！ https://t.co/s8Y6oJeAzI
-
-No matching launch in the next 10 minutes.
-
-## @justinsuntron 2026-12-24 12:30:02 UTC (post 2136076935298224508)
-> BitTorrent Neo on Windows. https://t.co/AXp8nkgTvF
-
-No matching launch in the next 10 minutes.
-
-## @MustStopMurad 2026-12-24 12:54:16 UTC (post 2136083032075305436)
-> Holding the right Crypto assets over the next several years will be the deciding factor between you escaping or being forever stuck in the p
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| RIGHT | right | +0%, no liq @2.0m | -20%, no liq @5.2m | -38%, no liq @15.1m | -44%, no liq @60.1m | – | no |
-| RIGHT | right | +0%, no liq @1.6m | -3%, no liq @6.0m | -4%, no liq @15.8m | -4%, no liq @60.9m | – | no |
-| RIGHT | right | +0%, no liq @1.4m | -4%, no liq @5.8m | +18%, no liq @15.6m | -9%, no liq @60.7m | – | no |
-| RWA | assets | +0%, no liq @2.1m | -20%, no liq @5.4m | -35%, no liq @15.2m | -35%, no liq @60.2m | – | no |
-| RWA | assets | +0%, no liq @2.0m | +22%, no liq @5.3m | +6%, no liq @15.1m | +6%, no liq @60.1m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 51 s | RIGHT | The Right Coin | right | price not recorded |  |  |  |  |
-| 72 s | RIGHT | The Right Coin | right | price not recorded |  |  |  |  |
-| 85 s | RIGHT | The Right Coin | right | price not recorded |  |  |  |  |
-| 307 s | RWA | Real World Assets | assets | price not recorded |  |  |  |  |
-| 313 s | RWA | Real World Assets | assets | price not recorded |  |  |  |  |
-
-## @saylor 2026-12-24 13:57:53 UTC (post 2136099041830445493)
-> My prediction for 2140: The last bitcoin has been mined. The next block comes anyway. The network remains unscathed, more secure than ever, 
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| GETPAID | getting | +0%, no liq @1.4m | +0%, no liq @5.9m | +0%, no liq @15.9m | +0%, no liq @60.0m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 349 s | GETPAID | You guys are getting paid? | getting | price not recorded |  |  |  |  |
-
-## @cz_binance 2026-12-24 14:24:06 UTC (post 2136105640640856334)
-> Merry Christmas🌲
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| CA | christmas | +0%, no liq @1.1m | +3%, no liq @5.5m | -58%, no liq @15.4m | -57%, no liq @60.4m | – | no |
-| TREE | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.2m | – | no |
-| DogMas | christmas | +0%, no liq @1.1m | +12%, no liq @5.5m | +12%, no liq @15.3m | +12%, no liq @60.4m | – | no |
-| CHRIST31 | christmas | +0%, no liq @2.0m | +0%, no liq @5.3m | +0%, no liq @15.1m | +0%, no liq @60.2m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 330 s | CA | Christmas Asset | christmas | price not recorded |  |  |  |  |
-| 407 s | TREE | Christmas tree | christmas | price not recorded |  |  |  |  |
-| 465 s | DogMas | Christmas Dog | christmas | price not recorded |  |  |  |  |
-| 541 s | CHRIST31 | Christmas Beer Water | christmas | price not recorded |  |  |  |  |
-
-## @MustStopMurad 2026-12-24 17:09:52 UTC (post 2136147355959464306)
-> Top-tier Memecoins will outperform Utility coins, Revenue coins and even SoV coins. Just watch.
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| TOPTIER | tier | missed | missed | missed | missed | – | no |
-| S | tier | +0%, no liq @1.8m | -2%, no liq @5.0m | -4%, no liq @15.9m | -4%, no liq @60.9m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 53 s | TOPTIER | Top-tier Coin | tier | price not recorded |  |  |  |  |
-| 65 s | S | S TIER COIN | tier | price not recorded |  |  |  |  |
-
-## @toly 2026-12-24 17:34:01 UTC (post 2136153435418562829)
-> I have grok connected to this. So you can talk to an AI that is about as smart as me to get the real world experience. https://t.co/1T3jSndR
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-12-24 18:04:49 UTC (post 2136161186618180081)
-> $36 buckarooos! https://t.co/P3jR11twu8
-
-No matching launch in the next 10 minutes.
-
-## @Pumpfun 2026-12-24 20:24:00 UTC (post 2136196212592435531)
-> THE WINNERS OF THE $1,000,000 CHRISTMAS COMP ARE IN 🎄🏆 https://t.co/Z6HNdJvFSU
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| CHRISTMAS | christmas, comp | missed | +0%, no liq @5.3m | -13%, no liq @15.2m | -13%, no liq @60.3m | – | no |
-| WINNERS | winners | missed | missed | +0%, no liq @15.2m | +0%, no liq @60.3m | – | no |
-| WINNERS | winners | missed | missed | missed | missed | – | no |
-| COMP | christmas, comp | missed | +0%, no liq @5.3m | +0%, no liq @15.2m | +0%, no liq @60.3m | – | no |
-| XCOMP | christmas, comp | +0%, no liq @2.5m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.8m | – | no |
-| XMASCOMP | christmas, comp | +0%, no liq @2.2m | +0%, no liq @5.5m | +0%, no liq @15.4m | +0%, no liq @60.5m | – | no |
-| PEPEMAS | christmas | +0%, no liq @1.9m | +62%, liq $9,994 @5.2m | +165%, liq $13,084 @15.1m | -94%, liq $1,148 @60.1m | $14,730 | no |
-| christcam | christmas | +0%, no liq @1.4m | +0%, no liq @5.8m | +0%, no liq @15.7m | +0%, no liq @60.8m | – | no |
-| Miracle | christmas | +0%, no liq @1.0m | +3%, no liq @5.5m | +3%, no liq @15.3m | +3%, no liq @60.4m | – | no |
-| PEPEMAS | christmas | +0%, no liq @2.4m | -64%, no liq @5.7m | -64%, no liq @15.5m | -64%, no liq @60.6m | – | no |
-| PEPEMAS | christmas | +0%, no liq @2.2m | -64%, no liq @5.5m | -64%, no liq @15.4m | -64%, no liq @60.5m | – | no |
-| PEPEMAS | christmas | +0%, no liq @2.0m | -64%, no liq @5.4m | -64%, no liq @15.2m | -64%, no liq @60.3m | – | no |
-| PEPEMAS | christmas | +0%, no liq @1.4m | -64%, no liq @5.7m | -64%, no liq @15.6m | -64%, no liq @60.6m | – | no |
-| XRUN | christmas | +0%, no liq @1.7m | -2%, no liq @6.1m | -2%, no liq @15.9m | -2%, no liq @61.0m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 5 s | CHRISTMAS | CHRISTMAS COMP | christmas, comp | price not recorded |  |  |  |  |
-| 5 s | WINNERS | WINNERS | winners | price not recorded |  |  |  |  |
-| 5 s | WINNERS | THE WINNERS | winners | price not recorded |  |  |  |  |
-| 5 s | COMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
-| 42 s | XCOMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
-| 59 s | XMASCOMP | Christmas Comp | christmas, comp | price not recorded |  |  |  |  |
-| 80 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
-| 108 s | christcam | red cross christmas campers | christmas | price not recorded |  |  |  |  |
-| 198 s | Miracle | Christmas Miracle | christmas | +26% | +26% | +26% | +26% | +26% (27 s) |
-| 249 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
-| 258 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
-| 269 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
-| 377 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
-| 422 s | XRUN | Christmas Runner | christmas | price not recorded |  |  |  |  |
-
-## @Pumpfun 2026-12-24 20:24:02 UTC (post 2136196222851428663)
-> Congratulations to the winners! 🥇 @sernimazaki 🥈 @Cupseyy 🥉 @waiter1x 🏅 @Aurelius0121 🏅 @666xgems 🏅 @ilyunow 🏅 Bishop_eth 🏅 @Euris_x 🏅 @Port
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 3 s | WINNERS | WINNERS | winners | price not recorded |  |  |  |  |
-| 3 s | WINNERS | THE WINNERS | winners | price not recorded |  |  |  |  |
-
-## @MustStopMurad 2026-12-24 20:26:10 UTC (post 2136196758258540749)
-> Just you wait. https://t.co/akd63uiRGw https://t.co/AT2Fw2w2XN
-
-No matching launch in the next 10 minutes.
-
-## @a1lon9 2026-12-24 20:26:15 UTC (post 2136196778026545584)
-> congrats to all 30 winners of the $1M Christmas Comp! my favorite part of the competition is that most of the winners don’t have big CT acco
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| CLAV | christmas | +0%, no liq @1.1m | +0%, no liq @5.5m | +0%, no liq @15.3m | +0%, no liq @60.4m | – | no |
-| XMASNYAN | christmas | +0%, no liq @1.0m | -7%, no liq @5.4m | -7%, no liq @15.2m | -7%, no liq @60.3m | – | no |
-| BEAR | bear | +0%, no liq @1.0m | -100%, no liq @5.4m | -100%, no liq @15.2m | -100%, no liq @60.3m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 63 s | Miracle | Christmas Miracle | christmas | +26% | +26% | +26% | +26% | +26% (27 s) |
-| 114 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
-| 123 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
-| 134 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
-| 242 s | PEPEMAS | Pepe's Christmas | christmas | price not recorded |  |  |  |  |
-| 287 s | XRUN | Christmas Runner | christmas | price not recorded |  |  |  |  |
-| 517 s | CLAV | christmas clav | christmas | price not recorded |  |  |  |  |
-| 525 s | XMASNYAN | Christmas Nyan Cat | christmas | price not recorded |  |  |  |  |
-| 592 s | BEAR | Based Bear | bear | price not recorded |  |  |  |  |
-
-## @elonmusk 2026-12-24 21:07:10 UTC (post 2136207078473781292)
-> Just tap where you want you car to go! https://t.co/O6RTLy3KI3
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 14 s | tap | tap | tap | price not recorded |  |  |  |  |
-
-## @elonmusk 2026-12-24 21:22:44 UTC (post 2136210994770927956)
-> Welcome to the future! https://t.co/MCL4r3vDQp
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 62 s | FUTURE | The Future | future | price not recorded |  |  |  |  |
-| 158 s | FUTURE | The Future | future | price not recorded |  |  |  |  |
-| 174 s | FUTURE | The Future | future | price not recorded |  |  |  |  |
-| 175 s | FUTURE | The Future | future | price not recorded |  |  |  |  |
-| 246 s | FUTURE | The Future | future | price not recorded |  |  |  |  |
-| 280 s | Tesla | The Future Tesla | future | price not recorded |  |  |  |  |
-| 332 s | FUTURE | The Future | future | price not recorded |  |  |  |  |
-
-## @toly 2026-12-24 21:23:35 UTC (post 2136211209674522901)
-> $100 bucks! It’s gonna cover percolator claude tokens at this rate https://t.co/P3jR11twu8
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| PERCOLATOR | percolator | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.1m | +0%, no liq @60.9m | – | no |
-| Claude AI | claude | +0%, no liq @1.2m | -60%, no liq @5.5m | -61%, no liq @15.4m | -60%, no liq @60.4m | $11,165 | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 2 s | PERCOLATOR | percolator | percolator | price not recorded |  |  |  |  |
-| 173 s | Claude AI | Claude / Official | claude | price not recorded |  |  |  |  |
-
-## @elonmusk 2026-12-24 21:45:08 UTC (post 2136216629285683400)
-> Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026 https://t.co/mgzFM2GbwP
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 5 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-| 7 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-| 11 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-| 13 s | COAL | COAL COIN | coal | price not recorded |  |  |  |  |
-| 18 s | Coal | Coalcoin | coal | price not recorded |  |  |  |  |
-| 37 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-| 67 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-| 101 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-| 119 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-| 129 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-| 184 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-| 200 s | SOLAR | SOLAR | solar | price not recorded |  |  |  |  |
-| 201 s | SOLAR | Solar Coin | solar | price not recorded |  |  |  |  |
-
-## @justinsuntron 2026-12-24 22:05:52 UTC (post 2136221848396542174)
-> $TRON 来了！ https://t.co/rfcHa6NieW
-
-No matching launch in the next 10 minutes.
-
-## @elonmusk 2026-12-24 22:08:59 UTC (post 2136222634945790377)
-> We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 31 s | CCR | Christmas Competition Runner | christmas | price not recorded |  |  |  |  |
-| 571 s | CHRISTMAS | MERRY CHRISTMAS | christmas | price not recorded |  |  |  |  |
-
-## @elonmusk 2026-12-24 22:10:12 UTC (post 2136222939192193417)
-> China is making a lot of smart moves
-
-No matching launch in the next 10 minutes.
-
-## @toly 2026-12-24 22:57:12 UTC (post 2136234766173401543)
-> Opus 5.6 might actually work https://t.co/FphuLwHs1L
-
-post_match flags (DexScreener, recording only):
-
-| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
-|---|---|---|---|---|---|---|---|
-| OPUS | opus | +0%, no liq @1.5m | -3%, no liq @5.9m | -3%, no liq @15.8m | -3%, no liq @60.6m | – | no |
-
-| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
-|---|---|---|---|---|---|---|---|---|
-| 3 s | OPUS | Opus | opus | price not recorded |  |  |  |  |
 
 ## @elonmusk 2026-12-25 00:02:18 UTC (post 2136251151515300060)
 > Defeated 1st boss in PoE2 by punching him in the butt 🤣 https://t.co/ukdPBNpjPW
@@ -2314,6 +1957,11 @@ No matching launch in the next 10 minutes.
 
 No matching launch in the next 10 minutes.
 
+## @justinsuntron 2026-12-31 10:46:55 UTC (post 2138587699913380016)
+> PT-sUSDD/USDT is live on @Morpho with @gauntlet_xyz. https://t.co/CY2Eu6SC2E
+
+No matching launch in the next 10 minutes.
+
 ## @cz_binance 2026-12-31 11:54:57 UTC (post 2138604822605762664)
 > Happy New Year! https://t.co/YHZ6gwj0Le
 
@@ -2343,6 +1991,16 @@ No matching launch in the next 10 minutes.
 
 ## @saylor 2026-12-31 15:07:25 UTC (post 2138653257073336432)
 > What if every day were payday? $STRC https://t.co/5npUAkhWx6
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-31 15:35:44 UTC (post 2138660385679159452)
+> https://t.co/XgqACTpcXy
+
+No matching launch in the next 10 minutes.
+
+## @justinsuntron 2026-12-31 15:46:14 UTC (post 2138663024864960964)
+> https://t.co/EVrTcYoEgP
 
 No matching launch in the next 10 minutes.
 
@@ -2389,6 +2047,19 @@ post_match flags (DexScreener, recording only):
 
 No matching launch in the next 10 minutes.
 
+## @toly 2026-12-31 18:42:25 UTC (post 2138707361984561659)
+> Dems are plagued by hawkish public language and dovish actual policy makers. Biden didn’t do this despite all his incredibly hawkish rhetori
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 363 s | DONOTBUY | Technical test - do not buy | test | price not recorded |  |  |  |  |
+| 382 s | DONOTBUY | Technical test - do not buy | test | price not recorded |  |  |  |  |
+| 394 s | DONOTBUY | Technical test - do not buy | test | price not recorded |  |  |  |  |
+| 416 s | TEST | Test Token | test | price not recorded |  |  |  |  |
+| 416 s | TEST | Test Token | test | price not recorded |  |  |  |  |
+| 416 s | TEST | Test Token | test | price not recorded |  |  |  |  |
+| 538 s | DONOTBUY | Technical test - do not buy | test | price not recorded |  |  |  |  |
+
 ## @a1lon9 2026-12-31 18:45:46 UTC (post 2138708207497290022)
 > A year ago, Pumpfun was a launchpad trying to build a mobile app &amp; Terminal. Now, we're ending 2026 as one of the biggest venues to trad
 
@@ -2404,8 +2075,18 @@ No matching launch in the next 10 minutes.
 
 No matching launch in the next 10 minutes.
 
+## @toly 2026-12-31 20:29:09 UTC (post 2138734224496792057)
+> I have combined this in my secret laboratorié with kimi 3.1 and deepseek https://t.co/4Xr6JxGxso
+
+No matching launch in the next 10 minutes.
+
 ## @blknoiz06 2026-12-31 20:59:33 UTC (post 2138741876245307529)
 > $SPCX longs are free https://t.co/oGw6XUWh4F
+
+No matching launch in the next 10 minutes.
+
+## @toly 2026-12-31 21:25:50 UTC (post 2138748489547014604)
+> I am bullish alignment because my p(doom) is zero. It’s just good product. I want the model to predict what I want at my best. https://t.co/
 
 No matching launch in the next 10 minutes.
 
@@ -2424,4 +2105,51 @@ No matching launch in the next 10 minutes.
 > SPX6900 is the endgame of the entire Crypto industry. Visionaries understand this already. The whole world will understand this soon enough.
 
 No matching launch in the next 10 minutes.
+
+## @elonmusk 2026-12-31 23:07:14 UTC (post 2138774005779755413)
+> Grok 5 only started training on Dec 12
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 411 s | GROK | Grok 5 | grok | +29% | -58% | -63% | -63% | +292% (185 s) |
+
+## @toly 2026-12-31 23:13:44 UTC (post 2138775644653982137)
+> Happy New Year! AI is not moving fast enough. There is still a billion people on the planet living on less than 2 dollars a day. There is st
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 129 s | BALLS | Live Until Balls Drop | live | -18% | -14% | -17% | -15% | +2% (8 s) |
+
+## @toly 2026-12-31 23:15:29 UTC (post 2138776081700462809)
+> 🫳🎤 https://t.co/H6vIMbZO38
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2027-01-01 00:13:22 UTC (post 2138790650787061889)
+> An important benchmark https://t.co/Bmmfo9dfS0
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| Benchmark | benchmark | +0%, no liq @1.8m | -67%, no liq @5.0m | -67%, no liq @15.6m | – | – | no |
+| IMPORTANTK | important | missed | missed | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 98 s | Benchmark | Elon Benchmark | benchmark | price not recorded |  |  |  |  |
+| 145 s | IMPORTANTK | Important Know | important | price not recorded |  |  |  |  |
+
+## @elonmusk 2027-01-01 00:16:56 UTC (post 2138791546082505005)
+> This has banger game potential. We will keep working on it, make it multiplayer and all the NPCs will be like talking to real people! There 
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 158 s | SF | ELONS GAME WONT CLAIM | game | price not recorded |  |  |  |  |
+| 158 s | SF | ELONS GAME WONT CLAIM | game | price not recorded |  |  |  |  |
+| 159 s | SF | ELONS GAME WONT CLAIM | game | price not recorded |  |  |  |  |
+| 159 s | SF | ELONS GAME WONT CLAIM | game | price not recorded |  |  |  |  |
+| 167 s | GAME | Game Coin | game | price not recorded |  |  |  |  |
+| 224 s | SF | elons FIRST GAME HELLO | game | price not recorded |  |  |  |  |
+| 224 s | SF | elons FIRST GAME HELLO | game | price not recorded |  |  |  |  |
 
