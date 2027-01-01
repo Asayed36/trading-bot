@@ -166,7 +166,7 @@ def main():
                     extra += quote_comparison(
                         path, v["name"],
                         cfg["liquid"]["buy_slippage_pct"] + cfg["liquid"]["round_trip_cost_pct"],
-                        paper_pnl_by_token(path), cfg["paper_trading"]["buy_amount_usd"])
+                        paper_pnl_by_token(path), sq)
     if cfg.get("news", {}).get("enabled"):
         strategies.append(("news", os.path.join(folder, "news"),
                            cfg["news"]["paper_trading"]["round_trip_cost_pct"]))

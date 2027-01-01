@@ -646,8 +646,9 @@ def make_quotes(cfg, data_folder):
         if price is None and PaperTrader.backdrop:
             price = (PaperTrader.backdrop() or {}).get("sol_price_usd")
         return price
-    return version["name"], QuoteRecorder(os.path.join(data_folder, version["folder"]), c,
-                                          sol_price)
+    recorder = QuoteRecorder(os.path.join(data_folder, version["folder"]), c, sol_price)
+    recorder.recover()                     # sales that a restart left waiting: "unknown"
+    return version["name"], recorder
 
 
 def main(argv=None):

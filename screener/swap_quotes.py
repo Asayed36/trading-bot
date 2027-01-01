@@ -21,9 +21,14 @@ rent fees come back as 0, so they are ESTIMATED here, in columns of their own (e
 The deposit for a new token account (about 0.002 SOL) comes back when the account is closed: not
 counted.
 
+When both quotes of a SELL find no route, it is asked again retry_delays_seconds (1 and 5
+minutes) after the decision. "Sold late": a later quote had a route (a route that is back after
+5 seconds counts too). "Never sold": none of the four had one. If the bot restarts while it
+waits, the sale is "unknown": neither sold nor a loss (recover(), at the next start).
+
 quotes.csv, one row per quote. status: "ok"; "no route" (Jupiter found no way to swap it);
-"error" (timeout, rate limit, ...: says nothing about the token). A token "could not be sold"
-only when BOTH quotes of a sell found no route.
+"error" (timeout, rate limit, ...: says nothing about the token); "unknown" (see above; the row
+of the quote that was never asked).
 """
 
 import csv
@@ -124,14 +129,49 @@ class QuoteRecorder:
         return threads
 
     def _quote(self, trade, decided, mark):
-        for delay in (0, self.c.get("delay_seconds", 5)):
+        def ask(delay):
             try:
                 wait = mark + delay - self.mono()
                 if wait > 0:
                     self.sleep(wait)
-                self._one(trade, decided, mark, delay)
+                return self._one(trade, decided, mark, delay)
             except Exception:
                 log.exception("swap quotes: a quote was lost")
+        said = [ask(delay) for delay in (0, self.c.get("delay_seconds", 5))]
+        if trade["side"] == "sell" and said == ["no route", "no route"]:
+            for delay in self._retries():
+                ask(delay)
+
+    def _retries(self):
+        return self.c.get("retry_delays_seconds", [60, 300])
+
+    def recover(self):
+        """At the bot's start: a sale without a route whose next quote was never asked (the bot
+        stopped while it waited) gets one row "unknown" for that quote. Never raises."""
+        try:
+            sales = {}
+            for r in read_rows(self.folder):
+                if r["side"] == "sell":
+                    key = (r["token_address"], r["decided_utc"], r["sell_reason"])
+                    sales.setdefault(key, {})[r["delay_seconds"]] = r
+            slower = str(self.c.get("delay_seconds", 5))
+            for quotes in sales.values():
+                said = {d: r["status"] for d, r in quotes.items()}
+                if said.get("0") != "no route" or "ok" in said.values() \
+                        or "unknown" in said.values() or said.get(slower) == "error":
+                    continue
+                missing = [d for d in (slower, *map(str, self._retries())) if d not in said]
+                if missing:
+                    row = {c: quotes["0"][c] for c in COLUMNS}
+                    row.update(dict.fromkeys(("actual_delay_seconds", "answer_ms", "in_amount",
+                                              "sol_usd"), ""),
+                               quoted_utc=_iso(self.clock()), delay_seconds=missing[0],
+                               status="unknown",
+                               error="not asked again: the bot restarted while waiting (or the "
+                                     "sale is older than the later quotes)")
+                    self._save(row)
+        except Exception:
+            log.exception("swap quotes: unfinished sales not marked")
 
     def _bought(self, token, delay):
         """The quoted token amount (smallest units) of this token's buy: this chain's own, else
@@ -195,6 +235,7 @@ class QuoteRecorder:
             if sol:
                 row["usd_amount"] = f"{lamports / LAMPORTS * sol:.4f}"
         self._save(row)
+        return row["status"]
 
     def _ask(self, row, pair, amount, buy):
         try:
@@ -244,19 +285,23 @@ class QuoteRecorder:
 
 # ---- reading it back: the daily comparison's line -----------------------------------------
 
-def _chain(buy, sells, delay):
+def _fee(row, priority=None):
+    """The estimated network fees of one transaction, in dollars (`priority`: SOL, instead of
+    the row's own estimate)."""
+    if priority is None:
+        priority = _num(row["est_priority_fee_sol"]) or 0
+    return ((_num(row["est_base_fee_sol"]) or 0) + priority) * (_num(row["sol_usd"]) or 0)
+
+
+def _chain(buy, sells, delay, busy_sol=None):
     """One trade in one chain (the immediate or the slower quotes): None unless the buy and
     sells of the whole position are quoted "ok" with their own amounts."""
     b = buy.get(delay)
     if not b or b["status"] != "ok" or not _num(b["usd_amount"]) or not _num(b["paper_price_usd"]):
         return None
     paid, entry = _num(b["usd_amount"]), _num(b["paper_price_usd"])
-
-    def fee(r):
-        return ((_num(r["est_base_fee_sol"]) or 0) + (_num(r["est_priority_fee_sol"]) or 0)) \
-            * (_num(r["sol_usd"]) or 0)
     sold = got = move = 0.0
-    fees = fee(b)
+    fees, busy = _fee(b), _fee(b, busy_sol)
     for quotes in sells:
         s = quotes.get(delay)
         if not s or s["status"] != "ok" or _num(s["usd_amount"]) is None:
@@ -266,17 +311,66 @@ def _chain(buy, sells, delay):
             return None                              # it sold the other chain's amount
         sold += share
         got += _num(s["usd_amount"])
-        fees += fee(s)
+        fees += _fee(s)
+        busy += _fee(s, busy_sol)
         move += share * _num(s["paper_price_usd"]) / entry
     if sold < 0.9999 or move <= 0:
         return None
     return {"pnl": got - paid, "pnl_fees": got - paid - fees,
             "cost": (1 - got / paid / move) * 100,
-            "cost_fees": (1 - (got - fees) / paid / move) * 100}
+            "cost_fees": (1 - (got - fees) / paid / move) * 100,
+            "cost_busy": (1 - (got - busy) / paid / move) * 100}
 
 
-def summary(folder):
-    """The measured trades of quotes.csv: complete ones, unsellable tokens, failed quotes."""
+def _sale(quotes):
+    """What became of one paper sell: ("sold", row), ("late", row): no route at the decision, but
+    a later quote had one; ("never", None): all four quotes found no route; ("unknown", None):
+    no route, and not asked again to the end (a restart, or an error); ("failed", None): the
+    quote at the decision failed, which says nothing about the token."""
+    first = quotes.get("0")
+    if not first or first["status"] not in ("ok", "no route"):
+        return "failed", None
+    if first["status"] == "ok":
+        return "sold", first
+    for delay in sorted((d for d in quotes if d != "0"), key=float):
+        if quotes[delay]["status"] == "ok":
+            return "late", quotes[delay]
+    asked = [r["status"] for r in quotes.values()]
+    if len(asked) >= 4 and all(a == "no route" for a in asked):
+        return "never", None
+    if len(asked) == 2 and "error" in asked:
+        return "failed", None             # the quote 5 s later failed: never tried again
+    return "unknown", None
+
+
+def _with_unsold(buy, sales):
+    """One trade counted whatever happened to its sells: a late sale at its late quote, a sale
+    that never found a route as $0. None when a part of it is unknown or not quoted. Fees: one
+    transaction for the buy and one for every sale that had a quote."""
+    b = buy.get("0")
+    if not b or b["status"] != "ok" or not _num(b["usd_amount"]) or not _num(b["paper_price_usd"]):
+        return None
+    paid, bought = _num(b["usd_amount"]), int(b["out_amount"])
+    got, sold, fees = 0.0, 0.0, _fee(b)
+    for what, row, share in sales:
+        if what not in ("sold", "late", "never") or not share:
+            return None
+        sold += share
+        if what != "never":
+            if _num(row["usd_amount"]) is None or not int(row["in_amount"] or 0):
+                return None
+            # (a later quote can be for the slower buy's amount: scaled to this buy's)
+            got += _num(row["usd_amount"]) * int(bought * share) / int(row["in_amount"])
+            fees += _fee(row)
+    if sold < 0.9999:
+        return None
+    return {"pnl": got - paid, "pnl_fees": got - paid - fees}
+
+
+def summary(folder, busy_sol=None):
+    """The measured trades of quotes.csv. complete: quoted at every decision; slower: the same 5
+    seconds later; all: complete ones plus those with a late or impossible sale; sold_late,
+    never_sold, unknown, nearly: [(token, symbol)]; failed: quotes without an answer."""
     tokens, failed = {}, 0
     for r in read_rows(folder):
         t = tokens.setdefault(r["token_address"], {"symbol": r["symbol"], "buy": {}, "sells": {}})
@@ -285,36 +379,42 @@ def summary(folder):
             t["buy"][r["delay_seconds"]] = r
         else:
             t["sells"].setdefault((r["decided_utc"], r["sell_reason"]), {})[r["delay_seconds"]] = r
-    out = {"complete": {}, "slower": {}, "unsold": [], "nearly": [], "failed": failed,
-           "trades": len(tokens)}
+    out = {"complete": {}, "slower": {}, "all": {}, "sold_late": [], "never_sold": [],
+           "unknown": [], "nearly": [], "failed": failed, "trades": len(tokens)}
     for address, t in tokens.items():
-        sells = list(t["sells"].values())
-        delays = {d for q in [t["buy"], *sells] for d in q}
-        if any(len(q) > 1 and all(r["status"] == "no route" for r in q.values()) for q in sells):
-            out["unsold"].append((address, t["symbol"]))
+        me, sells = (address, t["symbol"]), list(t["sells"].values())
+        sales = [(*_sale(q), _num(next(iter(q.values()))["fraction"])) for q in sells]
+        for what, key in (("late", "sold_late"), ("never", "never_sold"), ("unknown", "unknown")):
+            if any(w == what for w, _, _ in sales):
+                out[key].append(me)
         b = t["buy"].get("0")
-        for q in sells:
-            s = q.get("0")
-            if s and b and s["status"] == b["status"] == "ok" and _num(b["usd_amount"]) \
-                    and _num(s["usd_amount"]) is not None:
-                value = (_num(b["usd_amount"]) * _num(s["fraction"])
-                         * _num(s["paper_price_usd"]) / _num(b["paper_price_usd"]))
-                if _num(s["usd_amount"]) < NEARLY_UNSELLABLE * value:
-                    out["nearly"].append((address, t["symbol"]))
-                    break
-        now = _chain(t["buy"], sells, "0")
+        if b and b["status"] == "ok" and _num(b["usd_amount"]):
+            for what, s, share in sales:
+                if what in ("sold", "late") and _num(s["usd_amount"]) is not None:
+                    value = (_num(b["usd_amount"]) * share
+                             * _num(s["paper_price_usd"]) / _num(b["paper_price_usd"]))
+                    if _num(s["usd_amount"]) < NEARLY_UNSELLABLE * value:
+                        out["nearly"].append(me)
+                        break
+        now = _chain(t["buy"], sells, "0", busy_sol)
         if now:
             out["complete"][address] = now
-            for d in delays - {"0"}:
+            for d in set(t["buy"]) - {"0"}:
                 late = _chain(t["buy"], sells, d)
                 if late:
                     out["slower"][address] = late["cost"] - now["cost"]
+        every = _with_unsold(t["buy"], sales)
+        if every:
+            out["all"][address] = every
     return out
 
 
-def comparison_line(folder, name, assumed_pct, paper_pnl, buy_usd=10):
-    """The daily comparison's one line. paper_pnl: {token address: the version's paper P&L}."""
-    s = summary(folder)
+def comparison_line(folder, name, assumed_pct, paper_pnl, c=None):
+    """The daily comparison's one line. paper_pnl: {token address: the version's paper P&L}; c:
+    config.toml's [swap_quotes]."""
+    c = c or {}
+    busy = c.get("busy_priority_fee_sol", 0.002)
+    s = summary(folder, busy)
     head = (f"**{name} real trading cost** (Jupiter swap quotes for its paper trades; recording "
             "only, it changes no result): ")
     if not s["trades"]:
@@ -322,25 +422,32 @@ def comparison_line(folder, name, assumed_pct, paper_pnl, buy_usd=10):
 
     def names(found):
         return f"{len(found)}" + (f" ({', '.join(sym for _, sym in found[-5:])})" if found else "")
-    done = s["complete"]
+
+    def result(trades):
+        return (f"${sum(x['pnl'] for x in trades.values()):+.2f} quoted, "
+                f"${sum(x['pnl_fees'] for x in trades.values()):+.2f} with network fees, "
+                f"${sum(paper_pnl.get(a, 0) for a in trades):+.2f} on paper")
+    done, every = s["complete"], s["all"]
     n = len(done)
     text = f"{n} trade(s) with complete quotes"
     if n:
         def mean(key):
             return sum(x[key] for x in done.values()) / n
         text += (f"; average round-trip cost {mean('cost'):.1f}% quoted, "
-                 f"{mean('cost_fees'):.1f}% with estimated network and priority fees, against "
-                 f"{assumed_pct:g}% assumed")
+                 f"{mean('cost_fees'):.1f}% with network fees ({c.get('priority_fee_sol', 0.0005):g}"
+                 f" SOL priority fee per transaction), {mean('cost_busy'):.1f}% in a busy case "
+                 f"({busy:g} SOL), against {assumed_pct:g}% assumed")
         if s["slower"]:
             text += (f"; quoted 5 s later {sum(s['slower'].values()) / len(s['slower']):+.1f} "
                      f"points ({len(s['slower'])} trade(s))")
-        text += (f"; result on those trades: ${sum(x['pnl'] for x in done.values()):+.2f} quoted, "
-                 f"${sum(x['pnl_fees'] for x in done.values()):+.2f} with the fees, "
-                 f"${sum(paper_pnl.get(a, 0) for a in done):+.2f} on paper")
-    text += f"; could not be sold (no route): {names(s['unsold'])}"
-    if s["unsold"]:
-        text += (f", not in the result above: up to ${len(s['unsold']) * buy_usd:,.0f} more would "
-                 "be lost")
+        text += f"; result on those trades: {result(done)}"
+    if every:
+        text += (f"; result including late and never-sold tokens ({len(every)} trade(s), a late "
+                 f"sale at its late quote, never sold as a full loss): {result(every)}")
+    text += (f"; no route at first: sold late {names(s['sold_late'])}, never sold within 5 min "
+             f"{names(s['never_sold'])}, unknown {names(s['unknown'])}")
+    if s["unknown"]:
+        text += " (a restart or an error while asking again; in neither result)"
     if s["nearly"]:
         text += f"; nearly unsellable (under 10% of the paper value): {names(s['nearly'])}"
     text += f"; {s['failed']} quote(s) failed"
