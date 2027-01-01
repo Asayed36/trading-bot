@@ -67,6 +67,8 @@ from screener.filters import (PASS, best_pair, current_prices, evaluate, find_ca
                               market_checks, to_float)
 from screener.jupiter import ERROR as JUPITER_ERROR
 from screener.jupiter import JupiterOrganic
+from screener.swap_quotes import QuoteRecorder, buy_trade, sell_trades
+from screener.xmentions import MarketLog
 from screener.liquid import (LiquidTrader, LiquidVersion, count_entry, entry_filter_problems,
                              entry_problem)
 from screener.paper_trader import PaperTrader, now_utc
@@ -77,7 +79,8 @@ log = logging.getLogger("main_1min")
 HOURS_KEPT = 48            # call counts per hour kept in health.json
 DEXSCREENER_RETRY_SECONDS = 2   # wait before the one retry of a DexScreener 5xx / timeout
 # The config.toml sections the bot reads: only changes there restart it.
-CONFIG_SECTIONS = ("filters", "paper_trading", "main_1min", "liquid", "api", "files")
+CONFIG_SECTIONS = ("filters", "paper_trading", "main_1min", "liquid", "api", "files",
+                   "swap_quotes")
 
 
 class SafeTrader(PaperTrader):
@@ -213,6 +216,9 @@ class MainOneMinute:
         self.liquid_cfg = lc
         self.liquid = [LiquidVersion(lc, v, data_folder, self.pt["buy_amount_usd"])
                        for v in lc.get("versions", []) if lc.get("enabled") and v.get("enabled", True)]
+        # Swap quotes for one version's paper trades (screener/swap_quotes.py, recording only;
+        # set by main(), None in tests and --test).
+        self.quotes, self.quotes_for = None, None
         # Consecutive minutes each token has passed main's checks (memory
         # only: a restart starts the counts again).
         self.streaks = {}
@@ -440,8 +446,12 @@ class MainOneMinute:
         if not self.liquid:
             return
         minimum = self.liquid_cfg["min_liquidity_usd"]
+        sold, new = [], []                 # the trades to record swap quotes for (l3)
         for lv in self.liquid:
-            for s in ltraders[lv.name].update(prices, when=now, fetched_at=prices_at):
+            sells = ltraders[lv.name].update(prices, when=now, fetched_at=prices_at)
+            if lv.name == self.quotes_for:
+                sold = sells
+            for s in sells:
                 lines.append(f"[{lv.name}] SELL {s['symbol']} {s['reason']} "
                              f"P&L ${s['pnl_usd']:+.2f}")
         try:
@@ -474,8 +484,15 @@ class MainOneMinute:
                     counts[f"{lv.name} buys"] = counts.get(f"{lv.name} buys", 0) + 1
                     lines.append(f"[{lv.name}] BUY  {r.symbol} ${self.pt['buy_amount_usd']} at "
                                  f"${r.price:.10g}")
+                    if lv.name == self.quotes_for:
+                        new.append(bought)
         for lv in self.liquid:
             ltraders[lv.name].save()
+        if self.quotes is not None and (sold or new):    # everything is saved: now the quotes,
+            try:                                         # in the background (never waited for)
+                self.quotes.submit(sell_trades(sold) + [buy_trade(p) for p in new])
+            except Exception:
+                log.exception("swap quotes: not asked this time")
 
     @staticmethod
     def _market():
@@ -614,6 +631,25 @@ def forever(bot, every=60, **kw):
     return run_forever(bot, every, **kw)
 
 
+def make_quotes(cfg, data_folder):
+    """(version name, its QuoteRecorder) for [swap_quotes], or (None, None). SOL's price: the
+    once-a-minute log (data/market), else the backdrop's (up to 15 minutes old)."""
+    c = cfg.get("swap_quotes") or {}
+    version = next((v for v in (cfg.get("liquid") or {}).get("versions", [])
+                    if v["name"] == c.get("version")), None)
+    if not c.get("enabled") or version is None:
+        return None, None
+    minute_log = MarketLog(os.path.join(data_folder, "market"))
+
+    def sol_price():
+        price = minute_log.price(now_utc(), "sol_usd")
+        if price is None and PaperTrader.backdrop:
+            price = (PaperTrader.backdrop() or {}).get("sol_price_usd")
+        return price
+    return version["name"], QuoteRecorder(os.path.join(data_folder, version["folder"]), c,
+                                          sol_price)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--test", action="store_true",
@@ -640,6 +676,7 @@ def main(argv=None):
         return 0
     bot = MainOneMinute(cfg, os.path.join(HERE, cfg["files"]["data_folder"]), api,
                         JupiterOrganic())
+    bot.quotes_for, bot.quotes = make_quotes(cfg, os.path.join(HERE, cfg["files"]["data_folder"]))
     # systemd stops the bot with SIGTERM: between runs it exits at once; in
     # the middle of a run it finishes and saves first.
     busy, stopping = [], []
