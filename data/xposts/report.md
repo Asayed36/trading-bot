@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 00:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 01:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-245 post(s), 284 matching launch(es).
+246 post(s), 284 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,7 +43,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | – |
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 45 | 27 | 27 other | 3757: 3757 per-account limit |
+| @elonmusk | 46 | 27 | 27 other | 3757: 3757 per-account limit |
 | @justinsuntron | 32 | 8 | 8 other | 1741: 1741 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
@@ -2132,12 +2132,12 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| Benchmark | benchmark | +0%, no liq @1.8m | -67%, no liq @5.0m | -67%, no liq @15.6m | – | – | no |
-| IMPORTANTK | important | missed | missed | – | – | – | no |
+| Benchmark | benchmark | +0%, no liq @1.8m | -67%, no liq @5.0m | -67%, no liq @15.6m | -68%, no liq @60.8m | – | no |
+| IMPORTANTK | important | missed | missed | missed | missed | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
-| 98 s | Benchmark | Elon Benchmark | benchmark | price not recorded |  |  |  |  |
+| 98 s | Benchmark | Elon Benchmark | benchmark | +16% | -60% | -62% | -62% | +105% (148 s) |
 | 145 s | IMPORTANTK | Important Know | important | price not recorded |  |  |  |  |
 
 ## @elonmusk 2027-01-01 00:16:56 UTC (post 2138791546082505005)
@@ -2152,4 +2152,9 @@ post_match flags (DexScreener, recording only):
 | 167 s | GAME | Game Coin | game | price not recorded |  |  |  |  |
 | 224 s | SF | elons FIRST GAME HELLO | game | price not recorded |  |  |  |  |
 | 224 s | SF | elons FIRST GAME HELLO | game | price not recorded |  |  |  |  |
+
+## @elonmusk 2027-01-01 00:56:35 UTC (post 2138801526424707371)
+> Exactly https://t.co/lAzOdgC1AT
+
+No matching launch in the next 10 minutes.
 
