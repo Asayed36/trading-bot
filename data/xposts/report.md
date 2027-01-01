@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 07:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-249 post(s), 284 matching launch(es).
+250 post(s), 294 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,13 +43,13 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | – |
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 46 | 27 | 27 other | 3757: 3757 per-account limit |
+| @elonmusk | 47 | 27 | 27 other | 3757: 3757 per-account limit |
 | @justinsuntron | 34 | 8 | 8 other | 1741: 1741 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 32 | 32 other | 4129: 4129 per-account limit |
+| @toly | 48 | 32 | 32 other | 4159: 4159 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2172,4 +2172,34 @@ No matching launch in the next 10 minutes.
 > So it only transports matter ey https://t.co/DTvXVm2gXo
 
 No matching launch in the next 10 minutes.
+
+## @elonmusk 2027-01-01 07:24:03 UTC (post 2138899035448611061)
+> Happy 2027. This year will be a banger!
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| BANGER | banger | +0%, no liq @2.5m | -5%, no liq @5.8m | – | – | – | no |
+| BANGER | banger | +0%, no liq @2.5m | -2%, no liq @5.7m | – | – | – | no |
+| BANGER | banger | +0%, no liq @2.5m | +0%, no liq @5.7m | – | – | – | no |
+| BANGER | banger | +0%, no liq @2.5m | +4%, no liq @5.7m | – | – | – | no |
+| BANGER | banger | missed | missed | – | – | – | no |
+| BANGER | banger | missed | missed | – | – | – | no |
+| 2027 | banger | +0%, no liq @2.3m | -10%, no liq @5.5m | – | – | – | no |
+| 2027 | banger | missed | missed | – | – | – | no |
+| 2027 | banger | +0%, no liq @1.6m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 2 s | 2027 | Happy 2027 | happy | price not recorded |  |  |  |  |
+| 9 s | BANGER | banger | banger | price not recorded |  |  |  |  |
+| 10 s | BANGER | Bangercoin | banger | price not recorded |  |  |  |  |
+| 10 s | BANGER | banger | banger | price not recorded |  |  |  |  |
+| 11 s | BANGER | banger | banger | price not recorded |  |  |  |  |
+| 11 s | BANGER | Banger | banger | price not recorded |  |  |  |  |
+| 16 s | BANGER | Bangercoin | banger | price not recorded |  |  |  |  |
+| 22 s | 2027 | The Banger Year | banger | price not recorded |  |  |  |  |
+| 25 s | 2027 | The Banger Year | banger | price not recorded |  |  |  |  |
+| 261 s | 2027 | First banger of 2027 | banger | price not recorded |  |  |  |  |
 
