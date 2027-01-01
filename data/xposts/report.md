@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 07:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 08:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-250 post(s), 294 matching launch(es).
+251 post(s), 294 matching launch(es).
 
 ## Ticker mentions
 
@@ -44,12 +44,12 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
 | @elonmusk | 47 | 27 | 27 other | 3757: 3757 per-account limit |
-| @justinsuntron | 34 | 8 | 8 other | 1741: 1741 per-account limit |
+| @justinsuntron | 35 | 8 | 8 other | 1742: 1742 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 18 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 32 | 32 other | 4159: 4159 per-account limit |
+| @toly | 48 | 32 | 32 other | 4189: 4189 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2180,15 +2180,15 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| BANGER | banger | +0%, no liq @2.5m | -5%, no liq @5.8m | – | – | – | no |
-| BANGER | banger | +0%, no liq @2.5m | -2%, no liq @5.7m | – | – | – | no |
-| BANGER | banger | +0%, no liq @2.5m | +0%, no liq @5.7m | – | – | – | no |
-| BANGER | banger | +0%, no liq @2.5m | +4%, no liq @5.7m | – | – | – | no |
-| BANGER | banger | missed | missed | – | – | – | no |
-| BANGER | banger | missed | missed | – | – | – | no |
-| 2027 | banger | +0%, no liq @2.3m | -10%, no liq @5.5m | – | – | – | no |
-| 2027 | banger | missed | missed | – | – | – | no |
-| 2027 | banger | +0%, no liq @1.6m | – | – | – | – | no |
+| BANGER | banger | +0%, no liq @2.5m | -5%, no liq @5.8m | -17%, no liq @15.3m | -17%, no liq @60.1m | – | no |
+| BANGER | banger | +0%, no liq @2.5m | -2%, no liq @5.7m | -2%, no liq @15.3m | -2%, no liq @60.1m | – | no |
+| BANGER | banger | +0%, no liq @2.5m | +0%, no liq @5.7m | -2%, no liq @15.3m | -2%, no liq @60.1m | – | no |
+| BANGER | banger | +0%, no liq @2.5m | +4%, no liq @5.7m | -4%, no liq @15.3m | -11%, no liq @60.0m | – | no |
+| BANGER | banger | missed | missed | missed | – | – | no |
+| BANGER | banger | missed | missed | missed | – | – | no |
+| 2027 | banger | +0%, no liq @2.3m | -10%, no liq @5.5m | -17%, no liq @15.1m | -18%, no liq @60.9m | – | no |
+| 2027 | banger | missed | missed | missed | – | – | no |
+| 2027 | banger | +0%, no liq @1.6m | -24%, no liq @5.8m | -24%, no liq @15.4m | -24%, no liq @60.1m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2202,4 +2202,9 @@ post_match flags (DexScreener, recording only):
 | 22 s | 2027 | The Banger Year | banger | price not recorded |  |  |  |  |
 | 25 s | 2027 | The Banger Year | banger | price not recorded |  |  |  |  |
 | 261 s | 2027 | First banger of 2027 | banger | price not recorded |  |  |  |  |
+
+## @justinsuntron 2027-01-01 08:30:43 UTC (post 2138915810945216809)
+> Post-quantum security roadmap from @HTX_Global. https://t.co/UaVmuld0a3
+
+No matching launch in the next 10 minutes.
 
