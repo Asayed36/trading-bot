@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-02 14:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-02 15:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-260 post(s), 294 matching launch(es).
+261 post(s), 294 matching launch(es).
 
 ## Ticker mentions
 
@@ -40,17 +40,17 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
-| @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 36 | 5 | 5 other | 559: 558 per-account limit, 1 X error or pause |
+| @a1lon9 | 16 | 0 | – | – |
+| @blknoiz06 | 36 | 5 | 5 other | 589: 588 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 48 | 24 | 24 other | 3546: 3546 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3576: 3576 per-account limit |
 | @justinsuntron | 37 | 11 | 11 other | 2204: 2204 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 1 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4596: 4596 per-account limit |
+| @toly | 48 | 37 | 37 other | 4626: 4626 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2244,4 +2244,9 @@ post_match flags (DexScreener, recording only):
 | 295 s | quANT | quANT | quant | -67% | -67% | -67% | -67% | +172% (1 s) |
 | 397 s | quANT | quANT | quant | price not recorded |  |  |  |  |
 | 581 s | quANT | quANT | quant | price not recorded |  |  |  |  |
+
+## @a1lon9 2027-01-02 15:19:20 UTC (post 2139381031564104043)
+> Bring your Hyperliquid wallet with you to the Pumpfun app! A number of perps traders have reached out recently regarding the opportunity tha
+
+No matching launch in the next 10 minutes.
 
