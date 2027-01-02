@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-01 22:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-01 23:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-263 post(s), 322 matching launch(es).
+270 post(s), 332 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,15 +41,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 18 | 0 | – | – |
-| @blknoiz06 | 30 | 2 | 2 other | 630: 629 per-account limit, 1 X error or pause |
+| @blknoiz06 | 36 | 2 | 2 other | 645: 644 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 48 | 27 | 27 other | 3979: 3979 per-account limit |
-| @justinsuntron | 35 | 8 | 8 other | 2162: 2162 per-account limit |
+| @elonmusk | 48 | 27 | 27 other | 4009: 4009 per-account limit |
+| @justinsuntron | 35 | 8 | 8 other | 2192: 2192 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 26 | 0 | – | – |
 | @pumpfun | 23 | 0 | – | – |
+| @realdonaldtrump | 1 | 0 | – | – |
 | @saylor | 18 | 0 | – | – |
-| @toly | 48 | 32 | 32 other | 4609: 4609 per-account limit |
+| @toly | 48 | 32 | 32 other | 4639: 4639 per-account limit |
 | @vitalikbuterin | 13 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2368,4 +2369,77 @@ post_match flags (DexScreener, recording only):
 | 335 s | Hemmy | OG went 500k with account? | account | -23% | -23% | -23% | -23% | +5% (0 s) |
 | 362 s | Hemmy | OG went 500k with account? | account | price not recorded |  |  |  |  |
 | 593 s | poop | fake account | account | price not recorded |  |  |  |  |
+
+## @blknoiz06 2027-01-01 22:42:59 UTC (post 2139130291323367673)
+> why are they DRILLING me like this
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2027-01-01 22:43:19 UTC (post 2139130377667215652)
+> ON NEW YEARS DAY NO LESS
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2027-01-01 22:43:54 UTC (post 2139130522534350923)
+> trump a deviant bro he really is consistent with announcing all this shit when the trad markets are closed and the only things that can get 
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2027-01-01 22:44:50 UTC (post 2139130758338085215)
+> i asked chat like a month ago when the most likely time for iran war escalation is &amp; it told me in detail january bc its before the dems
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| IOS | iran | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.2m | – | – | no |
+| ITO | iran | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @15.8m | – | – | no |
+| WAR | war | +0%, liq $6,647 @1.9m | +310%, liq $15,097 @5.1m | +404%, liq $16,935 @15.9m | – | $27,927 | no |
+| WAR | war | +0%, no liq @1.6m | -1%, no liq @5.9m | -13%, no liq @15.6m | – | – | no |
+| WAR | war | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @16.1m | – | – | no |
+| WAR | war | +0%, no liq @2.0m | -1%, no liq @5.2m | -13%, no liq @16.0m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 133 s | IOS | Iran Ongoing Strike | iran | price not recorded |  |  |  |  |
+| 164 s | ITO | Iran Takeover | iran | price not recorded |  |  |  |  |
+| 416 s | WAR | Warcoin | war | price not recorded |  |  |  |  |
+| 434 s | WAR | Warcoin | war | price not recorded |  |  |  |  |
+| 475 s | WAR | Warcoin | war | price not recorded |  |  |  |  |
+| 476 s | WAR | Warcoin | war | price not recorded |  |  |  |  |
+
+## @blknoiz06 2027-01-01 22:51:26 UTC (post 2139132419311906852)
+> communication around this is just bizarre, why not phrase it as "you will have access to cheap superintelligence to do whatever you ask soon
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| WAGTKY | going | +0%, no liq @2.0m | -3%, no liq @5.2m | -26%, no liq @16.1m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 597 s | WAGTKY | We Are Going To Fucking Kill You | going | price not recorded |  |  |  |  |
+
+## @blknoiz06 2027-01-01 23:02:02 UTC (post 2139135085999972454)
+> https://t.co/sKTKDighV6
+
+No matching launch in the next 10 minutes.
+
+## @realDonaldTrump 2027-01-01 23:23:52 UTC (post 2139140581850783795)
+> A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of I
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| $USBBL | states, united | +0%, no liq @1.8m | +0%, no liq @5.1m | – | – | – | no |
+| FFD | drone | +0%, no liq @1.9m | -70%, no liq @5.2m | – | – | – | no |
+| Trump | trump | +0%, no liq @1.9m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 88 s | $USBBL | United States of Barrel | states, united | price not recorded |  |  |  |  |
+| 209 s | FFD | Flying Fentanyl Drone | drone | price not recorded |  |  |  |  |
+| 476 s | Trump | The Warfighter | trump | price not recorded |  |  |  |  |
 
