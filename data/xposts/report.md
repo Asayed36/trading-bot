@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-02 12:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-02 13:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-259 post(s), 289 matching launch(es).
+260 post(s), 294 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,16 +41,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 36 | 5 | 5 other | 499: 498 per-account limit, 1 X error or pause |
+| @blknoiz06 | 36 | 5 | 5 other | 529: 528 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 48 | 24 | 24 other | 3486: 3486 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3516: 3516 per-account limit |
 | @justinsuntron | 37 | 11 | 11 other | 2204: 2204 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
-| @muststopmurad | 23 | 0 | – | – |
+| @muststopmurad | 24 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 1 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4536: 4536 per-account limit |
+| @toly | 48 | 37 | 37 other | 4566: 4566 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2223,4 +2223,25 @@ post_match flags (DexScreener, recording only):
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 597 s | GG | Grok Games | grok | price not recorded |  |  |  |  |
+
+## @MustStopMurad 2027-01-02 13:03:25 UTC (post 2139346829024112961)
+> As a member of the 99%, you will not be able to compete against Frontier AI Labs, Hyperscalers or Top Quant Trading firms when it comes to A
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| quANT | quant | +0%, no liq @1.4m | +191%, no liq @5.7m | +191%, no liq @15.4m | – | – | no |
+| quANT | quant | +0%, no liq @1.3m | -68%, no liq @5.6m | -68%, no liq @15.3m | – | – | no |
+| quANT | quant | +0%, no liq @2.4m | -81%, no liq @5.6m | -81%, no liq @15.3m | – | – | no |
+| quANT | quant | +0%, no liq @1.8m | -28%, no liq @6.1m | -28%, no liq @15.8m | – | – | no |
+| quANT | quant | +0%, no liq @1.9m | +273%, no liq @5.2m | +273%, no liq @15.9m | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 32 s | quANT | quANT | quant | price not recorded |  |  |  |  |
+| 166 s | quANT | quANT | quant | price not recorded |  |  |  |  |
+| 295 s | quANT | quANT | quant | price not recorded |  |  |  |  |
+| 397 s | quANT | quANT | quant | price not recorded |  |  |  |  |
+| 581 s | quANT | quANT | quant | price not recorded |  |  |  |  |
 
