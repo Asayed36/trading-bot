@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-02 01:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-02 02:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-253 post(s), 286 matching launch(es).
+254 post(s), 286 matching launch(es).
 
 ## Ticker mentions
 
@@ -43,7 +43,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @a1lon9 | 15 | 0 | – | – |
 | @blknoiz06 | 35 | 5 | 5 other | 238: 237 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 44 | 24 | 24 other | 3304: 3304 per-account limit |
+| @elonmusk | 45 | 24 | 24 other | 3304: 3304 per-account limit |
 | @justinsuntron | 37 | 11 | 11 other | 2204: 2204 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
@@ -2169,10 +2169,15 @@ post_match flags (DexScreener, recording only):
 
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
-| WAR | war | +0%, no liq @2.1m | +0%, no liq @5.3m | – | – | – | no |
+| WAR | war | +0%, no liq @2.1m | +0%, no liq @5.3m | +0%, no liq @15.1m | +0%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
 | 147 s | WWD | World War Doge | world | price not recorded |  |  |  |  |
 | 196 s | WAR | WAR | war | price not recorded |  |  |  |  |
+
+## @elonmusk 2027-01-02 01:58:13 UTC (post 2139179424780067309)
+> Grok 5 https://t.co/l8o5RcXxt3
+
+No matching launch in the next 10 minutes.
 
