@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-02 05:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-02 06:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-256 post(s), 286 matching launch(es).
+259 post(s), 288 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,16 +41,16 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 36 | 5 | 5 other | 289: 288 per-account limit, 1 X error or pause |
+| @blknoiz06 | 36 | 5 | 5 other | 319: 318 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
-| @elonmusk | 45 | 24 | 24 other | 3304: 3304 per-account limit |
+| @elonmusk | 48 | 24 | 24 other | 3306: 3306 per-account limit |
 | @justinsuntron | 37 | 11 | 11 other | 2204: 2204 per-account limit |
 | @mrbeast | 4 | 0 | – | – |
 | @muststopmurad | 23 | 0 | – | – |
 | @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 1 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 48 | 37 | 37 other | 4326: 4326 per-account limit |
+| @toly | 48 | 37 | 37 other | 4356: 4356 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2188,6 +2188,31 @@ No matching launch in the next 10 minutes.
 
 ## @blknoiz06 2027-01-02 03:50:37 UTC (post 2139207708846776383)
 > sergeant dude from a few months ago was almost right https://t.co/GahzLu9NU8
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2027-01-02 05:51:17 UTC (post 2139238075805175937)
+> ❤️ https://t.co/H8aRkiesl3
+
+No matching launch in the next 10 minutes.
+
+## @elonmusk 2027-01-02 06:23:23 UTC (post 2139246154911248434)
+> Grok 5 https://t.co/VL9i4R6cd0
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| GI | grok | +0%, no liq @2.1m | +0%, no liq @5.3m | – | – | – | no |
+| GI | grok | +0%, no liq @2.5m | – | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 109 s | GI | Grok Inu | grok | price not recorded |  |  |  |  |
+| 345 s | GI | Grok Inu | grok | price not recorded |  |  |  |  |
+
+## @elonmusk 2027-01-02 06:29:10 UTC (post 2139247609579757598)
+> Grok 5 https://t.co/Ws1ZfLBg0N
 
 No matching launch in the next 10 minutes.
 
