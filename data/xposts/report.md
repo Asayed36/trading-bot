@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-02 00:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-02 01:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-251 post(s), 284 matching launch(es).
+253 post(s), 286 matching launch(es).
 
 ## Ticker mentions
 
@@ -41,7 +41,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | Account | Posts saved | Seen late | Why late | Rounds not asked (why) |
 |---|---|---|---|---|
 | @a1lon9 | 15 | 0 | – | – |
-| @blknoiz06 | 33 | 5 | 5 other | 238: 237 per-account limit, 1 X error or pause |
+| @blknoiz06 | 35 | 5 | 5 other | 238: 237 per-account limit, 1 X error or pause |
 | @cz_binance | 7 | 0 | – | – |
 | @elonmusk | 44 | 24 | 24 other | 3304: 3304 per-account limit |
 | @justinsuntron | 37 | 11 | 11 other | 2204: 2204 per-account limit |
@@ -2062,7 +2062,7 @@ post_match flags (DexScreener, recording only):
 |---|---|---|---|---|---|---|---|
 | IOS | iran | +0%, no liq @1.2m | +0%, no liq @5.5m | +0%, no liq @15.2m | +0%, no liq @60.8m | – | no |
 | ITO | iran | +0%, no liq @1.7m | +0%, no liq @5.0m | +0%, no liq @15.8m | +0%, no liq @60.2m | – | no |
-| WAR | war | +0%, liq $6,647 @1.9m | +310%, liq $15,097 @5.1m | +404%, liq $16,935 @15.9m | +1268%, liq $28,648 @60.4m | $45,007 | no |
+| WAR | war | +0%, liq $6,647 @1.9m | +310%, liq $15,097 @5.1m | +404%, liq $16,935 @15.9m | +1268%, liq $28,648 @60.4m | $46,841 | no |
 | WAR | war | +0%, no liq @1.6m | -1%, no liq @5.9m | -13%, no liq @15.6m | -14%, no liq @60.1m | – | no |
 | WAR | war | +0%, no liq @2.0m | +0%, no liq @5.2m | +0%, no liq @16.1m | +0%, no liq @60.5m | – | no |
 | WAR | war | +0%, no liq @2.0m | -1%, no liq @5.2m | -13%, no liq @16.0m | -13%, no liq @60.5m | – | no |
@@ -2141,9 +2141,9 @@ post_match flags (DexScreener, recording only):
 | Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
 |---|---|---|---|---|---|---|---|
 | $USBBL | states, united | +0%, no liq @1.8m | +0%, no liq @5.1m | +0%, no liq @16.0m | +0%, no liq @60.4m | – | no |
-| FFD | drone | +0%, no liq @1.9m | -70%, no liq @5.2m | -13%, liq $4,712 @15.1m | +610%, liq $14,945 @60.5m | $18,750 | no |
+| FFD | drone | +0%, no liq @1.9m | -70%, no liq @5.2m | -13%, liq $4,712 @15.1m | +610%, liq $14,945 @60.5m | $23,641 | no |
 | Trump | trump | +0%, no liq @1.9m | -4%, no liq @5.1m | -4%, no liq @16.0m | -4%, no liq @60.4m | – | no |
-| TRUMP | donald, trump | +0%, no liq @2.0m | +6%, no liq @5.3m | +40%, no liq @15.1m | – | – | no |
+| TRUMP | donald, trump | +0%, no liq @2.0m | +6%, no liq @5.3m | +40%, no liq @15.1m | +1%, no liq @60.6m | – | no |
 
 | Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
 |---|---|---|---|---|---|---|---|---|
@@ -2156,4 +2156,23 @@ post_match flags (DexScreener, recording only):
 > 💯💯💯 https://t.co/NYHBrch90P
 
 No matching launch in the next 10 minutes.
+
+## @blknoiz06 2027-01-02 01:18:19 UTC (post 2139169384643854606)
+> 🫩 https://t.co/vA0kDaU9Xo
+
+No matching launch in the next 10 minutes.
+
+## @blknoiz06 2027-01-02 01:19:01 UTC (post 2139169558720323682)
+> WORLD WAR THREE AND SUPERINTELLIGENCE WOOOHOOOO LETS GET ACTIVE IN THE ORDER BOOKS https://t.co/j2YEl1H60J
+
+post_match flags (DexScreener, recording only):
+
+| Symbol | Matched | 1 min | 5 min | 15 min | 60 min | Highest liquidity | Reached $50,000 |
+|---|---|---|---|---|---|---|---|
+| WAR | war | +0%, no liq @2.1m | +0%, no liq @5.3m | – | – | – | no |
+
+| Launched after | Symbol | Name | Matched | 1 min | 5 min | 15 min | 1 h | Peak (after) |
+|---|---|---|---|---|---|---|---|---|
+| 147 s | WWD | World War Doge | world | price not recorded |  |  |  |  |
+| 196 s | WAR | WAR | war | price not recorded |  |  |  |  |
 
