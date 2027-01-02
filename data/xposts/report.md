@@ -1,8 +1,8 @@
 # X posts and the pump.fun launches after them
 
-Measurement only (screener/xposts_report.py), written 2027-01-02 02:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
+Measurement only (screener/xposts_report.py), written 2027-01-02 03:34 UTC, the last 7 days. For each post, the new launches in the 10 minutes after it whose name or symbol matches a word of the post. Price moves are from the first recorded price (5 s after the launch) and exist only for the launches the launch recorder followed (qualified launches and a 2% sample); a match is not a cause.
 
-254 post(s), 286 matching launch(es).
+255 post(s), 286 matching launch(es).
 
 ## Ticker mentions
 
@@ -50,7 +50,7 @@ The last 7 days: per account, the posts saved more than 3 minutes after they wer
 | @pumpfun | 20 | 0 | – | – |
 | @realdonaldtrump | 1 | 0 | – | – |
 | @saylor | 16 | 0 | – | – |
-| @toly | 47 | 37 | 37 other | 4260: 4260 per-account limit |
+| @toly | 48 | 37 | 37 other | 4266: 4266 per-account limit |
 | @vitalikbuterin | 10 | 0 | – | 233: 233 per-account limit |
 
 ## Posts and the launches after them
@@ -2178,6 +2178,11 @@ post_match flags (DexScreener, recording only):
 
 ## @elonmusk 2027-01-02 01:58:13 UTC (post 2139179424780067309)
 > Grok 5 https://t.co/l8o5RcXxt3
+
+No matching launch in the next 10 minutes.
+
+## @toly 2027-01-02 03:20:02 UTC (post 2139200015117738207)
+> What do you have in there? Six gravitational singularities with infinite precision initial positions At this time of year? Localized in your
 
 No matching launch in the next 10 minutes.
 
